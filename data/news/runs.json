@@ -1,1 +1,60 @@
-[]
+[
+ {
+  "source": "scdive",
+  "at": "2026-12-14T12:53:02.488Z",
+  "result": "ok",
+  "http": 200,
+  "items": 10
+ },
+ {
+  "source": "spendmatters",
+  "at": "2026-12-14T12:53:02.488Z",
+  "result": "error",
+  "http": 200,
+  "items": 0,
+  "error": "Feed parsed but contained no items"
+ },
+ {
+  "source": "logmgmt",
+  "at": "2026-12-14T12:53:02.488Z",
+  "result": "error",
+  "http": 403,
+  "items": 0,
+  "error": "HTTP 403"
+ },
+ {
+  "source": "dcvelocity",
+  "at": "2026-12-14T12:53:02.488Z",
+  "result": "ok",
+  "http": 200,
+  "items": 30
+ },
+ {
+  "source": "freightwaves",
+  "at": "2026-12-14T12:53:02.488Z",
+  "result": "ok",
+  "http": 200,
+  "items": 56
+ },
+ {
+  "source": "gnews-en",
+  "at": "2026-12-14T12:53:02.488Z",
+  "result": "ok",
+  "http": 200,
+  "items": 100
+ },
+ {
+  "source": "gnews-gcc",
+  "at": "2026-12-14T12:53:02.488Z",
+  "result": "ok",
+  "http": 200,
+  "items": 65
+ },
+ {
+  "source": "gnews-ar",
+  "at": "2026-12-14T12:53:02.488Z",
+  "result": "ok",
+  "http": 200,
+  "items": 57
+ }
+]
