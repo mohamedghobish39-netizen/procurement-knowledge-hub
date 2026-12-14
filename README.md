@@ -93,3 +93,11 @@ docs/screenshots/               screenshots from the e2e run
 4. Add back end: PostgreSQL + auth (registration, dashboard, consent, PDPL data rights), real admin with roles and audit log.
 5. Job data via permitted routes only: employer public job-board APIs (Greenhouse/Lever) and reviewed manual imports.
 6. Arabic translation of full article bodies; self-hosted Umami for privacy-friendly analytics.
+
+## v0.4 (2026-12-14)
+- **Registration (live backend):** Supabase free project `sxwfgxwqzitklpuulswo` (ProcXpert org, Frankfurt). Schema in `supabase/migrations/001_registration.sql`, RLS checked with a rolled-back SQL test (user B sees 0 of user A's rows; non-admin `is_admin()` = false). Account page: sign up/in, profile, three separate consents (privacy required; contact and marketing optional), data download, account deletion, password reset. Admin > Users lists registrations with CSV export (formula-injection safe). supabase-js 2.120.0 vendored in `js/vendor` (MIT).
+- **News:** `monitor/news.mjs` + `data/news-sources.json` (8 public RSS feeds, all *unverified* until the first GitHub Actions run because this build environment cannot reach them). Stores headline, publisher, link, time only.
+- **Certifications by issuing body:** `data/bodies.json` — 7 bodies (CIPS, ISM, ASCM, IPSCMI, CSCMP, UPPCC, ISCEA), 46 credentials, procurement / supply chain tracks, each with a source label.
+- **Schedules:** `news.yml` (2h), `monitor.yml` (3h), `keepalive.yml` (daily DB ping), `backup.yml` (weekly, encrypted, needs secrets).
+- **Tests:** 40/40 unit, 63/63 browser (account flow tested against a mocked Supabase API; the real API is unreachable from the build environment).
+- **Go-live steps for the owner:** `docs/GO_LIVE.md`.
