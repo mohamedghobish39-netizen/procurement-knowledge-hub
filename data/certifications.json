@@ -1,0 +1,569 @@
+[
+ {
+  "id": "cips",
+  "short": "CIPS",
+  "name": {
+   "en": "CIPS Qualifications (Levels 2 to 6)",
+   "ar": "مؤهلات CIPS (المستويات 2 إلى 6)"
+  },
+  "org": "Chartered Institute of Procurement & Supply (CIPS)",
+  "url": "https://www.cips.org",
+  "focus": "procurement",
+  "summary": {
+   "en": "A staged ladder of procurement and supply qualifications, from operational certificate to professional diploma, widely used in the UK, Middle East and Africa.",
+   "ar": "سلّم متدرّج من مؤهلات المشتريات والإمداد، من الشهادة التشغيلية حتى الدبلوم المهني، ومنتشر في المملكة المتحدة والشرق الأوسط وأفريقيا."
+  },
+  "audience": {
+   "en": "Buyers, procurement officers, category and procurement managers.",
+   "ar": "المشترون، وموظفو المشتريات، ومديرو الفئات والمشتريات."
+  },
+  "structure": {
+   "en": "Five levels: L2 Certificate, L3 Advanced Certificate, L4 Diploma, L5 Advanced Diploma, L6 Professional Diploma in Procurement and Supply. Each level is made of core and (from L3) elective modules worth credits. MCIPS requires Levels 4, 5 and 6 plus at least 3 years' experience in a relevant position.",
+   "ar": "خمسة مستويات: الشهادة (2)، الشهادة المتقدمة (3)، الدبلوم (4)، الدبلوم المتقدم (5)، الدبلوم المهني (6) في المشتريات والإمداد. يتكون كل مستوى من وحدات أساسية واختيارية (من المستوى 3) بنقاط معتمدة. تتطلب عضوية MCIPS المستويات 4 و5 و6 مع 3 سنوات خبرة على الأقل في منصب ذي صلة."
+  },
+  "exams": "Every module is assessed by an exam: objective response (computer-marked) or constructed response (written). Level 6 pass marks: 50% constructed response, 70% objective response.",
+  "fees": null,
+  "renewal": null,
+  "duration": "Level 6: Total Qualification Time 600 hours (250 guided learning, 335 self-study, 15 assessment).",
+  "membership": "MCIPS: complete Levels 4, 5 and 6 and evidence at least 3 years' relevant experience.",
+  "lastVerified": "2026-12-14",
+  "verifyEveryDays": 30,
+  "factStatus": "verified-document",
+  "scores": {
+   "difficulty": 4,
+   "relevance": 5,
+   "recognition": 4,
+   "procurement": 5,
+   "supplychain": 3,
+   "logistics": 2,
+   "development": 5
+  },
+  "verifiedFrom": "Official CIPS syllabuses L2–L5 and Level 6 Qualification Specification 2026 (PDFs supplied by the owner)",
+  "curricula": [
+   "cips-l2",
+   "cips-l3",
+   "cips-l4",
+   "cips-l5",
+   "cips-l6"
+  ]
+ },
+ {
+  "id": "cpsm",
+  "short": "CPSM",
+  "name": {
+   "en": "ISM Certified Professional in Supply Management (CPSM)",
+   "ar": "محترف إدارة الإمداد المعتمد CPSM من ISM"
+  },
+  "org": "Institute for Supply Management (ISM)",
+  "url": "https://www.ismworld.org",
+  "focus": "procurement",
+  "summary": {
+   "en": "A US-originated certification covering sourcing, supplier management, negotiation and supply leadership.",
+   "ar": "شهادة أمريكية المنشأ تغطي التوريد وإدارة الموردين والتفاوض وقيادة الإمداد."
+  },
+  "audience": {
+   "en": "Experienced procurement and supply management professionals.",
+   "ar": "المتخصصون ذوو الخبرة في المشتريات وإدارة الإمداد."
+  },
+  "structure": {
+   "en": "Exam-based certification. Current number of exams, eligibility and recertification rules must be confirmed on the official ISM site.",
+   "ar": "شهادة قائمة على الاختبارات. يجب تأكيد عدد الاختبارات وشروط الأهلية وإعادة الاعتماد من موقع ISM الرسمي."
+  },
+  "exams": null,
+  "fees": null,
+  "renewal": null,
+  "duration": null,
+  "membership": null,
+  "lastVerified": null,
+  "verifyEveryDays": 30,
+  "factStatus": "summary-pending",
+  "scores": {
+   "difficulty": 4,
+   "relevance": 5,
+   "recognition": 4,
+   "procurement": 5,
+   "supplychain": 3,
+   "logistics": 2,
+   "development": 4
+  }
+ },
+ {
+  "id": "cpsd",
+  "short": "CPSD",
+  "name": {
+   "en": "ISM Certified Professional in Supplier Diversity (CPSD)",
+   "ar": "محترف تنوّع الموردين المعتمد CPSD من ISM"
+  },
+  "org": "Institute for Supply Management (ISM)",
+  "url": "https://www.ismworld.org",
+  "focus": "supplier-diversity",
+  "summary": {
+   "en": "A specialist certification on building and running supplier diversity programmes.",
+   "ar": "شهادة متخصصة في بناء برامج تنوّع الموردين وإدارتها."
+  },
+  "audience": {
+   "en": "Supplier diversity, ESG and sourcing professionals.",
+   "ar": "متخصصو تنوّع الموردين والاستدامة والتوريد."
+  },
+  "structure": {
+   "en": "Exam-based. Structure and eligibility pending verification on the official ISM site.",
+   "ar": "قائمة على الاختبارات. الهيكل والأهلية بانتظار التحقق من موقع ISM الرسمي."
+  },
+  "exams": null,
+  "fees": null,
+  "renewal": null,
+  "duration": null,
+  "membership": null,
+  "lastVerified": null,
+  "verifyEveryDays": 30,
+  "factStatus": "summary-pending",
+  "scores": {
+   "difficulty": 3,
+   "relevance": 3,
+   "recognition": 2,
+   "procurement": 4,
+   "supplychain": 2,
+   "logistics": 1,
+   "development": 3
+  },
+  "curricula": []
+ },
+ {
+  "id": "cscp",
+  "short": "CSCP",
+  "name": {
+   "en": "ASCM Certified Supply Chain Professional (CSCP)",
+   "ar": "محترف سلاسل الإمداد المعتمد CSCP من ASCM"
+  },
+  "org": "Association for Supply Chain Management (ASCM)",
+  "url": "https://www.ascm.org",
+  "focus": "supply-chain",
+  "summary": {
+   "en": "An end-to-end supply chain certification: design, planning, execution and supply chain improvement.",
+   "ar": "شهادة شاملة لسلسلة الإمداد: التصميم والتخطيط والتنفيذ والتحسين."
+  },
+  "audience": {
+   "en": "Supply chain specialists, planners and managers.",
+   "ar": "متخصصو سلاسل الإمداد والمخططون والمديرون."
+  },
+  "structure": {
+   "en": "Single exam programme. Eligibility, exam format and maintenance points pending verification on the official ASCM site.",
+   "ar": "برنامج باختبار واحد. الأهلية وشكل الاختبار ونقاط الاستدامة بانتظار التحقق من موقع ASCM."
+  },
+  "exams": null,
+  "fees": null,
+  "renewal": null,
+  "duration": null,
+  "membership": null,
+  "lastVerified": null,
+  "verifyEveryDays": 30,
+  "factStatus": "summary-pending",
+  "scores": {
+   "difficulty": 4,
+   "relevance": 4,
+   "recognition": 5,
+   "procurement": 3,
+   "supplychain": 5,
+   "logistics": 3,
+   "development": 4
+  },
+  "curricula": [
+   "ascm-cscp"
+  ]
+ },
+ {
+  "id": "cpim",
+  "short": "CPIM",
+  "name": {
+   "en": "ASCM Certified in Planning and Inventory Management (CPIM)",
+   "ar": "معتمد في التخطيط وإدارة المخزون CPIM من ASCM"
+  },
+  "org": "Association for Supply Chain Management (ASCM)",
+  "url": "https://www.ascm.org",
+  "focus": "planning",
+  "summary": {
+   "en": "Focused on demand and supply planning, master scheduling, MRP and inventory control.",
+   "ar": "تركّز على تخطيط الطلب والعرض والجدولة الرئيسية وتخطيط المواد ومراقبة المخزون."
+  },
+  "audience": {
+   "en": "Planners, inventory controllers, production and materials staff.",
+   "ar": "المخططون ومراقبو المخزون وموظفو الإنتاج والمواد."
+  },
+  "structure": {
+   "en": "Exam-based. Current number of parts and format pending verification on the official ASCM site.",
+   "ar": "قائمة على الاختبارات. عدد الأجزاء والشكل الحالي بانتظار التحقق من موقع ASCM."
+  },
+  "exams": null,
+  "fees": null,
+  "renewal": null,
+  "duration": null,
+  "membership": null,
+  "lastVerified": null,
+  "verifyEveryDays": 30,
+  "factStatus": "summary-pending",
+  "scores": {
+   "difficulty": 4,
+   "relevance": 4,
+   "recognition": 4,
+   "procurement": 2,
+   "supplychain": 4,
+   "logistics": 2,
+   "development": 4
+  },
+  "curricula": [
+   "ascm-cpim"
+  ]
+ },
+ {
+  "id": "cltd",
+  "short": "CLTD",
+  "name": {
+   "en": "ASCM Certified in Logistics, Transportation and Distribution (CLTD)",
+   "ar": "معتمد في اللوجستيات والنقل والتوزيع CLTD من ASCM"
+  },
+  "org": "Association for Supply Chain Management (ASCM)",
+  "url": "https://www.ascm.org",
+  "focus": "logistics",
+  "summary": {
+   "en": "Covers logistics network design, transportation, warehousing, distribution and global logistics.",
+   "ar": "تغطي تصميم الشبكات اللوجستية والنقل والتخزين والتوزيع واللوجستيات الدولية."
+  },
+  "audience": {
+   "en": "Logistics, transport and warehouse professionals.",
+   "ar": "متخصصو اللوجستيات والنقل والمستودعات."
+  },
+  "structure": {
+   "en": "Single exam programme. Eligibility and maintenance rules pending verification on the official ASCM site.",
+   "ar": "برنامج باختبار واحد. الأهلية وقواعد الاستدامة بانتظار التحقق من موقع ASCM."
+  },
+  "exams": null,
+  "fees": null,
+  "renewal": null,
+  "duration": null,
+  "membership": null,
+  "lastVerified": null,
+  "verifyEveryDays": 30,
+  "factStatus": "summary-pending",
+  "scores": {
+   "difficulty": 3,
+   "relevance": 4,
+   "recognition": 4,
+   "procurement": 1,
+   "supplychain": 4,
+   "logistics": 5,
+   "development": 4
+  },
+  "curricula": [
+   "ascm-cltd"
+  ]
+ },
+ {
+  "id": "ctsc",
+  "short": "CTSC",
+  "name": {
+   "en": "ASCM Certified in Transformation for Supply Chain (CTSC)",
+   "ar": "معتمد في تحويل سلاسل الإمداد CTSC من ASCM"
+  },
+  "org": "Association for Supply Chain Management (ASCM)",
+  "url": "https://www.ascm.org",
+  "focus": "supply-chain",
+  "summary": {
+   "en": "A programme on planning, executing and reviewing supply chain transformation.",
+   "ar": "برنامج حول تخطيط وتنفيذ ومراجعة تحويل سلاسل الإمداد."
+  },
+  "audience": {
+   "en": "Supply chain leaders running transformation programmes.",
+   "ar": "قادة سلاسل الإمداد الذين يديرون برامج التحويل."
+  },
+  "structure": {
+   "en": "Four programme areas (from the ASCM page screenshot). Format, eligibility and fees pending verification.",
+   "ar": "أربعة محاور (من لقطة صفحة ASCM). الشكل والأهلية والرسوم بانتظار التحقق."
+  },
+  "exams": null,
+  "fees": null,
+  "renewal": null,
+  "duration": null,
+  "membership": null,
+  "lastVerified": null,
+  "verifyEveryDays": 30,
+  "factStatus": "summary-pending",
+  "scores": {
+   "difficulty": null,
+   "relevance": null,
+   "recognition": null,
+   "procurement": null,
+   "supplychain": null,
+   "logistics": null,
+   "development": null
+  },
+  "curricula": [
+   "ascm-ctsc"
+  ]
+ },
+ {
+  "id": "cipp",
+  "short": "CIPP",
+  "name": {
+   "en": "IPSCMI Certified International Purchasing/Procurement Professional (CIPP)",
+   "ar": "محترف المشتريات الدولية المعتمد CIPP من IPSCMI"
+  },
+  "org": "International Purchasing and Supply Chain Management Institute (IPSCMI)",
+  "url": null,
+  "urlPending": true,
+  "focus": "procurement",
+  "summary": {
+   "en": "Level 1 of the IPSCMI purchasing management series, for current and future purchasing professionals.",
+   "ar": "المستوى الأول في سلسلة إدارة المشتريات من IPSCMI، للعاملين والراغبين في العمل بالمشتريات."
+  },
+  "audience": {
+   "en": "See programme description supplied by the owner.",
+   "ar": "راجع وصف البرنامج المقدم من المالك."
+  },
+  "structure": {
+   "en": "Level 1 of 3 (CIPP → CIPM → CIPC). Details below come from text supplied by the owner and are pending verification against IPSCMI.",
+   "ar": "Level 1 of 3 (CIPP → CIPM → CIPC). التفاصيل أدناه من نص قدمه المالك وبانتظار التحقق من IPSCMI."
+  },
+  "exams": null,
+  "fees": null,
+  "renewal": null,
+  "duration": null,
+  "membership": null,
+  "lastVerified": null,
+  "verifyEveryDays": 30,
+  "factStatus": "owner-supplied",
+  "scores": {
+   "difficulty": null,
+   "relevance": null,
+   "recognition": null,
+   "procurement": null,
+   "supplychain": null,
+   "logistics": null,
+   "development": null
+  },
+  "curricula": [
+   "ipscmi-cipp-bok",
+   "provider-cipp-course"
+  ]
+ },
+ {
+  "id": "cipm",
+  "short": "CIPM",
+  "name": {
+   "en": "IPSCMI Certified International Purchasing/Procurement Manager (CIPM)",
+   "ar": "مدير المشتريات الدولية المعتمد CIPM من IPSCMI"
+  },
+  "org": "International Purchasing and Supply Chain Management Institute (IPSCMI)",
+  "url": null,
+  "urlPending": true,
+  "focus": "procurement",
+  "summary": {
+   "en": "Advanced level (Level 2) of the IPSCMI purchasing management series, focused on international sourcing.",
+   "ar": "المستوى المتقدم (الثاني) في سلسلة إدارة المشتريات من IPSCMI، مع تركيز على التوريد الدولي."
+  },
+  "audience": {
+   "en": "See programme description supplied by the owner.",
+   "ar": "راجع وصف البرنامج المقدم من المالك."
+  },
+  "structure": {
+   "en": "Level 2 of 3. Details below come from text supplied by the owner and are pending verification against IPSCMI.",
+   "ar": "Level 2 of 3. التفاصيل أدناه من نص قدمه المالك وبانتظار التحقق من IPSCMI."
+  },
+  "exams": null,
+  "fees": null,
+  "renewal": null,
+  "duration": null,
+  "membership": null,
+  "lastVerified": null,
+  "verifyEveryDays": 30,
+  "factStatus": "owner-supplied",
+  "scores": {
+   "difficulty": null,
+   "relevance": null,
+   "recognition": null,
+   "procurement": null,
+   "supplychain": null,
+   "logistics": null,
+   "development": null
+  },
+  "curricula": [
+   "ipscmi-cipm-bok",
+   "provider-cipm-diploma-ar"
+  ]
+ },
+ {
+  "id": "cipc",
+  "short": "CIPC",
+  "name": {
+   "en": "IPSCMI Certified International Purchasing/Procurement Consultant (CIPC)",
+   "ar": "مستشار المشتريات الدولية المعتمد CIPC من IPSCMI"
+  },
+  "org": "International Purchasing and Supply Chain Management Institute (IPSCMI)",
+  "url": null,
+  "urlPending": true,
+  "focus": "procurement",
+  "summary": {
+   "en": "Highest level (Level 3) of the IPSCMI purchasing series, for consulting or teaching purchasing.",
+   "ar": "أعلى مستوى (الثالث) في سلسلة المشتريات من IPSCMI، للاستشارات أو تدريس المشتريات."
+  },
+  "audience": {
+   "en": "See programme description supplied by the owner.",
+   "ar": "راجع وصف البرنامج المقدم من المالك."
+  },
+  "structure": {
+   "en": "Level 3 of 3. Stated prerequisite: CIPM or equivalent; 3-hour exam. Details below come from text supplied by the owner and are pending verification against IPSCMI.",
+   "ar": "Level 3 of 3. Stated prerequisite: CIPM or equivalent; 3-hour exam. التفاصيل أدناه من نص قدمه المالك وبانتظار التحقق من IPSCMI."
+  },
+  "exams": null,
+  "fees": null,
+  "renewal": null,
+  "duration": null,
+  "membership": null,
+  "lastVerified": null,
+  "verifyEveryDays": 30,
+  "factStatus": "owner-supplied",
+  "scores": {
+   "difficulty": null,
+   "relevance": null,
+   "recognition": null,
+   "procurement": null,
+   "supplychain": null,
+   "logistics": null,
+   "development": null
+  },
+  "curricula": [
+   "ipscmi-cipc"
+  ]
+ },
+ {
+  "id": "ciscp",
+  "short": "CISCP",
+  "name": {
+   "en": "IPSCMI Certified International Supply Chain Professional (CISCP)",
+   "ar": "محترف سلاسل الإمداد الدولية المعتمد CISCP من IPSCMI"
+  },
+  "org": "International Purchasing and Supply Chain Management Institute (IPSCMI)",
+  "url": null,
+  "urlPending": true,
+  "focus": "supply-chain",
+  "summary": {
+   "en": "Level 1 of the IPSCMI supply chain management series.",
+   "ar": "المستوى الأول في سلسلة إدارة سلاسل الإمداد من IPSCMI."
+  },
+  "audience": {
+   "en": "See programme description supplied by the owner.",
+   "ar": "راجع وصف البرنامج المقدم من المالك."
+  },
+  "structure": {
+   "en": "Level 1 of 3 (CISCP → CISCM → CISCC). Details below come from text supplied by the owner and are pending verification against IPSCMI.",
+   "ar": "Level 1 of 3 (CISCP → CISCM → CISCC). التفاصيل أدناه من نص قدمه المالك وبانتظار التحقق من IPSCMI."
+  },
+  "exams": null,
+  "fees": null,
+  "renewal": null,
+  "duration": null,
+  "membership": null,
+  "lastVerified": null,
+  "verifyEveryDays": 30,
+  "factStatus": "owner-supplied",
+  "scores": {
+   "difficulty": null,
+   "relevance": null,
+   "recognition": null,
+   "procurement": null,
+   "supplychain": null,
+   "logistics": null,
+   "development": null
+  },
+  "curricula": [
+   "ipscmi-ciscp"
+  ]
+ },
+ {
+  "id": "ciscm",
+  "short": "CISCM",
+  "name": {
+   "en": "IPSCMI Certified International Supply Chain Manager (CISCM)",
+   "ar": "مدير سلاسل الإمداد الدولية المعتمد CISCM من IPSCMI"
+  },
+  "org": "International Purchasing and Supply Chain Management Institute (IPSCMI)",
+  "url": null,
+  "urlPending": true,
+  "focus": "supply-chain",
+  "summary": {
+   "en": "Level 2 of the IPSCMI supply chain management series.",
+   "ar": "المستوى الثاني في سلسلة إدارة سلاسل الإمداد من IPSCMI."
+  },
+  "audience": {
+   "en": "See programme description supplied by the owner.",
+   "ar": "راجع وصف البرنامج المقدم من المالك."
+  },
+  "structure": {
+   "en": "Level 2 of 3. Details below come from text supplied by the owner and are pending verification against IPSCMI.",
+   "ar": "Level 2 of 3. التفاصيل أدناه من نص قدمه المالك وبانتظار التحقق من IPSCMI."
+  },
+  "exams": null,
+  "fees": null,
+  "renewal": null,
+  "duration": null,
+  "membership": null,
+  "lastVerified": null,
+  "verifyEveryDays": 30,
+  "factStatus": "owner-supplied",
+  "scores": {
+   "difficulty": null,
+   "relevance": null,
+   "recognition": null,
+   "procurement": null,
+   "supplychain": null,
+   "logistics": null,
+   "development": null
+  },
+  "curricula": [
+   "ipscmi-ciscm"
+  ]
+ },
+ {
+  "id": "ciscc",
+  "short": "CISCC",
+  "name": {
+   "en": "IPSCMI Certified International Supply Chain Consultant (CISCC)",
+   "ar": "مستشار سلاسل الإمداد الدولية المعتمد CISCC من IPSCMI"
+  },
+  "org": "International Purchasing and Supply Chain Management Institute (IPSCMI)",
+  "url": null,
+  "urlPending": true,
+  "focus": "supply-chain",
+  "summary": {
+   "en": "Highest level (Level 3) of the IPSCMI supply chain series, for consulting or teaching.",
+   "ar": "أعلى مستوى (الثالث) في سلسلة سلاسل الإمداد من IPSCMI، للاستشارات أو التدريس."
+  },
+  "audience": {
+   "en": "See programme description supplied by the owner.",
+   "ar": "راجع وصف البرنامج المقدم من المالك."
+  },
+  "structure": {
+   "en": "Level 3 of 3. Stated prerequisite: CISCM or equivalent. Details below come from text supplied by the owner and are pending verification against IPSCMI.",
+   "ar": "Level 3 of 3. Stated prerequisite: CISCM or equivalent. التفاصيل أدناه من نص قدمه المالك وبانتظار التحقق من IPSCMI."
+  },
+  "exams": null,
+  "fees": null,
+  "renewal": null,
+  "duration": null,
+  "membership": null,
+  "lastVerified": null,
+  "verifyEveryDays": 30,
+  "factStatus": "owner-supplied",
+  "scores": {
+   "difficulty": null,
+   "relevance": null,
+   "recognition": null,
+   "procurement": null,
+   "supplychain": null,
+   "logistics": null,
+   "development": null
+  },
+  "curricula": [
+   "ipscmi-ciscc"
+  ]
+ }
+]

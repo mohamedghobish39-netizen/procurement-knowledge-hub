@@ -1,0 +1,4700 @@
+{
+ "generated": "2026-12-14",
+ "programmes": [
+  {
+   "id": "cips-l2",
+   "cert": "cips",
+   "org": "CIPS",
+   "level": 2,
+   "name": "CIPS Level 2 Certificate in Procurement and Supply Operations",
+   "version": "2018 Syllabus, Version 1",
+   "ref": "603/3282/7",
+   "provenance": {
+    "kind": "official-document",
+    "document": "CIPS Quals_L2_Syllabus.pdf",
+    "receivedFrom": "Project owner",
+    "received": "2026-12-14",
+    "note": "Official CIPS syllabus PDF. Modules, learning outcomes and assessment criteria extracted automatically with page references; indicative content is not reproduced."
+   },
+   "modules": [
+    {
+     "code": "L2M1",
+     "title": "Introducing Procurement and Supply",
+     "page": 5,
+     "los": [
+      {
+       "no": "1.0",
+       "text": "Understand the role of procurement and supply within organisations",
+       "page": 6,
+       "acs": [
+        {
+         "no": "1.1",
+         "text": "Identify the common terms that describe aspects of procurement and supply",
+         "page": 6
+        },
+        {
+         "no": "1.2",
+         "text": "Explain the roles and benefits of procurement and supply in organisations",
+         "page": 6
+        },
+        {
+         "no": "1.3",
+         "text": "Define components of a supply chain",
+         "page": 6
+        }
+       ]
+      },
+      {
+       "no": "2.0",
+       "text": "Understand the organisational impact of procurement and supply",
+       "page": 6,
+       "acs": [
+        {
+         "no": "2.1",
+         "text": "Identify how effective procurement impacts on organisational efficiency",
+         "page": 6
+        },
+        {
+         "no": "2.2",
+         "text": "Define the five rights of procurement and supply",
+         "page": 6
+        }
+       ]
+      },
+      {
+       "no": "3.0",
+       "text": "Know how products and services are received from suppliers and delivered to customers",
+       "page": 6,
+       "acs": [
+        {
+         "no": "3.1",
+         "text": "Identify the delivery of products and services made by external suppliers",
+         "page": 6
+        },
+        {
+         "no": "3.2",
+         "text": "Identify the delivery of products and services that organisations make to customers",
+         "page": 6
+        }
+       ]
+      },
+      {
+       "no": "4.0",
+       "text": "Know the stages of the sourcing process",
+       "page": 7,
+       "acs": [
+        {
+         "no": "4.1",
+         "text": "Indicate stages of a sourcing process",
+         "page": 7
+        }
+       ]
+      },
+      {
+       "no": "5.0",
+       "text": "Understand the need for the effective and efficient administration of purchases made with external suppliers",
+       "page": 7,
+       "acs": [
+        {
+         "no": "5.1",
+         "text": "Describe and explain effective and efficient administration",
+         "page": 7
+        },
+        {
+         "no": "5.2",
+         "text": "Describe the administration of the pre contract stages of a sourcing process",
+         "page": 7
+        },
+        {
+         "no": "5.3",
+         "text": "Describe the administration of the award and post award stages of a sourcing process",
+         "page": 7
+        },
+        {
+         "no": "5.4",
+         "text": "Explain the need for approvals in the administration of procurement and supply",
+         "page": 7
+        }
+       ]
+      },
+      {
+       "no": "6.0",
+       "text": "Know the importance of ethics and responsible procurement in organisations and supply chains",
+       "page": 7,
+       "acs": [
+        {
+         "no": "6.1",
+         "text": "Identify good ethical practices and procedures within the context of the procurement and supply function",
+         "page": 7
+        }
+       ]
+      }
+     ],
+     "examHours": "2",
+     "type": "Core",
+     "exam": "Objective response",
+     "credits": "6"
+    },
+    {
+     "code": "L2M2",
+     "title": "Procurement and Supply Operations",
+     "page": 8,
+     "los": [
+      {
+       "no": "1.0",
+       "text": "Know the types of organisations and how they operate",
+       "page": 9,
+       "acs": [
+        {
+         "no": "1.1",
+         "text": "Identify the types of business organisations",
+         "page": 9
+        },
+        {
+         "no": "1.2",
+         "text": "Describe how organisations operate",
+         "page": 9
+        },
+        {
+         "no": "1.3",
+         "text": "Identify the key operating functions within organisations",
+         "page": 9
+        }
+       ]
+      },
+      {
+       "no": "2.0",
+       "text": "Know the components of contractual agreements",
+       "page": 9,
+       "acs": [
+        {
+         "no": "2.1",
+         "text": "Identify types of contracts",
+         "page": 9
+        },
+        {
+         "no": "2.2",
+         "text": "Identify the kind of pricing arrangements applied in commercial contracts",
+         "page": 9
+        },
+        {
+         "no": "2.3",
+         "text": "Define the different documents that compose a contract for the purchase or supply of goods or services",
+         "page": 9
+        }
+       ]
+      },
+      {
+       "no": "3.0",
+       "text": "Understand sources of information on suppliers and customers",
+       "page": 9,
+       "acs": [
+        {
+         "no": "3.1",
+         "text": "Explain the use of the Internet to locate details about suppliers and customers",
+         "page": 9
+        },
+        {
+         "no": "3.2",
+         "text": "Explain the use of credit rating agencies",
+         "page": 9
+        },
+        {
+         "no": "3.3",
+         "text": "Describe systems used in procurement and supply",
+         "page": 9
+        }
+       ]
+      },
+      {
+       "no": "4.0",
+       "text": "Understand pricing methods used for the purchasing of goods or services",
+       "page": 9,
+       "acs": [
+        {
+         "no": "4.1",
+         "text": "Explain the advantages and disadvantages of a range of pricing methods",
+         "page": 9
+        }
+       ]
+      }
+     ],
+     "credits": "3",
+     "hours": "30",
+     "type": "Core",
+     "exam": "Objective response"
+    },
+    {
+     "code": "L2M3",
+     "title": "Stakeholder Relationships",
+     "page": 10,
+     "los": [
+      {
+       "no": "1.0",
+       "text": "Know the stakeholders in procurement and supply",
+       "page": 11,
+       "acs": [
+        {
+         "no": "1.1",
+         "text": "Define external stakeholders in procurement and supply",
+         "page": 11
+        },
+        {
+         "no": "1.2",
+         "text": "Identify internal stakeholders that can be involved in purchases from suppliers and supplies delivered to customers",
+         "page": 11
+        },
+        {
+         "no": "1.3",
+         "text": "Describe how internal and external stakeholders influence procurement and supply activity",
+         "page": 11
+        }
+       ]
+      },
+      {
+       "no": "2.0",
+       "text": "Know the key market factors that impact on a procurement and supply function",
+       "page": 11,
+       "acs": [
+        {
+         "no": "2.1",
+         "text": "Identify the key economic sectors that impact on a procurement and supply function",
+         "page": 11
+        },
+        {
+         "no": "2.2",
+         "text": "Indicate the impact of demand and supply on markets",
+         "page": 11
+        },
+        {
+         "no": "2.3",
+         "text": "Describe how market factors impact on the procurement and supply activities of an organisation",
+         "page": 11
+        },
+        {
+         "no": "2.4",
+         "text": "Identify the contribution that marketing makes to develop customer and supplier relationships",
+         "page": 11
+        }
+       ]
+      },
+      {
+       "no": "3.0",
+       "text": "Understand the techniques associated with successful and effective communication in procurement and supply",
+       "page": 11,
+       "acs": [
+        {
+         "no": "3.1",
+         "text": "Describe and explain approaches to build rapport with internal and external stakeholders",
+         "page": 11
+        },
+        {
+         "no": "3.2",
+         "text": "Explain methods of negotiating with suppliers and customers",
+         "page": 11
+        },
+        {
+         "no": "3.3",
+         "text": "Recognise all elements of the communication cycle",
+         "page": 11
+        },
+        {
+         "no": "3.4",
+         "text": "Describe the key characteristics of successful and effective team working",
+         "page": 11
+        }
+       ]
+      },
+      {
+       "no": "4.0",
+       "text": "Know approaches for conflict resolution with stakeholders in procurement and supply",
+       "page": 11,
+       "acs": [
+        {
+         "no": "4.1",
+         "text": "Identify the types of information that can be exchanged between purchasers and suppliers",
+         "page": 11
+        },
+        {
+         "no": "4.2",
+         "text": "Indicate how conflict can arise in the work of procurement and supply",
+         "page": 11
+        },
+        {
+         "no": "4.3",
+         "text": "Identify approaches to conflict resolution with stakeholders in procurement and supply",
+         "page": 11
+        }
+       ]
+      }
+     ],
+     "credits": "3",
+     "hours": "30",
+     "type": "Core",
+     "exam": "Objective response"
+    },
+    {
+     "code": "L2M4",
+     "title": "Systems Technology",
+     "page": 12,
+     "los": [
+      {
+       "no": "1.0",
+       "text": "Understand the use of systems technology and databases and how they contribute to procurement and supply",
+       "page": 13,
+       "acs": [
+        {
+         "no": "1.1",
+         "text": "Explain how to use systems technology and databases to contribute to effective procurement and supply",
+         "page": 13
+        },
+        {
+         "no": "1.2",
+         "text": "Recognise how the use of the Internet, intranets and extranets leads to effective procurement and supply",
+         "page": 13
+        },
+        {
+         "no": "1.3",
+         "text": "Explain the role of e-sourcing and e-tendering systems in procurement and supply",
+         "page": 13
+        }
+       ]
+      },
+      {
+       "no": "2.0",
+       "text": "Know types of systems for supplier selection, ordering and payment",
+       "page": 13,
+       "acs": [
+        {
+         "no": "2.1",
+         "text": "Describe the use of electronic sourcing systems for supplier selection and profiling",
+         "page": 13
+        },
+        {
+         "no": "2.2",
+         "text": "Identify systems used in procurement and supply",
+         "page": 13
+        },
+        {
+         "no": "2.3",
+         "text": "Identify the use of P2P (purchase to pay) systems for ordering from suppliers and payment to suppliers",
+         "page": 13
+        }
+       ]
+      },
+      {
+       "no": "3.0",
+       "text": "Know why quality management is important in procurement and supply",
+       "page": 13,
+       "acs": [
+        {
+         "no": "3.1",
+         "text": "Identify components of quality management in procurement and supply",
+         "page": 13
+        },
+        {
+         "no": "3.2",
+         "text": "Identify the costs of quality",
+         "page": 13
+        },
+        {
+         "no": "3.3",
+         "text": "Identify techniques associated with quality assurance and quality management",
+         "page": 13
+        }
+       ]
+      }
+     ],
+     "credits": "3",
+     "hours": "30",
+     "type": "Core",
+     "exam": "Objective response"
+    },
+    {
+     "code": "L2M5",
+     "title": "Inventory, Logistics and Expediting",
+     "page": 14,
+     "los": [
+      {
+       "no": "1.0",
+       "text": "Know the key elements of effective inventory control",
+       "page": 15,
+       "acs": [
+        {
+         "no": "1.1",
+         "text": "Identify the classifications of different types of inventory",
+         "page": 15
+        },
+        {
+         "no": "1.2",
+         "text": "Identify the direct and indirect costs of holding inventory",
+         "page": 15
+        },
+        {
+         "no": "1.3",
+         "text": "Identify techniques associated with inventory control",
+         "page": 15
+        },
+        {
+         "no": "1.4",
+         "text": "Identify the key aspects associated with the handling, packaging and storage of supplies",
+         "page": 15
+        }
+       ]
+      },
+      {
+       "no": "2.0",
+       "text": "Understand the principles and processes associated with effective logistics control",
+       "page": 15,
+       "acs": [
+        {
+         "no": "2.1",
+         "text": "Identify the key principles of stores and warehousing facilities",
+         "page": 15
+        },
+        {
+         "no": "2.2",
+         "text": "Identify the strengths and weaknesses associated with modes of freight transportation",
+         "page": 15
+        },
+        {
+         "no": "2.3",
+         "text": "Identify types of Incoterms in international logistics.",
+         "page": 15
+        },
+        {
+         "no": "2.4",
+         "text": "Identify legislative regulations that affect international sourcing",
+         "page": 15
+        },
+        {
+         "no": "2.5",
+         "text": "Describe the documentation that is used in transportation of supplies",
+         "page": 15
+        }
+       ]
+      },
+      {
+       "no": "3.0",
+       "text": "Know how effective expediting can be achieved in procurement and supply",
+       "page": 15,
+       "acs": [
+        {
+         "no": "3.1",
+         "text": "Explain the assessment of costs of inventory and the cost of stock outs",
+         "page": 15
+        },
+        {
+         "no": "3.2",
+         "text": "Explain the planning process associated with expediting delivery",
+         "page": 15
+        },
+        {
+         "no": "3.3",
+         "text": "Explain the significance of payment to suppliers and cash flow",
+         "page": 15
+        }
+       ]
+      }
+     ],
+     "credits": "3",
+     "hours": "30",
+     "type": "Core",
+     "exam": "Objective response"
+    }
+   ]
+  },
+  {
+   "id": "cips-l3",
+   "cert": "cips",
+   "org": "CIPS",
+   "level": 3,
+   "name": "CIPS Level 3 Advanced Certificate in Procurement and Supply Operations",
+   "version": "2018 Syllabus, Version 1",
+   "ref": "603/3283/9",
+   "provenance": {
+    "kind": "official-document",
+    "document": "CIPS Quals_L3_Syllabus_..._WEB1.pdf",
+    "receivedFrom": "Project owner",
+    "received": "2026-12-14",
+    "note": "Official CIPS syllabus PDF. Modules, learning outcomes and assessment criteria extracted automatically with page references; indicative content is not reproduced."
+   },
+   "modules": [
+    {
+     "code": "L3M1",
+     "title": "Procurement and Supply Environments",
+     "page": 5,
+     "los": [
+      {
+       "no": "1.0",
+       "text": "Know the different sectors of procurement and supply",
+       "page": 6,
+       "acs": [
+        {
+         "no": "1.1",
+         "text": "Define the different types and functions of the private sector",
+         "page": 6
+        },
+        {
+         "no": "1.2",
+         "text": "Describe the role and scope of procurement and supply in the private sector",
+         "page": 6
+        },
+        {
+         "no": "1.3",
+         "text": "Describe the role and scope of procurement and supply in the public sector",
+         "page": 6
+        },
+        {
+         "no": "1.4",
+         "text": "Describe the role and scope of procurement and supply in the not-for-profit and third sector",
+         "page": 6
+        }
+       ]
+      },
+      {
+       "no": "2.0",
+       "text": "Understand types of pricing arrangements in commercial agreements",
+       "page": 6,
+       "acs": [
+        {
+         "no": "2.1",
+         "text": "Explain how pricing arrangements are used in commercial agreements to ensure effective price and cost management",
+         "page": 6
+        }
+       ]
+      },
+      {
+       "no": "3.0",
+       "text": "Know the external environment and its impact on procurement and supply",
+       "page": 6,
+       "acs": [
+        {
+         "no": "3.1",
+         "text": "Identify the impact of the external environment on procurement and supply",
+         "page": 6
+        },
+        {
+         "no": "3.2",
+         "text": "Describe how the implications of economic criteria impact on procurement and supply",
+         "page": 7
+        },
+        {
+         "no": "3.3",
+         "text": "Describe how the implications of political and legislative criteria that impact on procurement and supply",
+         "page": 7
+        },
+        {
+         "no": "3.4",
+         "text": "Describe how the implications of environmental and ethical criteria impact on procurement and supply",
+         "page": 7
+        },
+        {
+         "no": "3.5",
+         "text": "Describe how the implications of social criteria impact on procurement and supply",
+         "page": 7
+        }
+       ]
+      },
+      {
+       "no": "4.0",
+       "text": "Understand procedures that regulate procurement and supply",
+       "page": 7,
+       "acs": [
+        {
+         "no": "4.1",
+         "text": "Describe the types of documentation used in procurement and supply",
+         "page": 7
+        },
+        {
+         "no": "4.2",
+         "text": "Explain how documented policies and procedures are used within procurement and supply",
+         "page": 7
+        }
+       ]
+      }
+     ],
+     "examHours": "2",
+     "type": "Core",
+     "exam": "Objective response",
+     "credits": "6"
+    },
+    {
+     "code": "L3M2",
+     "title": "Ethical Procurement and Supply",
+     "page": 8,
+     "los": [
+      {
+       "no": "1.0",
+       "text": "Know techniques that can achieve added value and its contribution to organisational success",
+       "page": 9,
+       "acs": [
+        {
+         "no": "1.1",
+         "text": "Explain how to use techniques to obtain supplies to the purchaser’s requirements",
+         "page": 9
+        },
+        {
+         "no": "1.2",
+         "text": "Identify the contribution that value for money has to make to organisational success",
+         "page": 9
+        },
+        {
+         "no": "1.3",
+         "text": "Explain how to use techniques that are available to achieve quality supplies",
+         "page": 9
+        },
+        {
+         "no": "1.4",
+         "text": "Identify techniques to secure required quantities within required timescales",
+         "page": 9
+        },
+        {
+         "no": "1.5",
+         "text": "Identify value for money criteria",
+         "page": 9
+        }
+       ]
+      },
+      {
+       "no": "2.0",
+       "text": "Know tasks associated with each stage of the sourcing process",
+       "page": 9,
+       "acs": [
+        {
+         "no": "2.1",
+         "text": "Describe how procurement needs are established",
+         "page": 9
+        },
+        {
+         "no": "2.2",
+         "text": "Identify criteria that should be applied in creating specifications",
+         "page": 9
+        },
+        {
+         "no": "2.3",
+         "text": "Describe approaches to the sourcing of supplies",
+         "page": 9
+        },
+        {
+         "no": "2.4",
+         "text": "Describe approaches to the formation of agreements with external organisations",
+         "page": 9
+        }
+       ]
+      },
+      {
+       "no": "3.0",
+       "text": "Understand the significance of ethics for procurement and supply",
+       "page": 10,
+       "acs": [
+        {
+         "no": "3.1",
+         "text": "Explain the importance of the CIPS Code of Conduct in procurement and supply",
+         "page": 10
+        },
+        {
+         "no": "3.2",
+         "text": "Describe the use of codes of ethics in procurement and supply",
+         "page": 10
+        },
+        {
+         "no": "3.3",
+         "text": "Explain the conflicts of interest that can exist in the work of procurement and supply and how to deal with them",
+         "page": 10
+        }
+       ]
+      },
+      {
+       "no": "4.0",
+       "text": "Understand how operational performance of the procurement and supply function can be measured and improved",
+       "page": 10,
+       "acs": [
+        {
+         "no": "4.1",
+         "text": "Recognise the importance of delivering customer service and how to improve",
+         "page": 10
+        },
+        {
+         "no": "4.2",
+         "text": "Explain ways to measure cycle times for the sourcing process",
+         "page": 10
+        },
+        {
+         "no": "4.3",
+         "text": "Explain methods to assess the performance of and control budgets",
+         "page": 10
+        }
+       ]
+      }
+     ],
+     "credits": "6",
+     "hours": "60",
+     "examHours": "2",
+     "type": "Core",
+     "exam": "Objective response"
+    },
+    {
+     "code": "L3M3",
+     "title": "Contract Administration",
+     "page": 11,
+     "los": [
+      {
+       "no": "1.0",
+       "text": "Know the administrative content and key tasks associated with commercial contracts",
+       "page": 12,
+       "acs": [
+        {
+         "no": "1.1",
+         "text": "Identify types of contracts and agreements",
+         "page": 12
+        },
+        {
+         "no": "1.2",
+         "text": "Describe the purpose of the documents that compose a contract for the purchasing or supply of goods and/ or services",
+         "page": 12
+        },
+        {
+         "no": "1.3",
+         "text": "Describe the stages involved in forming contracts for the purchasing or supply of goods and/or services",
+         "page": 12
+        },
+        {
+         "no": "1.4",
+         "text": "Describe how to develop and present business cases to justify expenditure on supplies, services or projects",
+         "page": 12
+        }
+       ]
+      },
+      {
+       "no": "2.0",
+       "text": "Understand how to achieve competitive pricing and the role of negotiation in procurement and supply",
+       "page": 12,
+       "acs": [
+        {
+         "no": "2.1",
+         "text": "Explain the use and comparison of competition to obtain quotations on price",
+         "page": 12
+        },
+        {
+         "no": "2.2",
+         "text": "Recognise the role of commercial negotiations in the work of procurement and supply",
+         "page": 12
+        },
+        {
+         "no": "2.3",
+         "text": "Explain approaches to negotiate competitive prices",
+         "page": 12
+        }
+       ]
+      },
+      {
+       "no": "3.0",
+       "text": "Know how effective tendering is achieved",
+       "page": 13,
+       "acs": [
+        {
+         "no": "3.1",
+         "text": "Identify the initial actions processes associated with the tendering process",
+         "page": 13
+        },
+        {
+         "no": "3.2",
+         "text": "Describe initial tender process documentation and associated content",
+         "page": 13
+        },
+        {
+         "no": "3.3",
+         "text": "Identify the tender evaluation and acceptance process",
+         "page": 13
+        },
+        {
+         "no": "3.4",
+         "text": "Outline the regulations that can impact on the tendering process",
+         "page": 13
+        }
+       ]
+      },
+      {
+       "no": "4.0",
+       "text": "Understand how to measure contract performance",
+       "page": 13,
+       "acs": [
+        {
+         "no": "4.1",
+         "text": "Describe the use of data as a contract performance measure",
+         "page": 13
+        },
+        {
+         "no": "4.2",
+         "text": "Explain the use of Key Performance Indicators (KPI)",
+         "page": 13
+        },
+        {
+         "no": "4.3",
+         "text": "Explain types of contractual risk and how to manage them",
+         "page": 13
+        }
+       ]
+      }
+     ],
+     "hours": "60",
+     "examHours": "2",
+     "type": "Core",
+     "exam": "Objective response",
+     "credits": "6"
+    },
+    {
+     "code": "L3M4",
+     "title": "Team Dynamics and Change",
+     "page": 14,
+     "los": [
+      {
+       "no": "1.0",
+       "text": "Know how the individual can support overall organisational success in procurement and supply",
+       "page": 15,
+       "acs": [
+        {
+         "no": "1.1",
+         "text": "Identify the personal attributes required to support overall organisational success",
+         "page": 15
+        },
+        {
+         "no": "1.2",
+         "text": "Describe the roles of staff with devolved responsibilities for procurement and supply",
+         "page": 15
+        },
+        {
+         "no": "1.3",
+         "text": "Explain the importance of liaising with internal customers and other stakeholders",
+         "page": 15
+        }
+       ]
+      },
+      {
+       "no": "2.0",
+       "text": "Understand team dynamics and their influence on procurement and supply",
+       "page": 15,
+       "acs": [
+        {
+         "no": "2.1",
+         "text": "Describe the purpose and challenges of cross functional teams in procurement and supply",
+         "page": 15
+        },
+        {
+         "no": "2.2",
+         "text": "Explain the contribution and challenges of team working",
+         "page": 15
+        }
+       ]
+      },
+      {
+       "no": "3.0",
+       "text": "Understand the challenges associated with, and methods to achieve organisational change",
+       "page": 15,
+       "acs": [
+        {
+         "no": "3.1",
+         "text": "Describe the types of organisational change",
+         "page": 15
+        },
+        {
+         "no": "3.2",
+         "text": "Describe triggers for change",
+         "page": 15
+        },
+        {
+         "no": "3.3",
+         "text": "Explain organisational responses to change",
+         "page": 15
+        },
+        {
+         "no": "3.4",
+         "text": "Identify and explain methods to achieve change",
+         "page": 15
+        }
+       ]
+      }
+     ],
+     "credits": "6",
+     "hours": "60",
+     "examHours": "2",
+     "type": "Core",
+     "exam": "Objective response"
+    },
+    {
+     "code": "L3M5",
+     "title": "Socially Responsible Procurement",
+     "page": 16,
+     "los": [
+      {
+       "no": "1.0",
+       "text": "Understand the concepts of sustainability and Corporate Social Responsibility (CSR)",
+       "page": 17,
+       "acs": [
+        {
+         "no": "1.1",
+         "text": "Explain the concept of sustainability and the practical implications for procurement and supply",
+         "page": 17
+        },
+        {
+         "no": "1.2",
+         "text": "Explain the importance of Corporate Social Responsibility (CSR)",
+         "page": 17
+        }
+       ]
+      },
+      {
+       "no": "2.0",
+       "text": "Understand the environmental impact of procurement and supply",
+       "page": 17,
+       "acs": [
+        {
+         "no": "2.1",
+         "text": "Describe the impact of environmental sustainability",
+         "page": 17
+        },
+        {
+         "no": "2.2",
+         "text": "Explain the environmental impact of transportation and storage",
+         "page": 17
+        },
+        {
+         "no": "2.3",
+         "text": "Explain the role of government in promoting environmental sustainability",
+         "page": 17
+        }
+       ]
+      },
+      {
+       "no": "3.0",
+       "text": "Know the implications of CSR for the procurement and supply function",
+       "page": 17,
+       "acs": [
+        {
+         "no": "3.1",
+         "text": "Identify procurement and supply processes and practices that the organisation may adopt to support CSR",
+         "page": 17
+        },
+        {
+         "no": "3.2",
+         "text": "Describe the triple bottom line concept and how it should apply to procurement and supply",
+         "page": 17
+        },
+        {
+         "no": "3.3",
+         "text": "Describe the key metrics that can be used to measure and report on sustainability",
+         "page": 17
+        }
+       ]
+      },
+      {
+       "no": "4.0",
+       "text": "Understand methods to monitor Corporate Social Responsibility (CSR) in procurement and supply",
+       "page": 17,
+       "acs": [
+        {
+         "no": "4.1",
+         "text": "Describe the key methods that can be used to monitor CSR compliance",
+         "page": 17
+        }
+       ]
+      }
+     ],
+     "credits": "6",
+     "hours": "60",
+     "examHours": "2",
+     "type": "Elective",
+     "exam": "Objective response"
+    },
+    {
+     "code": "L3M6",
+     "title": "Socially Responsible Warehousing and Distribution",
+     "page": 18,
+     "los": [
+      {
+       "no": "1.0",
+       "text": "Understand the concepts of sustainability and Corporate Social Responsibility (CSR)",
+       "page": 19,
+       "acs": [
+        {
+         "no": "1.1",
+         "text": "Explain the concept of sustainability and the practical implications for procurement and supply",
+         "page": 19
+        },
+        {
+         "no": "1.2",
+         "text": "Explain the importance of Corporate Social Responsibility (CSR)",
+         "page": 19
+        }
+       ]
+      },
+      {
+       "no": "2.0",
+       "text": "Understand the environmental impact of procurement and supply",
+       "page": 19,
+       "acs": [
+        {
+         "no": "2.1",
+         "text": "Describe the impact of environmental sustainability",
+         "page": 19
+        },
+        {
+         "no": "2.2",
+         "text": "Explain the environmental impact of transportation and storage",
+         "page": 19
+        },
+        {
+         "no": "2.3",
+         "text": "Explain the role of government in promoting environmental sustainability",
+         "page": 19
+        }
+       ]
+      },
+      {
+       "no": "3.0",
+       "text": "Understand methods for the storage and movement of inventory",
+       "page": 19,
+       "acs": [
+        {
+         "no": "3.1",
+         "text": "Recognise the principles of store and warehouse design",
+         "page": 19
+        },
+        {
+         "no": "3.2",
+         "text": "Explain the different types and uses of warehousing equipment",
+         "page": 19
+        }
+       ]
+      },
+      {
+       "no": "4.0",
+       "text": "Understand the environmental impact of warehousing and distribution",
+       "page": 19,
+       "acs": [
+        {
+         "no": "4.1",
+         "text": "Explain the impact of environmental sustainability",
+         "page": 19
+        },
+        {
+         "no": "4.2",
+         "text": "Explain the environmental impact of warehousing and distribution",
+         "page": 19
+        },
+        {
+         "no": "4.3",
+         "text": "Explain the environmental cost of warehousing and logistics",
+         "page": 19
+        },
+        {
+         "no": "4.4",
+         "text": "Describe the role of government in promoting environmental sustainability",
+         "page": 19
+        }
+       ]
+      }
+     ],
+     "credits": "6",
+     "hours": "60",
+     "examHours": "2",
+     "type": "Elective",
+     "exam": "Objective response"
+    }
+   ]
+  },
+  {
+   "id": "cips-l4",
+   "cert": "cips",
+   "org": "CIPS",
+   "level": 4,
+   "name": "CIPS Level 4 Diploma in Procurement and Supply",
+   "version": "2018 Syllabus, Version 2 (file dated 2023)",
+   "ref": "603/3924/X",
+   "provenance": {
+    "kind": "official-document",
+    "document": "L4 Syllabus 2023 - Diploma in Procurement and Supply.pdf",
+    "receivedFrom": "Project owner",
+    "received": "2026-12-14",
+    "note": "Official CIPS syllabus PDF. Modules, learning outcomes and assessment criteria extracted automatically with page references; indicative content is not reproduced."
+   },
+   "modules": [
+    {
+     "code": "L4M1",
+     "title": "Scope and Influence of Procurement and Supply",
+     "page": 8,
+     "los": [
+      {
+       "no": "1.0",
+       "text": "Understand and analyse the added value that can be achieved through procurement and supply chain management",
+       "page": 9,
+       "acs": [
+        {
+         "no": "1.1",
+         "text": "Compare the concepts of procurement and supply chain management",
+         "page": 9
+        },
+        {
+         "no": "1.2",
+         "text": "Analyse the different sources of added value in procurement and supply",
+         "page": 9
+        },
+        {
+         "no": "1.3",
+         "text": "Describe the categories of spend that an organisation may purchase",
+         "page": 9
+        },
+        {
+         "no": "1.4",
+         "text": "Differentiate the stakeholders of procurement or supply chain functions",
+         "page": 9
+        }
+       ]
+      },
+      {
+       "no": "2.0",
+       "text": "Understand and analyse the key steps when procuring goods or services",
+       "page": 10,
+       "acs": [
+        {
+         "no": "2.1",
+         "text": "Explain each stage of the CIPS Procurement Cycle",
+         "page": 10
+        },
+        {
+         "no": "2.2",
+         "text": "Analyse each stage of the CIPS Procurement Cycle in relation to adding value",
+         "page": 10
+        },
+        {
+         "no": "2.3",
+         "text": "Explain how electronic systems can be used at different stages of the CIPS Procurement Cycle",
+         "page": 10
+        },
+        {
+         "no": "2.4",
+         "text": "Analyse the relationship between policy and process compliance and required outcomes",
+         "page": 10
+        }
+       ]
+      },
+      {
+       "no": "3.0",
+       "text": "Understand and analyse aspects of organisational infrastructure that shape the scope of procurement and supply chain functions",
+       "page": 11,
+       "acs": [
+        {
+         "no": "3.1",
+         "text": "Explain aspects of corporate governance impacting the procurement or supply chain function",
+         "page": 11
+        },
+        {
+         "no": "3.2",
+         "text": "Analyse the impact of organisational policies and procedures on procurement and supply",
+         "page": 11
+        },
+        {
+         "no": "3.3",
+         "text": "Examine the different structures of a procurement or supply chain function",
+         "page": 11
+        },
+        {
+         "no": "3.4",
+         "text": "Explain the common IT systems that can be used by a procurement or supply chain function",
+         "page": 11
+        }
+       ]
+      },
+      {
+       "no": "4.0",
+       "text": "Understand and analyse the need for compliance with requirements when undertaking procurement activities in different sectors",
+       "page": 12,
+       "acs": [
+        {
+         "no": "4.1",
+         "text": "Classify different economic and industrial sectors",
+         "page": 12
+        },
+        {
+         "no": "4.2",
+         "text": "Analyse the impact of the public sector on procurement and supply chain activities",
+         "page": 12
+        },
+        {
+         "no": "4.3",
+         "text": "Examine the impact of the private sector on procurement or supply chain activities",
+         "page": 12
+        },
+        {
+         "no": "4.4",
+         "text": "Examine the impact of the not-for-profit or third sector on procurement or supply chain activities",
+         "page": 12
+        }
+       ]
+      }
+     ],
+     "credits": "12",
+     "hours": "120",
+     "examHours": "3",
+     "exam": "Constructed response",
+     "type": "Core"
+    },
+    {
+     "code": "L4M2",
+     "title": "Defining Business Need",
+     "page": 13,
+     "los": [
+      {
+       "no": "1.0",
+       "text": "Understand how to develop a business case for requirements to be sourced from external suppliers",
+       "page": 14,
+       "acs": [
+        {
+         "no": "1.1",
+         "text": "Analyse how business needs influence procurement and supply decisions",
+         "page": 14
+        },
+        {
+         "no": "1.2",
+         "text": "Identify how costs and prices can be estimated for procurement activities",
+         "page": 14
+        },
+        {
+         "no": "1.3",
+         "text": "Analyse the criteria that can be applied in the development of a business case",
+         "page": 14
+        },
+        {
+         "no": "1.4",
+         "text": "Interpretation of financial budgets and cost models for the control of purchases",
+         "page": 14
+        }
+       ]
+      },
+      {
+       "no": "2.0",
+       "text": "Understand market management in procurement and supply",
+       "page": 14,
+       "acs": [
+        {
+         "no": "2.1",
+         "text": "Analyse the consideration for procurement and supply when working with different markets",
+         "page": 14
+        },
+        {
+         "no": "2.2",
+         "text": "Compare the competitive forces that influence markets",
+         "page": 15
+        },
+        {
+         "no": "2.3",
+         "text": "Contrast direct costs and indirect costs. Consider the types of data that can provide information on cost and price",
+         "page": 15
+        }
+       ]
+      },
+      {
+       "no": "3.0",
+       "text": "Understand the use of specifications in procurement and supply",
+       "page": 15,
+       "acs": [
+        {
+         "no": "3.1",
+         "text": "Analyse the types of specifications used in procurement and supply, and sources of information that can be used to create them",
+         "page": 15
+        },
+        {
+         "no": "3.2",
+         "text": "Identify sections used in developing specifications supporting procurement and supply arrangements",
+         "page": 15
+        },
+        {
+         "no": "3.3",
+         "text": "Identify the risks that can result from inadequate specifications and mitigation approaches",
+         "page": 15
+        },
+        {
+         "no": "3.4",
+         "text": "Identify opportunities to review and enhance specifications in the short and longer term",
+         "page": 15
+        }
+       ]
+      }
+     ],
+     "credits": "6",
+     "hours": "60",
+     "examHours": "1.5",
+     "exam": "Objective response",
+     "type": "Core"
+    },
+    {
+     "code": "L4M3",
+     "title": "Commercial Contracting",
+     "page": 16,
+     "los": [
+      {
+       "no": "1.0",
+       "text": "Understand the legal issues that relate to the formation of contracts",
+       "page": 17,
+       "acs": [
+        {
+         "no": "1.1",
+         "text": "Analyse the documentation that can comprise a commercial agreement for the supply of goods or services",
+         "page": 17
+        },
+        {
+         "no": "1.2",
+         "text": "Analyse the legal issues that relate to the creation of commercial agreements with customers or suppliers",
+         "page": 17
+        },
+        {
+         "no": "1.3",
+         "text": "Compare types of contractual agreements made between customers and suppliers",
+         "page": 17
+        }
+       ]
+      },
+      {
+       "no": "2.0",
+       "text": "Understand the fundamentals of specifications and key performance indicators that are included in contractual arrangements made with suppliers",
+       "page": 18,
+       "acs": [
+        {
+         "no": "2.1",
+         "text": "Analyse the content of specifications for procurement activities",
+         "page": 18
+        },
+        {
+         "no": "2.2",
+         "text": "Appraise examples of key performance indicators (KPIs) in contractual agreements",
+         "page": 18
+        }
+       ]
+      },
+      {
+       "no": "3.0",
+       "text": "Understand the key clauses that are included in formal contracts",
+       "page": 18,
+       "acs": [
+        {
+         "no": "3.1",
+         "text": "Analyse sources and purpose of contractual terms for contracts that are created with external organisations",
+         "page": 18
+        },
+        {
+         "no": "3.2",
+         "text": "Recognise examples of contractual terms typically incorporated into contracts that are created with external organisations",
+         "page": 18
+        },
+        {
+         "no": "3.3",
+         "text": "Recognise types of pricing arrangements in commercial agreements",
+         "page": 18
+        }
+       ]
+      }
+     ],
+     "credits": "6",
+     "hours": "60",
+     "examHours": "1.5",
+     "exam": "Objective response",
+     "type": "Core"
+    },
+    {
+     "code": "L4M4",
+     "title": "Ethical and Responsible Sourcing",
+     "page": 19,
+     "los": [
+      {
+       "no": "1.0",
+       "text": "Understand options for sourcing requirements from suppliers",
+       "page": 20,
+       "acs": [
+        {
+         "no": "1.1",
+         "text": "Identify the sourcing (pre-contract stages 1-8 in CIPS Procurement Cycle) process in relation to procurement",
+         "page": 20
+        },
+        {
+         "no": "1.2",
+         "text": "Differentiate between approaches to the sourcing of requirements from suppliers",
+         "page": 20
+        },
+        {
+         "no": "1.3",
+         "text": "Define the options and trade-offs when sourcing requirements from external suppliers",
+         "page": 20
+        },
+        {
+         "no": "1.4",
+         "text": "Define the award criteria that can be commonly applied when sourcing requirements from external suppliers",
+         "page": 20
+        }
+       ]
+      },
+      {
+       "no": "2.0",
+       "text": "Understand the key processes that can be applied to the analysis of potential external suppliers",
+       "page": 21,
+       "acs": [
+        {
+         "no": "2.1",
+         "text": "Analyse commonly used sources of information on market data that can impact on the sourcing of requirements from external suppliers",
+         "page": 21
+        },
+        {
+         "no": "2.2",
+         "text": "Identify the key processes used for obtaining quotations and tenders",
+         "page": 21
+        },
+        {
+         "no": "2.3",
+         "text": "Identify the processes that can be typically used to assess quotations or tenders",
+         "page": 21
+        }
+       ]
+      },
+      {
+       "no": "3.0",
+       "text": "Understand compliance issues when sourcing from suppliers",
+       "page": 21,
+       "acs": [
+        {
+         "no": "3.1",
+         "text": "Compare the key legislative, regulatory and organisational requirements when sourcing in the not for-profit, private and public sectors",
+         "page": 21
+        },
+        {
+         "no": "3.2",
+         "text": "Compare the key legislative, regulatory and organisational requirements when undertaking international sourcing in the not for-profit, private and public sectors",
+         "page": 22
+        },
+        {
+         "no": "3.3",
+         "text": "Identify and apply environmental, social and governance practices that support responsible sourcing",
+         "page": 22
+        },
+        {
+         "no": "3.4",
+         "text": "Compare the use of audits and other feedback mechanisms to evaluate environmental, social and governance standards",
+         "page": 22
+        },
+        {
+         "no": "3.5",
+         "text": "Contrast processes and practices that the organisation could adopt to meet environmental, social and governance goals",
+         "page": 22
+        }
+       ]
+      }
+     ],
+     "credits": "6",
+     "hours": "60",
+     "examHours": "1.5",
+     "exam": "Objective response",
+     "type": "Core"
+    },
+    {
+     "code": "L4M5",
+     "title": "Commercial Negotiation",
+     "page": 23,
+     "los": [
+      {
+       "no": "1.0",
+       "text": "Understand key approaches in the negotiation of commercial agreements with external organisations",
+       "page": 24,
+       "acs": [
+        {
+         "no": "1.1",
+         "text": "Analyse the application of commercial negotiations in the work of procurement and supply",
+         "page": 24
+        },
+        {
+         "no": "1.2",
+         "text": "Differentiate between the types of approaches that can be pursued in commercial negotiations",
+         "page": 24
+        },
+        {
+         "no": "1.3",
+         "text": "Explain how the balance of power in commercial negotiations can affect outcomes",
+         "page": 24
+        },
+        {
+         "no": "1.4",
+         "text": "Identify the different types of relationships that impact on commercial negotiations",
+         "page": 24
+        }
+       ]
+      },
+      {
+       "no": "2.0",
+       "text": "Know how to prepare for negotiations with external organisations",
+       "page": 25,
+       "acs": [
+        {
+         "no": "2.1",
+         "text": "Describe the types of costs and prices in commercial negotiations",
+         "page": 25
+        },
+        {
+         "no": "2.2",
+         "text": "Contrast the economic factors that impact on commercial negotiations",
+         "page": 25
+        },
+        {
+         "no": "2.3",
+         "text": "Analyse criteria that can be used in a commercial negotiation",
+         "page": 25
+        },
+        {
+         "no": "2.4",
+         "text": "Identify the resources required for a negotiation",
+         "page": 25
+        }
+       ]
+      },
+      {
+       "no": "3.0",
+       "text": "Understand how commercial negotiations should be undertaken",
+       "page": 26,
+       "acs": [
+        {
+         "no": "3.1",
+         "text": "Identify the stages of a commercial negotiation",
+         "page": 26
+        },
+        {
+         "no": "3.2",
+         "text": "Assess negotiation approaches that can influence the achievement of desired outcomes",
+         "page": 26
+        },
+        {
+         "no": "3.3",
+         "text": "Compare the key communication skills that help achieve desired outcomes",
+         "page": 26
+        },
+        {
+         "no": "3.4",
+         "text": "Analyse methods and assess outcomes of negotiations to improve future practice",
+         "page": 26
+        }
+       ]
+      }
+     ],
+     "credits": "6",
+     "hours": "60",
+     "examHours": "1.5",
+     "exam": "Objective response",
+     "type": "Core"
+    },
+    {
+     "code": "L4M6",
+     "title": "Supplier Relationships",
+     "page": 27,
+     "los": [
+      {
+       "no": "1.0",
+       "text": "Understand the dynamics of relationships in supply chains",
+       "page": 28,
+       "acs": [
+        {
+         "no": "1.1",
+         "text": "Differentiate between different types of commercial relationships in supply chains",
+         "page": 28
+        },
+        {
+         "no": "1.2",
+         "text": "Portfolio analysis techniques to assess relationships in supply chains",
+         "page": 28
+        },
+        {
+         "no": "1.3",
+         "text": "Identify the competitive forces that impact on relationships in supply chains",
+         "page": 28
+        },
+        {
+         "no": "1.4",
+         "text": "Compare the sources of added value that can be achieved through supply chain relationships",
+         "page": 28
+        }
+       ]
+      },
+      {
+       "no": "2.0",
+       "text": "Understand processes and procedures for working successfully with stakeholders",
+       "page": 29,
+       "acs": [
+        {
+         "no": "2.1",
+         "text": "Analyse the purpose of organisational procedures and processes in sourcing goods and/or services",
+         "page": 29
+        },
+        {
+         "no": "2.2",
+         "text": "Compare team management techniques to ensure positive stakeholder relationships",
+         "page": 29
+        },
+        {
+         "no": "2.3",
+         "text": "Compare the practical considerations of stakeholder management",
+         "page": 29
+        },
+        {
+         "no": "2.4",
+         "text": "Identify the processes for terminating stakeholder relationships",
+         "page": 29
+        }
+       ]
+      },
+      {
+       "no": "3.0",
+       "text": "Understand the concept of partnering",
+       "page": 30,
+       "acs": [
+        {
+         "no": "3.1",
+         "text": "Analyse the concept of partnering and when to use it",
+         "page": 30
+        },
+        {
+         "no": "3.2",
+         "text": "Appraise the process of partnership implementation",
+         "page": 30
+        },
+        {
+         "no": "3.3",
+         "text": "Identify the reasons for partnership failure",
+         "page": 30
+        }
+       ]
+      }
+     ],
+     "credits": "6",
+     "hours": "60",
+     "examHours": "1.5",
+     "exam": "Objective response",
+     "type": "Core"
+    },
+    {
+     "code": "L4M7",
+     "title": "Whole-Life Asset Management",
+     "page": 31,
+     "los": [
+      {
+       "no": "1.0",
+       "text": "Understand methods for the storage and movement of inventory",
+       "page": 32,
+       "acs": [
+        {
+         "no": "1.1",
+         "text": "Identify the principles, purpose and impact of stores and warehouse design",
+         "page": 32
+        },
+        {
+         "no": "1.2",
+         "text": "Explain the use of product coding in inventory operations",
+         "page": 32
+        },
+        {
+         "no": "1.3",
+         "text": "Contrast the impact of the use of different warehousing equipment approaches",
+         "page": 32
+        }
+       ]
+      },
+      {
+       "no": "2.0",
+       "text": "Understand the key elements of effective inventory control",
+       "page": 32,
+       "acs": [
+        {
+         "no": "2.1",
+         "text": "Differentiate between the different classifications of inventory",
+         "page": 32
+        },
+        {
+         "no": "2.2",
+         "text": "Identify the direct and indirect costs of holding inventory",
+         "page": 32
+        },
+        {
+         "no": "2.3",
+         "text": "Identify techniques associated with inventory control",
+         "page": 33
+        }
+       ]
+      },
+      {
+       "no": "3.0",
+       "text": "Understand the concept of whole-life costing",
+       "page": 33,
+       "acs": [
+        {
+         "no": "3.1",
+         "text": "Analyse the contributing factors when establishing whole-life costs",
+         "page": 33
+        },
+        {
+         "no": "3.2",
+         "text": "Compare the factors to consider when building a whole-life cost model",
+         "page": 33
+        },
+        {
+         "no": "3.3",
+         "text": "Identify the contributing factors supporting whole- life asset management",
+         "page": 33
+        }
+       ]
+      }
+     ],
+     "credits": "6",
+     "hours": "60",
+     "examHours": "1.5",
+     "exam": "Objective response",
+     "type": "Core"
+    },
+    {
+     "code": "L4M8",
+     "title": "Procurement and Supply in Practice",
+     "page": 34,
+     "los": [
+      {
+       "no": "1.0",
+       "text": "Demonstrate the application of the procurement cycle",
+       "page": 35,
+       "acs": [
+        {
+         "no": "1.1",
+         "text": "Apply the stages of the procurement cycle to the practical procurement and supply contexts",
+         "page": 35
+        }
+       ]
+      },
+      {
+       "no": "2.0",
+       "text": "Demonstrate the application of the stages of the procurement process",
+       "page": 35,
+       "acs": [
+        {
+         "no": "2.1",
+         "text": "Apply the pre-contract stages (stages 1-8) of the CIPS Procurement Cycle to the practical procurement and supply environment",
+         "page": 35
+        },
+        {
+         "no": "2.2",
+         "text": "Apply the post-contract stages (stages 9-13) of the CIPS Procurement Cycle to the practical procurement and supply environment",
+         "page": 35
+        },
+        {
+         "no": "2.3",
+         "text": "Calculation and assessment of performance indicators",
+         "page": 35
+        }
+       ]
+      },
+      {
+       "no": "3.0",
+       "text": "Demonstrate the application of whole life-asset management",
+       "page": 36,
+       "acs": [
+        {
+         "no": "3.1",
+         "text": "Apply whole-life asset management principles in a range of sectors and industries",
+         "page": 36
+        }
+       ]
+      },
+      {
+       "no": "4.0",
+       "text": "Demonstrate the application of environmental, social and governance principles in a range of sectors and industries",
+       "page": 36,
+       "acs": [
+        {
+         "no": "4.1",
+         "text": "Apply environmental, social and governance principles",
+         "page": 36
+        }
+       ]
+      }
+     ],
+     "credits": "12",
+     "hours": "120",
+     "examHours": "3",
+     "exam": "Constructed response",
+     "type": "Core"
+    }
+   ]
+  },
+  {
+   "id": "cips-l5",
+   "cert": "cips",
+   "org": "CIPS",
+   "level": 5,
+   "name": "CIPS Level 5 Advanced Diploma in Procurement and Supply",
+   "version": "Version 2 (file dated March 2026)",
+   "ref": null,
+   "provenance": {
+    "kind": "official-document",
+    "document": "CIPS Level 5 Syllabus_March 2026.pdf",
+    "receivedFrom": "Project owner",
+    "received": "2026-12-14",
+    "note": "Official CIPS syllabus PDF. Modules, learning outcomes and assessment criteria extracted automatically with page references; indicative content is not reproduced."
+   },
+   "modules": [
+    {
+     "code": "L5M1",
+     "title": "Managing Teams and Individuals",
+     "page": 9,
+     "los": [
+      {
+       "no": "1.0",
+       "text": "Understand, analyse, and apply management and organisational approaches",
+       "page": 10,
+       "acs": [
+        {
+         "no": "1.1",
+         "text": "Analyse aspects of organisational behaviour",
+         "page": 10
+        },
+        {
+         "no": "1.2",
+         "text": "Analyse the traditional approaches of management and organisational behaviour",
+         "page": 10
+        },
+        {
+         "no": "1.3",
+         "text": "Analyse contemporary approaches to management and organisational behaviour",
+         "page": 10
+        },
+        {
+         "no": "1.4",
+         "text": "Evaluate influences that shape organisational behaviour",
+         "page": 10
+        }
+       ]
+      },
+      {
+       "no": "2.0",
+       "text": "Understand and apply approaches to managing individuals",
+       "page": 11,
+       "acs": [
+        {
+         "no": "2.1",
+         "text": "Analyse how the different behavioural characteristics of individuals can impact on their management style and approach",
+         "page": 11
+        },
+        {
+         "no": "2.2",
+         "text": "Examine the importance of knowledge and learning in management",
+         "page": 11
+        },
+        {
+         "no": "2.3",
+         "text": "Analyse motivation theories and approaches",
+         "page": 11
+        },
+        {
+         "no": "2.4",
+         "text": "Analyse and apply the major dimensions that influence job satisfaction",
+         "page": 11
+        }
+       ]
+      },
+      {
+       "no": "3.0",
+       "text": "Understand and apply approaches to planning and managing work groups or teams",
+       "page": 12,
+       "acs": [
+        {
+         "no": "3.1",
+         "text": "Examine the impact of work groups or teams on effective and efficient performance",
+         "page": 12
+        },
+        {
+         "no": "3.2",
+         "text": "Analyse theory and practice of developing effective work groups",
+         "page": 12
+        },
+        {
+         "no": "3.3",
+         "text": "Assess the importance of team development and change",
+         "page": 12
+        }
+       ]
+      },
+      {
+       "no": "4.0",
+       "text": "Assess the application of management concepts and principles in a procurement and supply function",
+       "page": 13,
+       "acs": [
+        {
+         "no": "4.1",
+         "text": "Assess the alignment of procurement and supply knowledge, skills, and behaviours to the organisational strategy",
+         "page": 13
+        },
+        {
+         "no": "4.2",
+         "text": "Evaluate the role of the procurement and supply team and how it builds trust with stakeholders",
+         "page": 13
+        },
+        {
+         "no": "4.3",
+         "text": "Examine the importance of learning within effective procurement and supply functions",
+         "page": 13
+        },
+        {
+         "no": "4.4",
+         "text": "Assess the development of personal behaviours to support effective procurement and supply activities",
+         "page": 13
+        }
+       ]
+      }
+     ],
+     "credits": "12",
+     "hours": "120",
+     "examHours": "3",
+     "exam": "Constructed response",
+     "type": "Core"
+    },
+    {
+     "code": "L5M2",
+     "title": "Managing Supply Chain Risk",
+     "page": 14,
+     "los": [
+      {
+       "no": "1.0",
+       "text": "Understand the nature of risk affecting supply chains",
+       "page": 15,
+       "acs": [
+        {
+         "no": "1.1",
+         "text": "Analyse the different types of risk that can impact on supply chains",
+         "page": 15
+        },
+        {
+         "no": "1.2",
+         "text": "Assess operational risks in supply chains",
+         "page": 15
+        },
+        {
+         "no": "1.3",
+         "text": "Compare methods for eliminating fraud and corruption in supply chains",
+         "page": 15
+        },
+        {
+         "no": "1.4",
+         "text": "Assess the risks in supply chains that can impact on organisational ESG (Environmental, Social, and Governance) considerations",
+         "page": 16
+        }
+       ]
+      },
+      {
+       "no": "2.0",
+       "text": "Understand processes in managing risk in supply chains",
+       "page": 16,
+       "acs": [
+        {
+         "no": "2.1",
+         "text": "Examine the use of contractual terms to help manage risk in supply chains",
+         "page": 16
+        },
+        {
+         "no": "2.2",
+         "text": "Analyse the use of third-parties in risk management in supply chains",
+         "page": 16
+        },
+        {
+         "no": "2.3",
+         "text": "Assess the use of insurances for supply chain risks",
+         "page": 17
+        },
+        {
+         "no": "2.4",
+         "text": "Examine the use of contingency plans in response to risks in supply chains",
+         "page": 17
+        }
+       ]
+      },
+      {
+       "no": "3.0",
+       "text": "Understand risk mitigation strategies in supply chains",
+       "page": 17,
+       "acs": [
+        {
+         "no": "3.1",
+         "text": "Evaluate the use of probability and impact assessments to manage risks in supply chains",
+         "page": 17
+        },
+        {
+         "no": "3.2",
+         "text": "Analyse and propose how risk assessments and risk registers can mitigate risks in a supply chain",
+         "page": 17
+        },
+        {
+         "no": "3.3",
+         "text": "Explain the development of a risk management culture and strategy to improve supply chains",
+         "page": 18
+        }
+       ]
+      }
+     ],
+     "credits": "6",
+     "hours": "60",
+     "examHours": "1.5",
+     "exam": "Objective response",
+     "type": "Core"
+    },
+    {
+     "code": "L5M3",
+     "title": "Managing Contractual Risk",
+     "page": 19,
+     "los": [
+      {
+       "no": "1.0",
+       "text": "Understand the legal and process issues relating to the formation of contracts",
+       "page": 20,
+       "acs": [
+        {
+         "no": "1.1",
+         "text": "Analyse the issues relating to the formation of contracts and the associated risks",
+         "page": 20
+        },
+        {
+         "no": "1.2",
+         "text": "Analyse the various elements of contractual process on overall risk",
+         "page": 20
+        }
+       ]
+      },
+      {
+       "no": "2.0",
+       "text": "Understand the impact of breach of contract and approaches for managing breach.",
+       "page": 20,
+       "acs": [
+        {
+         "no": "2.1",
+         "text": "Analyse types and impact of contract breach",
+         "page": 20
+        },
+        {
+         "no": "2.2",
+         "text": "Compare and contrast the methods to manage breach of contract",
+         "page": 20
+        },
+        {
+         "no": "2.3",
+         "text": "Explain options to mitigate the consequences of a breach of contract",
+         "page": 21
+        }
+       ]
+      },
+      {
+       "no": "3.0",
+       "text": "Understand the legal implications of contractual non-conformance in procurement and supply",
+       "page": 21,
+       "acs": [
+        {
+         "no": "3.1",
+         "text": "Contrast remedies that apply to the non- performance of contracts in procurement and supply",
+         "page": 21
+        },
+        {
+         "no": "3.2",
+         "text": "Analyse the legal consequences of terminating a supplier relationship for non-performance in procurement and supply",
+         "page": 21
+        }
+       ]
+      }
+     ],
+     "credits": "6",
+     "hours": "60",
+     "examHours": "1.5",
+     "exam": "Objective response",
+     "type": "Core"
+    },
+    {
+     "code": "L5M4",
+     "title": "Advanced Contract and Financial Management",
+     "page": 22,
+     "los": [
+      {
+       "no": "1.0",
+       "text": "Understand and apply tools and techniques to measure and develop contract performance in procurement and supply",
+       "page": 23,
+       "acs": [
+        {
+         "no": "1.1",
+         "text": "Assess the application of key performance indicators (KPIs) in delivering contract performance",
+         "page": 23
+        },
+        {
+         "no": "1.2",
+         "text": "Evaluate methods of measuring and improving contract performance",
+         "page": 23
+        },
+        {
+         "no": "1.3",
+         "text": "Examine approaches available for supplier contract performance",
+         "page": 24
+        },
+        {
+         "no": "1.4",
+         "text": "Assess scope and developments to improve ESG (Environmental, Social, and Governance) considerations in supply chains",
+         "page": 24
+        }
+       ]
+      },
+      {
+       "no": "2.0",
+       "text": "Understand and apply the concept of strategic sourcing",
+       "page": 24,
+       "acs": [
+        {
+         "no": "2.1",
+         "text": "Assess the market factors that influence strategic sourcing",
+         "page": 24
+        },
+        {
+         "no": "2.2",
+         "text": "Examine the assessment of sourcing options and trade-offs for strategic supply of products and/or services",
+         "page": 25
+        },
+        {
+         "no": "2.3",
+         "text": "Analyse a strategic assessment plan for a key supplier using modelling and analytical techniques",
+         "page": 25
+        }
+       ]
+      },
+      {
+       "no": "3.0",
+       "text": "Understand and apply financial techniques that affect supply chains",
+       "page": 26,
+       "acs": [
+        {
+         "no": "3.1",
+         "text": "Analyse how finance can impact on supply chains",
+         "page": 26
+        },
+        {
+         "no": "3.2",
+         "text": "Appraise methods for managing the volatility of currencies in supply chains",
+         "page": 26
+        },
+        {
+         "no": "3.3",
+         "text": "Analyse methods for managing the volatility of commodities",
+         "page": 27
+        }
+       ]
+      },
+      {
+       "no": "4.0",
+       "text": "Analyse and apply financial and performance measures that can affect the supply chain",
+       "page": 27,
+       "acs": [
+        {
+         "no": "4.1",
+         "text": "Assess financial measures that can be applied to the performance of the supply chain",
+         "page": 27
+        },
+        {
+         "no": "4.2",
+         "text": "Examine the impact of stakeholder feedback on the supply chain performance",
+         "page": 27
+        },
+        {
+         "no": "4.3",
+         "text": "Analyse approaches to benchmarking that can be applied to measuring supply chain performance",
+         "page": 27
+        }
+       ]
+      }
+     ],
+     "credits": "12",
+     "hours": "120",
+     "examHours": "3",
+     "exam": "Constructed response",
+     "type": "Core"
+    },
+    {
+     "code": "L5M5",
+     "title": "Managing Ethical Procurement and Supply",
+     "page": 28,
+     "los": [
+      {
+       "no": "1.0",
+       "text": "Understand the impact of ESG (Environmental, Social, and Governance) considerations on ethical and sustainable supply chains",
+       "page": 29,
+       "acs": [
+        {
+         "no": "1.1",
+         "text": "Analyse the application of ethical and ESG (Environmental, Social, and Governance) factors in supply chains",
+         "page": 29
+        },
+        {
+         "no": "1.2",
+         "text": "Contrast the factors influencing globalisation in supply chains",
+         "page": 29
+        },
+        {
+         "no": "1.3",
+         "text": "Assess the cultural and social factors in securing ethical and sustainable procurement and supply",
+         "page": 30
+        },
+        {
+         "no": "1.4",
+         "text": "Contrast the potential conflicts between stakeholders that may arise from using ESG (Environmental, Social, and Governance) considerations in developing ethical and sustainable procurement and supply arrangements",
+         "page": 30
+        }
+       ]
+      },
+      {
+       "no": "2.0",
+       "text": "Understand the importance of compliance with ESG (Environmental, Social, and Governance) factors to achieve ethical and sustainable procurement and supply arrangements",
+       "page": 30,
+       "acs": [
+        {
+         "no": "2.1",
+         "text": "Assess methods to achieve ESG (Environmental, Social, and Governance) standards to secure ethical and sustainable supply chains",
+         "page": 30
+        },
+        {
+         "no": "2.2",
+         "text": "Evaluate how contractual terms can support the achievement of ESG (Environmental, Social, and Governance) objectives for ethical and sustainable procurement and supply",
+         "page": 31
+        },
+        {
+         "no": "2.3",
+         "text": "Evaluate the use of third-parties to promote compliance with ESG (Environmental, Social, and Governance) considerations in supply chains",
+         "page": 31
+        },
+        {
+         "no": "2.4",
+         "text": "Assess how supplier relationships should be managed in the event of failures in ESG (Environmental, Social, and Governance) considerations in ethical and sustainable procurement and supply arrangements",
+         "page": 31
+        }
+       ]
+      },
+      {
+       "no": "3.0",
+       "text": "Understand initiatives and standards related to ESG (Environmental, Social, and Governance) that support ethical and sustainable procurement and supply",
+       "page": 31,
+       "acs": [
+        {
+         "no": "3.1",
+         "text": "Assess the role of international labour standards and independent external accreditations in achieving ESG (Environmental, Social, and Governance) considerations for procurement and supply",
+         "page": 31
+        },
+        {
+         "no": "3.2",
+         "text": "Analyse how external environmental standards frameworks and external accreditations can help to achieve ESG (Environment, Social, and Governance) objectives in ethical and sustainable procurement and supply arrangements",
+         "page": 32
+        },
+        {
+         "no": "3.3",
+         "text": "Analyse how standards can help to achieve fair trade in ethical and sustainable procurement and supply arrangements",
+         "page": 32
+        }
+       ]
+      }
+     ],
+     "credits": "6",
+     "hours": "60",
+     "examHours": "1.5",
+     "exam": "Objective response",
+     "type": "Core"
+    },
+    {
+     "code": "L5M6",
+     "title": "Category Management",
+     "page": 33,
+     "los": [
+      {
+       "no": "1.0",
+       "text": "Understand approaches that can be used to develop category management strategies",
+       "page": 34,
+       "acs": [
+        {
+         "no": "1.1",
+         "text": "Critically compare strategic and conventional sourcing processes and their role in category management",
+         "page": 34
+        },
+        {
+         "no": "1.2",
+         "text": "Critically compare models for the adoption of category management",
+         "page": 34
+        },
+        {
+         "no": "1.3",
+         "text": "Identify the technical and behavioural skills required to implement category management",
+         "page": 34
+        }
+       ]
+      },
+      {
+       "no": "2.0",
+       "text": "Understand the concepts, tools and techniques associated with managing expenditure",
+       "page": 34,
+       "acs": [
+        {
+         "no": "2.1",
+         "text": "Contrast the types of expenditure that can be analysed for category management processes",
+         "page": 34
+        },
+        {
+         "no": "2.2",
+         "text": "Compare and contrast the tools and techniques that can be applied to map categories of direct and indirect expenditure",
+         "page": 35
+        }
+       ]
+      },
+      {
+       "no": "3.0",
+       "text": "Understand the strategic impact of a category management process",
+       "page": 35,
+       "acs": [
+        {
+         "no": "3.1",
+         "text": "Analyse the data required for the development of a category management process",
+         "page": 35
+        },
+        {
+         "no": "3.2",
+         "text": "Examine the requirements for initiating and preparing the introduction of a category management process",
+         "page": 35
+        },
+        {
+         "no": "3.3",
+         "text": "Analyse supply market factors that impact on the development of a category management process",
+         "page": 36
+        }
+       ]
+      }
+     ],
+     "credits": "6",
+     "hours": "60",
+     "examHours": "1.5",
+     "exam": "Objective response",
+     "type": "Elective"
+    },
+    {
+     "code": "L5M7",
+     "title": "Achieving Competitive Advantage Through the Supply Chain",
+     "page": 37,
+     "los": [
+      {
+       "no": "1.0",
+       "text": "Understand the dynamics of supply chains",
+       "page": 38,
+       "acs": [
+        {
+         "no": "1.1",
+         "text": "Compare supply chains, supply network and supply chain management",
+         "page": 38
+        },
+        {
+         "no": "1.2",
+         "text": "Analyse the added value that effective supply chain management can deliver for the organisation",
+         "page": 38
+        },
+        {
+         "no": "1.3",
+         "text": "Analyse the relationship between organisational infrastructure and process management in supply chain management",
+         "page": 38
+        },
+        {
+         "no": "1.4",
+         "text": "Compare approaches to improving supply chains",
+         "page": 38
+        }
+       ]
+      },
+      {
+       "no": "2.0",
+       "text": "Understand improvement methodologies that can be used in supply chains",
+       "page": 39,
+       "acs": [
+        {
+         "no": "2.1",
+         "text": "Compare approaches to total quality management for supply chain improvement",
+         "page": 39
+        },
+        {
+         "no": "2.2",
+         "text": "Analyse the use of statistical methods to achieve supply chain improvement",
+         "page": 39
+        },
+        {
+         "no": "2.3",
+         "text": "Critically appraise processes that can be used for supply chain improvement",
+         "page": 39
+        },
+        {
+         "no": "2.4",
+         "text": "Examine how business process re-engineering (BPR) and benchmarking can be used for supply chain improvement",
+         "page": 39
+        }
+       ]
+      },
+      {
+       "no": "3.0",
+       "text": "Understand measures required to achieve competitive advantage in supply chains",
+       "page": 40,
+       "acs": [
+        {
+         "no": "3.1",
+         "text": "Evaluate sources of competitive advantage",
+         "page": 40
+        },
+        {
+         "no": "3.2",
+         "text": "Analyse pricing arrangements that can be used to achieve competitive advantage in the supply chain",
+         "page": 40
+        },
+        {
+         "no": "3.3",
+         "text": "Analyse cost reduction activities for a supply chain to achieve competitive advantage",
+         "page": 40
+        },
+        {
+         "no": "3.4",
+         "text": "Assess methods to promote greater collaboration in supply chains to support the achievement of competitive advantage",
+         "page": 40
+        }
+       ]
+      }
+     ],
+     "credits": "6",
+     "hours": "60",
+     "examHours": "1.5",
+     "exam": "Objective response",
+     "type": "Elective"
+    },
+    {
+     "code": "L5M8",
+     "title": "Project and Change Management",
+     "page": 41,
+     "los": [
+      {
+       "no": "1.0",
+       "text": "Understand aspects of projects in organisations",
+       "page": 42,
+       "acs": [
+        {
+         "no": "1.1",
+         "text": "Analyse aspects of projects in organisations",
+         "page": 42
+        },
+        {
+         "no": "1.2",
+         "text": "Evaluate the impact on supply chain relationships of undertaking projects",
+         "page": 42
+        },
+        {
+         "no": "1.3",
+         "text": "Analyse the resources for projects",
+         "page": 42
+        },
+        {
+         "no": "1.4",
+         "text": "Analyse the project life cycles of projects",
+         "page": 42
+        }
+       ]
+      },
+      {
+       "no": "2.0",
+       "text": "Understand the concept of organisational change and how it can be achieved",
+       "page": 43,
+       "acs": [
+        {
+         "no": "2.1",
+         "text": "Analyse the types of organisational change",
+         "page": 43
+        },
+        {
+         "no": "2.2",
+         "text": "Analyse situations that lead to organisational change",
+         "page": 43
+        },
+        {
+         "no": "2.3",
+         "text": "Evaluate organisational responses to change",
+         "page": 43
+        },
+        {
+         "no": "2.4",
+         "text": "Analyse methods to manage, achieve and maintain change",
+         "page": 43
+        }
+       ]
+      },
+      {
+       "no": "3.0",
+       "text": "Understand approaches to the planning and management of projects and change initiatives",
+       "page": 44,
+       "acs": [
+        {
+         "no": "3.1",
+         "text": "Evaluate structures for corporate governance",
+         "page": 44
+        },
+        {
+         "no": "3.2",
+         "text": "Analyse the common objectives for projects",
+         "page": 44
+        },
+        {
+         "no": "3.3",
+         "text": "Analyse approaches to the management of risks for projects",
+         "page": 44
+        },
+        {
+         "no": "3.4",
+         "text": "Critically compare methodologies for the planning of projects",
+         "page": 44
+        }
+       ]
+      }
+     ],
+     "credits": "6",
+     "hours": "60",
+     "examHours": "1.5",
+     "exam": "Objective response",
+     "type": "Elective"
+    },
+    {
+     "code": "L5M9",
+     "title": "Operations Management",
+     "page": 45,
+     "los": [
+      {
+       "no": "1.0",
+       "text": "Understand the concept and scope of operations management",
+       "page": 46,
+       "acs": [
+        {
+         "no": "1.1",
+         "text": "Analyse the role and activities of operations management in organisations",
+         "page": 46
+        },
+        {
+         "no": "1.2",
+         "text": "Critically assess the objectives and strategies of operations management",
+         "page": 46
+        },
+        {
+         "no": "1.3",
+         "text": "Evaluate operations management processes",
+         "page": 46
+        },
+        {
+         "no": "1.4",
+         "text": "Analyse the application of operations management across supply chains",
+         "page": 46
+        }
+       ]
+      },
+      {
+       "no": "2.0",
+       "text": "Understand improvement methodologies that can be applied in operations management",
+       "page": 47,
+       "acs": [
+        {
+         "no": "2.1",
+         "text": "Analyse tools for improving performance in operations management",
+         "page": 47
+        },
+        {
+         "no": "2.2",
+         "text": "Explain techniques in failure prevention and recovery that can be applied in operations management",
+         "page": 47
+        },
+        {
+         "no": "2.3",
+         "text": "Evaluate the role of total quality management in operations management",
+         "page": 47
+        },
+        {
+         "no": "2.4",
+         "text": "Analyse techniques for quality improvement that can be applied in operations management",
+         "page": 47
+        }
+       ]
+      }
+     ],
+     "credits": "6",
+     "hours": "60",
+     "examHours": "1.5",
+     "exam": "Objective response",
+     "type": "Elective"
+    },
+    {
+     "code": "L5M10",
+     "title": "Logistics Management",
+     "page": 48,
+     "los": [
+      {
+       "no": "1.0",
+       "text": "Understand the concept of logistics management",
+       "page": 49,
+       "acs": [
+        {
+         "no": "1.1",
+         "text": "Analyse the role and activities of logistics management",
+         "page": 49
+        },
+        {
+         "no": "1.2",
+         "text": "Analyse the concept of integrated logistics",
+         "page": 49
+        },
+        {
+         "no": "1.3",
+         "text": "Evaluate aspects of competitive advantage that can be achieved through logistics management",
+         "page": 49
+        },
+        {
+         "no": "1.4",
+         "text": "Critically appraise the use of technology in logistics management",
+         "page": 49
+        }
+       ]
+      },
+      {
+       "no": "2.0",
+       "text": "Understand capacity planning and control in logistics management",
+       "page": 50,
+       "acs": [
+        {
+         "no": "2.1",
+         "text": "Analyse techniques that can be applied to planning and control in logistics management",
+         "page": 50
+        },
+        {
+         "no": "2.2",
+         "text": "Explain techniques that can be applied to capacity management",
+         "page": 50
+        },
+        {
+         "no": "2.3",
+         "text": "Analyse the use of Materials Requirements Planning (MRP) Systems technology for planning and control in Logistics management",
+         "page": 50
+        },
+        {
+         "no": "2.4",
+         "text": "Analyse the use of reverse logistics as a process",
+         "page": 50
+        }
+       ]
+      }
+     ],
+     "credits": "6",
+     "hours": "60",
+     "examHours": "1.5",
+     "exam": "Objective response",
+     "type": "Elective"
+    },
+    {
+     "code": "L5M15",
+     "title": "Advanced Negotiation",
+     "page": 51,
+     "los": [
+      {
+       "no": "1.0",
+       "text": "Understand the key stages which impact on the negotiation process and outcomes",
+       "page": 52,
+       "acs": [
+        {
+         "no": "1.1",
+         "text": "Analyse pre-negotiation and the associated preparation that should be made",
+         "page": 52
+        },
+        {
+         "no": "1.2",
+         "text": "Examine negotiation and the associated strategies, tools and techniques",
+         "page": 52
+        },
+        {
+         "no": "1.3",
+         "text": "Examine post-negotiation actions",
+         "page": 52
+        }
+       ]
+      },
+      {
+       "no": "2.0",
+       "text": "Understand negotiation relationships and ethics",
+       "page": 53,
+       "acs": [
+        {
+         "no": "2.1",
+         "text": "Assess the changing relationships within the negotiation process",
+         "page": 53
+        },
+        {
+         "no": "2.2",
+         "text": "Analyse ethics and its influence on the negotiation process",
+         "page": 53
+        }
+       ]
+      },
+      {
+       "no": "3.0",
+       "text": "Understand methods and behavioural factors which can influence others",
+       "page": 53,
+       "acs": [
+        {
+         "no": "3.1",
+         "text": "Assess methods to influence individuals and groups",
+         "page": 53
+        },
+        {
+         "no": "3.2",
+         "text": "Assess the behavioural factors that might influence individuals",
+         "page": 53
+        }
+       ]
+      }
+     ],
+     "credits": "6",
+     "hours": "60",
+     "examHours": "1.5",
+     "exam": "Objective response",
+     "type": "Elective"
+    }
+   ]
+  },
+  {
+   "id": "cips-l6",
+   "cert": "cips",
+   "org": "CIPS",
+   "level": 6,
+   "name": "CIPS Level 6 Professional Diploma in Procurement and Supply",
+   "version": "Qualification Specification 2026",
+   "ref": "603/3926/3",
+   "provenance": {
+    "kind": "official-document",
+    "document": "Level 6 Professional Diploma in Procurement and Supply - Qualification Specification - 2026.pdf",
+    "receivedFrom": "Project owner",
+    "received": "2026-12-14",
+    "note": "Specification lists modules, credits and assessment. Learning outcomes are in the full syllabus content guide, which was not supplied."
+   },
+   "facts": [
+    "4 core modules (42 credits) plus 3 of 6 electives (18 credits).",
+    "Entry: CIPS Level 5 Advanced Diploma (exemptions may apply).",
+    "MCIPS also requires Levels 4, 5 and 6 plus at least 3 years' relevant experience.",
+    "TQT 600 hours (250 guided learning hours, 335 self-study, 15 assessment).",
+    "Pass marks: 50% for constructed-response modules, 70% for objective-response modules."
+   ],
+   "modules": [
+    {
+     "code": "L6M1",
+     "title": "Strategic Ethical Leadership",
+     "type": "Core",
+     "credits": "12",
+     "exam": "Constructed response",
+     "loCount": 4,
+     "examHours": "3:00",
+     "passMark": "50%",
+     "los": [],
+     "page": 5
+    },
+    {
+     "code": "L6M2",
+     "title": "Global Commercial Strategy",
+     "type": "Core",
+     "credits": "12",
+     "exam": "Constructed response",
+     "loCount": 4,
+     "examHours": "3:00",
+     "passMark": "50%",
+     "los": [],
+     "page": 5
+    },
+    {
+     "code": "L6M3",
+     "title": "Global Strategic Supply Chain Management",
+     "type": "Core",
+     "credits": "12",
+     "exam": "Constructed response",
+     "loCount": 4,
+     "examHours": "3:00",
+     "passMark": "50%",
+     "los": [],
+     "page": 5
+    },
+    {
+     "code": "L6M4",
+     "title": "Future Strategic Challenges for the Profession",
+     "type": "Core",
+     "credits": "6",
+     "exam": "Constructed response (pre-released theme)",
+     "loCount": 2,
+     "examHours": "2:00",
+     "passMark": "50%",
+     "los": [],
+     "page": 5
+    },
+    {
+     "code": "L6M5",
+     "title": "Strategic Programme Leadership",
+     "type": "Elective",
+     "credits": "6",
+     "exam": "Objective response",
+     "loCount": 3,
+     "examHours": "1:30",
+     "passMark": "70%",
+     "los": [],
+     "page": 5
+    },
+    {
+     "code": "L6M7",
+     "title": "Commercial Data Management",
+     "type": "Elective",
+     "credits": "6",
+     "exam": "Objective response",
+     "loCount": 3,
+     "examHours": "1:30",
+     "passMark": "70%",
+     "los": [],
+     "page": 5
+    },
+    {
+     "code": "L6M8",
+     "title": "Innovation in Procurement and Supply",
+     "type": "Elective",
+     "credits": "6",
+     "exam": "Objective response",
+     "loCount": 3,
+     "examHours": "1:30",
+     "passMark": "70%",
+     "los": [],
+     "page": 5
+    },
+    {
+     "code": "L6M9",
+     "title": "Supply Network Design",
+     "type": "Elective",
+     "credits": "6",
+     "exam": "Objective response",
+     "loCount": 3,
+     "examHours": "1:30",
+     "passMark": "70%",
+     "los": [],
+     "page": 5
+    },
+    {
+     "code": "L6M10",
+     "title": "Global Logistics Strategy",
+     "type": "Elective",
+     "credits": "6",
+     "exam": "Objective response",
+     "loCount": 3,
+     "examHours": "1:30",
+     "passMark": "70%",
+     "los": [],
+     "page": 5
+    },
+    {
+     "code": "L6M11",
+     "title": "Environmental, Social and Governance (ESG) Principles",
+     "type": "Elective",
+     "credits": "6",
+     "exam": "Objective response",
+     "loCount": 3,
+     "examHours": "1:30",
+     "passMark": "70%",
+     "los": [],
+     "page": 5
+    }
+   ]
+  },
+  {
+   "id": "ascm-cpim",
+   "cert": "cpim",
+   "org": "ASCM",
+   "name": "ASCM CPIM key topics",
+   "version": "As shown on ASCM website (screenshot)",
+   "provenance": {
+    "kind": "official-webpage-screenshot",
+    "document": "Screenshot: \"What topics are covered in the CPIM\"",
+    "receivedFrom": "Project owner",
+    "received": "2026-12-14",
+    "note": "Topic headings only. Check the current ASCM exam content manual for detail."
+   },
+   "modules": [
+    {
+     "code": "CPIM-1",
+     "title": "Supply Chains and Strategy",
+     "los": []
+    },
+    {
+     "code": "CPIM-2",
+     "title": "Sales and Operations Planning (S&OP)",
+     "los": []
+    },
+    {
+     "code": "CPIM-3",
+     "title": "Demand",
+     "los": []
+    },
+    {
+     "code": "CPIM-4",
+     "title": "Internal Supply",
+     "los": []
+    },
+    {
+     "code": "CPIM-5",
+     "title": "External Supply and Key Support Functions",
+     "los": []
+    },
+    {
+     "code": "CPIM-6",
+     "title": "Inventory",
+     "los": []
+    },
+    {
+     "code": "CPIM-7",
+     "title": "Detailed Schedules",
+     "los": []
+    },
+    {
+     "code": "CPIM-8",
+     "title": "Distribution",
+     "los": []
+    },
+    {
+     "code": "CPIM-9",
+     "title": "Quality, Business Investments and Continuous Improvement",
+     "los": []
+    }
+   ]
+  },
+  {
+   "id": "ascm-cscp",
+   "cert": "cscp",
+   "org": "ASCM",
+   "name": "ASCM CSCP key topics",
+   "version": "As shown on ASCM website (screenshot)",
+   "provenance": {
+    "kind": "official-webpage-screenshot",
+    "document": "Screenshot: \"What topics are covered in the CSCP\"",
+    "receivedFrom": "Project owner",
+    "received": "2026-12-14",
+    "note": "Topic headings only. Check the current ASCM exam content manual for detail."
+   },
+   "modules": [
+    {
+     "code": "CSCP-1",
+     "title": "Supply Chains, Demand Management and Forecasting",
+     "los": []
+    },
+    {
+     "code": "CSCP-2",
+     "title": "Global Supply Chain Networks",
+     "los": []
+    },
+    {
+     "code": "CSCP-3",
+     "title": "Sourcing Products and Services",
+     "los": []
+    },
+    {
+     "code": "CSCP-4",
+     "title": "Internal Operations and Inventory",
+     "los": []
+    },
+    {
+     "code": "CSCP-5",
+     "title": "Forward and Reverse Logistics",
+     "los": []
+    },
+    {
+     "code": "CSCP-6",
+     "title": "Supply Chain Relationships",
+     "los": []
+    },
+    {
+     "code": "CSCP-7",
+     "title": "Supply Chain Risk",
+     "los": []
+    },
+    {
+     "code": "CSCP-8",
+     "title": "Optimization, Sustainability and Technology",
+     "los": []
+    }
+   ]
+  },
+  {
+   "id": "ascm-cltd",
+   "cert": "cltd",
+   "org": "ASCM",
+   "name": "ASCM CLTD key topics",
+   "version": "As shown on ASCM website (screenshot)",
+   "provenance": {
+    "kind": "official-webpage-screenshot",
+    "document": "Screenshot: \"What topics are covered in the CLTD\"",
+    "receivedFrom": "Project owner",
+    "received": "2026-12-14",
+    "note": "Topic headings only. Check the current ASCM exam content manual for detail."
+   },
+   "modules": [
+    {
+     "code": "CLTD-1",
+     "title": "Logistics fundamentals and strategy",
+     "los": []
+    },
+    {
+     "code": "CLTD-2",
+     "title": "Demand management and supply capacity management",
+     "los": []
+    },
+    {
+     "code": "CLTD-3",
+     "title": "Customer and order management",
+     "los": []
+    },
+    {
+     "code": "CLTD-4",
+     "title": "Warehouse distribution and fulfillment center management",
+     "los": []
+    },
+    {
+     "code": "CLTD-5",
+     "title": "Inventory management",
+     "los": []
+    },
+    {
+     "code": "CLTD-6",
+     "title": "Transportation management",
+     "los": []
+    },
+    {
+     "code": "CLTD-7",
+     "title": "Global logistics",
+     "los": []
+    },
+    {
+     "code": "CLTD-8",
+     "title": "Sustainability, reverse logistics and risk management",
+     "los": []
+    },
+    {
+     "code": "CLTD-9",
+     "title": "Logistics framework, metrics, network design, transformation and improvement",
+     "los": []
+    }
+   ]
+  },
+  {
+   "id": "ascm-ctsc",
+   "cert": "ctsc",
+   "org": "ASCM",
+   "name": "ASCM CTSC key topics",
+   "version": "As shown on ASCM website (screenshot)",
+   "provenance": {
+    "kind": "official-webpage-screenshot",
+    "document": "Screenshot: \"What topics are covered in the CTSC\"",
+    "receivedFrom": "Project owner",
+    "received": "2026-12-14",
+    "note": "Topic headings only. Check the current ASCM exam content manual for detail."
+   },
+   "modules": [
+    {
+     "code": "CTSC-1",
+     "title": "Supply Chain Transformation Overview",
+     "los": []
+    },
+    {
+     "code": "CTSC-2",
+     "title": "Preparing for Supply Chain Transformation",
+     "los": []
+    },
+    {
+     "code": "CTSC-3",
+     "title": "Executing Supply Chain Transformation",
+     "los": []
+    },
+    {
+     "code": "CTSC-4",
+     "title": "Review of Supply Chain Transformation",
+     "los": []
+    }
+   ]
+  },
+  {
+   "id": "ipscmi-cipp-bok",
+   "cert": "cipp",
+   "org": "IPSCMI",
+   "name": "CIPP Certification Body of Knowledge",
+   "version": "Not stated",
+   "provenance": {
+    "kind": "owner-pasted-text",
+    "document": "Pasted text labelled \"CIPP Certification BOK\"",
+    "receivedFrom": "Project owner",
+    "received": "2026-12-14",
+    "note": "Presented as the certifying body's body of knowledge. Source page and date not supplied; verify against IPSCMI."
+   },
+   "modules": [
+    {
+     "code": "CIPP-M1",
+     "title": "Specifying Requirements and Advance Procurement Planning",
+     "los": [
+      {
+       "no": "1",
+       "text": "Explain the principles of purchasing (applicable to both private and public sector organizations and to both for profit and non-profit organizations.)"
+      },
+      {
+       "no": "2",
+       "text": "Explain the Pareto Principle and how it applies in purchasing."
+      },
+      {
+       "no": "3",
+       "text": "Demonstrate the computation of percentages and calculate simple formulas found in the purchasing process."
+      },
+      {
+       "no": "4",
+       "text": "Given mathematical problems typically encountered in purchasing, calculate fractions, decimals, and ratios."
+      },
+      {
+       "no": "5",
+       "text": "Calculate interest rates, payback period, net present value, and other calculations considering the time value of money."
+      },
+      {
+       "no": "6",
+       "text": "Employ the several methods of forecasting used in the purchasing process."
+      },
+      {
+       "no": "7",
+       "text": "Compute various types of averages (mode, mean, and median)."
+      },
+      {
+       "no": "8",
+       "text": "Explain standard deviation and how to calculate and use it in purchasing."
+      },
+      {
+       "no": "9",
+       "text": "Describe the forms typically used in purchasing and explain how those forms can be modified for use in E-Procurement."
+      },
+      {
+       "no": "10",
+       "text": "Describe the various hardware and software options available for automation of the purchasing process."
+      },
+      {
+       "no": "11",
+       "text": "Develop/utilize a computerized purchasing system (e.g., online buying, EDI, Web-based electronic commerce) with an ultimate goal of “paperless purchasing”."
+      },
+      {
+       "no": "12",
+       "text": "Develop/implement/maintain a database of specifications, suppliers, products, and/or services."
+      },
+      {
+       "no": "13",
+       "text": "Develop/utilize a computerized inventory and/or capital equipment tracking system."
+      },
+      {
+       "no": "14",
+       "text": "Explain the advantages and disadvantages of single and multi-sourcing."
+      },
+      {
+       "no": "15",
+       "text": "Explain the advantages and disadvantages of centralized and decentralized purchasing."
+      },
+      {
+       "no": "16",
+       "text": "Establish procurement plans and make decisions necessary to purchase products or services in congruence with organizational objectives and sourcing strategies."
+      },
+      {
+       "no": "17",
+       "text": "Explain how the purchasing manager uses the concepts of supply and demand in evaluating markets and potential suppliers."
+      },
+      {
+       "no": "18",
+       "text": "List and describe the various types of markets, including free markets, oligopolies, monopolies, monopsonies, and oligopsonies and how they affect the ability of the purchaser to obtain competition and fair and reasonable prices."
+      },
+      {
+       "no": "19",
+       "text": "Describe the different methods of acquisition (direct, off-shore buying office, etc.) for global sourcing."
+      },
+      {
+       "no": "20",
+       "text": "Explain how to develop global procurement plans stemming from organizational goals."
+      },
+      {
+       "no": "21",
+       "text": "Explain how different business customs and courtesies of key nationalities affect the offshore purchasing process."
+      },
+      {
+       "no": "22",
+       "text": "Describe several global trade barriers and how they affect the global sourcing process."
+      },
+      {
+       "no": "23",
+       "text": "Read blueprints and engineering drawings and explain the various symbols and notations on those drawings."
+      },
+      {
+       "no": "24",
+       "text": "Explain how engineering supports the purchasing process and the methods of cooperation between purchasing and engineering."
+      },
+      {
+       "no": "25",
+       "text": "Review purchase requisitions in accordance with organizational requirements and/or budgetary constraints."
+      },
+      {
+       "no": "26",
+       "text": "Determine appropriate methods of procurement, including the different methods of E-Procurement."
+      },
+      {
+       "no": "27",
+       "text": "Perform cost/benefit analyses on planned purchases."
+      },
+      {
+       "no": "28",
+       "text": "Develop/review specifications, statements of work, performance terms, and/or acceptance criteria."
+      }
+     ]
+    },
+    {
+     "code": "CIPP-M2",
+     "title": "Appraising and Shortlisting Suppliers",
+     "los": [
+      {
+       "no": "29",
+       "text": "Locate (through internet market surveys and other means) potential sources of materials or services."
+      },
+      {
+       "no": "30",
+       "text": "Explain the process of qualifying/prequalifying and selecting domestic and offshore suppliers."
+      },
+      {
+       "no": "31",
+       "text": "Manage and develop automated lists of recommended sources."
+      },
+      {
+       "no": "32",
+       "text": "Explain how to use supplier catalogs, including online catalogs."
+      },
+      {
+       "no": "33",
+       "text": "Review supplier samples and/or demonstrations with the buying organization management and/or user departments."
+      }
+     ]
+    },
+    {
+     "code": "CIPP-M3",
+     "title": "Obtaining and Evaluating Offers",
+     "los": [
+      {
+       "no": "34",
+       "text": "Prepare bid and proposal solicitations with pertinent specifications, terms, and conditions including digitalized solicitations for posting to an internet, extranet, or intranet “bid room” and solicitations appropriate for “online auctioning” and “reverse auctioning”."
+      },
+      {
+       "no": "35",
+       "text": "Explain the use of third parties in the solicitation and bidding process."
+      },
+      {
+       "no": "36",
+       "text": "Describe the various E-Procurement tools available to the buyer, including internet, intranet, extranet, application service provider (ASP), server-based, ERP, stand-alone, exchanges, and B2B hubs."
+      },
+      {
+       "no": "37",
+       "text": "Describe how Electronic Data Interchange (EDI) and Value Added Networks (VANS) can be used to facilitate the purchasing process."
+      },
+      {
+       "no": "38",
+       "text": "Use price, cost, and financial analytical techniques to evaluate offers and proposals to determine the overall best offer for a product/service."
+      },
+      {
+       "no": "39",
+       "text": "Explain the various economic theories relating to supplier pricing of good and services."
+      },
+      {
+       "no": "40",
+       "text": "Explain the concept of price elasticity of demand."
+      },
+      {
+       "no": "41",
+       "text": "Explain how the purchasing manager uses supplier financial accounting information, including balance sheets, income statements, and cash flow statements to make decisions concerning supplier financial capability and qualifications."
+      },
+      {
+       "no": "42",
+       "text": "Using supplier financial statements, calculate the current ratio, acid test/quick ratio, and debt to equity ratio and explain how those computed ratios will influence your decision concerning that supplier."
+      },
+      {
+       "no": "43",
+       "text": "Explain how the purchasing manager uses internal and/or supplier management or cost accounting information to make decisions, including cost/volume/profit and breakeven analysis, make or buy analysis, learning curve analysis, and development of cost estimating relationships."
+      },
+      {
+       "no": "44",
+       "text": "Describe the process of developing the total landed cost of acquisition."
+      }
+     ]
+    },
+    {
+     "code": "CIPP-M4",
+     "title": "Negotiating",
+     "los": [
+      {
+       "no": "45",
+       "text": "Explain the principles of negotiation according to Lewicki, Karras, and Fisher/Ury."
+      },
+      {
+       "no": "46",
+       "text": "Explain when purchasing people should negotiate and when they probably should not negotiate."
+      },
+      {
+       "no": "47",
+       "text": "Explain how to plan, organize, and conduct a negotiation conference."
+      },
+      {
+       "no": "48",
+       "text": "Prepare for and develop strategies and tactics for negotiations."
+      },
+      {
+       "no": "49",
+       "text": "Conduct negotiations with domestic and international suppliers and explain how global negotiations differ from domestic negotiations."
+      },
+      {
+       "no": "50",
+       "text": "Conduct supplier visits/evaluations and conduct “due diligence” to determine qualification and responsibility of potential suppliers either on a “prequalification” basis or immediately prior to award."
+      }
+     ]
+    },
+    {
+     "code": "CIPP-M5",
+     "title": "Preparing the Contract",
+     "los": [
+      {
+       "no": "51",
+       "text": "Describe provisions/clauses appropriate for inclusion in the international contract for purchase."
+      },
+      {
+       "no": "52",
+       "text": "Based on economic, political, and trade-related factors, determine whether to denominate a contract in dollars or in the (foreign) currency of the offshore supplier."
+      },
+      {
+       "no": "53",
+       "text": "Explain how and when to employ legal counsel in support of the purchasing process."
+      },
+      {
+       "no": "54",
+       "text": "Explain the different laws governing contracts from offshore suppliers (CISG and UCC) and how they impact on risk of buyer contract performance."
+      },
+      {
+       "no": "55",
+       "text": "Explain the different International Commercial Terms (INCOTERMS)."
+      },
+      {
+       "no": "56",
+       "text": "Explain the documentation required in international trade. (Bill of Lading and Other International Purchasing Documents)."
+      },
+      {
+       "no": "57",
+       "text": "Explain how the Uniform Commercial Code (UCC), particularly Article 2, Sales affects the purchasing process."
+      },
+      {
+       "no": "58",
+       "text": "Explain when a contract needs to be in writing and why."
+      },
+      {
+       "no": "59",
+       "text": "Describe the basic elements of the anti-trust laws (including Sherman Anti-Trust) and how they affect the buyer as well as the seller."
+      },
+      {
+       "no": "60",
+       "text": "Explain reciprocity and the legal implications of reciprocity."
+      },
+      {
+       "no": "61",
+       "text": "Explain the different types of warranties, including the UC warranties of “merchantability” and “fitness for its intended purpose”."
+      },
+      {
+       "no": "62",
+       "text": "Describe the legal recourses available to the buyer if the seller fails to perform as agreed in the contract."
+      },
+      {
+       "no": "63",
+       "text": "Obtain legal review and approval of a contract or purchase order when required."
+      },
+      {
+       "no": "64",
+       "text": "Prepare and/or issue contracts/purchase orders, including hardcopy and/or electronic."
+      }
+     ]
+    },
+    {
+     "code": "CIPP-M6",
+     "title": "Managing the Contract and Supplier Relationships",
+     "los": [
+      {
+       "no": "65",
+       "text": "Administer contracts/purchase orders from award to completion, including use of automated contract management systems."
+      },
+      {
+       "no": "66",
+       "text": "Explain the complexities of administering a contract awarded to an offshore supplier."
+      },
+      {
+       "no": "67",
+       "text": "Maintain effective and efficient relationships with other internal departments involved in procurement and contract administration."
+      },
+      {
+       "no": "68",
+       "text": "Explain the various theories of motivation in order to understand what motivates people and describe the method(s) which work best for you."
+      },
+      {
+       "no": "69",
+       "text": "Explain the impact of motivation on productivity and job satisfaction."
+      },
+      {
+       "no": "70",
+       "text": "Participate in cross-functional and/or multifunctional teams (e.g., project management, process improvement)."
+      },
+      {
+       "no": "71",
+       "text": "Develop/manage effective relationships with suppliers, utilizing such techniques as supplier partnerships, strategic alliances, supply chain management, and supplier training programs."
+      },
+      {
+       "no": "72",
+       "text": "Explain the various customs laws, regulations, and tariffs and how they affect the supply management process."
+      },
+      {
+       "no": "73",
+       "text": "Review product availability and/or pricing information with suppliers."
+      },
+      {
+       "no": "74",
+       "text": "Conduct interviews with current and prospective supplier sales personnel."
+      },
+      {
+       "no": "75",
+       "text": "Coordinate/review/respond to supplier inquiries, protests, and appeals."
+      },
+      {
+       "no": "76",
+       "text": "Expedite deliveries and conduct follow-up procedures when necessary."
+      },
+      {
+       "no": "77",
+       "text": "Resolve contract/purchase order differences with suppliers."
+      },
+      {
+       "no": "78",
+       "text": "Describe when quality begins and what the buyer should do to obtain a quality product."
+      },
+      {
+       "no": "79",
+       "text": "Define quality from a purchasing point of view (the product meets the agreed specification)."
+      },
+      {
+       "no": "80",
+       "text": "Resolve quality problems with suppliers and user departments."
+      },
+      {
+       "no": "81",
+       "text": "Develop measurements of quality improvement and target setting (e.g., “best in class” benchmarks)."
+      },
+      {
+       "no": "82",
+       "text": "Support and assist accounts payable in providing effective and efficient payments to suppliers."
+      },
+      {
+       "no": "83",
+       "text": "Describe the different methods of electronic payments and explain the advantages and disadvantages of those various methods. Explain the several different methods of payment available for offshore purchases and which of those are most advantageous to the buyer."
+      },
+      {
+       "no": "84",
+       "text": "Resolve payment problems with suppliers and user departments."
+      },
+      {
+       "no": "85",
+       "text": "Manage automated and hardcopy files of contracts, purchase orders, agreements, equipment records, and/or specifications."
+      },
+      {
+       "no": "86",
+       "text": "Measure supplier performance using rating systems and/or predetermined standards."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ipscmi-cipm-bok",
+   "cert": "cipm",
+   "org": "IPSCMI",
+   "name": "CIPM Certification Body of Knowledge",
+   "version": "Not stated",
+   "provenance": {
+    "kind": "owner-pasted-text",
+    "document": "Pasted text labelled \"CIPM Certification BOK\"",
+    "receivedFrom": "Project owner",
+    "received": "2026-12-14",
+    "note": "Topic list only. Verify against IPSCMI."
+   },
+   "modules": [
+    {
+     "code": "CIPM-BOK",
+     "title": "Body of knowledge topics",
+     "los": [
+      {
+       "no": "86",
+       "text": "Measure supplier performance using rating systems and/or predetermined standards. \" .....     CIPM \"Certification BOK"
+      },
+      {
+       "no": "1",
+       "text": "Differences: Domestic and Global Purchasing"
+      },
+      {
+       "no": "2",
+       "text": "Global Sourcing Levels"
+      },
+      {
+       "no": "3",
+       "text": "Global Sourcing Benefits"
+      },
+      {
+       "no": "4",
+       "text": "Switching from Domestic to Global Sourcing"
+      },
+      {
+       "no": "5",
+       "text": "Roadblocks to Overcome"
+      },
+      {
+       "no": "6",
+       "text": "Starting an Offshore Buying Program"
+      },
+      {
+       "no": "7",
+       "text": "Sourcing Strategies (Pros and Cons)"
+      },
+      {
+       "no": "8",
+       "text": "Domestic Global Sourcing Companies"
+      },
+      {
+       "no": "9",
+       "text": "In Country-based Sourcing Representatives"
+      },
+      {
+       "no": "10",
+       "text": "Establishing Dedicated International Purchase Office (IPO)"
+      },
+      {
+       "no": "11",
+       "text": "Direct from Offshore Suppliers"
+      },
+      {
+       "no": "12",
+       "text": "Identifying and Qualifying Offshore Suppliers"
+      },
+      {
+       "no": "13",
+       "text": "Using available procurement techniques"
+      },
+      {
+       "no": "14",
+       "text": "Comparing total landed cost of acquisition"
+      },
+      {
+       "no": "15",
+       "text": "Negotiating With Offshore Suppliers"
+      },
+      {
+       "no": "16",
+       "text": "Financing the Transaction"
+      },
+      {
+       "no": "17",
+       "text": "The role of Domestic Law and CISG"
+      },
+      {
+       "no": "18",
+       "text": "Preparing the contract with the Offshore Supplier"
+      },
+      {
+       "no": "19",
+       "text": "Documentation required"
+      },
+      {
+       "no": "20",
+       "text": "Key clauses for the contract with the Offshore Supplier"
+      },
+      {
+       "no": "21",
+       "text": "Dispute settlement provisions for the contract with the Offshore Supplier"
+      },
+      {
+       "no": "22",
+       "text": "Recommended methods of payment"
+      },
+      {
+       "no": "23",
+       "text": "Protecting the purchase from foreign currency exposure"
+      },
+      {
+       "no": "24",
+       "text": "Terms of Purchase Documentation"
+      },
+      {
+       "no": "25",
+       "text": "The Terms of Shipping Documentation"
+      },
+      {
+       "no": "26",
+       "text": "What the Purchaser Should Specify in the International Purchase Contract"
+      },
+      {
+       "no": "27",
+       "text": "International Commercial Terms (INCOTERMS)"
+      },
+      {
+       "no": "28",
+       "text": "Bill of Lading and Other International Purchasing Documents"
+      },
+      {
+       "no": "29",
+       "text": "International Negotiation"
+      },
+      {
+       "no": "30",
+       "text": "The Influence of Culture on International Negotiation"
+      },
+      {
+       "no": "31",
+       "text": "The International Negotiation Process"
+      },
+      {
+       "no": "32",
+       "text": "Managing International Negotiations"
+      },
+      {
+       "no": "33",
+       "text": "Decision Making"
+      },
+      {
+       "no": "34",
+       "text": "Global Negotiation Styles"
+      },
+      {
+       "no": "35",
+       "text": "Foreigner’s Viewpoint of Americans as Negotiators"
+      },
+      {
+       "no": "36",
+       "text": "American Viewpoints of Saudis as Negotiators"
+      },
+      {
+       "no": "37",
+       "text": "Differences in Negotiation Approaches, Saudis and American"
+      },
+      {
+       "no": "38",
+       "text": "Practical Issues in Cross-Cultural Negotiation"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ipscmi-cipc",
+   "cert": "cipc",
+   "org": "IPSCMI",
+   "name": "CIPC Program Outline",
+   "version": "Not stated",
+   "provenance": {
+    "kind": "owner-pasted-text",
+    "document": "Pasted CIPC programme description",
+    "receivedFrom": "Project owner",
+    "received": "2026-12-14",
+    "note": "Stated requirements: AA degree or 3+ years in business; CIPM or equivalent; 3-hour exam on the IPCBOK. Verify against IPSCMI."
+   },
+   "modules": [
+    {
+     "code": "CIPC-I",
+     "title": "Accounting and Economics",
+     "los": [
+      {
+       "no": "a",
+       "text": "supplier financial accounting information"
+      },
+      {
+       "no": "b",
+       "text": "analysis market types"
+      },
+      {
+       "no": "c",
+       "text": "evaluating markets and potential suppliers"
+      },
+      {
+       "no": "d",
+       "text": "price elasticity of demand"
+      }
+     ]
+    },
+    {
+     "code": "CIPC-II",
+     "title": "Business Mathematics",
+     "los": []
+    },
+    {
+     "code": "CIPC-III",
+     "title": "Business Law and Negotiations",
+     "los": [
+      {
+       "no": "a",
+       "text": "when and where UCC applies and when it does not"
+      },
+      {
+       "no": "b",
+       "text": "the basic elements of the anti-trust laws"
+      },
+      {
+       "no": "c",
+       "text": "reciprocity and the legal implications of reciprocity"
+      },
+      {
+       "no": "d",
+       "text": "the different types of warranties"
+      },
+      {
+       "no": "e",
+       "text": "the principles of negotiation"
+      },
+      {
+       "no": "f",
+       "text": "basic elements for negotiation process"
+      },
+      {
+       "no": "g",
+       "text": "strategies and tactics for negotiations"
+      }
+     ]
+    },
+    {
+     "code": "CIPC-IV",
+     "title": "Purchasing Management",
+     "los": [
+      {
+       "no": "a",
+       "text": "the principles of purchasing"
+      },
+      {
+       "no": "b",
+       "text": "the advantages and disadvantages for different sourcing"
+      },
+      {
+       "no": "c",
+       "text": "methods of procurement"
+      },
+      {
+       "no": "d",
+       "text": "E-Procurement tools"
+      },
+      {
+       "no": "e",
+       "text": "global trade barriers"
+      },
+      {
+       "no": "f",
+       "text": "inclusion in the international contract for purchase"
+      }
+     ]
+    },
+    {
+     "code": "CIPC-V",
+     "title": "Current and future trends in management consulting",
+     "los": [
+      {
+       "no": "a",
+       "text": "the consulting process"
+      },
+      {
+       "no": "b",
+       "text": "proposal development"
+      },
+      {
+       "no": "c",
+       "text": "contracting/ implementation"
+      },
+      {
+       "no": "d",
+       "text": "interacting with clients"
+      }
+     ]
+    },
+    {
+     "code": "CIPC-VI",
+     "title": "General Knowledge of Management Processes and Functions",
+     "los": [
+      {
+       "no": "a",
+       "text": "management Processes"
+      },
+      {
+       "no": "b",
+       "text": "planning and organizing"
+      },
+      {
+       "no": "c",
+       "text": "leading, controlling and directing"
+      },
+      {
+       "no": "d",
+       "text": "organizational Analysis and Behavior"
+      },
+      {
+       "no": "e",
+       "text": "project/Process Management"
+      },
+      {
+       "no": "f",
+       "text": "Change Management and strategy"
+      }
+     ]
+    },
+    {
+     "code": "CIPC-VII",
+     "title": "Underlying understanding of PESTLE",
+     "los": []
+    },
+    {
+     "code": "CIPC-VIII",
+     "title": "Depth in Specialist Technical/Professional Skills",
+     "los": []
+    }
+   ]
+  },
+  {
+   "id": "ipscmi-ciscp",
+   "cert": "ciscp",
+   "org": "IPSCMI",
+   "name": "CISCP Modules",
+   "version": "Not stated",
+   "provenance": {
+    "kind": "owner-pasted-text",
+    "document": "Pasted text \"Modules for CISCP Certification\"",
+    "receivedFrom": "Project owner",
+    "received": "2026-12-14",
+    "note": "Module titles and first sentence of each description. Verify against IPSCMI."
+   },
+   "modules": [
+    {
+     "code": "CISCP-M1",
+     "title": "Introduction to Logistics and Supply Chain Management",
+     "summary": "The module covers definitions and basic terminology, including supply chain, supply chain management, distribution channel, demand management, distribution management, and logistics management.",
+     "los": []
+    },
+    {
+     "code": "CISCP-M2",
+     "title": "Relationship between Purchasing and Supply Chain Management",
+     "summary": "The Module covers three major areas.",
+     "los": []
+    },
+    {
+     "code": "CISCP-M3",
+     "title": "the Domestic and International Transportation Systems",
+     "summary": "The Module provides an appreciation of the macroeconomic and microeconomic roles of transportation; the characteristics of various transportation modes; and understanding of the economics of movement; and covers the changing environment in ",
+     "los": []
+    },
+    {
+     "code": "CISCP-M4",
+     "title": "Production Planning and Scheduling",
+     "summary": "This Module covers the overall approach to producing goods and services and explains the various production-related decisions, including that of capital intensity, process flexibility, vertical integration, and customer involvement.",
+     "los": []
+    },
+    {
+     "code": "CISCP-M5",
+     "title": "Inventory Management and Warehousing",
+     "summary": "The Module covers inventory management in detail.",
+     "los": []
+    },
+    {
+     "code": "CISCP-M6",
+     "title": "Physical Distribution Management",
+     "summary": "This Module is designed to provide students with an in-depth understanding of the operational, financial and managerial aspects of the physical distribution of industrial goods.",
+     "los": []
+    },
+    {
+     "code": "CISCP-M7",
+     "title": "Logistics Structure and Productivity, Quality Management, Statistical Process (Quality) Control, E-Commerce (E-Logistics) and Third Party Logistics",
+     "summary": "The Module covers the relationship between supply chain/logistics strategy and the structure of the organization; the influence of organizational structure on supply chain/logistics performance; and the changing appearance of logistics and ",
+     "los": []
+    }
+   ]
+  },
+  {
+   "id": "ipscmi-ciscm",
+   "cert": "ciscm",
+   "org": "IPSCMI",
+   "name": "CISCM Modules",
+   "version": "Not stated",
+   "provenance": {
+    "kind": "owner-pasted-text",
+    "document": "Pasted text \"Modules for CISCM Certification\"",
+    "receivedFrom": "Project owner",
+    "received": "2026-12-14",
+    "note": "Verify against IPSCMI."
+   },
+   "modules": [
+    {
+     "code": "CISCM-M1",
+     "title": "Supply Chain Planning",
+     "los": [
+      {
+       "no": "1",
+       "text": "The warning signs of ineffective planning."
+      },
+      {
+       "no": "2",
+       "text": "The need for concurrent planning."
+      },
+      {
+       "no": "3",
+       "text": "The focus of strategic supply chain management."
+      },
+      {
+       "no": "4",
+       "text": "Application of control tower methodology and technology can provide benefits relating to visibility and beyond."
+      },
+      {
+       "no": "5",
+       "text": "The three strategy- making tasks"
+      },
+      {
+       "no": "6",
+       "text": "Strategic analysis tools"
+      },
+      {
+       "no": "7",
+       "text": "Key benefits of demand management"
+      },
+      {
+       "no": "8",
+       "text": "Advanced sales &operations planning"
+      },
+      {
+       "no": "9",
+       "text": "How to apply DDRMP?"
+      },
+      {
+       "no": "10",
+       "text": "Seven principles of supply chain management"
+      },
+      {
+       "no": "11",
+       "text": "5 steps to prepare for a logistics outsource"
+      },
+      {
+       "no": "12",
+       "text": "The benefits of both Inventory Optimization (IO) and Multi-echelon Inventory Optimization (MEIO)"
+      },
+      {
+       "no": "13",
+       "text": "Warehouse planning process"
+      },
+      {
+       "no": "14",
+       "text": "Three skills critical to strategic procurement planning (supply market research, spend analysis and management, and make or buy)."
+      },
+      {
+       "no": "15",
+       "text": "Global supply chain guide"
+      }
+     ]
+    },
+    {
+     "code": "CISCM-M2",
+     "title": "Supply Chain Organization and Design",
+     "los": [
+      {
+       "no": "1",
+       "text": "SCOR business process, levels and performance measurement."
+      },
+      {
+       "no": "2",
+       "text": "Supply chain operations reference model"
+      },
+      {
+       "no": "3",
+       "text": "The relationship of DCM to SCOR"
+      },
+      {
+       "no": "4",
+       "text": "Identify the different types of supply chains and the advantages/disadvantages of each"
+      },
+      {
+       "no": "5",
+       "text": "Organizational models for successful Supply Chain Management"
+      },
+      {
+       "no": "6",
+       "text": "Network Design process"
+      },
+      {
+       "no": "7",
+       "text": "Integration of operations and the supply chain"
+      },
+      {
+       "no": "8",
+       "text": "Supply Chain Segmentation steps"
+      },
+      {
+       "no": "9",
+       "text": "Continuous improvement process for the global supply chain"
+      },
+      {
+       "no": "10",
+       "text": "Three strategies for building resilience in your supply chain"
+      }
+     ]
+    },
+    {
+     "code": "CISCM-M3",
+     "title": "Supply Chain Leadership and Execution",
+     "los": [
+      {
+       "no": "1",
+       "text": "Project management for procurement and contracting professionals"
+      },
+      {
+       "no": "2",
+       "text": "The triple constraint of project management"
+      },
+      {
+       "no": "3",
+       "text": "Project management tools and techniques"
+      },
+      {
+       "no": "4",
+       "text": "9 project management knowledge areas"
+      },
+      {
+       "no": "5",
+       "text": "How do project management (PM) and other disciplines relate?"
+      },
+      {
+       "no": "6",
+       "text": "The five views of CRM"
+      },
+      {
+       "no": "7",
+       "text": "Supplier relationship management"
+      },
+      {
+       "no": "8",
+       "text": "Ways of promoting good relations and trust"
+      },
+      {
+       "no": "9",
+       "text": "Issues in supplier product education and involvement"
+      },
+      {
+       "no": "10",
+       "text": "Forward vs. reverse logistics"
+      },
+      {
+       "no": "11",
+       "text": "Strategic reverse logistics"
+      },
+      {
+       "no": "12",
+       "text": "Key reverse logistics management element"
+      },
+      {
+       "no": "13",
+       "text": "Financial supply chain management"
+      }
+     ]
+    },
+    {
+     "code": "CISCM-M4",
+     "title": "Supply Chain Control",
+     "los": [
+      {
+       "no": "1",
+       "text": "What are the common sources of risk and how can we manage them effectively?"
+      },
+      {
+       "no": "2",
+       "text": "Supply Chain Risk Management Approaches"
+      },
+      {
+       "no": "3",
+       "text": "Supply chain performance and the balanced scorecard"
+      },
+      {
+       "no": "4",
+       "text": "Kaizen Benefits and how to implement Kaizen"
+      },
+      {
+       "no": "5",
+       "text": "How do leadership and change relate?"
+      },
+      {
+       "no": "6",
+       "text": "Global supply chain analytics"
+      },
+      {
+       "no": "7",
+       "text": "The four steps to identify key metrics"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ipscmi-ciscc",
+   "cert": "ciscc",
+   "org": "IPSCMI",
+   "name": "CISCC Program Outline",
+   "version": "Not stated",
+   "provenance": {
+    "kind": "owner-pasted-text",
+    "document": "Pasted CISCC programme description",
+    "receivedFrom": "Project owner",
+    "received": "2026-12-14",
+    "note": "Prerequisite stated: CISCM or equivalent. Verify against IPSCMI."
+   },
+   "modules": [
+    {
+     "code": "CISCC-1",
+     "title": "Consulting Knowledge, Skill, and Ability",
+     "los": []
+    },
+    {
+     "code": "CISCC-2",
+     "title": "General Knowledge of Management Processes and Functions",
+     "los": []
+    },
+    {
+     "code": "CISCC-3",
+     "title": "Marketing",
+     "los": []
+    },
+    {
+     "code": "CISCC-4",
+     "title": "Information Technology",
+     "los": []
+    },
+    {
+     "code": "CISCC-5",
+     "title": "Economics",
+     "los": []
+    },
+    {
+     "code": "CISCC-6",
+     "title": "Finance and Accounting",
+     "los": []
+    },
+    {
+     "code": "CISCC-7",
+     "title": "Leadership and Human Resources",
+     "los": []
+    },
+    {
+     "code": "CISCC-8",
+     "title": "Underlying understanding of PESTLE",
+     "los": []
+    },
+    {
+     "code": "CISCC-9",
+     "title": "Personal and interpersonal attributes of a management consultant",
+     "los": []
+    }
+   ]
+  },
+  {
+   "id": "provider-cipp-course",
+   "cert": "cipp",
+   "org": "Training provider",
+   "name": "CIPP preparation course outline (16 modules, 48 hours)",
+   "version": "Not stated",
+   "provenance": {
+    "kind": "training-provider-outline",
+    "document": "Pasted course web page",
+    "receivedFrom": "Project owner",
+    "received": "2026-12-14",
+    "note": "A training provider's course outline, not the awarding body's syllabus. Provider name not supplied."
+   },
+   "modules": [
+    {
+     "code": "C1",
+     "title": "Introduction to Purchasing and the Procurement Function",
+     "los": [
+      {
+       "no": "1",
+       "text": "The Role and Evolution of Purchasing"
+      },
+      {
+       "no": "2",
+       "text": "From Buying to Strategic Procurement"
+      },
+      {
+       "no": "3",
+       "text": "The Procurement Objectives and the Five Rights"
+      },
+      {
+       "no": "4",
+       "text": "Direct, Indirect and Services Spend"
+      }
+     ]
+    },
+    {
+     "code": "C2",
+     "title": "The Procure-to-Pay Cycle",
+     "los": [
+      {
+       "no": "1",
+       "text": "What Is Procure-to-Pay?"
+      },
+      {
+       "no": "2",
+       "text": "The P2P Process Flow, Step by Step"
+      },
+      {
+       "no": "3",
+       "text": "Requisitions, Purchase Orders and Receiving"
+      },
+      {
+       "no": "4",
+       "text": "Invoice Matching and Payment"
+      }
+     ]
+    },
+    {
+     "code": "C3",
+     "title": "Procurement Strategy and Category Management",
+     "los": [
+      {
+       "no": "1",
+       "text": "Aligning Procurement with Business Strategy"
+      },
+      {
+       "no": "2",
+       "text": "Spend Analysis and the Kraljic Matrix"
+      },
+      {
+       "no": "3",
+       "text": "Category Management Fundamentals"
+      },
+      {
+       "no": "4",
+       "text": "Make-versus-Buy and Outsourcing Decisions"
+      }
+     ]
+    },
+    {
+     "code": "C4",
+     "title": "Sourcing and Supplier Management",
+     "los": [
+      {
+       "no": "1",
+       "text": "Sources of Supply and Market Analysis"
+      },
+      {
+       "no": "2",
+       "text": "The Solicitation Process: RFI, RFQ and RFP"
+      },
+      {
+       "no": "3",
+       "text": "Supplier Evaluation and Selection"
+      },
+      {
+       "no": "4",
+       "text": "Single, Dual and Multiple Sourcing"
+      }
+     ]
+    },
+    {
+     "code": "C5",
+     "title": "Global Sourcing and International Procurement",
+     "los": [
+      {
+       "no": "1",
+       "text": "Drivers and Risks of Global Sourcing"
+      },
+      {
+       "no": "2",
+       "text": "Low-Cost Country Sourcing"
+      },
+      {
+       "no": "3",
+       "text": "Incoterms, Logistics and Customs"
+      },
+      {
+       "no": "4",
+       "text": "Currency, Duty and Landed-Cost Considerations"
+      }
+     ]
+    },
+    {
+     "code": "C6",
+     "title": "Supplier Responsibility and Rating Systems",
+     "los": [
+      {
+       "no": "1",
+       "text": "Supplier Responsibility and Codes of Conduct"
+      },
+      {
+       "no": "2",
+       "text": "Designing Supplier Rating and Scorecard Systems"
+      },
+      {
+       "no": "3",
+       "text": "Auditing and Assuring Supplier Compliance"
+      },
+      {
+       "no": "4",
+       "text": "Corrective Action and Supplier Development"
+      }
+     ]
+    },
+    {
+     "code": "C7",
+     "title": "Supplier Relationship Management and Performance",
+     "los": [
+      {
+       "no": "1",
+       "text": "Segmenting the Supplier Portfolio"
+      },
+      {
+       "no": "2",
+       "text": "Collaboration, Partnerships and Value Co-Creation"
+      },
+      {
+       "no": "3",
+       "text": "Managing Supplier Performance"
+      },
+      {
+       "no": "4",
+       "text": "Resolving Disputes and Exiting Relationships"
+      }
+     ]
+    },
+    {
+     "code": "C8",
+     "title": "Essentials of Negotiation",
+     "los": [
+      {
+       "no": "1",
+       "text": "Negotiation Fundamentals and Styles"
+      },
+      {
+       "no": "2",
+       "text": "Preparing for the Negotiation"
+      },
+      {
+       "no": "3",
+       "text": "Distributive versus Integrative Bargaining"
+      },
+      {
+       "no": "4",
+       "text": "Tactics, BATNA and the ZOPA"
+      }
+     ]
+    },
+    {
+     "code": "C9",
+     "title": "Contract Management and Administration",
+     "los": [
+      {
+       "no": "1",
+       "text": "Contract Types and Structures"
+      },
+      {
+       "no": "2",
+       "text": "Key Terms, Clauses and Service Levels"
+      },
+      {
+       "no": "3",
+       "text": "Contract Lifecycle Management"
+      },
+      {
+       "no": "4",
+       "text": "Managing Claims, Variations and Disputes"
+      }
+     ]
+    },
+    {
+     "code": "C10",
+     "title": "Procurement Risk Management",
+     "los": [
+      {
+       "no": "1",
+       "text": "The Procurement Risk Landscape"
+      },
+      {
+       "no": "2",
+       "text": "Supply Chain and Supplier Risk"
+      },
+      {
+       "no": "3",
+       "text": "Risk Assessment and Mitigation Strategies"
+      }
+     ]
+    },
+    {
+     "code": "C11",
+     "title": "Cost Management and Total Cost of Ownership",
+     "los": [
+      {
+       "no": "1",
+       "text": "Price versus Cost versus Value"
+      },
+      {
+       "no": "2",
+       "text": "Total Cost of Ownership Analysis"
+      },
+      {
+       "no": "3",
+       "text": "Cost-Reduction and Value-Analysis Techniques"
+      },
+      {
+       "no": "4",
+       "text": "Should-Cost Modelling and Price Analysis"
+      }
+     ]
+    },
+    {
+     "code": "C12",
+     "title": "E-Procurement and Procurement Technology",
+     "los": [
+      {
+       "no": "1",
+       "text": "What Is E-Procurement?"
+      },
+      {
+       "no": "2",
+       "text": "E-Procurement Tools and Platforms"
+      },
+      {
+       "no": "3",
+       "text": "E-Sourcing, E-Auctions and Catalogues"
+      },
+      {
+       "no": "4",
+       "text": "Implementing E-Procurement Successfully"
+      }
+     ]
+    },
+    {
+     "code": "C13",
+     "title": "Sustainable and Ethical Procurement",
+     "los": [
+      {
+       "no": "1",
+       "text": "The Case for Sustainable Procurement"
+      },
+      {
+       "no": "2",
+       "text": "Environmental, Social and Governance Criteria"
+      },
+      {
+       "no": "3",
+       "text": "Ethical Sourcing and Modern Slavery"
+      },
+      {
+       "no": "4",
+       "text": "The Circular Economy in Procurement"
+      }
+     ]
+    },
+    {
+     "code": "C14",
+     "title": "Digital Procurement, Analytics and AI",
+     "los": [
+      {
+       "no": "1",
+       "text": "The Digital Procurement Landscape"
+      },
+      {
+       "no": "2",
+       "text": "Procurement Analytics and Spend Intelligence"
+      },
+      {
+       "no": "3",
+       "text": "AI, RPA and Autonomous Sourcing"
+      },
+      {
+       "no": "4",
+       "text": "Leading Procurement's Digital Transformation"
+      }
+     ]
+    },
+    {
+     "code": "C15",
+     "title": "Procurement Performance, KPIs and Governance",
+     "los": [
+      {
+       "no": "1",
+       "text": "Measuring Procurement Performance"
+      },
+      {
+       "no": "2",
+       "text": "Key Performance Indicators and Savings Tracking"
+      },
+      {
+       "no": "3",
+       "text": "Procurement Governance and Compliance"
+      },
+      {
+       "no": "4",
+       "text": "Policies, Ethics and Fraud Prevention"
+      }
+     ]
+    },
+    {
+     "code": "C16",
+     "title": "The Procurement Professional and Future Trends",
+     "los": [
+      {
+       "no": "1",
+       "text": "Competencies of the Modern Procurement Professional"
+      },
+      {
+       "no": "2",
+       "text": "Stakeholder Engagement and Influence"
+      },
+      {
+       "no": "3",
+       "text": "Emerging Trends Shaping Procurement"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "provider-cipm-diploma-ar",
+   "cert": "cipm",
+   "org": "Training provider",
+   "lang": "ar",
+   "name": "دبلوم التأهيل لشهادة CIPM (محاور البرنامج)",
+   "version": "Not stated",
+   "provenance": {
+    "kind": "training-provider-outline",
+    "document": "Pasted Arabic course page",
+    "receivedFrom": "Project owner",
+    "received": "2026-12-14",
+    "note": "Arabic training-provider outline for CIPM preparation, not the awarding body's syllabus."
+   },
+   "modules": [
+    {
+     "code": "AR1",
+     "title": "مقدمة في المشتريات الاحترافية",
+     "los": [
+      {
+       "no": "1",
+       "text": "أهمية إدارة المشتريات في سلسلة الإمداد"
+      },
+      {
+       "no": "2",
+       "text": "دور مدير المشتريات في تحقيق أهداف المؤسسة"
+      }
+     ]
+    },
+    {
+     "code": "AR2",
+     "title": "تخطيط المشتريات وإدارة الموارد",
+     "los": [
+      {
+       "no": "1",
+       "text": "إعداد خطط المشتريات السنوية"
+      },
+      {
+       "no": "2",
+       "text": "إدارة طلبات الشراء ومراقبة الإنفاق"
+      }
+     ]
+    },
+    {
+     "code": "AR3",
+     "title": "استراتيجيات الشراء",
+     "los": [
+      {
+       "no": "1",
+       "text": "شراء المواد الخام والخدمات"
+      },
+      {
+       "no": "2",
+       "text": "التعاقد مع الموردين وإدارة المناقصات"
+      }
+     ]
+    },
+    {
+     "code": "AR4",
+     "title": "التفاوض الاحترافي",
+     "los": [
+      {
+       "no": "1",
+       "text": "استراتيجيات التفاوض مع الموردين"
+      },
+      {
+       "no": "2",
+       "text": "التفاوض على الأسعار وشروط الدفع"
+      }
+     ]
+    },
+    {
+     "code": "AR5",
+     "title": "إدارة الموردين",
+     "los": [
+      {
+       "no": "1",
+       "text": "تقييم الموردين واختيارهم"
+      },
+      {
+       "no": "2",
+       "text": "بناء علاقات طويلة الأمد مع الموردين"
+      }
+     ]
+    },
+    {
+     "code": "AR6",
+     "title": "إدارة المخاطر في المشتريات",
+     "los": [
+      {
+       "no": "1",
+       "text": "تحديد وتحليل مخاطر التوريد"
+      },
+      {
+       "no": "2",
+       "text": "تطوير خطط استجابة للطوارئ"
+      }
+     ]
+    },
+    {
+     "code": "AR7",
+     "title": "الامتثال والحوكمة",
+     "los": [
+      {
+       "no": "1",
+       "text": "السياسات والمعايير الدولية"
+      },
+      {
+       "no": "2",
+       "text": "ضمان الامتثال مع القوانين المحلية والدولية"
+      }
+     ]
+    },
+    {
+     "code": "AR8",
+     "title": "التكنولوجيا في المشتريات",
+     "los": [
+      {
+       "no": "1",
+       "text": "استخدام الأنظمة الرقمية في إدارة المشتريات"
+      },
+      {
+       "no": "2",
+       "text": "تحليل البيانات لتطوير الأداء"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

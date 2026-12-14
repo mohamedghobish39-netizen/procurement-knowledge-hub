@@ -1,0 +1,6 @@
+node_modules/
+inbox/*
+!inbox/.gitkeep
+*.eml
+.env
+*.sql.gpg

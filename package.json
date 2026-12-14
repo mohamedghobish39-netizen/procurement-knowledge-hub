@@ -1,0 +1,14 @@
+{
+  "name": "procurement-knowledge-hub",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Procurement & Supply Chain Knowledge Hub - free, bilingual, source-traceable.",
+  "scripts": {
+    "start": "node scripts/serve.mjs 8080",
+    "monitor": "node monitor/monitor.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "e2e": "node tests/e2e.mjs http://localhost:8080/"
+  },
+  "engines": { "node": ">=22" }
+}

@@ -1,0 +1,15 @@
+{
+  "_note": "Public RSS feeds only. We store headline, source, link and time. No article text is copied. Feeds marked 'unverified' have not been fetched yet from this build environment (network blocked); their first scheduled run shows whether the URL works.",
+  "keep": 300,
+  "maxAgeDays": 30,
+  "sources": [
+    { "id": "scdive", "name": "Supply Chain Dive", "lang": "en", "feed": "https://www.supplychaindive.com/feeds/news/", "site": "https://www.supplychaindive.com", "kind": "trade-publication", "status": "unverified" },
+    { "id": "spendmatters", "name": "Spend Matters", "lang": "en", "feed": "https://spendmatters.com/feed/", "site": "https://spendmatters.com", "kind": "trade-publication", "status": "unverified" },
+    { "id": "logmgmt", "name": "Logistics Management", "lang": "en", "feed": "https://www.logisticsmgmt.com/rss", "site": "https://www.logisticsmgmt.com", "kind": "trade-publication", "status": "unverified" },
+    { "id": "dcvelocity", "name": "DC Velocity", "lang": "en", "feed": "https://www.dcvelocity.com/rss/", "site": "https://www.dcvelocity.com", "kind": "trade-publication", "status": "unverified" },
+    { "id": "freightwaves", "name": "FreightWaves", "lang": "en", "feed": "https://www.freightwaves.com/news/feed", "site": "https://www.freightwaves.com", "kind": "trade-publication", "status": "unverified" },
+    { "id": "gnews-en", "name": "Google News: procurement & supply chain", "lang": "en", "aggregator": true, "feed": "https://news.google.com/rss/search?q=%28procurement+OR+%22supply+chain%22+OR+sourcing%29+when%3A7d&hl=en-US&gl=US&ceid=US:en", "site": "https://news.google.com", "kind": "aggregator", "status": "unverified", "terms": "Google News RSS is offered for personal, non-commercial use; check terms before any commercial use." },
+    { "id": "gnews-gcc", "name": "Google News: GCC supply chain", "lang": "en", "aggregator": true, "feed": "https://news.google.com/rss/search?q=%28procurement+OR+%22supply+chain%22+OR+logistics%29+%28Saudi+OR+UAE+OR+Egypt+OR+GCC%29+when%3A7d&hl=en-US&gl=US&ceid=US:en", "site": "https://news.google.com", "kind": "aggregator", "status": "unverified" },
+    { "id": "gnews-ar", "name": "أخبار Google: المشتريات وسلاسل الإمداد", "lang": "ar", "aggregator": true, "feed": "https://news.google.com/rss/search?q=%28%D8%B3%D9%84%D8%A7%D8%B3%D9%84+%D8%A7%D9%84%D8%A5%D9%85%D8%AF%D8%A7%D8%AF+OR+%D8%A7%D9%84%D9%85%D8%B4%D8%AA%D8%B1%D9%8A%D8%A7%D8%AA+OR+%D8%A7%D9%84%D9%85%D9%86%D8%A7%D9%82%D8%B5%D8%A7%D8%AA%29+when%3A7d&hl=ar&gl=SA&ceid=SA:ar", "site": "https://news.google.com", "kind": "aggregator", "status": "unverified" }
+  ]
+}

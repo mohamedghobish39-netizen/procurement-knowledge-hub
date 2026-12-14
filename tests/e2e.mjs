@@ -1,0 +1,176 @@
+// End-to-end smoke test in real Chrome via Playwright. Usage: node tests/e2e.mjs [baseUrl]
+import { createRequire } from 'node:module';
+const require = createRequire(import.meta.url);
+let pw; try { pw = require('playwright'); } catch { pw = require('/opt/node22/lib/node_modules/playwright'); }
+const base = process.argv[2] || 'http://localhost:8080/';
+const shots = new URL('../docs/screenshots/', import.meta.url).pathname;
+const results = []; const ok = (name, cond, info = '') => { results.push({ name, pass: !!cond, info }); console.log(`${cond ? 'PASS' : 'FAIL'} ${name}${info ? ' - ' + info : ''}`); };
+
+const browser = await pw.chromium.launch({ executablePath: '/usr/bin/google-chrome' });
+const errors = [];
+async function page(vp) {
+  const ctx = await browser.newContext({ viewport: vp });
+  const p = await ctx.newPage();
+  p.on('pageerror', e => errors.push(String(e))); p.on('console', m => m.type() === 'error' && !/fonts\.g/.test(m.text()) && !/supabase\.co/.test(m.location()?.url || '') && errors.push(m.text()));
+  return p;
+}
+const p = await page({ width: 1366, height: 900 });
+const go = async h => { await p.goto(base + '#' + h); await p.waitForSelector('main#app h1, main#app .empty'); };
+
+await go('home');
+ok('home renders hero and KPIs', await p.isVisible('.hero h1') && (await p.$$('.kpis b')).length === 4);
+ok('source board shows real active sources', (await p.textContent('.board')).includes('Active and verified'));
+ok('latest updates come from fetched feed', (await p.$$eval('section .card a[href^="https://pypi.org"]', a => a.length)) > 0);
+await p.screenshot({ path: shots + '01-home-en-desktop.png', fullPage: false });
+
+for (const r of ['certifications', 'cert-cips', 'cips', 'curricula', 'prog-ipscmi-cipp-bok', 'prog-provider-cipm-diploma-ar', 'cert-cipp', 'library', 'article-tco', 'compare', 'updates', 'sources', 'jobs', 'tools', 'admin', 'about', 'news', 'account', 'privacy']) {
+  await go(r); ok(`route #${r} renders`, (await p.textContent('main')).length > 100);
+}
+await go('cips');
+ok('CIPS hub shows L4 modules with LOs and ACs', (await p.textContent('main')).includes('L4M1') && (await p.$$('ol.los li')).length > 10);
+await p.click('[data-lvl="5"]'); await p.waitForTimeout(100);
+ok('CIPS level switch to L5 shows Category Management', (await p.textContent('main')).includes('Category Management'));
+await p.screenshot({ path: shots + '13-cips-hub.png', fullPage: false });
+await go('prog-provider-cipp-course');
+ok('training-provider outline is labelled as not official', (await p.textContent('main')).includes('not the official syllabus'));
+await go('cert-cips');
+ok('CIPS page cites salary guide facts with page refs', (await p.textContent('main')).includes('7,130') && (await p.textContent('main')).includes('PDF p.'));
+await go('cert-cpsm');
+ok('unverified fees show "Not yet verified"', (await p.textContent('dl.facts')).includes('Not yet verified'));
+await p.screenshot({ path: shots + '02-cert-detail.png' });
+
+await go('compare');
+const first = await p.textContent('#rank .rank b');
+await p.selectOption('#preset', 'log'); await p.waitForTimeout(100);
+await p.click('[data-sel="cltd"]'); await p.waitForTimeout(100);
+const top = await p.textContent('#rank .rank b');
+ok('compare: logistics preset with CLTD selected ranks CLTD first', top === 'CLTD', `before=${first} after=${top}`);
+ok('compare: no-data criteria shown as No data, not zero', (await p.$$('#matrix td.na')).length > 0);
+await p.screenshot({ path: shots + '03-compare.png', fullPage: true });
+
+await go('tools');
+ok('TCO: example verdict says option B cheaper', (await p.textContent('#tco-v')).includes('Option B'));
+await p.fill('[data-tco="b.price"]', '90000'); await p.waitForTimeout(50);
+ok('TCO recalculates on input', (await p.textContent('#tco-v')).includes('Option A'));
+await p.fill('#gq', 'incoterms'); ok('glossary filter', (await p.$$('#gl dt')).length === 1);
+await p.screenshot({ path: shots + '04-tools.png' });
+
+await p.fill('#q', 'negotiation'); await p.press('#q', 'Enter'); await p.waitForSelector('main h1');
+ok('global search finds the negotiation article', (await p.textContent('main')).includes('Preparing a negotiation'));
+await p.fill('#q', 'whole-life costing'); await p.press('#q', 'Enter'); await p.waitForTimeout(100);
+ok('search finds CIPS learning outcomes', (await p.textContent('main')).includes('L4M7'));
+await p.fill('#q', 'zzzqqq'); await p.press('#q', 'Enter'); await p.waitForTimeout(100);
+ok('search empty state', (await p.textContent('main')).includes('No results'));
+await go('admin'); await p.click('[data-atab="search"]');
+ok('admin search analytics records zero-result query', (await p.textContent('main')).includes('zzzqqq'));
+await p.click('[data-atab="overview"]'); await p.screenshot({ path: shots + '05-admin.png', fullPage: true });
+await go('sources'); await p.screenshot({ path: shots + '06-sources.png', fullPage: true });
+
+// Arabic / RTL
+await go('home'); await p.click('#lang'); await p.waitForTimeout(150);
+ok('Arabic switches dir=rtl and lang=ar', await p.evaluate(() => document.documentElement.dir === 'rtl' && document.documentElement.lang === 'ar'));
+ok('Arabic hero text shown', (await p.textContent('.hero h1')).includes('المشتريات'));
+await p.screenshot({ path: shots + '07-home-ar.png' });
+await p.fill('#q', 'التفاوض'); await p.press('#q', 'Enter'); await p.waitForTimeout(150);
+ok('Arabic search finds results', (await p.$$('main .card')).length > 0);
+await go('compare'); await p.screenshot({ path: shots + '08-compare-ar.png' });
+ok('language persists after reload', await (async () => { await p.reload(); await p.waitForTimeout(200); return p.evaluate(() => document.documentElement.dir === 'rtl'); })());
+
+// Mobile
+const m = await page({ width: 390, height: 844 });
+for (const [h, f] of [['home', '09-mobile-home.png'], ['sources', '10-mobile-sources.png'], ['compare', '11-mobile-compare.png']]) {
+  await m.goto(base + '#' + h); await m.waitForSelector('main h1');
+  const wide = await m.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1);
+  ok(`mobile #${h} has no horizontal overflow`, !wide);
+  await m.screenshot({ path: shots + f, fullPage: h !== 'home' });
+}
+await m.click('#burger'); ok('mobile menu opens', await m.isVisible('nav.main a[href="#library"]'));
+await m.click('nav.main a[href="#library"]'); await m.waitForTimeout(100);
+ok('mobile menu navigates and closes', (await m.textContent('main h1')).includes('Knowledge library') && !(await m.isVisible('nav.main a[href="#about"]')));
+
+// Jobs: empty state is honest, then admin import shows the record (test-only input in this throwaway browser)
+await go('jobs'); if (await p.evaluate(() => document.documentElement.dir === 'rtl')) { await p.click('#lang'); await p.waitForTimeout(150); }
+ok('jobs page shows honest empty state and coverage', (await p.textContent('main')).includes('No job advertisements collected yet') && (await p.textContent('main')).includes('Coverage'));
+await p.click('[data-goimport]'); await p.waitForSelector('#imp');
+await p.fill('#imp', 'Procurement Lead | ACME Test | Riyadh | https://example.com/job/1\nno link');
+await p.click('#impbtn'); await p.waitForTimeout(100);
+ok('admin import reports imported and skipped lines', /Imported: 1.*Skipped: 1/.test(await p.textContent('#impmsg')));
+await go('jobs');
+ok('imported job appears with Saudi Arabia country and link', (await p.textContent('main')).includes('Procurement Lead') && (await p.textContent('main')).includes('Saudi Arabia'));
+await p.screenshot({ path: shots + '12-jobs.png', fullPage: true });
+
+// Certifications grouped by issuing body with track filter
+await go('certifications');
+ok('certifications grouped by issuing body (7 bodies)', (await p.$$('section.body')).length === 7 && (await p.textContent('main')).includes('Council of Supply Chain Management Professionals'));
+await p.click('[data-track="procurement"]'); await p.waitForTimeout(100);
+ok('procurement track hides supply-chain-only bodies', !(await p.$('#body-ascm')) && !!(await p.$('#body-ism')) && !(await p.textContent('#body-cips')).includes('CIPS supply chain qualifications'));
+await p.click('[data-track="supply-chain"]'); await p.waitForTimeout(100);
+ok('supply chain track shows ASCM and IPSCMI supply ladder only', !!(await p.$('#body-ascm')) && (await p.textContent('#body-ipscmi')).includes('CISCM') && !(await p.textContent('#body-ipscmi tbody')).includes('CIPP'));
+await p.screenshot({ path: shots + '16-bodies.png', fullPage: false });
+await p.click('[data-track="all"]');
+
+// News: honest empty state before the first scheduled run
+await go('news');
+ok('news page shows honest not-yet-collected state and 8 feeds', (await p.textContent('main')).includes('No news has been collected yet') && (await p.$$('main table tbody tr')).length === 8);
+await p.screenshot({ path: shots + '14-news.png', fullPage: false });
+
+// Account where Supabase cannot be reached: form is shown disabled, nothing is sent
+await go('account'); await p.waitForSelector('#acct .flag', { timeout: 15000 });
+ok('account page explains registration is not reachable here', (await p.textContent('#acct')).includes('cannot reach') && await p.isDisabled('#pform button[type=submit]'));
+await go('privacy');
+ok('privacy notice states no GPS and separate consents', (await p.textContent('main')).includes('do not use GPS') && (await p.textContent('main')).includes('recorded separately'));
+
+// Account flow against a mocked Supabase API (no real data): sign up, validation, save profile + consents, admin list + CSV
+{
+  const SBURL = 'https://sxwfgxwqzitklpuulswo.supabase.co';
+  const b64 = o => Buffer.from(JSON.stringify(o)).toString('base64url');
+  const exp = Math.floor(Date.now() / 1000) + 3600;
+  const user = { id: '11111111-1111-1111-1111-111111111111', aud: 'authenticated', role: 'authenticated', email: 'test@example.com', created_at: new Date().toISOString(), app_metadata: {}, user_metadata: {} };
+  const jwt = `${b64({ alg: 'HS256', typ: 'JWT' })}.${b64({ sub: user.id, role: 'authenticated', exp, email: user.email, aud: 'authenticated' })}.sig`;
+  const sent = { profile: null, consents: [] };
+  const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 }, acceptDownloads: true });
+  const q = await ctx.newPage(); q.on('pageerror', e => errors.push(String(e)));
+  await ctx.route(SBURL + '/**', async r => {
+    const u = new URL(r.request().url()), m = r.request().method(), body = r.request().postData();
+    const hdr = { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*', 'access-control-allow-methods': '*' };
+    const json = (o, status = 200) => r.fulfill({ status, contentType: 'application/json', headers: hdr, body: JSON.stringify(o) });
+    if (m === 'OPTIONS') return r.fulfill({ status: 200, headers: hdr });
+    if (u.pathname === '/rest/v1/rpc/ping') return json('ok');
+    if (u.pathname === '/auth/v1/signup') return json({ access_token: jwt, token_type: 'bearer', expires_in: 3600, expires_at: exp, refresh_token: 'r', user });
+    if (u.pathname === '/auth/v1/user') return json(user);
+    if (u.pathname === '/rest/v1/profiles' && m === 'GET') return json(sent.profile ? [sent.profile] : []);
+    if (u.pathname === '/rest/v1/profiles') { sent.profile = JSON.parse(body); return json([], 201); }
+    if (u.pathname === '/rest/v1/consents' && m === 'GET') return json(sent.consents);
+    if (u.pathname === '/rest/v1/consents') { sent.consents.push(...JSON.parse(body)); return json([], 201); }
+    if (u.pathname === '/rest/v1/rpc/admin_list_users') return json([{ ...sent.profile, mobile: sent.profile.mobile_country_code + ' ' + sent.profile.mobile_number, contact: true, marketing: false, created_at: new Date().toISOString() }]);
+    if (u.pathname === '/auth/v1/logout') return r.fulfill({ status: 204, headers: hdr });
+    return json({ message: 'unmocked ' + u.pathname }, 404);
+  });
+  await q.goto(base + '#account'); await q.waitForSelector('#aform', { timeout: 10000 });
+  ok('account (mock) shows sign-up form when reachable', await q.isVisible('#aform input[name=password]'));
+  await q.fill('#aform input[name=email]', 'test@example.com'); await q.fill('#aform input[name=password]', 'short');
+  await q.click('#aform button[type=submit]'); await q.waitForTimeout(100);
+  ok('short password is rejected before sending', (await q.textContent('#amsg')).includes('8 to 72'));
+  await q.fill('#aform input[name=password]', 'a-long-password'); await q.click('#aform button[type=submit]');
+  await q.waitForSelector('#pform', { timeout: 10000 });
+  ok('after sign-up the profile form asks to complete profile', (await q.textContent('#acct')).includes('complete your profile') && (await q.inputValue('#pform input[name=email]')) === 'test@example.com');
+  await q.fill('#pform input[name=full_name]', 'Test Person'); await q.fill('#pform input[name=mobile_country_code]', '+20'); await q.fill('#pform input[name=mobile_number]', '010 1234 5678');
+  await q.click('#pform button[type=submit]'); await q.waitForTimeout(150);
+  ok('saving without privacy consent is blocked', (await q.textContent('[data-err=privacy]')).includes('Required') && !sent.profile);
+  await q.check('#pform input[name=privacy]'); await q.check('#pform input[name=contact]');
+  await q.click('#pform button[type=submit]'); await q.waitForFunction(() => document.querySelector('#acct')?.textContent.includes('Your profile is saved'), null, { timeout: 10000 });
+  ok('profile saved with normalised mobile', sent.profile?.mobile_number === '1012345678' && sent.profile.full_name === 'Test Person');
+  ok('three separate consents recorded with policy version', sent.consents.length === 3 && sent.consents.find(c => c.purpose === 'marketing').granted === false && sent.consents.every(c => c.policy_version));
+  await q.screenshot({ path: shots + '15-account.png', fullPage: true });
+  await q.goto(base + '#admin'); await q.waitForSelector('#ausers table', { timeout: 10000 });
+  ok('admin users tab lists the registered user with contact consent', (await q.textContent('#ausers')).includes('Test Person') && (await q.textContent('#ausers')).includes('+20 1012345678'));
+  const [dl] = await Promise.all([q.waitForEvent('download'), q.click('#ucsv')]);
+  const csv = await (await import('node:fs/promises')).readFile(await dl.path(), 'utf8');
+  ok('users CSV downloads with header and row', csv.includes('full_name,email') && csv.includes('Test Person'));
+  await ctx.close();
+}
+ok('no JavaScript errors in console', errors.length === 0, errors.slice(0, 3).join(' | '));
+await browser.close();
+const failed = results.filter(r => !r.pass).length;
+console.log(`\n${results.length - failed}/${results.length} passed`);
+process.exit(failed ? 1 : 0);

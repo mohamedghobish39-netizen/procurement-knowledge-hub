@@ -1,0 +1,558 @@
+{
+ "_note": "Issuing bodies and the credentials each one offers, split by track. Every entry names where it came from. 'listed-official' = named on the body's own website (read 2026-12-14); 'verified-document' = checked against official documents the owner supplied; 'owner-supplied' = text the owner pasted, official site not yet confirmed; 'secondary' = named by a third party, not yet checked on the body's own site. Fees, durations and eligibility are only shown where a source states them.",
+ "checked": "2026-12-14",
+ "bodies": [
+  {
+   "id": "cips",
+   "short": "CIPS",
+   "name": {
+    "en": "Chartered Institute of Procurement & Supply",
+    "ar": "المعهد القانوني للمشتريات والتوريد"
+   },
+   "country": "UK",
+   "url": "https://www.cips.org/qualifications",
+   "tracks": [
+    "procurement",
+    "supply-chain"
+   ],
+   "about": {
+    "en": "UK professional body. Its qualifications run from Level 2 to Level 6; Levels 4–6 plus relevant experience lead to MCIPS membership.",
+    "ar": "هيئة مهنية بريطانية. مؤهلاتها من المستوى 2 حتى المستوى 6، والمستويات 4 إلى 6 مع الخبرة المناسبة تؤهل لعضوية MCIPS."
+   },
+   "offerings": [
+    {
+     "code": "L2",
+     "name": "CIPS Level 2 Certificate in Procurement and Supply Operations",
+     "track": "procurement",
+     "status": "verified-document",
+     "cert": "cips",
+     "prog": "cips-l2",
+     "details": {
+      "en": "Entry level. Official syllabus loaded with modules, learning outcomes and assessment criteria.",
+      "ar": "مستوى مبتدئ. المنهج الرسمي متاح بالوحدات ونواتج التعلم ومعايير التقييم."
+     }
+    },
+    {
+     "code": "L3",
+     "name": "CIPS Level 3 Advanced Certificate in Procurement and Supply Operations",
+     "track": "procurement",
+     "status": "verified-document",
+     "cert": "cips",
+     "prog": "cips-l3",
+     "details": {
+      "en": "Operational level. Official syllabus loaded.",
+      "ar": "المستوى التشغيلي. المنهج الرسمي متاح."
+     }
+    },
+    {
+     "code": "L4",
+     "name": "CIPS Level 4 Diploma in Procurement and Supply",
+     "track": "procurement",
+     "status": "verified-document",
+     "cert": "cips",
+     "prog": "cips-l4",
+     "details": {
+      "en": "First step towards MCIPS. Official syllabus loaded.",
+      "ar": "أول خطوة نحو MCIPS. المنهج الرسمي متاح."
+     }
+    },
+    {
+     "code": "L5",
+     "name": "CIPS Level 5 Advanced Diploma in Procurement and Supply",
+     "track": "procurement",
+     "status": "verified-document",
+     "cert": "cips",
+     "prog": "cips-l5",
+     "details": {
+      "en": "Management level. Official syllabus loaded.",
+      "ar": "المستوى الإداري. المنهج الرسمي متاح."
+     }
+    },
+    {
+     "code": "L6",
+     "name": "CIPS Level 6 Professional Diploma in Procurement and Supply",
+     "track": "procurement",
+     "status": "verified-document",
+     "cert": "cips",
+     "prog": "cips-l6",
+     "details": {
+      "en": "Strategic level; completes the qualification route to MCIPS. Module list from the 2026 specification.",
+      "ar": "المستوى الاستراتيجي، ويكمل طريق المؤهلات نحو MCIPS. قائمة الوحدات من مواصفات 2026."
+     }
+    },
+    {
+     "code": "MCIPS",
+     "name": "Member of CIPS (MCIPS) Chartered status route",
+     "track": "procurement",
+     "status": "verified-document",
+     "cert": "cips",
+     "details": {
+      "en": "Professional membership: Levels 4, 5 and 6 plus at least 3 years in a relevant role.",
+      "ar": "عضوية مهنية: المستويات 4 و5 و6 مع 3 سنوات على الأقل في منصب ذي صلة."
+     }
+    },
+    {
+     "code": "SC",
+     "name": "CIPS supply chain qualifications",
+     "track": "supply-chain",
+     "status": "listed-official",
+     "url": "https://www.cips.org/supply-chain-qualifications",
+     "details": {
+      "en": "CIPS markets the same Level 2–6 qualifications for supply chain careers; it does not list a separate supply chain ladder on that page.",
+      "ar": "تعرض CIPS نفس مؤهلات المستويات 2 إلى 6 لمسارات سلاسل الإمداد، ولا تذكر سلّمًا منفصلًا لسلاسل الإمداد في تلك الصفحة."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ism",
+   "short": "ISM",
+   "name": {
+    "en": "Institute for Supply Management",
+    "ar": "معهد إدارة التوريد"
+   },
+   "country": "USA",
+   "url": "https://www.ismworld.org/certification-and-training/certification/",
+   "tracks": [
+    "procurement"
+   ],
+   "about": {
+    "en": "US association for supply management, best known for the CPSM.",
+    "ar": "جمعية أمريكية لإدارة التوريد، أشهر شهاداتها CPSM."
+   },
+   "offerings": [
+    {
+     "code": "CPSM",
+     "name": "Certified Professional in Supply Management",
+     "track": "procurement",
+     "status": "listed-official",
+     "cert": "cpsm",
+     "url": "https://www.ismworld.org/certification-and-training/certification/cpsm/",
+     "details": {
+      "en": "ISM's main supply management credential, showing mastery of core competencies.",
+      "ar": "الشهادة الرئيسية لمعهد ISM في إدارة التوريد، وتثبت إتقان الكفاءات الأساسية."
+     }
+    },
+    {
+     "code": "CPSD",
+     "name": "Certified Professional in Supplier Diversity",
+     "track": "procurement",
+     "status": "listed-official",
+     "cert": "cpsd",
+     "details": {
+      "en": "For professionals who run supplier diversity programmes.",
+      "ar": "لمن يدير برامج تنوع الموردين."
+     }
+    },
+    {
+     "code": "APSM",
+     "name": "Associate Professional in Supply Management",
+     "track": "procurement",
+     "status": "listed-official",
+     "details": {
+      "en": "For active ISM student members while still at school; a pathway to the CPSM.",
+      "ar": "لأعضاء ISM من الطلاب أثناء الدراسة، وهي طريق نحو CPSM."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ascm",
+   "short": "ASCM",
+   "name": {
+    "en": "Association for Supply Chain Management (formerly APICS)",
+    "ar": "جمعية إدارة سلاسل الإمداد (APICS سابقًا)"
+   },
+   "country": "USA",
+   "url": "https://www.ascm.org/learning-development/certifications-credentials/faqs/",
+   "tracks": [
+    "supply-chain"
+   ],
+   "about": {
+    "en": "Global supply chain association. Its certifications cover planning, end-to-end supply chain, logistics and transformation.",
+    "ar": "جمعية عالمية لسلاسل الإمداد. شهاداتها تغطي التخطيط وسلسلة الإمداد الشاملة واللوجستيات والتحول."
+   },
+   "offerings": [
+    {
+     "code": "CPIM",
+     "name": "Certified in Planning and Inventory Management",
+     "track": "supply-chain",
+     "status": "listed-official",
+     "cert": "cpim",
+     "prog": "ascm-cpim",
+     "details": {
+      "en": "Materials management, master scheduling, forecasting and production planning.",
+      "ar": "إدارة المواد والجدولة الرئيسية والتنبؤ وتخطيط الإنتاج."
+     }
+    },
+    {
+     "code": "CSCP",
+     "name": "Certified Supply Chain Professional",
+     "track": "supply-chain",
+     "status": "listed-official",
+     "cert": "cscp",
+     "prog": "ascm-cscp",
+     "details": {
+      "en": "Core supply chain technology, concepts, strategies and ERP.",
+      "ar": "تقنيات ومفاهيم واستراتيجيات سلاسل الإمداد الأساسية وأنظمة ERP."
+     }
+    },
+    {
+     "code": "CLTD",
+     "name": "Certified in Logistics, Transportation and Distribution",
+     "track": "supply-chain",
+     "status": "listed-official",
+     "cert": "cltd",
+     "prog": "ascm-cltd",
+     "details": {
+      "en": "Logistics, transportation and distribution, including order, distribution and warehouse management.",
+      "ar": "اللوجستيات والنقل والتوزيع، بما فيها إدارة الطلبات والتوزيع والمستودعات."
+     }
+    },
+    {
+     "code": "CTSC",
+     "name": "Certified in Transformation for Supply Chain",
+     "track": "supply-chain",
+     "status": "listed-official",
+     "cert": "ctsc",
+     "prog": "ascm-ctsc",
+     "details": {
+      "en": "Supply chain strategy and planning, order and warehouse management, transport, global logistics, risk and sustainability.",
+      "ar": "استراتيجية وتخطيط سلاسل الإمداد، وإدارة الطلبات والمستودعات، والنقل، واللوجستيات العالمية، والمخاطر والاستدامة."
+     }
+    },
+    {
+     "code": "SCOR-P",
+     "name": "SCOR Professional",
+     "track": "supply-chain",
+     "status": "listed-official",
+     "details": {
+      "en": "Named by ASCM as a credential; details not yet captured.",
+      "ar": "تذكرها ASCM ضمن اعتماداتها؛ التفاصيل لم تُجمع بعد."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ipscmi",
+   "short": "IPSCMI",
+   "name": {
+    "en": "International Purchasing and Supply Chain Management Institute",
+    "ar": "المعهد الدولي لإدارة المشتريات وسلاسل الإمداد"
+   },
+   "country": null,
+   "url": null,
+   "urlPending": true,
+   "tracks": [
+    "procurement",
+    "supply-chain"
+   ],
+   "about": {
+    "en": "Offers a procurement ladder (CIPP, CIPM, CIPC) and a supply chain ladder (CISCP, CISCM, CISCC). Details come from text the owner supplied; the official website is not yet confirmed.",
+    "ar": "يقدم سلّمًا للمشتريات (CIPP وCIPM وCIPC) وسلّمًا لسلاسل الإمداد (CISCP وCISCM وCISCC). التفاصيل من نص قدّمه صاحب الموقع؛ الموقع الرسمي لم يُؤكد بعد."
+   },
+   "offerings": [
+    {
+     "code": "CIPP",
+     "name": "Certified International Purchasing/Procurement Professional",
+     "track": "procurement",
+     "status": "owner-supplied",
+     "cert": "cipp",
+     "prog": "ipscmi-cipp-bok",
+     "details": {
+      "en": "Professional level. Body of knowledge: 6 modules, 86 objectives.",
+      "ar": "المستوى المهني. مجال المعرفة: 6 وحدات و86 هدفًا."
+     }
+    },
+    {
+     "code": "CIPM",
+     "name": "Certified International Purchasing/Procurement Manager",
+     "track": "procurement",
+     "status": "owner-supplied",
+     "cert": "cipm",
+     "prog": "ipscmi-cipm-bok",
+     "details": {
+      "en": "Manager level. Body of knowledge: 38 items.",
+      "ar": "مستوى المدير. مجال المعرفة: 38 بندًا."
+     }
+    },
+    {
+     "code": "CIPC",
+     "name": "Certified International Purchasing/Procurement Consultant",
+     "track": "procurement",
+     "status": "owner-supplied",
+     "cert": "cipc",
+     "details": {
+      "en": "Consultant level. Outline supplied by the owner.",
+      "ar": "مستوى الاستشاري. المخطط من صاحب الموقع."
+     },
+     "prog": "ipscmi-cipc"
+    },
+    {
+     "code": "CISCP",
+     "name": "Certified International Supply Chain Professional",
+     "track": "supply-chain",
+     "status": "owner-supplied",
+     "cert": "ciscp",
+     "details": {
+      "en": "Professional level, supply chain ladder.",
+      "ar": "المستوى المهني، سلّم سلاسل الإمداد."
+     },
+     "prog": "ipscmi-ciscp"
+    },
+    {
+     "code": "CISCM",
+     "name": "Certified International Supply Chain Manager",
+     "track": "supply-chain",
+     "status": "owner-supplied",
+     "cert": "ciscm",
+     "details": {
+      "en": "Manager level, supply chain ladder.",
+      "ar": "مستوى المدير، سلّم سلاسل الإمداد."
+     },
+     "prog": "ipscmi-ciscm"
+    },
+    {
+     "code": "CISCC",
+     "name": "Certified International Supply Chain Consultant",
+     "track": "supply-chain",
+     "status": "owner-supplied",
+     "cert": "ciscc",
+     "details": {
+      "en": "Consultant level, supply chain ladder.",
+      "ar": "مستوى الاستشاري، سلّم سلاسل الإمداد."
+     },
+     "prog": "ipscmi-ciscc"
+    }
+   ]
+  },
+  {
+   "id": "cscmp",
+   "short": "CSCMP",
+   "name": {
+    "en": "Council of Supply Chain Management Professionals",
+    "ar": "مجلس محترفي إدارة سلاسل الإمداد"
+   },
+   "country": "USA",
+   "url": "https://cscmp.org/CSCMP/Certify/SCPro__Certification_Overview.aspx",
+   "tracks": [
+    "supply-chain"
+   ],
+   "about": {
+    "en": "US council that runs the SCPro certification. All SCPro levels are renewed every two years.",
+    "ar": "مجلس أمريكي يقدم شهادة SCPro. كل مستويات SCPro تُجدد كل سنتين."
+   },
+   "offerings": [
+    {
+     "code": "SCPro L1",
+     "name": "SCPro Level One (Standard path)",
+     "track": "supply-chain",
+     "status": "listed-official",
+     "details": {
+      "en": "160 multiple-choice questions, 4 hours, online proctored. Suggested for about 4 years' experience or a supply chain degree.",
+      "ar": "160 سؤال اختيار من متعدد، 4 ساعات، عن بعد بمراقبة. مقترحة لخبرة 4 سنوات تقريبًا أو شهادة جامعية في سلاسل الإمداد."
+     }
+    },
+    {
+     "code": "SCPro L1 Bridge",
+     "name": "SCPro Level One (Bridge path)",
+     "track": "supply-chain",
+     "status": "listed-official",
+     "details": {
+      "en": "For holders of other supply chain certifications or advanced degrees: 65 questions, 90 minutes. Leads to the same Level One.",
+      "ar": "لحاملي شهادات سلاسل إمداد أخرى أو درجات عليا: 65 سؤالًا في 90 دقيقة، وتؤدي لنفس المستوى الأول."
+     }
+    },
+    {
+     "code": "SCPro L2",
+     "name": "SCPro Level Two",
+     "track": "supply-chain",
+     "status": "listed-official",
+     "details": {
+      "en": "Needs Level One plus 3+ years' experience with a degree (7+ without). 4-hour online case study and a 500–1,000 word written analysis.",
+      "ar": "تتطلب المستوى الأول مع خبرة 3 سنوات فأكثر مع شهادة جامعية (7 بدونها). دراسة حالة عن بعد 4 ساعات وتحليل مكتوب 500 إلى 1000 كلمة."
+     }
+    }
+   ]
+  },
+  {
+   "id": "uppcc",
+   "short": "UPPCC",
+   "name": {
+    "en": "Universal Public Procurement Certification Council",
+    "ar": "المجلس العالمي لشهادات المشتريات الحكومية"
+   },
+   "country": "USA",
+   "url": "https://uppcc.org/",
+   "tracks": [
+    "procurement"
+   ],
+   "about": {
+    "en": "Certifies public-sector buyers. Listed here from a partner page (NASPO); details still to be checked on uppcc.org.",
+    "ar": "يمنح شهادات لمشتري القطاع الحكومي. مذكور هنا من صفحة شريك (NASPO)؛ التفاصيل تحتاج مراجعة على uppcc.org."
+   },
+   "offerings": [
+    {
+     "code": "CPPB",
+     "name": "Certified Professional Public Buyer",
+     "track": "procurement",
+     "status": "secondary",
+     "details": {
+      "en": "Public procurement buyer credential. Eligibility not yet verified.",
+      "ar": "شهادة لمشتري القطاع الحكومي. شروط الأهلية لم تُتحقق بعد."
+     }
+    },
+    {
+     "code": "CPPO",
+     "name": "Certified Public Procurement Officer",
+     "track": "procurement",
+     "status": "secondary",
+     "details": {
+      "en": "Public procurement officer / manager credential. Eligibility not yet verified.",
+      "ar": "شهادة لمسؤولي ومديري المشتريات الحكومية. شروط الأهلية لم تُتحقق بعد."
+     }
+    }
+   ]
+  },
+  {
+   "id": "iscea",
+   "short": "ISCEA",
+   "name": {
+    "en": "International Supply Chain Education Alliance",
+    "ar": "التحالف الدولي لتعليم سلاسل الإمداد"
+   },
+   "country": "USA",
+   "url": "https://www.iscea-emea.com/certifications",
+   "tracks": [
+    "procurement",
+    "supply-chain"
+   ],
+   "about": {
+    "en": "Offers many short certifications. Names below are as listed on the ISCEA EMEA certifications page; descriptions are not yet captured.",
+    "ar": "يقدم شهادات قصيرة كثيرة. الأسماء أدناه كما في صفحة شهادات ISCEA EMEA؛ الوصف لم يُجمع بعد."
+   },
+   "offerings": [
+    {
+     "code": "CSCA",
+     "name": "Certified Supply Chain Analyst",
+     "track": "supply-chain",
+     "status": "listed-official"
+    },
+    {
+     "code": "CSCM",
+     "name": "Certified Supply Chain Manager",
+     "track": "supply-chain",
+     "status": "listed-official"
+    },
+    {
+     "code": "CPLM",
+     "name": "Certified Professional in Logistics Management",
+     "track": "supply-chain",
+     "status": "listed-official"
+    },
+    {
+     "code": "CPSP",
+     "name": "Certified Professional in Sourcing and Procurement",
+     "track": "procurement",
+     "status": "listed-official"
+    },
+    {
+     "code": "CFDP",
+     "name": "Certified Forecaster and Demand Planner",
+     "track": "supply-chain",
+     "status": "listed-official"
+    },
+    {
+     "code": "CDDP",
+     "name": "Certified Demand Driven Planner",
+     "track": "supply-chain",
+     "status": "listed-official"
+    },
+    {
+     "code": "CDDL",
+     "name": "Certified Demand Driven Leader",
+     "track": "supply-chain",
+     "status": "listed-official"
+    },
+    {
+     "code": "CSSCP",
+     "name": "Certified Sustainable Supply Chain Professional",
+     "track": "supply-chain",
+     "status": "listed-official"
+    },
+    {
+     "code": "CSSCA",
+     "name": "Certified Sustainable Supply Chain Auditor",
+     "track": "supply-chain",
+     "status": "listed-official"
+    },
+    {
+     "code": "CSCTP",
+     "name": "Certified Supply Chain Technology Professional",
+     "track": "supply-chain",
+     "status": "listed-official"
+    },
+    {
+     "code": "CBSCP",
+     "name": "Certified Blockchain for Supply Chain Professional",
+     "track": "supply-chain",
+     "status": "listed-official"
+    },
+    {
+     "code": "RFIDSCM",
+     "name": "Certified RFID Supply Chain Manager",
+     "track": "supply-chain",
+     "status": "listed-official"
+    },
+    {
+     "code": "RFIDSCP",
+     "name": "Certified RFID Supply Chain Professional",
+     "track": "supply-chain",
+     "status": "listed-official"
+    },
+    {
+     "code": "CHSCA",
+     "name": "Certified Healthcare Supply Chain Analyst",
+     "track": "supply-chain",
+     "status": "listed-official"
+    },
+    {
+     "code": "CHSCM",
+     "name": "Certified Healthcare Supply Chain Manager",
+     "track": "supply-chain",
+     "status": "listed-official"
+    },
+    {
+     "code": "CSCEE",
+     "name": "Certified Supply Chain Energy Expert",
+     "track": "supply-chain",
+     "status": "listed-official"
+    },
+    {
+     "code": "CLSSYB / GB / BB",
+     "name": "Certified Lean Six Sigma Yellow, Green and Black Belt",
+     "track": "supply-chain",
+     "status": "listed-official"
+    },
+    {
+     "code": "CLM / CLA",
+     "name": "Certified Lean Master; Certified Lean Auditor",
+     "track": "supply-chain",
+     "status": "listed-official"
+    },
+    {
+     "code": "CCRM",
+     "name": "Certified Customer Relationship Manager",
+     "track": "supply-chain",
+     "status": "listed-official"
+    },
+    {
+     "code": "IC3PM",
+     "name": "ISCEA Critical Chain Project Manager",
+     "track": "supply-chain",
+     "status": "listed-official"
+    }
+   ]
+  }
+ ]
+}
