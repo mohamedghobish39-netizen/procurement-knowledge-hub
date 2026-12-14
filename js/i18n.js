@@ -192,3 +192,31 @@ Object.assign(T.ar, {
   bodies_note: 'الرسوم وقواعد الاختبار وشروط الأهلية تتغير. تأكد دائمًا من موقع الجهة المانحة قبل التسجيل. هذا الموقع غير تابع لأي من هذه الجهات.',
   profiles_h: 'الملفات التفصيلية'
 });
+Object.assign(T.en, {
+  nav_adv: 'Find my certification', adv_cta: 'Find my certification',
+  adv_title: 'Which certification fits you?', adv_lead: 'Tell us about your experience and your work. We match it against the certifications in this hub and explain every suggestion. Nothing you type leaves your browser.',
+  adv_years: 'Years of experience', adv_region: 'Where do you work or want to work?', adv_jt: 'Job title', adv_jt_ph: 'e.g. Procurement Engineer, Buyer, Inventory Planner',
+  adv_desc: 'Describe your work in a sentence or two', adv_desc_ph: 'e.g. I prepare RFQs, compare supplier offers and negotiate subcontracts', adv_areas: 'What does your work involve? (optional, tick any)',
+  ar_purchasing: 'Buying, RFQs and supplier offers', ar_strategic: 'Strategy, categories and negotiation', ar_contracts: 'Contracts and subcontracts', ar_diversity: 'Supplier diversity / local content', ar_public: 'Government / public procurement',
+  ar_planning: 'Planning, inventory and forecasting', ar_logistics: 'Logistics, warehousing and transport', ar_e2e: 'End-to-end supply chain', ar_transformation: 'Transformation and improvement', ar_analytics: 'Data and analysis',
+  adv_student: 'I am a student', adv_go: 'Show my best matches', adv_results: 'Your best matches', adv_detected: 'From your title and description we detected', adv_none: 'We could not detect work areas from your text, so results rely on your experience and ticked areas.',
+  adv_match: 'match', adv_empty: 'No match yet. Tick at least one work area.',
+  why_area: 'Fits your work in: {a}', why_stage: 'Suits your current experience level', why_later: 'Better after about {y} years of experience; keep it as a next step', why_below: 'Aimed at earlier career stages than yours', why_region: 'Widely recognised in the region you chose',
+  rule_mcips: 'CIPS: MCIPS needs Levels 4, 5 and 6 plus at least 3 years in a relevant role.', rule_apsm: 'ISM: for active ISM student members.', rule_scpro1: 'CSCMP suggests about 4 years’ experience or a supply chain degree.',
+  rg_mena: 'Middle East & North Africa', rg_africa: 'Sub-Saharan Africa', rg_uk: 'UK & Europe', rg_us: 'USA', rg_global: 'Global / not sure',
+  adv_disclaimer: 'These are suggestions from this hub’s matching rules, not official advice. Experience bands are our guidance unless marked as a body’s rule. Check eligibility, fees and exam details on the awarding body’s website.'
+});
+Object.assign(T.ar, {
+  nav_adv: 'اختر شهادتك', adv_cta: 'اعرف الشهادة الأنسب لك',
+  adv_title: 'أي شهادة تناسبك؟', adv_lead: 'اكتب خبرتك وطبيعة عملك، ونطابقها مع الشهادات الموجودة في الموقع ونشرح سبب كل اقتراح. لا يخرج أي شيء تكتبه من متصفحك.',
+  adv_years: 'سنوات الخبرة', adv_region: 'أين تعمل أو تريد أن تعمل؟', adv_jt: 'المسمى الوظيفي', adv_jt_ph: 'مثال: مهندس مشتريات، مشتري، مخطط مخزون',
+  adv_desc: 'اشرح عملك في جملة أو جملتين', adv_desc_ph: 'مثال: أجهز طلبات عروض الأسعار، أقارن عروض الموردين، وأتفاوض على عقود مقاولي الباطن', adv_areas: 'ما الذي يشمله عملك؟ (اختياري، اختر ما يناسب)',
+  ar_purchasing: 'الشراء وطلبات العروض وعروض الموردين', ar_strategic: 'الاستراتيجية والفئات والتفاوض', ar_contracts: 'العقود وعقود الباطن', ar_diversity: 'تنوع الموردين / المحتوى المحلي', ar_public: 'المشتريات الحكومية',
+  ar_planning: 'التخطيط والمخزون والتنبؤ', ar_logistics: 'اللوجستيات والمستودعات والنقل', ar_e2e: 'سلسلة الإمداد الشاملة', ar_transformation: 'التحول والتحسين', ar_analytics: 'البيانات والتحليل',
+  adv_student: 'أنا طالب', adv_go: 'اعرض أنسب الشهادات لي', adv_results: 'أنسب الشهادات لك', adv_detected: 'من مسماك ووصفك تعرّفنا على', adv_none: 'لم نتعرف على مجالات عمل من النص، لذلك النتائج تعتمد على خبرتك والمجالات التي اخترتها.',
+  adv_match: 'تطابق', adv_empty: 'لا توجد نتيجة بعد. اختر مجال عمل واحدًا على الأقل.',
+  why_area: 'تناسب عملك في: {a}', why_stage: 'تناسب مستوى خبرتك الحالي', why_later: 'الأفضل بعد حوالي {y} سنوات خبرة؛ اجعلها خطوتك التالية', why_below: 'موجهة لمراحل مهنية أبكر من مرحلتك', why_region: 'معروفة على نطاق واسع في المنطقة التي اخترتها',
+  rule_mcips: 'CIPS: عضوية MCIPS تتطلب المستويات 4 و5 و6 مع 3 سنوات على الأقل في منصب ذي صلة.', rule_apsm: 'ISM: لأعضاء ISM من الطلاب.', rule_scpro1: 'CSCMP تقترح خبرة 4 سنوات تقريبًا أو شهادة جامعية في سلاسل الإمداد.',
+  rg_mena: 'الشرق الأوسط وشمال أفريقيا', rg_africa: 'أفريقيا جنوب الصحراء', rg_uk: 'بريطانيا وأوروبا', rg_us: 'الولايات المتحدة', rg_global: 'عالميًا / غير متأكد',
+  adv_disclaimer: 'هذه اقتراحات من قواعد المطابقة في الموقع وليست استشارة رسمية. نطاقات الخبرة إرشادية منا إلا ما هو مذكور كقاعدة من الجهة. تأكد من شروط الأهلية والرسوم والاختبار على موقع الجهة المانحة.'
+});

@@ -23,7 +23,7 @@ ok('source board shows real active sources', (await p.textContent('.board')).inc
 ok('latest updates come from fetched feed', (await p.$$eval('section .card a[href^="https://pypi.org"]', a => a.length)) > 0);
 await p.screenshot({ path: shots + '01-home-en-desktop.png', fullPage: false });
 
-for (const r of ['certifications', 'cert-cips', 'cips', 'curricula', 'prog-ipscmi-cipp-bok', 'prog-provider-cipm-diploma-ar', 'cert-cipp', 'library', 'article-tco', 'compare', 'updates', 'sources', 'jobs', 'tools', 'admin', 'about', 'news', 'account', 'privacy']) {
+for (const r of ['certifications', 'cert-cips', 'cips', 'curricula', 'prog-ipscmi-cipp-bok', 'prog-provider-cipm-diploma-ar', 'cert-cipp', 'library', 'article-tco', 'compare', 'updates', 'sources', 'jobs', 'tools', 'admin', 'about', 'news', 'account', 'privacy', 'advisor']) {
   await go(r); ok(`route #${r} renders`, (await p.textContent('main')).length > 100);
 }
 await go('cips');
@@ -108,6 +108,18 @@ await p.click('[data-track="supply-chain"]'); await p.waitForTimeout(100);
 ok('supply chain track shows ASCM and IPSCMI supply ladder only', !!(await p.$('#body-ascm')) && (await p.textContent('#body-ipscmi')).includes('CISCM') && !(await p.textContent('#body-ipscmi tbody')).includes('CIPP'));
 await p.screenshot({ path: shots + '16-bodies.png', fullPage: false });
 await p.click('[data-track="all"]');
+
+// Certification advisor
+await go('advisor');
+await p.fill('#advform input[name=years]', '5'); await p.fill('#advform input[name=title]', 'Procurement Engineer');
+await p.fill('#advform textarea[name=description]', 'I prepare RFQs, compare supplier offers and negotiate subcontracts');
+await p.click('#advform button[type=submit]'); await p.waitForSelector('ol.picks li');
+ok('advisor recommends CIPS L4 first for a 5-year procurement engineer, with reasons', (await p.textContent('ol.picks li:first-child h3')).includes('CIPS L4') && (await p.$$('ol.picks li:first-child ul li')).length >= 2);
+ok('advisor shows detected areas and the disclaimer', (await p.textContent('#advout')).includes('we detected') && (await p.textContent('#advout')).includes('not official advice'));
+await p.screenshot({ path: shots + '17-advisor.png', fullPage: true });
+await p.click('#lang'); await p.waitForTimeout(150);
+ok('advisor results survive language switch to Arabic', (await p.textContent('#advout')).includes('أنسب الشهادات لك'));
+await p.click('#lang'); await p.waitForTimeout(150);
 
 // News: honest empty state before the first scheduled run
 await go('news');

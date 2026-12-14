@@ -3,6 +3,7 @@ import { freshness, sourceHealth, rank, tco, savings, search } from './core.js';
 import { parseImport, merge, analytics } from './jobs.js';
 import { SUPABASE, POLICY_VERSION } from './config.js';
 import { validateProfile, validPassword, toCSV, EMAIL_RE } from './account.js';
+import { advise, AREAS } from './advisor.js';
 
 const $ = s => document.querySelector(s);
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
@@ -64,7 +65,7 @@ V.home = () => {
   const latest = D.updates.slice(0, 4);
   return `<div class="hero">
     <div><h1>${esc(t('hero_title'))}</h1><p class="lead">${esc(t('hero_lead'))}</p>
-      <div class="row"><a class="btn" href="#compare">${esc(t('hero_cta'))}</a><a class="btn ghost" href="#library">${esc(t('hero_cta2'))}</a></div>
+      <div class="row"><a class="btn" href="#advisor">${esc(t('adv_cta'))}</a><a class="btn ghost" href="#compare">${esc(t('hero_cta'))}</a><a class="btn ghost" href="#library">${esc(t('hero_cta2'))}</a></div>
       <div class="kpis"><div><b>${D.certs.length}</b><span>${esc(t('k_certs'))}</span></div><div><b>${D.articles.length}</b><span>${esc(t('k_articles'))}</span></div><div><b>${D.glossary.length}</b><span>${esc(t('k_terms'))}</span></div><div><b>${live.length}<small style="font-size:.4em;color:var(--mute)"> / ${D.sources.length}</small></b><span>${esc(t('k_live'))}</span></div></div>
     </div>
     <div class="board" aria-label="${esc(t('board_title'))}"><h2>${esc(t('board_title'))}<small>${esc(t('last_checked'))}: ${esc(fmtDate(lastCheckAll()))}</small></h2>
@@ -455,9 +456,37 @@ async function drawUsers() {
 
 V.privacy = () => `<div class="article"><h1 style="margin-top:36px">${esc(t('privacy'))}</h1><p class="meta">${esc(t('policy_ver'))}: ${POLICY_VERSION}</p>${(T[L].privacy_body || T.en.privacy_body).map(p => `<p>${esc(p)}</p>`).join('')}</div>`;
 
+// ---------- certification advisor ----------
+V.advisor = () => {
+  const a = store.get('adv', { years: '', title: '', description: '', areas: [], region: 'mena', student: false });
+  return `<h1 style="margin-top:36px">${esc(t('adv_title'))}</h1><p class="lead">${esc(t('adv_lead'))}</p>
+  <form id="advform" class="form" novalidate>
+    <div class="row2"><label class="fld"><span>${esc(t('adv_years'))}</span><input name="years" type="number" min="0" max="50" inputmode="numeric" value="${esc(a.years)}"></label>
+    <label class="fld"><span>${esc(t('adv_region'))}</span><select name="region">${['mena', 'africa', 'uk', 'us', 'global'].map(r => `<option value="${r}" ${a.region === r ? 'selected' : ''}>${esc(t('rg_' + r))}</option>`).join('')}</select></label></div>
+    <label class="fld"><span>${esc(t('adv_jt'))}</span><input name="title" type="text" maxlength="120" value="${esc(a.title)}" placeholder="${esc(t('adv_jt_ph'))}"></label>
+    <label class="fld"><span>${esc(t('adv_desc'))}</span><textarea name="description" rows="3" maxlength="1000" placeholder="${esc(t('adv_desc_ph'))}">${esc(a.description)}</textarea></label>
+    <fieldset class="consent"><legend>${esc(t('adv_areas'))}</legend><div class="areas">${AREAS.map(x => `<label><input type="checkbox" name="areas" value="${x}" ${a.areas.includes(x) ? 'checked' : ''}> ${esc(t('ar_' + x))}</label>`).join('')}</div>
+    <label><input type="checkbox" name="student" ${a.student ? 'checked' : ''}> ${esc(t('adv_student'))}</label></fieldset>
+    <p class="row"><button class="btn" type="submit">${esc(t('adv_go'))}</button></p></form>
+  <div id="advout" aria-live="polite">${a.done ? advResults(a) : ''}</div>`;
+};
+function advResults(a) {
+  const r = advise(a);
+  const det = Object.keys(r.detected);
+  const why = w => w.k === 'area' ? t('why_area').replace('{a}', t('ar_' + w.a)) : w.k === 'later' ? t('why_later').replace('{y}', w.y) : w.k === 'rule' ? t('rule_' + w.r) : t('why_' + w.k);
+  const bodyUrl = b => (D.bodies.bodies || []).find(x => x.short === b)?.url;
+  return `<h2>${esc(t('adv_results'))}</h2>
+  <p class="meta">${det.length ? `${esc(t('adv_detected'))}: ${det.map(x => `<span class="pill p-info">${esc(t('ar_' + x))}</span>`).join(' ')}` : esc(t('adv_none'))}</p>
+  ${r.picks.length ? `<ol class="picks">${r.picks.map((c, i) => `<li class="card"><div class="row" style="justify-content:space-between"><h3 style="margin:0">${i + 1}. ${esc(c.code)} <span class="meta" style="font-weight:400">${esc(c.body)} · ${esc(t('track_' + c.track))}</span></h3><b class="match">${c.match}% ${esc(t('adv_match'))}</b></div>
+    <ul>${c.why.map(w => `<li>${esc(why(w))}</li>`).join('')}</ul>
+    <p class="row">${c.cert ? `<a class="btn sm ghost" href="#cert-${esc(c.cert)}">${esc(t('offer_profile'))}</a>` : ''}${c.prog ? `<a class="btn sm ghost" href="#prog-${esc(c.prog)}">${esc(t('offer_syllabus'))}</a>` : ''}${bodyUrl(c.body) ? `<a class="btn sm ghost" href="${esc(bodyUrl(c.body))}" target="_blank" rel="noopener">${esc(t('body_site'))}</a>` : ''}</p></li>`).join('')}</ol>`
+    : `<div class="empty">${esc(t('adv_empty'))}</div>`}
+  <div class="flag">${esc(t('adv_disclaimer'))}</div>`;
+}
+
 // ---------- shell ----------
-const NAV = ['home', 'news', 'certifications', 'cips', 'curricula', 'library', 'compare', 'updates', 'sources', 'jobs', 'tools', 'account', 'admin', 'about'];
-const NAVKEY = { news: 'nav_news', account: 'nav_account', privacy: 'privacy', home: 'nav_home', certifications: 'nav_certs', cips: 'nav_cips', curricula: 'nav_cur', library: 'nav_library', compare: 'nav_compare', updates: 'nav_updates', sources: 'nav_sources', jobs: 'nav_jobs', tools: 'nav_tools', admin: 'nav_admin', about: 'nav_about' };
+const NAV = ['home', 'news', 'advisor', 'certifications', 'cips', 'curricula', 'library', 'compare', 'updates', 'sources', 'jobs', 'tools', 'account', 'admin', 'about'];
+const NAVKEY = { advisor: 'nav_adv', news: 'nav_news', account: 'nav_account', privacy: 'privacy', home: 'nav_home', certifications: 'nav_certs', cips: 'nav_cips', curricula: 'nav_cur', library: 'nav_library', compare: 'nav_compare', updates: 'nav_updates', sources: 'nav_sources', jobs: 'nav_jobs', tools: 'nav_tools', admin: 'nav_admin', about: 'nav_about' };
 
 function shell() {
   document.documentElement.lang = L; document.documentElement.dir = L === 'ar' ? 'rtl' : 'ltr';
@@ -523,6 +552,7 @@ function bind() {
   });
   document.addEventListener('submit', e => {
     if (e.target.id === 'pform') { e.preventDefault(); saveProfile(e.target); }
+    else if (e.target.id === 'advform') { e.preventDefault(); const f = e.target; const a = { years: f.elements.years.value, title: f.elements.title.value.trim(), description: f.elements.description.value.trim(), region: f.elements.region.value, student: f.elements.student.checked, areas: [...f.querySelectorAll('[name=areas]:checked')].map(x => x.value), done: true }; store.set('adv', a); $('#advout').innerHTML = advResults(a); $('#advout').scrollIntoView({ behavior: 'smooth', block: 'start' }); }
     else if (e.target.id === 'aform') { e.preventDefault(); authSubmit(e.target); }
     else if (e.target.id === 'rform') { e.preventDefault(); const pw = e.target.elements.password.value; if (!validPassword(pw)) { $('#rmsg').textContent = t('v_password'); return; } sb().then(c => c.auth.updateUser({ password: pw })).then(r => { if (r.error) { $('#rmsg').textContent = r.error.message; return; } RECOVER = false; drawAccount(); }); }
   });

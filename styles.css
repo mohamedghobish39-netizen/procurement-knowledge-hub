@@ -144,3 +144,7 @@ section.body h2{margin:8px 0}
 table.offers td:first-child{white-space:nowrap}
 .bodies-jump .chip b{color:var(--red);margin-inline-start:4px}
 a.chip{display:inline-flex;align-items:center;color:var(--ink);text-decoration:none}
+.areas{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+.fld select{font:16px var(--f);padding:10px 12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);min-height:44px;width:100%}
+ol.picks{list-style:none;padding:0;display:grid;gap:14px}ol.picks .card ul{margin:10px 0;padding-inline-start:20px}
+.match{color:var(--red);font-size:18px;white-space:nowrap}
