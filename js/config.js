@@ -2,7 +2,7 @@
 // row-level security in supabase/migrations/001_registration.sql decides what it can read.
 // Never put the service_role key here. Leave empty to show the "registration not connected yet" state.
 export const SUPABASE = { url: 'https://sxwfgxwqzitklpuulswo.supabase.co', anonKey: 'sb_publishable_A_6Lj1o44kOcMDypal1nSg_Fhl3SniE' };
-export const POLICY_VERSION = '2026-12-14';
+export const POLICY_VERSION = '2026-12-14b';
 
 // Which sections anyone can open without an account. Everything else asks visitors to sign in.
 // To open a section later, add its name here (names = the #hash in the address bar, e.g. 'library', 'advisor').

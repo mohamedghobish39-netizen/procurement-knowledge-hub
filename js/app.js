@@ -437,12 +437,12 @@ async function authSubmit(f) {
 const download = (name, text, type) => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([text], { type })); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); };
 async function exportMine() {
   const c = await sb(); const { data: { session } } = await c.auth.getSession(); const uid = session.user.id;
-  const [p, k] = await Promise.all([c.from('profiles').select('*').eq('id', uid).maybeSingle(), c.from('consents').select('*').eq('user_id', uid)]);
-  download('my-knowledge-hub-data.json', JSON.stringify({ exportedAt: new Date().toISOString(), account: { id: uid, email: session.user.email, created_at: session.user.created_at }, profile: p.data, consents: k.data }, null, 2), 'application/json');
+  const [p, k, adv] = await Promise.all([c.from('profiles').select('*').eq('id', uid).maybeSingle(), c.from('consents').select('*').eq('user_id', uid), c.from('advisor_results').select('*').eq('user_id', uid)]);
+  download('my-knowledge-hub-data.json', JSON.stringify({ exportedAt: new Date().toISOString(), account: { id: uid, email: session.user.email, created_at: session.user.created_at }, profile: p.data, consents: k.data, advisor_results: adv.data }, null, 2), 'application/json');
 }
 
 // ---- admin users ----
-const UCOLS = ['created_at', 'full_name', 'email', 'mobile', 'country', 'city', 'job_title', 'industry', 'years_experience', 'current_certs', 'desired_certs', 'interests', 'contact', 'marketing'];
+const UCOLS = ['created_at', 'full_name', 'email', 'mobile', 'country', 'city', 'job_title', 'industry', 'years_experience', 'current_certs', 'desired_certs', 'interests', 'contact', 'marketing', 'advised_cips', 'advised_top', 'advised_at'];
 let USERS = null;
 async function drawUsers() {
   const box = $('#ausers'); if (!box) return;
@@ -455,8 +455,8 @@ async function drawUsers() {
   USERS = r.data;
   box.innerHTML = `<p class="row"><b>${USERS.length}</b> ${esc(t('u_count'))} · ${USERS.filter(u => u.contact).length} ${esc(t('u_contactok'))} <button class="btn sm" id="ucsv">${esc(t('u_csv'))}</button></p>
   <div class="flag">${esc(t('u_note'))}</div>
-  <table class="stack"><thead><tr><th>${esc(t('f_full_name'))}</th><th>${esc(t('f_email'))}</th><th>${esc(t('f_mobile_number'))}</th><th>${esc(t('f_country'))}</th><th>${esc(t('f_job_title'))}</th><th>${esc(t('c_contact_s'))}</th><th>${esc(t('u_joined'))}</th></tr></thead><tbody>
-  ${USERS.map(u => `<tr><td>${esc(u.full_name)}</td><td dir="ltr">${esc(u.email)}</td><td dir="ltr">${esc(u.mobile)}</td><td>${esc([u.country, u.city].filter(Boolean).join(', '))}</td><td>${esc(u.job_title || '')}</td><td>${u.contact ? pill('active', t('yes')) : pill('archived', t('no'))}</td><td>${esc(fmtDay(u.created_at))}</td></tr>`).join('')}</tbody></table>`;
+  <table class="stack"><thead><tr><th>${esc(t('f_full_name'))}</th><th>${esc(t('f_email'))}</th><th>${esc(t('f_mobile_number'))}</th><th>${esc(t('f_country'))}</th><th>${esc(t('f_job_title'))}</th><th>${esc(t('u_advised'))}</th><th>${esc(t('c_contact_s'))}</th><th>${esc(t('u_joined'))}</th></tr></thead><tbody>
+  ${USERS.map(u => `<tr><td>${esc(u.full_name)}</td><td dir="ltr">${esc(u.email)}</td><td dir="ltr">${esc(u.mobile)}</td><td>${esc([u.country, u.city].filter(Boolean).join(', '))}</td><td>${esc(u.job_title || '')}</td><td>${u.advised_cips ? `<b>${esc(u.advised_cips)}</b><br><span class="meta">${esc(u.advised_top || '')}</span>` : `<span class="meta">${esc(t('u_noadvice'))}</span>`}</td><td>${u.contact ? pill('active', t('yes')) : pill('archived', t('no'))}</td><td>${esc(fmtDay(u.created_at))}</td></tr>`).join('')}</tbody></table>`;
 }
 
 V.privacy = () => `<div class="article"><h1 style="margin-top:36px">${esc(t('privacy'))}</h1><p class="meta">${esc(t('policy_ver'))}: ${POLICY_VERSION}</p>${(T[L].privacy_body || T.en.privacy_body).map(p => `<p>${esc(p)}</p>`).join('')}</div>`;
@@ -482,11 +482,20 @@ function advResults(a) {
   const bodyUrl = b => (D.bodies.bodies || []).find(x => x.short === b)?.url;
   return `<h2>${esc(t('adv_results'))}</h2>
   <p class="meta">${det.length ? `${esc(t('adv_detected'))}: ${det.map(x => `<span class="pill p-info">${esc(t('ar_' + x))}</span>`).join(' ')}` : esc(t('adv_none'))}</p>
+  <div class="card cipsrec"><b>${esc(t('adv_cips_h'))}: <a href="#prog-${esc(r.cips.prog)}">${esc(r.cips.code)}</a></b><p class="meta">${esc(t('adv_cips_' + r.cips.basis))}</p></div>
   ${r.picks.length ? `<ol class="picks">${r.picks.map((c, i) => `<li class="card"><div class="row" style="justify-content:space-between"><h3 style="margin:0">${i + 1}. ${esc(c.code)} <span class="meta" style="font-weight:400">${esc(c.body)} · ${esc(t('track_' + c.track))}</span></h3><b class="match">${c.match}% ${esc(t('adv_match'))}</b></div>
     <ul>${c.why.map(w => `<li>${esc(why(w))}</li>`).join('')}</ul>
     <p class="row">${c.cert ? `<a class="btn sm ghost" href="#cert-${esc(c.cert)}">${esc(t('offer_profile'))}</a>` : ''}${c.prog ? `<a class="btn sm ghost" href="#prog-${esc(c.prog)}">${esc(t('offer_syllabus'))}</a>` : ''}${bodyUrl(c.body) ? `<a class="btn sm ghost" href="${esc(bodyUrl(c.body))}" target="_blank" rel="noopener">${esc(t('body_site'))}</a>` : ''}</p></li>`).join('')}</ol>`
     : `<div class="empty">${esc(t('adv_empty'))}</div>`}
-  <div class="flag">${esc(t('adv_disclaimer'))}</div>`;
+  <p class="meta" id="advsaved"></p><div class="flag">${esc(t('adv_disclaimer'))}</div>`;
+}
+async function saveAdvice(a) {
+  if (!AUTH.signedIn || AUTH.mode !== 'live') return;
+  const r = advise(a); const c = await sb(); const { data: { session } } = await c.auth.getSession(); if (!session) return;
+  const row = { user_id: session.user.id, years_experience: Math.max(0, Math.min(50, Number(a.years) || 0)), job_title: (a.title || '').slice(0, 120), description: (a.description || '').slice(0, 1000),
+    region: a.region, areas: a.areas, picks: r.picks.map(p => ({ code: p.code, body: p.body, match: p.match })), cips_level: r.cips.code };
+  const x = await c.from('advisor_results').insert(row);
+  if ($('#advsaved')) $('#advsaved').textContent = x.error ? t('save_fail') + ': ' + x.error.message : t('adv_saved');
 }
 
 
@@ -596,7 +605,7 @@ function bind() {
   });
   document.addEventListener('submit', e => {
     if (e.target.id === 'pform') { e.preventDefault(); saveProfile(e.target); }
-    else if (e.target.id === 'advform') { e.preventDefault(); const f = e.target; const a = { years: f.elements.years.value, title: f.elements.title.value.trim(), description: f.elements.description.value.trim(), region: f.elements.region.value, student: f.elements.student.checked, areas: [...f.querySelectorAll('[name=areas]:checked')].map(x => x.value), done: true }; store.set('adv', a); $('#advout').innerHTML = advResults(a); $('#advout').scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+    else if (e.target.id === 'advform') { e.preventDefault(); const f = e.target; const a = { years: f.elements.years.value, title: f.elements.title.value.trim(), description: f.elements.description.value.trim(), region: f.elements.region.value, student: f.elements.student.checked, areas: [...f.querySelectorAll('[name=areas]:checked')].map(x => x.value), done: true }; store.set('adv', a); $('#advout').innerHTML = advResults(a); saveAdvice(a); $('#advout').scrollIntoView({ behavior: 'smooth', block: 'start' }); }
     else if (e.target.id === 'aform') { e.preventDefault(); authSubmit(e.target); }
     else if (e.target.id === 'rform') { e.preventDefault(); const pw = e.target.elements.password.value; if (!validPassword(pw)) { $('#rmsg').textContent = t('v_password'); return; } sb().then(c => c.auth.updateUser({ password: pw })).then(r => { if (r.error) { $('#rmsg').textContent = r.error.message; return; } RECOVER = false; drawAccount(); }); }
   });

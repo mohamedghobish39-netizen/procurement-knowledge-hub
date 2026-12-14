@@ -1,6 +1,6 @@
-# Procurement & Supply Chain Knowledge Hub — v0.1 (first working version)
+# ProcXpert · Procurement & Supply Chain Knowledge Hub
 
-Designed & developed by Mohamed Ghebish · Procurement Engineer | CIPS-Certified Professional.
+A ProcXpert initiative.
 Independent platform, free for every user. Not affiliated with CIPS, ISM or ASCM.
 
 ## Run it (needs only Node.js 22+, zero npm dependencies)

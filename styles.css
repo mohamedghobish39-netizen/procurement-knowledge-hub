@@ -150,3 +150,4 @@ ol.picks{list-style:none;padding:0;display:grid;gap:14px}ol.picks .card ul{margi
 .match{color:var(--red);font-size:18px;white-space:nowrap}
 .gate{max-width:720px}.gate-list{margin:18px 0;padding-inline-start:20px;line-height:1.9}
 nav.main .lock{font-size:11px;opacity:.6}
+.cipsrec{border-inline-start:4px solid var(--red);margin:12px 0}.cipsrec p{margin:4px 0 0}

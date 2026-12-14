@@ -8,7 +8,7 @@
 const SIGNUPS = 'Website sign-ups';
 const SETTINGS = 'Hub sync settings';
 const COLS = ['created_at', 'full_name', 'email', 'mobile', 'country', 'city', 'job_title', 'industry', 'years_experience',
-  'current_certs', 'desired_certs', 'interests', 'career_goals', 'may_contact', 'newsletter'];
+  'current_certs', 'desired_certs', 'interests', 'career_goals', 'may_contact', 'newsletter', 'advised_cips', 'advised_top', 'advised_at'];
 
 function onOpen() {
   SpreadsheetApp.getUi().createMenu('Knowledge Hub').addItem('Sync now', 'dailySync').addToUi();
@@ -54,15 +54,24 @@ function dailySync() {
     const values = rows.map(r => COLS.map(c => {
       const v = r[c];
       if (c === 'may_contact' || c === 'newsletter') return v ? 'Yes' : 'No';
-      if (c === 'created_at') return String(v).replace('T', ' ').slice(0, 16);
+      if (c === 'created_at' || c === 'advised_at') return v ? String(v).replace('T', ' ').slice(0, 16) : '';
       return v == null ? '' : String(v);
     }));
-    const start = sh.getLastRow() + 1;
-    sh.getRange(start, 1, values.length, COLS.length).setNumberFormat('@').setValues(values);
-    s.getRange('B5').setNumberFormat('@').setValue(rows[rows.length - 1].created_at);
+    // Update the member's existing row (matched by email) or add a new one.
+    const last = sh.getLastRow();
+    const emails = last > 1 ? sh.getRange(2, 3, last - 1, 1).getValues().map(r => String(r[0]).toLowerCase()) : [];
+    values.forEach(v => {
+      const i = emails.indexOf(String(v[2]).toLowerCase());
+      const row = i >= 0 ? i + 2 : sh.getLastRow() + 1;
+      if (i < 0) emails.push(String(v[2]).toLowerCase());
+      sh.getRange(row, 1, 1, COLS.length).setNumberFormat('@').setValues([v]);
+    });
+    s.getRange('B5').setNumberFormat('@').setValue(rows[rows.length - 1].changed_at);
   }
-  status_('OK: ' + rows.length + ' new sign-up(s) on last run.');
-  sendSummary_(rows, '');
+  const since0 = new Date(since).getTime();
+  const fresh = rows.filter(r => new Date(r.created_at).getTime() > since0);
+  status_('OK: ' + fresh.length + ' new sign-up(s), ' + (rows.length - fresh.length) + ' updated, on last run.');
+  sendSummary_(rows.map(r => Object.assign({ isNew: new Date(r.created_at).getTime() > since0 }, r)), '');
 }
 
 function sendSummary_(rows, problem) {
@@ -73,14 +82,15 @@ function sendSummary_(rows, problem) {
   const total = Math.max(0, sheet_(SIGNUPS).getLastRow() - 1);
   const esc = x => String(x == null ? '' : x).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
   const table = rows.length ? '<table border="1" cellpadding="6" style="border-collapse:collapse;font-family:Arial;font-size:13px"><tr>' +
-    ['Name', 'Email', 'Mobile', 'Country', 'Job title', 'Years', 'May contact'].map(h => '<th>' + h + '</th>').join('') + '</tr>' +
-    rows.map(r => '<tr><td>' + [r.full_name, r.email, r.mobile, r.country, r.job_title, r.years_experience, r.may_contact ? 'Yes' : 'No'].map(esc).join('</td><td>') + '</td></tr>').join('') + '</table>'
-    : '<p>لا توجد تسجيلات جديدة اليوم. No new sign-ups today.</p>';
-  const html = '<div style="font-family:Arial"><h2>Knowledge Hub: ' + rows.length + ' new sign-up(s), ' + day + '</h2>' +
+    ['', 'Name', 'Email', 'Mobile', 'Country', 'Job title', 'Years', 'Suggested CIPS level', 'Top suggestions', 'May contact'].map(h => '<th>' + h + '</th>').join('') + '</tr>' +
+    rows.map(r => '<tr><td>' + [r.isNew ? 'New' : 'Updated', r.full_name, r.email, r.mobile, r.country, r.job_title, r.years_experience, r.advised_cips || '—', r.advised_top || '—', r.may_contact ? 'Yes' : 'No'].map(esc).join('</td><td>') + '</td></tr>').join('') + '</table>'
+    : '<p>لا توجد تسجيلات أو تحديثات جديدة اليوم. No new sign-ups or updates today.</p>';
+  const nNew = rows.filter(r => r.isNew).length;
+  const html = '<div style="font-family:Arial"><h2>ProcXpert Knowledge Hub: ' + nNew + ' new sign-up(s), ' + (rows.length - nNew) + ' updated, ' + day + '</h2>' +
     (problem ? '<p style="color:#b00">' + esc(problem) + '</p>' : '') + table +
     '<p>Total in the sheet: ' + total + '. <a href="' + ss.getUrl() + '">Open the sheet</a></p>' +
     '<p style="color:#666;font-size:12px">Contact only people marked "May contact = Yes", and only for what they agreed to.</p></div>';
-  MailApp.sendEmail({ to: to, subject: 'Knowledge Hub sign-ups ' + day + ': ' + rows.length + ' new', htmlBody: html });
+  MailApp.sendEmail({ to: to, subject: 'ProcXpert Knowledge Hub sign-ups ' + day + ': ' + rows.filter(r => r.isNew).length + ' new', htmlBody: html });
 }
 
 function sha256Hex_(text) {

@@ -89,5 +89,10 @@ export function advise(input, n = 3) {
     if (out.length === n) break;
   }
   const top = out[0]?.score || 1;
-  return { detected, years, picks: out.map(c => ({ ...c, match: Math.round(100 * c.score / top) })) };
+  // Recommended CIPS starting level, always given: the best-scoring CIPS level, or (if the work is not procurement-related) the level that fits the experience.
+  const best = scored.find(c => c.body === 'CIPS');
+  const byYears = years < 1 ? 'cips-l2' : years < 2 ? 'cips-l3' : years < 4 ? 'cips-l4' : years < 6 ? 'cips-l5' : 'cips-l6';
+  const cc = best || CANDS.find(c => c.id === byYears);
+  const cips = { id: cc.id, code: cc.code, prog: cc.prog, basis: best ? 'match' : 'experience' };
+  return { detected, years, cips, picks: out.map(c => ({ ...c, match: Math.round(100 * c.score / top) })) };
 }

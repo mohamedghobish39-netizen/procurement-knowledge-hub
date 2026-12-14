@@ -1,6 +1,6 @@
 export const T = {
   en: {
-    brand: 'Procurement & Supply Chain Knowledge Hub', brandShort: 'Knowledge Hub',
+    brand: 'ProcXpert · Procurement & Supply Chain Knowledge Hub', brandShort: 'ProcXpert',
     nav_home: 'Home', nav_certs: 'Certifications', nav_cips: 'CIPS hub', nav_library: 'Library', nav_compare: 'Compare', nav_updates: 'Updates', nav_sources: 'Sources', nav_jobs: 'Jobs', nav_tools: 'Tools', nav_admin: 'Admin', nav_about: 'About',
     search_ph: 'Search certifications, topics, terms…', search: 'Search', lang: 'العربية', menu: 'Menu',
     hero_title: 'Procurement knowledge you can trace to its source.',
@@ -11,7 +11,7 @@ export const T = {
     latest: 'Latest detected updates', view_all: 'View all',
     free_note: 'Free for all users. No paywalls, no premium tier.',
     independent: 'Independent platform. Not affiliated with, endorsed or accredited by CIPS, ISM, ASCM or any certification body.',
-    designed: 'Designed & developed by Mohamed Ghebish · Procurement Engineer | CIPS-Certified Professional',
+    designed: 'A ProcXpert initiative',
     certs_title: 'Certification directory', certs_lead: 'Profiles of the main procurement and supply chain certifications. Facts are shown only once verified against the official source; until then fields say so.',
     org: 'Awarding body', official: 'Official website', focus: 'Focus', audience: 'Target audience', structure: 'Structure', fees: 'Official fees', exams: 'Examination', renewal: 'Renewal', duration: 'Study duration', membership: 'Membership',
     not_verified: 'Not yet verified. Check the official website.', summary_flag: 'Independent summary, pending verification against the official source.',
@@ -56,7 +56,7 @@ export const T = {
     sample: 'Sample', back: 'Back'
   },
   ar: {
-    brand: 'مركز المعرفة في المشتريات وسلاسل الإمداد', brandShort: 'مركز المعرفة',
+    brand: 'ProcXpert · مركز المعرفة في المشتريات وسلاسل الإمداد', brandShort: 'ProcXpert',
     nav_home: 'الرئيسية', nav_certs: 'الشهادات', nav_cips: 'مركز CIPS', nav_library: 'المكتبة', nav_compare: 'المقارنة', nav_updates: 'التحديثات', nav_sources: 'المصادر', nav_jobs: 'الوظائف', nav_tools: 'الأدوات', nav_admin: 'الإدارة', nav_about: 'عن المنصة',
     search_ph: 'ابحث في الشهادات والموضوعات والمصطلحات…', search: 'بحث', lang: 'English', menu: 'القائمة',
     hero_title: 'معرفة في المشتريات يمكنك تتبّعها إلى مصدرها.',
@@ -67,7 +67,7 @@ export const T = {
     latest: 'أحدث التحديثات المكتشفة', view_all: 'عرض الكل',
     free_note: 'مجانية لجميع المستخدمين. لا اشتراكات ولا فئات مدفوعة.',
     independent: 'منصة مستقلة، غير تابعة أو معتمدة من CIPS أو ISM أو ASCM أو أي جهة مانحة للشهادات.',
-    designed: 'تصميم وتطوير محمد غبيش · مهندس مشتريات | معتمد من CIPS',
+    designed: 'مبادرة من ProcXpert',
     certs_title: 'دليل الشهادات', certs_lead: 'ملفات أهم شهادات المشتريات وسلاسل الإمداد. لا تُعرض الحقائق إلا بعد التحقق منها من المصدر الرسمي، وحتى ذلك الحين توضح الحقول ذلك.',
     org: 'الجهة المانحة', official: 'الموقع الرسمي', focus: 'التركيز', audience: 'الفئة المستهدفة', structure: 'الهيكل', fees: 'الرسوم الرسمية', exams: 'الاختبارات', renewal: 'التجديد', duration: 'مدة الدراسة', membership: 'العضوية',
     not_verified: 'لم يُتحقق منها بعد. راجع الموقع الرسمي.', summary_flag: 'ملخص مستقل بانتظار التحقق من المصدر الرسمي.',
@@ -135,10 +135,11 @@ Object.assign(T.en, {
   a_users: 'Users', u_signin: 'Sign in with your admin account to see registered users.', u_notadmin: 'This account is not an admin.', u_count: 'registered users', u_contactok: 'agreed to be contacted', u_csv: 'Download CSV', u_joined: 'Joined',
   u_note: 'Contact only people who ticked “may contact”, and only for the purpose they agreed to. Keep downloaded files private.', yes: 'Yes', no: 'No',
   privacy_body: [
-    'Who we are: the Procurement & Supply Chain Knowledge Hub, an independent free site run by Mohamed Ghebish.',
+    'Who we are: the Procurement & Supply Chain Knowledge Hub, an independent free site by ProcXpert.',
     'What we collect when you register: your name, email, mobile number, the country and city you type, and the optional career details you choose to add. We do not use GPS and we do not work out your location from your device.',
     'Why: to run your account, to show you relevant content and, only if you tick the box, to contact you or send newsletters. Each of these consents is recorded separately with its date, and you can change it at any time.',
     'Where: account data is stored with Supabase (EU, Frankfurt region). Passwords are handled by Supabase Auth and are never visible to us.',
+    'If you use “Find my certification” while signed in, we save what you entered and the suggestions you got to your account, so we can follow up with relevant guidance. You can download or delete this with the rest of your data.',
     'Sharing: we do not sell or share your data. Only the site owner can see the list of registered users.',
     'Your rights: you can view and correct your profile, download all your data, and delete your account from the Account page. Deleting removes your profile and consent records.',
     'This site follows the principles of the Saudi Personal Data Protection Law (PDPL). Questions: use the contact details on the About page.'
@@ -165,10 +166,11 @@ Object.assign(T.ar, {
   a_users: 'المستخدمون', u_signin: 'سجّل الدخول بحساب المدير لرؤية المستخدمين المسجلين.', u_notadmin: 'هذا الحساب ليس مديرًا.', u_count: 'مستخدم مسجل', u_contactok: 'وافقوا على التواصل', u_csv: 'تنزيل CSV', u_joined: 'تاريخ التسجيل',
   u_note: 'تواصل فقط مع من اختار "يقبل التواصل"، وللغرض الذي وافق عليه فقط. احتفظ بالملفات المنزّلة بشكل خاص.', yes: 'نعم', no: 'لا',
   privacy_body: [
-    'من نحن: مركز المعرفة للمشتريات وسلاسل الإمداد، موقع مستقل ومجاني يديره محمد غبيش.',
+    'من نحن: مركز المعرفة للمشتريات وسلاسل الإمداد، موقع مستقل ومجاني من ProcXpert.',
     'ما نجمعه عند التسجيل: اسمك وبريدك ورقم جوالك والدولة والمدينة كما تكتبها، والتفاصيل المهنية الاختيارية التي تضيفها. لا نستخدم GPS ولا نستنتج موقعك من جهازك.',
     'لماذا: لتشغيل حسابك وعرض محتوى مناسب لك، وللتواصل معك أو إرسال النشرات فقط إذا اخترت ذلك. كل موافقة تُسجَّل منفصلة مع تاريخها، ويمكنك تغييرها في أي وقت.',
     'أين: تُحفظ بيانات الحساب لدى Supabase (الاتحاد الأوروبي، منطقة فرانكفورت). كلمات المرور تديرها Supabase Auth ولا نراها.',
+    'إذا استخدمت أداة "اختر شهادتك" وأنت مسجّل الدخول، نحفظ ما أدخلته والاقتراحات التي ظهرت لك في حسابك لنتابع معك بإرشادات مناسبة. يمكنك تنزيلها أو حذفها مع باقي بياناتك.',
     'المشاركة: لا نبيع بياناتك ولا نشاركها. صاحب الموقع وحده يرى قائمة المسجلين.',
     'حقوقك: يمكنك عرض ملفك وتصحيحه وتنزيل كل بياناتك وحذف حسابك من صفحة "حسابي". الحذف يزيل ملفك وسجلات موافقاتك.',
     'يتبع الموقع مبادئ نظام حماية البيانات الشخصية السعودي (PDPL). للاستفسار: استخدم بيانات التواصل في صفحة "عن الموقع".'
@@ -234,3 +236,5 @@ Object.assign(T.ar, {
   gate_b1: 'دليل الشهادات حسب الجهة المانحة مع المصادر', gate_b2: 'أداة "اختر شهادتك"', gate_b3: 'مركز CIPS ومخططات المناهج الرسمية', gate_b4: 'المكتبة وأداة المقارنة والحاسبات والوظائف',
   gate_news: 'اقرأ آخر الأخبار', gate_locked: 'للأعضاء فقط'
 });
+Object.assign(T.en, { adv_cips_h: 'If you choose CIPS, start at', adv_cips_match: 'Best CIPS level for your work and experience.', adv_cips_experience: 'Your work is outside procurement, so this level is based on your years of experience only.', adv_saved: 'Saved to your account.', u_advised: 'Advisor result', u_noadvice: 'Not used yet' });
+Object.assign(T.ar, { adv_cips_h: 'لو اخترت CIPS ابدأ من', adv_cips_match: 'أنسب مستوى CIPS لطبيعة عملك وخبرتك.', adv_cips_experience: 'عملك خارج مجال المشتريات، لذلك هذا المستوى مبني على سنوات خبرتك فقط.', adv_saved: 'تم الحفظ في حسابك.', u_advised: 'نتيجة أداة الترشيح', u_noadvice: 'لم يستخدمها بعد' });

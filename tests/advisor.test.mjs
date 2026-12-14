@@ -40,3 +40,9 @@ test('every candidate links only to existing certs/programmes and a listed body'
     assert.ok(b.offerings.some(o => o.code.startsWith(c.code.split(' ')[0]) || (c.body === 'CIPS')), `${c.code} not listed under ${c.body}`);
   }
 });
+test('a CIPS starting level is always given: by match, or by experience for non-procurement work', () => {
+  assert.equal(advise({ years: 5, title: 'Procurement Engineer', region: 'mena' }).cips.code, 'CIPS L4');
+  const r = advise({ years: 4, title: 'Inventory planner', description: 'forecast', region: 'global' });
+  assert.equal(r.cips.basis, 'experience'); assert.equal(r.cips.code, 'CIPS L5');
+  assert.equal(advise({ years: 0, title: 'warehouse' }).cips.code, 'CIPS L2');
+});

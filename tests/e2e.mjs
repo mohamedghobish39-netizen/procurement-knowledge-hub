@@ -142,7 +142,7 @@ ok('privacy notice states no GPS and separate consents', (await p.textContent('m
   const exp = Math.floor(Date.now() / 1000) + 3600;
   const user = { id: '11111111-1111-1111-1111-111111111111', aud: 'authenticated', role: 'authenticated', email: 'test@example.com', created_at: new Date().toISOString(), app_metadata: {}, user_metadata: {} };
   const jwt = `${b64({ alg: 'HS256', typ: 'JWT' })}.${b64({ sub: user.id, role: 'authenticated', exp, email: user.email, aud: 'authenticated' })}.sig`;
-  const sent = { profile: null, consents: [] };
+  const sent = { profile: null, consents: [], advice: [] };
   const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 }, acceptDownloads: true });
   const q = await ctx.newPage(); q.on('pageerror', e => errors.push(String(e)));
   await ctx.route(SBURL + '/**', async r => {
@@ -157,7 +157,8 @@ ok('privacy notice states no GPS and separate consents', (await p.textContent('m
     if (u.pathname === '/rest/v1/profiles') { sent.profile = JSON.parse(body); return json([], 201); }
     if (u.pathname === '/rest/v1/consents' && m === 'GET') return json(sent.consents);
     if (u.pathname === '/rest/v1/consents') { sent.consents.push(...JSON.parse(body)); return json([], 201); }
-    if (u.pathname === '/rest/v1/rpc/admin_list_users') return json([{ ...sent.profile, mobile: sent.profile.mobile_country_code + ' ' + sent.profile.mobile_number, contact: true, marketing: false, created_at: new Date().toISOString() }]);
+    if (u.pathname === '/rest/v1/advisor_results') { sent.advice.push(JSON.parse(body)); return json([], 201); }
+    if (u.pathname === '/rest/v1/rpc/admin_list_users') { const a = sent.advice.at(-1); return json([{ ...sent.profile, mobile: sent.profile.mobile_country_code + ' ' + sent.profile.mobile_number, contact: true, marketing: false, created_at: new Date().toISOString(), advised_cips: a?.cips_level, advised_top: a?.picks.map(p => `${p.code} (${p.match}%)`).join(', ') }]); }
     if (u.pathname === '/auth/v1/logout') return r.fulfill({ status: 204, headers: hdr });
     return json({ message: 'unmocked ' + u.pathname }, 404);
   });
@@ -183,11 +184,15 @@ ok('privacy notice states no GPS and separate consents', (await p.textContent('m
   ok('profile saved with normalised mobile', sent.profile?.mobile_number === '1012345678' && sent.profile.full_name === 'Test Person');
   ok('three separate consents recorded with policy version', sent.consents.length === 3 && sent.consents.find(c => c.purpose === 'marketing').granted === false && sent.consents.every(c => c.policy_version));
   await q.screenshot({ path: shots + '15-account.png', fullPage: true });
+  await q.goto(base + '#advisor'); await q.waitForSelector('#advform');
+  await q.fill('#advform input[name=years]', '5'); await q.fill('#advform input[name=title]', 'Procurement Engineer'); await q.click('#advform button[type=submit]');
+  await q.waitForFunction(() => document.querySelector('#advsaved')?.textContent.includes('Saved'), null, { timeout: 10000 });
+  ok('signed-in advisor run is saved with the CIPS level and shown on screen', sent.advice.length === 1 && sent.advice[0].cips_level === 'CIPS L4' && sent.advice[0].picks.length === 3 && (await q.textContent('.cipsrec')).includes('CIPS L4'));
   await q.goto(base + '#admin'); await q.waitForSelector('#ausers table', { timeout: 10000 });
-  ok('admin users tab lists the registered user with contact consent', (await q.textContent('#ausers')).includes('Test Person') && (await q.textContent('#ausers')).includes('+20 1012345678'));
+  ok('admin users tab lists the registered user with contact consent', (await q.textContent('#ausers')).includes('Test Person') && (await q.textContent('#ausers')).includes('+20 1012345678') && (await q.textContent('#ausers')).includes('CIPS L4'));
   const [dl] = await Promise.all([q.waitForEvent('download'), q.click('#ucsv')]);
   const csv = await (await import('node:fs/promises')).readFile(await dl.path(), 'utf8');
-  ok('users CSV downloads with header and row', csv.includes('full_name,email') && csv.includes('Test Person'));
+  ok('users CSV downloads with header and row', csv.includes('full_name,email') && csv.includes('Test Person') && csv.includes('advised_cips') && csv.includes('CIPS L4'));
   await ctx.close();
 }
 ok('no JavaScript errors in console', errors.length === 0, errors.slice(0, 3).join(' | '));
