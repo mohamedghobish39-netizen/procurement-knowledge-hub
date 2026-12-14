@@ -28,7 +28,7 @@ export function toNews(src, items, now) {
   const out = [];
   for (const it of items) {
     let title = clean(it.title), publisher = src.name;
-    if (src.aggregator) { const m = /^(.*\S)\s+-\s+([^-]{2,80})$/.exec(title); if (m) { title = m[1]; publisher = m[2].trim(); } }
+    if (src.aggregator) { title = title.replace(/\s+-\s*$/, ''); const m = /^(.*\S)\s+-\s+([^-]{2,80})$/.exec(title); if (m) { title = m[1]; publisher = m[2].trim(); } }
     const link = canonicalLink(it.link);
     if (!title || !link) continue;
     const t = Date.parse(it.published);
@@ -58,7 +58,7 @@ export function mergeNews(prev, fresh, { keep = 300, maxAgeDays = 30, now = new 
 export async function collect(cfg, prev, fetchImpl = fetch, now = new Date()) {
   const at = now.toISOString(), runs = [];
   let fresh = [];
-  for (const src of cfg.sources) {
+  for (const src of cfg.sources.filter(s => s.enabled !== false)) {
     const run = { source: src.id, at, result: '', http: null, items: 0 };
     try {
       const res = await fetchImpl(src.feed, { headers: { 'user-agent': UA }, signal: AbortSignal.timeout(20000) });

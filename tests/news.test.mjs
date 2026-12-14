@@ -48,3 +48,12 @@ test('collect logs per-source errors without losing stored news', async () => {
   assert.equal(r.runs[1].error, 'HTTP 403');
   assert.equal(r.items.length, 2);
 });
+
+test('aggregator title with a trailing dash still splits the publisher', () => {
+  const n = toNews({ id: 'g', name: 'G', lang: 'ar', aggregator: true }, [{ title: 'قمة العشرين تبحث سلاسل الإمداد - Fana News -', link: 'https://news.google.com/x', published: '' }], NOW);
+  assert.equal(n[0].title, 'قمة العشرين تبحث سلاسل الإمداد'); assert.equal(n[0].publisher, 'Fana News');
+});
+test('disabled sources are skipped', async () => {
+  let called = 0; const r = await collect({ sources: [{ id: 'x', enabled: false, feed: 'u' }] }, [], async () => { called++; }, new Date(NOW));
+  assert.equal(called, 0); assert.equal(r.runs.length, 0);
+});

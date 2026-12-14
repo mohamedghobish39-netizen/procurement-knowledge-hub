@@ -123,7 +123,10 @@ await p.click('#lang'); await p.waitForTimeout(150);
 
 // News: honest empty state before the first scheduled run
 await go('news');
-ok('news page shows honest not-yet-collected state and 8 feeds', (await p.textContent('main')).includes('No news has been collected yet') && (await p.$$('main table tbody tr')).length === 8);
+ok('news page lists collected headlines with fetch time, 8 feeds and paused ones explained', (await p.$$('ol.news li')).length > 50 && /Last successful fetch|behind schedule/.test(await p.textContent('main')) && (await p.$$('main table tbody tr')).length === 8 && (await p.textContent('main table')).includes('Paused'));
+await p.click('[data-newslang="ar"]'); await p.waitForTimeout(100);
+ok('news Arabic filter shows only Arabic headlines', (await p.$$eval('ol.news li a', a => a.every(x => x.lang === 'ar'))) && (await p.$$('ol.news li')).length > 10);
+await p.click('[data-newslang="all"]');
 await p.screenshot({ path: shots + '14-news.png', fullPage: false });
 
 // Account where Supabase cannot be reached: form is shown disabled, nothing is sent
