@@ -182,5 +182,47 @@
   "result": "ok",
   "http": 200,
   "items": 56
+ },
+ {
+  "source": "scdive",
+  "at": "2026-12-14T19:58:01.307Z",
+  "result": "ok",
+  "http": 200,
+  "items": 10
+ },
+ {
+  "source": "dcvelocity",
+  "at": "2026-12-14T19:58:01.307Z",
+  "result": "ok",
+  "http": 200,
+  "items": 30
+ },
+ {
+  "source": "freightwaves",
+  "at": "2026-12-14T19:58:01.307Z",
+  "result": "ok",
+  "http": 200,
+  "items": 56
+ },
+ {
+  "source": "gnews-en",
+  "at": "2026-12-14T19:58:01.307Z",
+  "result": "ok",
+  "http": 200,
+  "items": 100
+ },
+ {
+  "source": "gnews-gcc",
+  "at": "2026-12-14T19:58:01.307Z",
+  "result": "ok",
+  "http": 200,
+  "items": 64
+ },
+ {
+  "source": "gnews-ar",
+  "at": "2026-12-14T19:58:01.307Z",
+  "result": "ok",
+  "http": 200,
+  "items": 61
  }
 ]
