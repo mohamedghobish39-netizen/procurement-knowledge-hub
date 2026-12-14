@@ -161,6 +161,10 @@ ok('privacy notice states no GPS and separate consents', (await p.textContent('m
     if (u.pathname === '/auth/v1/logout') return r.fulfill({ status: 204, headers: hdr });
     return json({ message: 'unmocked ' + u.pathname }, 404);
   });
+  await q.goto(base + '#certifications'); await q.waitForSelector('.gate', { timeout: 10000 });
+  ok('gate: certifications asks visitors to register, nav shows locks, news stays open', (await q.textContent('main h1')).includes('Create your free account') && (await q.$$('nav.main .lock')).length >= 8 && !(await q.$('nav.main a[href="#news"] .lock')));
+  await q.goto(base + '#news'); await q.waitForSelector('ol.news li');
+  ok('gate: news page is open without an account', (await q.$$('ol.news li')).length > 10);
   await q.goto(base + '#account'); await q.waitForSelector('#aform', { timeout: 10000 });
   ok('account (mock) shows sign-up form when reachable', await q.isVisible('#aform input[name=password]'));
   await q.fill('#aform input[name=email]', 'test@example.com'); await q.fill('#aform input[name=password]', 'short');
@@ -173,7 +177,9 @@ ok('privacy notice states no GPS and separate consents', (await p.textContent('m
   await q.click('#pform button[type=submit]'); await q.waitForTimeout(150);
   ok('saving without privacy consent is blocked', (await q.textContent('[data-err=privacy]')).includes('Required') && !sent.profile);
   await q.check('#pform input[name=privacy]'); await q.check('#pform input[name=contact]');
-  await q.click('#pform button[type=submit]'); await q.waitForFunction(() => document.querySelector('#acct')?.textContent.includes('Your profile is saved'), null, { timeout: 10000 });
+  await q.click('#pform button[type=submit]'); await q.waitForFunction(() => location.hash === '#certifications' && document.querySelectorAll('section.body').length > 0, null, { timeout: 10000 });
+  ok('gate: after completing the profile the member is taken back to the page they wanted', (await q.$$('section.body')).length === 7 && (await q.$$('nav.main .lock')).length === 0);
+  await q.goto(base + '#account'); await q.waitForFunction(() => document.querySelector('#acct')?.textContent.includes('Your profile is saved'), null, { timeout: 10000 });
   ok('profile saved with normalised mobile', sent.profile?.mobile_number === '1012345678' && sent.profile.full_name === 'Test Person');
   ok('three separate consents recorded with policy version', sent.consents.length === 3 && sent.consents.find(c => c.purpose === 'marketing').granted === false && sent.consents.every(c => c.policy_version));
   await q.screenshot({ path: shots + '15-account.png', fullPage: true });

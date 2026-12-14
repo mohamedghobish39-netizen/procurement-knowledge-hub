@@ -222,3 +222,15 @@ Object.assign(T.ar, {
 });
 Object.assign(T.en, { news_paused: 'Paused' });
 Object.assign(T.ar, { news_paused: 'متوقف' });
+Object.assign(T.en, {
+  gate_signin_h: 'Create your free account to continue', gate_signin: 'This section is for registered members. Registration is free and takes a minute. News stays open to everyone.',
+  gate_profile_h: 'One more step: complete your profile', gate_profile: 'You are signed in. Please finish your profile to open this section.', gate_complete: 'Complete my profile',
+  gate_b1: 'Certification directory by issuing body, with sources', gate_b2: '“Find my certification” advisor', gate_b3: 'CIPS hub and official syllabus outlines', gate_b4: 'Library, comparison tool, calculators and jobs',
+  gate_news: 'Read the latest news', gate_locked: 'Members only'
+});
+Object.assign(T.ar, {
+  gate_signin_h: 'أنشئ حسابك المجاني للمتابعة', gate_signin: 'هذا القسم للأعضاء المسجلين. التسجيل مجاني ويأخذ دقيقة. الأخبار مفتوحة للجميع.',
+  gate_profile_h: 'خطوة أخيرة: أكمل ملفك', gate_profile: 'أنت مسجّل الدخول. أكمل ملفك لفتح هذا القسم.', gate_complete: 'أكمل ملفي',
+  gate_b1: 'دليل الشهادات حسب الجهة المانحة مع المصادر', gate_b2: 'أداة "اختر شهادتك"', gate_b3: 'مركز CIPS ومخططات المناهج الرسمية', gate_b4: 'المكتبة وأداة المقارنة والحاسبات والوظائف',
+  gate_news: 'اقرأ آخر الأخبار', gate_locked: 'للأعضاء فقط'
+});

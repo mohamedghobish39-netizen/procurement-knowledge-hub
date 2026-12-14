@@ -1,7 +1,7 @@
 import { T } from './i18n.js';
 import { freshness, sourceHealth, rank, tco, savings, search } from './core.js';
 import { parseImport, merge, analytics } from './jobs.js';
-import { SUPABASE, POLICY_VERSION } from './config.js';
+import { SUPABASE, POLICY_VERSION, ACCESS } from './config.js';
 import { validateProfile, validPassword, toCSV, EMAIL_RE } from './account.js';
 import { advise, AREAS } from './advisor.js';
 
@@ -352,13 +352,15 @@ V.news = () => {
 
 // ---------- account (Supabase) ----------
 let SB = null, SBerr = null, AMODE = 'signup', RECOVER = false;
-async function sb() {
+let SBP = null;
+function sb() { return SBP || (SBP = sbInit()); }
+async function sbInit() {
   if (SB || SBerr) return SB;
   if (!SUPABASE.url || !SUPABASE.anonKey) { SBerr = 'config'; return null; }
   try {
     if (!window.supabase) await new Promise((ok, no) => { const s = document.createElement('script'); s.src = 'js/vendor/supabase-2.120.0.js'; s.onload = ok; s.onerror = no; document.head.append(s); });
     SB = window.supabase.createClient(SUPABASE.url, SUPABASE.anonKey, { auth: { persistSession: true, detectSessionInUrl: true, flowType: 'pkce' } });
-    SB.auth.onAuthStateChange(ev => { if (ev === 'PASSWORD_RECOVERY') { RECOVER = true; if (location.hash !== '#account') location.hash = 'account'; else setTimeout(drawAccount, 0); } });
+    SB.auth.onAuthStateChange(ev => { if (ev === 'SIGNED_IN' || ev === 'SIGNED_OUT') setTimeout(() => refreshAuth().then(gateReroute), 0); if (ev === 'PASSWORD_RECOVERY') { RECOVER = true; if (location.hash !== '#account') location.hash = 'account'; else setTimeout(drawAccount, 0); } });
     // Probe reachability (the Claude preview blocks outside connections).
     const r = await Promise.race([SB.rpc('ping'), new Promise(r => setTimeout(() => r({ error: { message: 'timeout' } }), 8000))]);
     if (r.error) throw new Error(r.error.message);
@@ -387,6 +389,7 @@ async function drawAccount() {
   const c = await sb();
   if (!c) { box.innerHTML = `<div class="flag">${esc(t(SBerr === 'config' ? 'acct_off' : 'acct_unreach'))}</div><fieldset disabled class="preview-off">${profileForm()}</fieldset>`; return; }
   const { data: { session } } = await c.auth.getSession();
+  if (!box.isConnected) return;
   if (!session) {
     box.innerHTML = `<div class="chips">${['signup', 'signin'].map(m => `<button class="chip" data-amode="${m}" aria-pressed="${m === AMODE}">${esc(t('a_' + m))}</button>`).join('')}</div>
     <form id="aform" class="form" novalidate>${field('email', 'email', 'required autocomplete="email" dir="ltr"')}${field('password', 'password', `required minlength="8" autocomplete="${AMODE === 'signup' ? 'new-password' : 'current-password'}" dir="ltr"`)}
@@ -398,10 +401,11 @@ async function drawAccount() {
   const { data: prof } = await c.from('profiles').select('*').eq('id', uid).maybeSingle();
   const { data: cons } = await c.from('consents').select('purpose,granted,at').eq('user_id', uid).order('at', { ascending: false });
   const latest = {}; for (const x of cons || []) if (!(x.purpose in latest)) latest[x.purpose] = x.granted;
+  if (!box.isConnected) return; // the page changed while we were loading
   box.innerHTML = `<p class="meta">${esc(t('signed_in_as'))} <b dir="ltr">${esc(session.user.email)}</b> · <button class="btn ghost sm" id="signout">${esc(t('a_signout'))}</button></p>
   ${prof ? `<div class="flag">${esc(t('acct_saved'))}</div>` : `<div class="flag red">${esc(t('acct_complete'))}</div>`}${profileForm()}
   <h2>${esc(t('acct_data'))}</h2><p class="row"><button class="btn ghost sm" id="export">${esc(t('a_export'))}</button><button class="btn ghost sm" id="delacct">${esc(t('a_delete'))}</button><span id="dmsg" class="meta" aria-live="polite"></span></p>`;
-  fillForm($('#pform'), { email: session.user.email, ...(prof || {}), ...latest });
+  if ($('#pform')) fillForm($('#pform'), { email: session.user.email, ...(prof || {}), ...latest });
 }
 async function saveProfile(f) {
   const fd = Object.fromEntries(new FormData(f)); for (const k of ['privacy', 'contact', 'marketing']) fd[k] = f.elements[k].checked;
@@ -416,6 +420,7 @@ async function saveProfile(f) {
   const latest = {}; for (const x of cons || []) if (!(x.purpose in latest)) latest[x.purpose] = x.granted;
   const rows = ['privacy', 'contact', 'marketing'].filter(p => latest[p] !== fd[p]).map(p => ({ user_id: uid, purpose: p, granted: fd[p], policy_version: POLICY_VERSION }));
   if (rows.length) { const r2 = await c.from('consents').insert(rows); if (r2.error) { $('#pmsg').textContent = t('save_fail') + ': ' + r2.error.message; return; } }
+  await refreshAuth(); if (sessionStorage.getItem('pkh:after')) { gateReroute(); return; }
   await drawAccount(); $('#pmsg') && ($('#pmsg').textContent = t('saved'));
 }
 async function authSubmit(f) {
@@ -484,6 +489,40 @@ function advResults(a) {
   <div class="flag">${esc(t('adv_disclaimer'))}</div>`;
 }
 
+
+// ---------- access gate ----------
+// Which sections are open without an account is set in js/config.js (ACCESS.publicRoutes).
+// This is a convenience gate in the browser: the content files themselves are public on GitHub Pages.
+const AUTH = { checked: false, mode: 'pending', signedIn: false, hasProfile: false };
+async function refreshAuth() {
+  const c = await sb();
+  if (!c) { Object.assign(AUTH, { checked: true, mode: SBerr, signedIn: false, hasProfile: false }); return AUTH; }
+  const { data: { session } } = await c.auth.getSession();
+  let hasProfile = false;
+  if (session) { const r = await c.from('profiles').select('id').eq('id', session.user.id).maybeSingle(); hasProfile = !!r.data; }
+  Object.assign(AUTH, { checked: true, mode: 'live', signedIn: !!session, hasProfile });
+  return AUTH;
+}
+const sectionOf = h => h.startsWith('cert-') ? 'certifications' : h.startsWith('article-') ? 'library' : h.startsWith('prog-') ? 'curricula' : h === 'glossary' ? 'tools' : h;
+const isOpen = h => ACCESS.publicRoutes.includes(sectionOf(h)) || !V[sectionOf(h)] && !/^(cert|article|prog)-/.test(h);
+// 'config' (no backend in this copy) and 'unreachable' (e.g. the Claude preview) leave the site open and say so.
+const gateActive = () => AUTH.mode === 'live' || (AUTH.mode === 'pending' && !!SUPABASE.url);
+const allowed = h => isOpen(h) || !gateActive() || (AUTH.signedIn && (!ACCESS.requireProfile || AUTH.hasProfile));
+function gateReroute() {
+  const after = sessionStorage.getItem('pkh:after');
+  if (after && allowed(after)) { sessionStorage.removeItem('pkh:after'); if (location.hash.slice(1) !== after) { location.hash = after; return; } }
+  route();
+}
+V.gate = h => {
+  sessionStorage.setItem('pkh:after', h);
+  const need = AUTH.signedIn ? 'gate_profile' : 'gate_signin';
+  return `<div class="gate"><h1 style="margin-top:36px">${esc(t(need + '_h'))}</h1><p class="lead">${esc(t(need))}</p>
+  <p class="row"><a class="btn" href="#account">${esc(t(AUTH.signedIn ? 'gate_complete' : 'a_signup'))}</a>${AUTH.signedIn ? '' : `<a class="btn ghost" href="#account" data-amode-link="signin">${esc(t('a_signin'))}</a>`}</p>
+  <ul class="gate-list">${['gate_b1', 'gate_b2', 'gate_b3', 'gate_b4'].map(k => `<li>${esc(t(k))}</li>`).join('')}</ul>
+  <p class="meta">${esc(t('acct_free'))} <a href="#news">${esc(t('gate_news'))}</a></p></div>`;
+};
+const GATE_WAIT = () => `<div class="skel"></div><div class="skel"></div>`;
+
 // ---------- shell ----------
 const NAV = ['home', 'news', 'advisor', 'certifications', 'cips', 'curricula', 'library', 'compare', 'updates', 'sources', 'jobs', 'tools', 'account', 'admin', 'about'];
 const NAVKEY = { advisor: 'nav_adv', news: 'nav_news', account: 'nav_account', privacy: 'privacy', home: 'nav_home', certifications: 'nav_certs', cips: 'nav_cips', curricula: 'nav_cur', library: 'nav_library', compare: 'nav_compare', updates: 'nav_updates', sources: 'nav_sources', jobs: 'nav_jobs', tools: 'nav_tools', admin: 'nav_admin', about: 'nav_about' };
@@ -498,15 +537,19 @@ function shell() {
 function route() {
   const h = (location.hash || '#home').slice(1);
   let html, key = h;
-  if (h.startsWith('cert-')) { html = V.cert(h.slice(5)); key = 'certifications'; }
+  const gated = !isOpen(h) && !allowed(h);
+  if (gated) { html = AUTH.checked ? V.gate(h) : GATE_WAIT(); key = sectionOf(h); }
+  else if (h.startsWith('cert-')) { html = V.cert(h.slice(5)); key = 'certifications'; }
   else if (h.startsWith('article-')) { html = V.article(h.slice(8)); key = 'library'; }
   else if (h.startsWith('prog-')) { html = V.prog(h.slice(5)); key = 'curricula'; }
   else if (h === 'search') html = V.search();
   else html = (V[h] || V.notfound)();
   if (h === 'glossary') key = 'tools';
-  $('#nav').innerHTML = NAV.map(n => `<a href="#${n}" class="${n === key ? 'on' : ''}" ${n === key ? 'aria-current="page"' : ''}>${esc(t(NAVKEY[n]))}</a>`).join('');
+  const lock = n => gateActive() && !allowed(n) ? ' <span class="lock" aria-label="' + esc(t('gate_locked')) + '">🔒</span>' : '';
+  $('#nav').innerHTML = NAV.map(n => `<a href="#${n}" class="${n === key ? 'on' : ''}" ${n === key ? 'aria-current="page"' : ''}>${esc(t(NAVKEY[n]))}${lock(n)}</a>`).join('');
   $('#app').innerHTML = html;
   document.title = `${t(NAVKEY[key] || 'nav_home')} · ${t('brand')}`;
+  if (gated) { $('#nav').classList.remove('open'); return; }
   if (h === 'compare') drawCompare();
   if (h === 'tools' || h === 'glossary') drawTools();
   if (h === 'account') drawAccount();
@@ -526,6 +569,7 @@ function bind() {
     if (location.hash === '#search') route(); else location.hash = 'search';
   };
   document.addEventListener('click', e => {
+    const al = e.target.closest('[data-amode-link]'); if (al) AMODE = al.dataset.amodeLink;
     const j = e.target.closest('[data-jump]'); if (j) { e.preventDefault(); document.getElementById(j.dataset.jump)?.scrollIntoView({ behavior: 'smooth' }); return; }
     if (e.target.closest('[data-goimport]')) ATAB = 'import';
     const b = e.target.closest('button'); if (!b) return;
@@ -570,4 +614,4 @@ function bind() {
   });
 }
 
-(async () => { shell(); bind(); await load(); route(); })();
+(async () => { shell(); bind(); await load(); route(); await refreshAuth(); route(); })();
