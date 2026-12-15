@@ -46,7 +46,9 @@ export async function collect(cfg, env = process.env, fetchImpl = fetch, now = n
     }
     if (env.JOBS_VERBOSE !== '0') for (const [h, n] of Object.entries(per)) console.log(`jooble ${h}: ${n} results`);
     if (errs.length) console.log(`jooble: ${errs.length}/${calls} queries failed, e.g. ${[...new Set(errs)].slice(0, 3).join('; ')}`);
-    if (errs.length * 2 > calls) throw new Error(`${errs.length}/${calls} queries failed, e.g. ${errs[0]}`);
+    // Fail the run when every site was blocked; a site that worked still counts (keys have separate limits).
+    const okHosts = Object.keys(per).length;
+    if (!okHosts || errs.length * 2 > calls && !all.length) throw new Error(`${errs.length}/${calls} queries failed, e.g. ${errs[0]}`);
     return all;
   });
   if (runs.at(-1)?.source === 'jooble') runs.at(-1).paced = true;
