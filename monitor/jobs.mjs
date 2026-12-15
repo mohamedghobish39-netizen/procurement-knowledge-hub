@@ -23,7 +23,7 @@ export async function collect(cfg, env = process.env, fetchImpl = fetch, now = n
   const getJson = async (url, opts = {}) => { const res = await fetchImpl(url, { ...opts, signal: AbortSignal.timeout(20000) }); if (!res.ok) throw new Error(`HTTP ${res.status}`); return res.json(); };
 
   // Jooble limits how many requests a key may send, so it runs at most every cfg.jooble.everyHours.
-  const lastJooble = log.find(r => r.source === 'jooble' && r.result === 'ok' && r.fetched > 0);
+  const lastJooble = log.find(r => r.source === 'jooble' && r.result === 'ok' && r.fetched > 0 && r.paced);
   const joobleDue = !cfg.jooble?.everyHours || !lastJooble || now - new Date(lastJooble.at) >= cfg.jooble.everyHours * 3600e3 - 600e3;
   if (cfg.jooble?.enabled && !joobleDue) console.log(`jooble: skipped, last run ${lastJooble.at}`);
   if (cfg.jooble?.enabled && joobleDue) await run('jooble', async () => {
@@ -49,6 +49,7 @@ export async function collect(cfg, env = process.env, fetchImpl = fetch, now = n
     if (errs.length * 2 > calls) throw new Error(`${errs.length}/${calls} queries failed, e.g. ${errs[0]}`);
     return all;
   });
+  if (runs.at(-1)?.source === 'jooble') runs.at(-1).paced = true;
   if (cfg.adzuna?.enabled) await run('adzuna', async () => {
     const id = need(cfg.adzuna.idEnv), key = need(cfg.adzuna.keyEnv), all = [];
     for (const c of cfg.adzuna.countries) for (const kw of cfg.keywords) {
