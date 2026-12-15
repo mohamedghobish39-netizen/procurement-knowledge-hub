@@ -3258,59 +3258,59 @@
  "runs": [
   {
    "topic": "procurement",
-   "at": "2026-12-15T06:47:11.368Z",
-   "result": "ok",
-   "http": 200,
-   "items": 30,
-   "matched": 487854
+   "at": "2026-12-15T06:49:41.270Z",
+   "result": "error",
+   "http": 429,
+   "items": 0,
+   "error": "HTTP 429"
   },
   {
    "topic": "supply-chain",
-   "at": "2026-12-15T06:47:11.368Z",
-   "result": "ok",
-   "http": 200,
-   "items": 30,
-   "matched": 195329
+   "at": "2026-12-15T06:49:41.270Z",
+   "result": "error",
+   "http": 429,
+   "items": 0,
+   "error": "HTTP 429"
   },
   {
    "topic": "ai-procurement",
-   "at": "2026-12-15T06:47:11.368Z",
-   "result": "ok",
-   "http": 200,
-   "items": 27,
-   "matched": 110980
+   "at": "2026-12-15T06:49:41.270Z",
+   "result": "error",
+   "http": 429,
+   "items": 0,
+   "error": "HTTP 429"
   },
   {
    "topic": "public-procurement",
-   "at": "2026-12-15T06:47:11.368Z",
-   "result": "ok",
-   "http": 200,
-   "items": 24,
-   "matched": 18795
+   "at": "2026-12-15T06:49:41.270Z",
+   "result": "error",
+   "http": 429,
+   "items": 0,
+   "error": "HTTP 429"
   },
   {
    "topic": "logistics",
-   "at": "2026-12-15T06:47:11.368Z",
-   "result": "ok",
-   "http": 200,
-   "items": 30,
-   "matched": 194890
+   "at": "2026-12-15T06:49:41.270Z",
+   "result": "error",
+   "http": 429,
+   "items": 0,
+   "error": "HTTP 429"
   },
   {
    "topic": "risk-resilience",
-   "at": "2026-12-15T06:47:11.368Z",
-   "result": "ok",
-   "http": 200,
-   "items": 30,
-   "matched": 32222
+   "at": "2026-12-15T06:49:41.270Z",
+   "result": "error",
+   "http": 429,
+   "items": 0,
+   "error": "HTTP 429"
   },
   {
    "topic": "sustainability",
-   "at": "2026-12-15T06:47:11.368Z",
-   "result": "ok",
-   "http": 200,
-   "items": 30,
-   "matched": 22023
+   "at": "2026-12-15T06:49:41.270Z",
+   "result": "error",
+   "http": 429,
+   "items": 0,
+   "error": "HTTP 429"
   }
  ]
 }
