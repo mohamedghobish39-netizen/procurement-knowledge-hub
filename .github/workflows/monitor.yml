@@ -16,8 +16,12 @@ jobs:
         with: { node-version: 22 }
       - run: node --test tests/*.test.mjs
       - run: node monitor/monitor.mjs
-      - name: Where is the Jooble key? (prints yes/no only, never the key)
-        run: echo "Repository secret JOOBLE_API_KEY set: ${{ secrets.JOOBLE_API_KEY != '' }} | Repository variable JOOBLE_API_KEY set: ${{ vars.JOOBLE_API_KEY != '' }}"
+      - name: Where is the Jooble key (prints yes or no only, never the key)
+        env:
+          IN_SECRETS: ${{ secrets.JOOBLE_API_KEY != '' }}
+          IN_VARIABLES: ${{ vars.JOOBLE_API_KEY != '' }}
+        run: |
+          echo "secret-set=$IN_SECRETS variable-set=$IN_VARIABLES"
       - run: node monitor/jobs.mjs
         env: { JOOBLE_API_KEY: '${{ secrets.JOOBLE_API_KEY }}' }
       - name: Commit data
