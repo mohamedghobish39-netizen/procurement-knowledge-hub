@@ -178,3 +178,9 @@ main h1,main h2,main h3{overflow-wrap:anywhere;hyphens:auto}
 
 .jobf{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px 12px;align-items:end;margin:12px 0 18px}.jobf .jq{grid-column:1/-1;max-width:640px}.jobf #jreset{min-height:44px}
 @media (max-width:520px){.jobf{grid-template-columns:1fr 1fr}.jobf .fld span{font-size:13px}}
+/* prices */
+table.px td.num{white-space:nowrap;font-variant-numeric:tabular-nums}
+table.px .chg{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600}
+table.px .chg.up{color:var(--ok)}table.px .chg.down{color:#c0392b}table.px .chg.flat{color:var(--mute)}
+.spark{color:var(--red);vertical-align:middle}
+h3.px-g{margin-top:22px}.px-src{margin-top:8px}

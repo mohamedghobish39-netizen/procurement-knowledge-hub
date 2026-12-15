@@ -25,7 +25,12 @@ ok('home shows the ProcXpert brand card, no source monitor strip', await p.isVis
 ok('home lists real case studies and header uses the logo', (await p.$$('main a[href^="#case-"]')).length === 3 && await p.isVisible('header .logo img'));
 await p.screenshot({ path: shots + '01-home-en-desktop.png', fullPage: false });
 
-for (const r of ['certifications', 'cert-cips', 'cips', 'curricula', 'prog-ipscmi-cipp-bok', 'prog-ipscmi-x-caipscm', 'prog-ipscmi-x-cicm', 'prog-ipscmi-x-cobafp', 'cert-cipp', 'library', 'article-tco', 'case-kfc-uk-2018', 'compare', 'jobs', 'about', 'news', 'account', 'privacy']) {
+await go('prices');
+ok('prices page shows FX, energy and monthly tables, each with a source line', (await p.$$('table.px')).length >= 7 && (await p.$$('.px-src a')).length === 3 && (await p.textContent('main')).includes('Central Bank of Egypt'));
+await p.click('button[data-pxfx="sar"]'); await p.waitForTimeout(100);
+ok('prices: switching the currency group shows SAMA rates', (await p.textContent('main')).includes('Saudi Central Bank') && (await p.textContent('table.px')).includes('3.750'));
+await p.screenshot({ path: shots + '18-prices.png', fullPage: true });
+for (const r of ['prices', 'certifications', 'cert-cips', 'cips', 'curricula', 'prog-ipscmi-cipp-bok', 'prog-ipscmi-x-caipscm', 'prog-ipscmi-x-cicm', 'prog-ipscmi-x-cobafp', 'cert-cipp', 'library', 'article-tco', 'case-kfc-uk-2018', 'compare', 'jobs', 'about', 'news', 'account', 'privacy']) {
   await go(r); ok(`route #${r} renders`, (await p.textContent('main')).length > 100);
 }
 for (const r of ['updates', 'tools', 'glossary', 'sources', 'admin']) { await go(r); ok(`#${r} is hidden from visitors (parked or admin-only)`, (await p.textContent('main h3')) === '404'); }
@@ -97,7 +102,7 @@ ok('language persists after reload', await (async () => { await p.reload(); awai
 
 // Mobile
 const m = await page({ width: 390, height: 844 });
-for (const [h, f] of [['home', '09-mobile-home.png'], ['news', '10-mobile-news.png'], ['compare', '11-mobile-compare.png']]) {
+for (const [h, f] of [['home', '09-mobile-home.png'], ['news', '10-mobile-news.png'], ['compare', '11-mobile-compare.png'], ['prices', '19-mobile-prices.png']]) {
   await m.goto(base + '#' + h); await m.waitForSelector('main h1');
   const wide = await m.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1);
   ok(`mobile #${h} has no horizontal overflow`, !wide);

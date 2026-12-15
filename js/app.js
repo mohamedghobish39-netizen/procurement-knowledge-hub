@@ -5,6 +5,7 @@ import { SUPABASE, POLICY_VERSION, ACCESS, FOUNDER } from './config.js';
 import { validateProfile, validPassword, toCSV, EMAIL_RE } from './account.js';
 import { advise, AREAS } from './advisor.js';
 import { SECTORS, sectorsOf } from './sectors.js';
+import { isOld, change, decimals, sparkPoints } from './prices.js';
 
 const $ = s => document.querySelector(s);
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
@@ -35,6 +36,7 @@ async function load() {
   [D.news, D.newsRuns, D.newsSrc, D.bodies] = await Promise.all([get('data/news/news.json', []), get('data/news/runs.json', []), get('data/news-sources.json', { sources: [] }), get('data/bodies.json', { bodies: [] })]);
   [D.cases, D.papers, D.rtopics] = await Promise.all([get('data/cases.json', { cases: [] }), get('data/research/papers.json', { topics: [] }), get('data/research-topics.json', { topics: [] })]);
   [D.jobs, D.jobRuns, D.cur, D.market] = await Promise.all([get('data/jobs/jobs.json', []), get('data/jobs/runs.json', []), get('data/curricula.json', { programmes: [] }), get('data/market-reference.json', null)]);
+  [D.prices, D.priceSrc] = await Promise.all([get('data/prices/prices.json', null), get('data/price-sources.json', null)]);
   // Apply admin verification overrides saved in this browser (preview only).
   const ver = store.get('verified', {});
   for (const c of D.certs) if (ver[c.id]) c.lastVerified = ver[c.id];
@@ -423,6 +425,46 @@ V.about = () => {
 
 V.notfound = () => `<div class="empty" style="margin-top:36px"><h3>404</h3><a href="#home">${esc(t('nav_home'))}</a></div>`;
 
+
+// ---------- prices ----------
+const spark = (vals, label) => { const p = sparkPoints(vals); return p ? `<svg class="spark" viewBox="0 0 80 22" width="80" height="22" role="img" aria-label="${esc(label)}"><polyline points="${p}" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>` : ''; };
+const chgCell = it => { const c = change(it); if (!c) return `<span class="meta">${esc(t('px_noprev'))}</span>`; const cls = c.abs > 0 ? 'up' : c.abs < 0 ? 'down' : 'flat';
+  return `<span class="chg ${cls}" dir="ltr">${c.abs > 0 ? '▲ +' : c.abs < 0 ? '▼ ' : '■ '}${num(c.abs, decimals(it.value))} (${c.pct > 0 ? '+' : ''}${num(c.pct, 2)}%)</span>`; };
+const pxDate = d => /^\d{4}-\d{2}$/.test(d) ? new Date(d + '-15T00:00:00Z').toLocaleDateString(L === 'ar' ? 'ar-SA-u-nu-latn-ca-gregory' : 'en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' }) : fmtDay(d + 'T12:00:00Z');
+const pxSrc = (name, site, extra, part) => `<p class="meta px-src">${esc(t('px_source'))}: <a href="${esc(site)}" target="_blank" rel="noopener">${esc(tx(name))}</a>${extra ? ' · ' + extra : ''}${part?.fetched ? ' · ' + esc(t('px_checked')) + ': ' + esc(fmtDate(part.fetched)) : ''}</p>`;
+V.prices = () => {
+  const P = D.prices, S = D.priceSrc;
+  if (!P || !S) return `<h1 style="margin-top:36px">${esc(t('px_title'))}</h1><div class="empty"><h3>${esc(t('px_none'))}</h3></div>`;
+  const now = new Date(), oldFlag = (kind, date) => isOld(kind, date, now) ? `<div class="flag red">${esc(t('px_old'))}</div>` : '';
+  const groups = S.fx.filter(g => P.fx?.[g.id]?.items?.length);
+  const sel = groups.find(g => g.id === store.get('pxfx', '')) || groups[0];
+  let fx = `<div class="empty"><h3>${esc(t('px_none'))}</h3></div>`;
+  if (sel) {
+    const part = P.fx[sel.id], local = sel.local || sel.base, latest = part.items.map(i => i.date).sort().pop();
+    fx = `<div class="chips" role="group" aria-label="${esc(t('px_fx'))}">${groups.map(g => `<button class="chip" data-pxfx="${g.id}" aria-pressed="${g === sel}">${esc(g.local || g.base)} · ${esc(t('cur_' + (g.local || g.base)))}</button>`).join('')}</div>
+    ${oldFlag('fx', latest)}
+    <table class="stack px"><thead><tr><th>${esc(t('px_cur'))}</th><th>${esc(t('px_rate'))}</th><th>${esc(t('px_chg_d'))}</th><th>${esc(t('px_trend15'))}</th><th>${esc(t('px_date'))}</th></tr></thead><tbody>
+    ${part.items.map(it => { const [from, to] = sel.base ? [sel.base, it.code] : [it.code, local];
+      return `<tr><td><b>${esc(it.code)}</b> <span class="meta">${esc(t('cur_' + it.code))}</span></td><td class="num" dir="ltr">${esc(t('px_one').replace('{c}', from))} <b>${num(it.value, decimals(it.value))}</b> ${esc(to)}</td><td>${chgCell(it)}</td><td>${spark(it.spark, t('px_trend15'))}</td><td>${esc(pxDate(it.date))}</td></tr>`; }).join('')}
+    </tbody></table>${pxSrc(sel.name, sel.site, `${esc(tx(sel.rateType))}, ${esc(t('px_via'))}`, part)}`;
+  }
+  const E = P.energy, Es = S.energy;
+  const energy = E?.items?.length ? `${oldFlag('energy', E.items.map(i => i.date).sort().pop())}<table class="stack px"><thead><tr><th>${esc(t('px_item'))}</th><th>${esc(t('px_price'))}</th><th>${esc(t('px_chg_d'))}</th><th>${esc(t('px_trend15'))}</th><th>${esc(t('px_date'))}</th></tr></thead><tbody>
+    ${E.items.map(it => { const s = Es.series.find(x => x.id === it.id); return `<tr><td><b>${esc(tx(s?.label) || it.id)}</b></td><td class="num" dir="ltr"><b>${num(it.value, 2)}</b> ${esc(it.unit)}</td><td>${chgCell(it)}</td><td>${spark(it.spark, t('px_trend15'))}</td><td>${esc(pxDate(it.date))}</td></tr>`; }).join('')}
+    </tbody></table>${pxSrc(Es.name, Es.site, '', E)}` : `<div class="empty"><h3>${esc(t('px_none'))}</h3></div>`;
+  const M = P.monthly, Ms = S.monthly;
+  const monthly = M?.items?.length ? `${oldFlag('monthly', M.items.map(i => i.date).sort().pop())}${['metals', 'precious', 'energy', 'agri', 'inputs'].map(g => { const rows = M.items.filter(i => i.group === g); return rows.length ? `<h3 class="px-g">${esc(t('px_g_' + g))}</h3>
+    <table class="stack px"><thead><tr><th>${esc(t('px_item'))}</th><th>${esc(t('px_avg'))}</th><th>${esc(t('px_chg_m'))}</th><th>${esc(t('px_trend12'))}</th><th>${esc(t('px_month'))}</th></tr></thead><tbody>
+    ${rows.map(it => { const s = Ms.series.find(x => x.id === it.id); return `<tr><td><b>${esc(tx(s?.label) || it.id)}</b></td><td class="num" dir="ltr"><b>${num(it.value, decimals(it.value))}</b> ${esc(it.unit)}</td><td>${chgCell(it)}</td><td>${spark(it.spark, t('px_trend12'))}</td><td>${esc(pxDate(it.date))}</td></tr>`; }).join('')}
+    </tbody></table>` : ''; }).join('')}${pxSrc(Ms.name, Ms.page || Ms.site, M.published ? esc(t('px_published')) + ': ' + esc(fmtDay(M.published + 'T12:00:00Z')) : '', M)}` : `<div class="empty"><h3>${esc(t('px_none'))}</h3></div>`;
+  const lme = (S.linkOut || []).map(l => `<div class="card"><h3>${esc(t('px_lme_h'))}</h3><p>${esc(tx(l.note))}</p><p><a class="btn ghost sm" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(t('px_lme_btn'))}</a></p></div>`).join('');
+  return `<h1 style="margin-top:36px">${esc(t('px_title'))}</h1><p class="lead">${esc(t('px_lead'))}</p><div class="flag">${esc(t('px_notlive'))}</div>
+  <section><h2>${esc(t('px_fx'))}</h2><p class="meta">${esc(t('px_fx_note'))}</p>${fx}</section>
+  <section><h2>${esc(t('px_energy'))}</h2><p class="meta">${esc(t('px_energy_note'))}</p>${energy}</section>
+  <section><h2>${esc(t('px_monthly'))}</h2><p class="meta">${esc(t('px_monthly_note'))}</p>${monthly}</section>
+  <section>${lme}</section><p class="meta">${esc(t('px_disclaimer'))}</p>`;
+};
+
 // ---------- news ----------
 const NEWS_STALE_H = 6;
 V.news = () => {
@@ -636,11 +678,11 @@ V.gate = h => {
 const GATE_WAIT = () => `<div class="skel"></div><div class="skel"></div>`;
 
 // ---------- shell ----------
-const NAV = ['home', 'news', 'advisor', 'certifications', 'cips', 'curricula', 'library', 'compare', 'jobs', 'account', 'about', 'sources', 'admin'];
+const NAV = ['home', 'news', 'prices', 'advisor', 'certifications', 'cips', 'curricula', 'library', 'compare', 'jobs', 'account', 'about', 'sources', 'admin'];
 const ADMIN_ONLY = ['sources', 'admin'];
 // Parked for later (owner's request): the views stay in the code but are not reachable.
 const PARKED = ['updates', 'tools', 'glossary'];
-const NAVKEY = { advisor: 'nav_adv', news: 'nav_news', account: 'nav_account', privacy: 'privacy', home: 'nav_home', certifications: 'nav_certs', cips: 'nav_cips', curricula: 'nav_cur', library: 'nav_library', compare: 'nav_compare', updates: 'nav_updates', sources: 'nav_sources', jobs: 'nav_jobs', tools: 'nav_tools', admin: 'nav_admin', about: 'nav_about' };
+const NAVKEY = { prices: 'nav_prices', advisor: 'nav_adv', news: 'nav_news', account: 'nav_account', privacy: 'privacy', home: 'nav_home', certifications: 'nav_certs', cips: 'nav_cips', curricula: 'nav_cur', library: 'nav_library', compare: 'nav_compare', updates: 'nav_updates', sources: 'nav_sources', jobs: 'nav_jobs', tools: 'nav_tools', admin: 'nav_admin', about: 'nav_about' };
 
 function shell() {
   document.documentElement.lang = L; document.documentElement.dir = L === 'ar' ? 'rtl' : 'ltr';
@@ -702,6 +744,7 @@ function bind() {
     else if (d.newssec) { store.set('newssec', d.newssec); route(); }
     else if (d.atab) { ATAB = d.atab; route(); }
     else if (d.track) { store.set('track', d.track); route(); }
+    else if (d.pxfx) { store.set('pxfx', d.pxfx); route(); }
     else if (d.newslang) { store.set('newslang', d.newslang); route(); }
     else if (d.amode) { AMODE = d.amode; drawAccount(); }
     else if (b.id === 'signout') { sb().then(c => c.auth.signOut()).then(drawAccount); }
