@@ -28,7 +28,7 @@ function setup() {
   ScriptApp.newTrigger('hourlySync').timeBased().everyHours(1).create();
   ScriptApp.newTrigger('dailySummary').timeBased().everyDays(1).atHour(8).create();
   // Welcome email settings (rows 10-14). Existing values are kept.
-  const labels = [['Welcome email on? (Yes/No)', 'No'], ['Webinar title', ''], ['Webinar date and time (with time zone)', ''], ['Webinar registration link', ''], ['LinkedIn link', 'https://www.linkedin.com/in/mohamed-ghebish-5a2695182/']];
+  const labels = [['Welcome email on? (Yes/No)', 'No'], ['Webinar title', ''], ['Webinar date and time (with time zone)', ''], ['Webinar registration link', ''], ['LinkedIn link', 'https://www.linkedin.com/in/mohamed-ghebish-5a2695182/'], ['Stop the webinar invite after (date, e.g. 2026-12-19)', '']];
   labels.forEach((l, i) => { s.getRange(10 + i, 1).setValue(l[0]); if (s.getRange(10 + i, 2).getValue() === '') s.getRange(10 + i, 2).setValue(l[1]); });
   const sh = sheet_(SIGNUPS); if (!sh.getRange(1, WELCOME_COL).getValue()) sh.getRange(1, WELCOME_COL).setValue('welcome_sent');
   status_(s.getRange('B4').getValue() ? 'Set up: hourly sync + daily summary at 8.' : 'Set up. Waiting for activation: send the token fingerprint (B4) to Claude.');
@@ -112,7 +112,9 @@ function sendWelcome_(r) {
   const esc = x => String(x == null ? '' : x).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
   const title = String(s.getRange('B11').getValue()).trim(), when = String(s.getRange('B12').getValue()).trim(), link = String(s.getRange('B13').getValue()).trim();
   const li = String(s.getRange('B14').getValue()).trim();
-  const invite = !!(r.newsletter && title && link);
+  const endCell = s.getRange('B15').getValue();
+  const ended = endCell && new Date(endCell instanceof Date ? endCell : String(endCell) + 'T23:59:59').getTime() < Date.now();
+  const invite = !!(r.newsletter && title && link && !ended);
   const first = String(r.full_name || '').trim().split(/\s+/)[0] || '';
   const hub = 'https://mohamedghobish39-netizen.github.io/procurement-knowledge-hub/';
   const html = '<div dir="rtl" style="font-family:Arial,Tahoma;font-size:15px;line-height:1.7;color:#343331;max-width:600px">' +
