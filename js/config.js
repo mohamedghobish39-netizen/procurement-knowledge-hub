@@ -8,7 +8,7 @@ export const POLICY_VERSION = '2026-12-14b';
 // To open a section later, add its name here (names = the #hash in the address bar, e.g. 'library', 'advisor').
 // requireProfile: true means signed-in users must also finish their profile (name, mobile, consent) first.
 export const ACCESS = {
-  publicRoutes: ['home', 'news', 'account', 'privacy', 'about'],
+  publicRoutes: ['home', 'news', 'prices', 'account', 'privacy', 'about'],
   requireProfile: true
 };
 

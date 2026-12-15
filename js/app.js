@@ -77,7 +77,7 @@ V.home = () => {
       <ul class="ticks">${['hero_b1', 'hero_b2', 'hero_b3', 'hero_b4', 'hero_b5'].map(k => `<li>${esc(t(k))}</li>`).join('')}</ul></div></div>
   <section><div class="row" style="justify-content:space-between"><h2>${esc(t('news_title'))}</h2><a href="#news">${esc(t('view_all'))}</a></div>${D.news.length ? `<ol class="news">${D.news.slice(0, 6).map(n => `<li><a href="${esc(n.link)}" target="_blank" rel="noopener nofollow" ${n.lang === 'ar' ? 'dir="rtl" lang="ar"' : 'dir="ltr" lang="en"'}>${esc(n.title)}</a><span class="meta">${esc(n.publisher)} · ${esc(fmtDate(n.published || n.firstSeen))}</span></li>`).join('')}</ol>` : `<p class="meta">${esc(t('news_never'))}</p>`}</section>
   <section><div class="row" style="justify-content:space-between"><h2>${esc(t('cases_title'))}</h2><a href="#library" data-libtab-link="cases">${esc(t('view_all'))}</a></div>${caseGrid((D.cases.cases || []).slice(0, 3))}</section>
-  <section><h2>${esc(t('home_paths'))}</h2><div class="grid">${[['advisor', 'adv_title', 'home_p_adv'], ['certifications', 'certs_title', 'home_p_certs'], ['curricula', 'cur_title', 'home_p_cur'], ['library', 'lib_title', 'home_p_lib'], ['compare', 'cmp_title', 'home_p_cmp'], ['jobs', 'jobs_title', 'home_p_jobs']].map(([h, a, b]) => `<a class="card pathcard" href="#${h}"><h3>${esc(t(a))}</h3><p class="meta">${esc(t(b))}</p></a>`).join('')}</div></section>
+  <section><h2>${esc(t('home_paths'))}</h2><div class="grid">${[['advisor', 'adv_title', 'home_p_adv'], ['cv-review', 'cv_title', 'home_p_cv'], ['certifications', 'certs_title', 'home_p_certs'], ['curricula', 'cur_title', 'home_p_cur'], ['library', 'lib_title', 'home_p_lib'], ['compare', 'cmp_title', 'home_p_cmp'], ['jobs', 'jobs_title', 'home_p_jobs']].map(([h, a, b]) => `<a class="card pathcard" href="#${h}"><h3>${esc(t(a))}</h3><p class="meta">${esc(t(b))}</p></a>`).join('')}</div></section>
   <section><div class="flag red">${esc(t('free_note'))} ${esc(t('independent'))}</div></section>`;
 };
 
@@ -643,7 +643,7 @@ async function saveAdvice(a) {
 }
 
 
-// ---------- CV review (members-only, not in the menu yet: reach it at #cv-review) ----------
+// ---------- CV review (members-only tab) ----------
 V['cv-review'] = () => cvView(L);
 
 // ---------- access gate ----------
@@ -682,7 +682,7 @@ V.gate = h => {
 const GATE_WAIT = () => `<div class="skel"></div><div class="skel"></div>`;
 
 // ---------- shell ----------
-const NAV = ['home', 'news', 'prices', 'advisor', 'certifications', 'cips', 'curricula', 'library', 'compare', 'jobs', 'account', 'about', 'sources', 'admin'];
+const NAV = ['home', 'news', 'prices', 'advisor', 'cv-review', 'certifications', 'cips', 'curricula', 'library', 'compare', 'jobs', 'account', 'about', 'sources', 'admin'];
 const ADMIN_ONLY = ['sources', 'admin'];
 // Parked for later (owner's request): the views stay in the code but are not reachable.
 const PARKED = ['updates', 'tools', 'glossary'];

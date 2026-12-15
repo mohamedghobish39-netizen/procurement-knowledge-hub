@@ -212,7 +212,7 @@ ok('privacy notice states no GPS and separate consents', (await p.textContent('m
     return json({ message: 'unmocked ' + u.pathname }, 404);
   });
   await q.goto(base + '#certifications'); await q.waitForSelector('.gate', { timeout: 10000 });
-  ok('gate: certifications asks visitors to register, nav shows locks, news stays open', (await q.textContent('main h1')).includes('Create your free account') && (await q.$$('nav.main .lock')).length >= 7 && !(await q.$('nav.main a[href="#admin"]')) && !(await q.$('nav.main a[href="#news"] .lock')));
+  ok('gate: certifications asks visitors to register, nav shows locks, news stays open', (await q.textContent('main h1')).includes('Create your free account') && (await q.$$('nav.main .lock')).length >= 7 && !(await q.$('nav.main a[href="#admin"]')) && !(await q.$('nav.main a[href="#news"] .lock')) && !(await q.$('nav.main a[href="#prices"] .lock')));
   await q.goto(base + '#news'); await q.waitForSelector('ol.news li');
   ok('gate: news page is open without an account', (await q.$$('ol.news li')).length > 10);
   await q.goto(base + '#account'); await q.waitForSelector('#aform', { timeout: 10000 });
