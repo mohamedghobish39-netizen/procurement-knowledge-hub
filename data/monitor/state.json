@@ -1,6 +1,6 @@
 {
  "pypi-ocdskit": {
-  "lastCheck": "2026-12-15T08:03:31.881Z",
+  "lastCheck": "2026-12-15T08:15:51.409Z",
   "etag": "\"1flAWBs1l0z2zWwBk25fnA\"",
   "firstSeen": "2026-12-14T10:48:01.281Z",
   "hash": "c980e0cbb6ee1cc633700802c85e2cece4ea3625557ea930ce01356022fa50e7",
@@ -157,11 +157,11 @@
    }
   ],
   "contentVerified": "2026-12-14T10:48:01.281Z",
-  "lastSuccess": "2026-12-15T08:03:31.881Z",
+  "lastSuccess": "2026-12-15T08:15:51.409Z",
   "lastError": null
  },
  "pypi-ocds-extensions": {
-  "lastCheck": "2026-12-15T08:03:31.954Z",
+  "lastCheck": "2026-12-15T08:15:51.500Z",
   "etag": "\"KB6a3wR/PXYCmTOsdCwt+Q\"",
   "firstSeen": "2026-12-14T10:48:01.395Z",
   "hash": "d12cb35e8bd797322d7b66e831f8d68300f98fec2cf44b8bb1bccd35ff9bfe46",
@@ -318,7 +318,7 @@
    }
   ],
   "contentVerified": "2026-12-14T10:48:01.395Z",
-  "lastSuccess": "2026-12-15T08:03:31.954Z",
+  "lastSuccess": "2026-12-15T08:15:51.500Z",
   "lastError": null
  }
 }
