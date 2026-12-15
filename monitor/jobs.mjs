@@ -89,7 +89,7 @@ async function main() {
   const store = await readJson(path.join(out, 'jobs.json'), []), log = await readJson(path.join(out, 'runs.json'), []);
   const { runs, batch } = await collect(cfg, process.env, fetch, new Date(), defaultInbox, log);
   const ok = runs.filter(r => r.result === 'ok').map(r => r.source);
-  const merged = merge(store, batch, ok);
+  const merged = merge(store, batch, ok).filter(j => j.origin === 'manual-import' || isRelevant(j)); // drop old records the tightened relevance rule now excludes
   await writeFile(path.join(out, 'jobs.json'), JSON.stringify(merged, null, 1));
   await writeFile(path.join(out, 'runs.json'), JSON.stringify([...runs, ...log].slice(0, 300), null, 1));
   for (const r of runs) console.log(`${r.source}: ${r.result} fetched=${r.fetched} relevant=${r.relevant}${r.error ? ' - ' + r.error : ''}`);

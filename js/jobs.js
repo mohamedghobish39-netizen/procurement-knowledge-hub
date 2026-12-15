@@ -5,7 +5,10 @@ const PROC_TERMS = ['procurement', 'purchasing', 'buyer', 'sourcing', 'supply ch
   'category manager', 'contracts', 'contract manager', 'expediter', 'expeditor', 'materials', 'tender', 'vendor', 'supplier', 'demand planner', 'supply planner',
   'مشتريات', 'المشتريات', 'مشتري', 'سلاسل الإمداد', 'سلسلة الإمداد', 'سلاسل الامداد', 'لوجستي', 'مستودع', 'مخزون', 'توريد', 'عقود', 'مناقصات'];
 
+// Roles that mention logistics or supply chain but are not procurement / supply-chain work (manual labour, HR, finance, sales, teaching).
+const OFF_TOPIC = /\b(mhe|forklift|warehouseman|storeman|driver|labou?rer|helper|picker|packer|hr|human resources|talent|fp&a|faculty|professor|lecturer|travel|business development|customer service|sales (executive|representative|rep))\b/i;
 export function isRelevant(job) {
+  if (OFF_TOPIC.test(job.title || '')) return false;
   const t = `${job.title || ''} ${job.department || ''}`.toLowerCase();
   if (PROC_TERMS.some(k => t.includes(k))) return true;
   const d = (job.description || '').toLowerCase();
@@ -146,4 +149,43 @@ export function analytics(jobs) {
     reposted: jobs.filter(j => (j.alsoSeenOn || []).length).length, manual: jobs.filter(j => j.origin === 'manual-import').length,
     fromEmail: jobs.filter(j => j.origin === 'email-alert').length, relatedOnly: active.filter(j => j.relatedOnly).length,
     byCountry: tally(j => j.country), byCompany: tally(j => j.company), bySource: tally(j => j.source.split(':')[0]), cert };
+}
+
+// ---- browsing: field, level, city and keyword search (pure, used by the jobs page and tests) ----
+const FIELDS = [['procurement', /(procure|purchas|buyer|sourcing|tender|category|contract|vendor|supplier|expedit|مشتريات|مشتري|توريد|عقود|مناقص)/i],
+  ['planning', /(planner|planning|demand|inventory|تخطيط|مخزون)/i], ['warehouse', /(warehouse|fulfil|store ?keeper|\bdc\b|distribution cent|مستودع|مخازن)/i],
+  ['logistics', /(logistic|freight|transport|dispatch|customs|shipping|fleet|لوجست|شحن|نقل)/i], ['supplychain', /(supply.?chain|scm|سلاسل|سلسلة)/i]];
+export function jobField(j) { const t = j.title || ''; for (const [k, re] of FIELDS) if (re.test(t)) return k; return 'supplychain'; }
+const LEVELS = [['exec', /\b(director|head|chief|vp|svp|cpo|president)\b|مدير عام|رئيس/i], ['manager', /\b(manager|mgr|lead|leader)\b|مدير/i],
+  ['entry', /\b(intern|internship|trainee|tamheer|coop|co-op|undergrads?|graduate|junior|clerk|assistant)\b|متدرب|مساعد/i],
+  ['senior', /\b(senior|sr\.?|principal|expert|supervisor)\b|أول|مشرف/i]];
+export function jobLevel(j) { const t = j.title || ''; for (const [k, re] of LEVELS) if (re.test(t)) return k; return 'mid'; }
+const COUNTRY_NAMES = ['saudi arabia', 'united arab emirates', 'uae', 'egypt', 'qatar', 'kuwait', 'oman', 'bahrain', 'ksa'];
+export function jobCity(j) {
+  if (j.city) return j.city;
+  const first = String(j.location || '').split(',')[0].replace(/\(.*?\)/g, '').replace(/\s+(governorate|region|province)$/i, '').trim();
+  return first && !COUNTRY_NAMES.includes(first.toLowerCase()) ? first.replace(/\b\w/g, c => c.toUpperCase()) : null;
+}
+const AR_NORM = x => String(x || '').toLowerCase().replace(/[إأآ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي').replace(/[ًٌٍَُِّْـ]/g, '');
+// Arabic words a visitor may type, mapped to the English words used in the ads (most ads are in English).
+const SYN = { 'مشتريات': ['procure', 'purchas', 'buyer'], 'المشتريات': ['procure', 'purchas', 'buyer'], 'مشتري': ['buyer', 'purchas'], 'توريد': ['sourcing', 'procure', 'supply'],
+  'لوجستيات': ['logistic'], 'لوجستي': ['logistic'], 'اللوجستيات': ['logistic'], 'مستودع': ['warehouse'], 'مستودعات': ['warehouse'], 'مخازن': ['warehouse', 'store'], 'مخزون': ['inventory'],
+  'تخطيط': ['plan'], 'سلاسل': ['supply chain'], 'الامداد': ['supply chain'], 'امداد': ['supply chain'], 'سلسله': ['supply chain'], 'عقود': ['contract'], 'مناقصات': ['tender'],
+  'مدير': ['manager'], 'مهندس': ['engineer'], 'اخصائي': ['specialist'], 'مشرف': ['supervisor'], 'منسق': ['coordinator'], 'محلل': ['analyst'], 'تدريب': ['intern', 'trainee'],
+  'السعوديه': ['saudi'], 'الامارات': ['emirates', 'uae'], 'مصر': ['egypt'], 'قطر': ['qatar'], 'الكويت': ['kuwait'], 'عمان': ['oman'], 'البحرين': ['bahrain'],
+  'الرياض': ['riyadh'], 'جده': ['jeddah'], 'الدمام': ['dammam'], 'الخبر': ['khobar'], 'الجبيل': ['jubail'], 'دبي': ['dubai'], 'ابوظبي': ['abu dhabi'], 'الشارقه': ['sharjah'],
+  'القاهره': ['cairo'], 'الجيزه': ['giza'], 'الاسكندريه': ['alex'], 'الدوحه': ['doha'], 'مسقط': ['muscat'] };
+export function jobMatches(j, q) {
+  const words = AR_NORM(q).split(/\s+/).filter(Boolean);
+  if (!words.length) return true;
+  const hay = AR_NORM([j.title, j.company, j.location, j.country, j.description, Object.keys(j.certs || {}).join(' ')].join(' '));
+  const has = w => /^[a-z0-9]/.test(w) ? new RegExp('(^|[^a-z0-9])' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).test(hay) : hay.includes(w);
+  return words.every(w => has(w) || (SYN[w] || SYN[w.replace(/^ال/, '')] || []).some(has));
+}
+// f: { q, country, city, field, level, cert ('any' or an id), days, source }; empty values mean "all".
+export function filterJobs(jobs, f = {}, now = new Date()) {
+  return jobs.filter(j => (!f.country || j.country === f.country) && (!f.city || jobCity(j) === f.city) && (!f.field || jobField(j) === f.field)
+    && (!f.level || jobLevel(j) === f.level) && (!f.source || j.source.split(':')[0] === f.source)
+    && (!f.cert || (f.cert === 'any' ? Object.keys(j.certs || {}).length > 0 : !!(j.certs || {})[f.cert]))
+    && (!f.days || (now - new Date(j.published || j.firstDetected)) / 864e5 <= +f.days) && jobMatches(j, f.q || ''));
 }

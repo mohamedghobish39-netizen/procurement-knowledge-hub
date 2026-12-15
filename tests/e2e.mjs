@@ -10,6 +10,8 @@ const browser = await pw.chromium.launch({ executablePath: '/usr/bin/google-chro
 const errors = [];
 async function page(vp) {
   const ctx = await browser.newContext({ viewport: vp });
+  // Visitor checks run with the backend unreachable (offline fallback), whatever this machine's network allows; the account flow below uses a mock.
+  await ctx.route(/supabase\.co/, r => r.abort());
   const p = await ctx.newPage();
   p.on('pageerror', e => errors.push(String(e))); p.on('console', m => m.type() === 'error' && !/fonts\.g/.test(m.text()) && !/supabase\.co/.test(m.location()?.url || '') && errors.push(m.text()));
   return p;
@@ -108,6 +110,26 @@ ok('mobile menu navigates and closes', (await m.textContent('main h1')).includes
 // Jobs: empty state is honest, then admin import shows the record (test-only input in this throwaway browser)
 await go('jobs'); if (await p.evaluate(() => document.documentElement.dir === 'rtl')) { await p.click('#lang'); await p.waitForTimeout(150); }
 ok('jobs page shows collected jobs (or an honest empty state) and coverage', ((await p.$$('main a[href^="https://jooble.org"], main a[href*=".jooble.org"]')).length > 0 || (await p.textContent('main')).includes('No job advertisements collected yet')) && (await p.textContent('main')).includes('Coverage'));
+if (await p.$('#jq')) {
+  const total = await p.$$eval('#joblist tbody tr', r => r.length);
+  ok('jobs page has no off-topic warehouse labour roles', !(await p.textContent('#joblist')).includes('MHE Operator'));
+  await p.fill('#jq', 'procurement'); await p.waitForTimeout(150);
+  const n1 = await p.$$eval('#joblist tbody tr', r => r.length);
+  ok('jobs keyword search narrows the list', n1 > 0 && n1 < total && (await p.textContent('#jcount')).includes(String(n1)));
+  await p.fill('#jq', ''); await p.selectOption('select[data-jf="field"]', 'logistics'); await p.waitForTimeout(150);
+  const t2 = await p.$$eval('#joblist tbody tr td:first-child .meta', r => r.map(x => x.textContent));
+  ok('jobs field filter shows only that field', t2.length > 0 && t2.every(x => x.includes('Logistics')));
+  await p.selectOption('select[data-jf="country"]', 'Egypt'); await p.waitForTimeout(250);
+  const t3 = await p.$$eval('#joblist tbody tr td:nth-child(3)', r => r.map(x => x.textContent));
+  ok('jobs country filter (with field kept) shows only Egypt', t3.length > 0 && t3.every(x => x.includes('Egypt')));
+  await p.click('#jreset'); await p.waitForTimeout(250);
+  ok('jobs clear filters restores the full list', (await p.$$eval('#joblist tbody tr', r => r.length)) === total);
+  await p.click('#lang'); await p.waitForTimeout(250);
+  await p.fill('#jq', 'مشتريات الرياض'); await p.waitForTimeout(150);
+  const t4 = await p.$$eval('#joblist tbody tr', r => r.map(x => x.textContent));
+  ok('jobs Arabic search finds Riyadh procurement roles', t4.length > 0 && t4.every(x => x.includes('Riyadh')));
+  await p.fill('#jq', ''); await p.click('#lang'); await p.waitForTimeout(250);
+}
 ok('jobs page hides the sources table from visitors', !(await p.textContent('main')).includes('visible to admins only'));
 
 // Certifications grouped by issuing body with track filter

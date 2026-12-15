@@ -1,7 +1,7 @@
 // Fixtures below are SYNTHETIC test inputs shaped like each documented API response. They never reach the UI.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { isRelevant, classifyCerts, boardId, canonicalUrl, dedupeKey, adapters, parseAlertEmail, parseImport, merge, analytics, country } from '../js/jobs.js';
+import { filterJobs, jobField, jobLevel, jobCity, jobMatches, isRelevant, classifyCerts, boardId, canonicalUrl, dedupeKey, adapters, parseAlertEmail, parseImport, merge, analytics, country } from '../js/jobs.js';
 import { collect } from '../monitor/jobs.mjs';
 const now = new Date('2026-12-14T12:00:00Z');
 
@@ -66,4 +66,43 @@ test('collector: missing key = not-configured (not zero demand); API error recor
   const fake = async url => url.includes('lever') ? { ok: false, status: 404 } : { ok: true, status: 200, json: async () => ({ jobs: [{ id: 1, title: 'Procurement Officer', link: 'https://jooble.org/1', location: 'Riyadh' }, { id: 2, title: 'Chef', link: 'https://jooble.org/2' }] }) };
   const r2 = await collect(cfg, { K: 'key' }, fake, now, async () => []);
   assert.equal(r2.batch.length, 1); assert.equal(r2.runs.find(r => r.source === 'lever:bad').result, 'error');
+});
+
+test('relevance: off-topic roles that only mention logistics are excluded', () => {
+  for (const t of ['Warehouseman / MHE Operator (Kuwait)', 'Logistics Sales Executive', 'HR Operations Manager - Logistics', 'Assistant Professor of Supply Chain Management', 'Forklift Driver - Warehouse'])
+    assert.ok(!isRelevant({ title: t }), t);
+  for (const t of ['Warehouse Manager', 'Logistics Coordinator', 'Procurement Officer', 'Demand and Supply Planner']) assert.ok(isRelevant({ title: t }), t);
+});
+
+test('browse: field, level, city', () => {
+  assert.equal(jobField({ title: 'Senior Procurement Specialist' }), 'procurement');
+  assert.equal(jobField({ title: 'Demand & Supply Planner' }), 'planning');
+  assert.equal(jobField({ title: 'Logistics Coordinator' }), 'logistics');
+  assert.equal(jobField({ title: 'Warehouse Supervisor' }), 'warehouse');
+  assert.equal(jobField({ title: 'Supply Chain Analyst' }), 'supplychain');
+  assert.equal(jobLevel({ title: 'Head of Procurement' }), 'exec');
+  assert.equal(jobLevel({ title: 'Procurement Manager' }), 'manager');
+  assert.equal(jobLevel({ title: 'Logistics Intern' }), 'entry');
+  assert.equal(jobLevel({ title: 'Senior Procurement buyer' }), 'senior');
+  assert.equal(jobLevel({ title: 'Procurement Officer' }), 'mid');
+  assert.equal(jobCity({ location: 'Cairo Governorate' }), 'Cairo');
+  assert.equal(jobCity({ location: 'Kuwait' }), null);
+  assert.equal(jobCity({ location: 'Riyadh, Saudi Arabia' }), 'Riyadh');
+});
+
+test('browse: Arabic and English search and filters', () => {
+  const now = new Date('2026-12-15T12:00:00Z');
+  const jobs = [
+    { title: 'Procurement Officer', company: 'A', location: 'Riyadh', country: 'Saudi Arabia', source: 'jooble', firstDetected: '2026-12-14T00:00:00Z', certs: { cips: 'preferred' } },
+    { title: 'Logistics Manager', company: 'B', location: 'Dubai', country: 'United Arab Emirates', source: 'jooble', firstDetected: '2026-10-01T00:00:00Z', certs: {} },
+    { title: 'Purchasing Specialist', company: 'C', location: 'Cairo', country: 'Egypt', source: 'manual', firstDetected: '2026-12-10T00:00:00Z', certs: {} }];
+  assert.deepEqual(filterJobs(jobs, { q: 'مشتريات' }, now).map(j => j.company), ['A', 'C']);
+  assert.deepEqual(filterJobs(jobs, { q: 'مشتريات الرياض' }, now).map(j => j.company), ['A']);
+  assert.deepEqual(filterJobs(jobs, { q: 'logistics dubai' }, now).map(j => j.company), ['B']);
+  assert.deepEqual(filterJobs(jobs, { q: 'مدير اللوجستيات' }, now).map(j => j.company), ['B']);
+  assert.deepEqual(filterJobs(jobs, { country: 'Egypt' }, now).map(j => j.company), ['C']);
+  assert.deepEqual(filterJobs(jobs, { cert: 'any' }, now).map(j => j.company), ['A']);
+  assert.deepEqual(filterJobs(jobs, { days: '30' }, now).map(j => j.company), ['A', 'C']);
+  assert.deepEqual(filterJobs(jobs, { field: 'procurement', level: 'mid', source: 'manual' }, now).map(j => j.company), ['C']);
+  assert.ok(jobMatches(jobs[0], '') && !jobMatches(jobs[0], 'xyz'));
 });

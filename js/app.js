@@ -1,6 +1,6 @@
 import { T } from './i18n.js';
 import { freshness, sourceHealth, rank, tco, savings, search } from './core.js';
-import { parseImport, merge, analytics } from './jobs.js';
+import { parseImport, merge, analytics, isRelevant, filterJobs, jobField, jobLevel, jobCity } from './jobs.js';
 import { SUPABASE, POLICY_VERSION, ACCESS, FOUNDER } from './config.js';
 import { validateProfile, validPassword, toCSV, EMAIL_RE } from './account.js';
 import { advise, AREAS } from './advisor.js';
@@ -294,25 +294,44 @@ V.sources = () => `<h1 style="margin-top:36px">${esc(t('src_title'))}</h1><p cla
     <td>${esc(t('cat_' + s.category))}</td><td>${cnPill(sourceHealth(s, st))}</td><td>${esc(t('m_' + s.method))}</td><td>${s.frequencyHours ? esc(t('every')) + ' ' + s.frequencyHours + esc(t('hours')) : esc(t('on_demand'))}</td>
     <td>${st.lastSuccess ? esc(fmtDate(st.lastSuccess)) : '—'}</td><td>${st.lastChange ? esc(fmtDate(st.lastChange)) : (st.firstSeen ? esc(t('none')) : '—')}</td><td>${st.contentVerified ? esc(fmtDate(st.contentVerified)) : '—'}</td><td>${st.lastError ? esc(st.lastError) : '—'}</td></tr>`; }).join('')}</tbody></table>`;
 
-const allJobs = () => merge(D.jobs.map(j => ({ ...j })), store.get('jobsLocal', []), []);
+const allJobs = () => merge(D.jobs.map(j => ({ ...j })), store.get('jobsLocal', []), []).filter(j => j.origin === 'manual-import' || isRelevant(j));
+const JF = { q: '', country: '', city: '', field: '', level: '', cert: '', days: '', source: '' };
+const CTRY_AR = { 'Saudi Arabia': 'السعودية', 'United Arab Emirates': 'الإمارات', 'Egypt': 'مصر', 'Qatar': 'قطر', 'Kuwait': 'الكويت', 'Oman': 'عُمان', 'Bahrain': 'البحرين' };
+const ctryName = k => L === 'ar' && CTRY_AR[k] || k;
+const jobRows = jobs => { const hit = filterJobs(jobs, JF); return `<p class="meta" id="jcount">${esc(t('j_showing').replace('{n}', hit.length).replace('{m}', jobs.length))}</p>
+  ${hit.length ? `<table class="stack"><thead><tr><th>${esc(t('j_title'))}</th><th>${esc(t('j_company1'))}</th><th>${esc(t('j_loc'))}</th><th>${esc(t('j_certs'))}</th><th>${esc(t('source'))}</th><th>${esc(t('j_detected'))}</th><th>${esc(t('status'))}</th></tr></thead><tbody>
+  ${hit.map(j => `<tr><td><a href="${esc(j.url)}" target="_blank" rel="noopener"><b>${esc(j.title)}</b></a><br><span class="meta">${esc(t('jf_' + jobField(j)))} · ${esc(t('jl_' + jobLevel(j)))}</span></td><td>${esc(j.company || '—')}</td><td>${esc([jobCity(j), ctryName(j.country)].filter(Boolean).join('، ') || j.location || '—')}</td>
+   <td>${Object.entries(j.certs || {}).map(([c, l]) => `${esc(c.toUpperCase())} (${esc(t(l === 'required' ? 'j_req' : l === 'preferred' ? 'j_pref' : 'j_ment'))})`).join(', ') || '—'}</td><td>${esc(j.source)}${j.local ? ` · <i>${esc(t('j_local'))}</i>` : ''}</td><td>${esc(fmtDay(j.firstDetected))}</td><td>${pill(j.status === 'active' ? 'active' : 'archived', t('st_' + j.status))}</td></tr>`).join('')}</tbody></table>`
+  : `<p class="meta">${esc(t('j_nomatch'))}</p>`}`; };
+const jobFilters = jobs => {
+  const uniq = f => [...new Set(jobs.map(f).filter(Boolean))].sort((a, b) => a.localeCompare(b));
+  const sel = (k, opts) => `<label class="fld"><span>${esc(t('jff_' + k))}</span><select data-jf="${k}"><option value="">${esc(t('all'))}</option>${opts.map(([v, l]) => `<option value="${esc(v)}"${JF[k] === String(v) ? ' selected' : ''}>${esc(l)}</option>`).join('')}</select></label>`;
+  const certs = uniq(j => Object.keys(j.certs || {}).join(' ')).join(' ').split(' ').filter(Boolean);
+  return `<form id="jobf" class="jobf" onsubmit="return false"><label class="fld jq"><span>${esc(t('j_find'))}</span><input id="jq" type="search" dir="auto" value="${esc(JF.q)}" placeholder="${esc(t('j_find_ph'))}"></label>
+  ${sel('country', uniq(j => j.country).map(c => [c, ctryName(c)]))}
+  ${sel('city', uniq(j => (!JF.country || j.country === JF.country) ? jobCity(j) : null).map(c => [c, c]))}
+  ${sel('field', ['procurement', 'supplychain', 'logistics', 'planning', 'warehouse'].map(k => [k, t('jf_' + k)]))}
+  ${sel('level', ['entry', 'mid', 'senior', 'manager', 'exec'].map(k => [k, t('jl_' + k)]))}
+  ${sel('cert', [['any', t('jff_anycert')], ...[...new Set(certs)].sort().map(c => [c, c.toUpperCase()])])}
+  ${sel('days', [['7', t('jff_d7')], ['30', t('jff_d30')]])}
+  ${sel('source', uniq(j => j.source.split(':')[0]).map(s => [s, s]))}
+  <button type="button" class="btn ghost sm" id="jreset">${esc(t('jff_reset'))}</button></form>`;
+};
 V.jobs = () => {
   const jobs = allJobs(), A = analytics(jobs);
   const js = D.sources.filter(s => s.category === 'jobs');
   const ok = js.filter(s => s.connection === 'active' || (s.id === 'admin-import' && store.get('jobsLocal', []).length)).map(s => s.name);
   const no = js.filter(s => !ok.includes(s.name)).length;
-  const CTRY_AR = { 'Saudi Arabia': 'السعودية', 'United Arab Emirates': 'الإمارات', 'Egypt': 'مصر', 'Qatar': 'قطر', 'Kuwait': 'الكويت', 'Oman': 'عُمان', 'Bahrain': 'البحرين' };
   const bars = rows => rows.length ? rows.slice(0, 8).map(([k, n]) => `<div class="wt"><span>${esc(L === 'ar' && CTRY_AR[k] || k)}</span><output>${n}</output><div class="bar-t" style="grid-column:1/-1"><i style="width:${n / rows[0][1] * 100}%"></i></div></div>`).join('') : `<p class="meta">${esc(t('no_data'))}</p>`;
   const dates = jobs.map(j => j.firstDetected).filter(Boolean).sort();
   return `<h1 style="margin-top:36px">${esc(t('jobs_title'))}</h1><p class="lead">${esc(t('jobs_lead'))}</p>
   <div class="flag"><b>${esc(t('j_coverage'))}:</b> ${esc(t('j_cov_text').replace('{ok}', ok.length ? ok.join(', ') : t('none')).replace('{no}', no))}
    ${dates.length ? `<br>${esc(t('j_period'))}: ${esc(fmtDay(dates[0]))} – ${esc(fmtDay(dates.at(-1)))}` : ''}</div>
-  ${jobs.length ? `<div class="stats"><div><span>${esc(t('jobs_live'))}</span><b class="big">${A.total}</b></div><div><span>${esc(t('j_active'))}</span><b class="big">${A.active}</b></div><div><span>${esc(t('j_expired'))}</span><b class="big">${A.expired}</b></div><div><span>${esc(t('j_reposted'))}</span><b class="big">${A.reposted}</b></div><div><span>${esc(t('j_manual'))}</span><b class="big">${A.manual}</b></div><div><span>${esc(t('j_email'))}</span><b class="big">${A.fromEmail}</b></div></div>
+  ${jobs.length ? `<section><h2>${esc(t('j_browse'))}</h2>${jobFilters(jobs)}<div id="joblist">${jobRows(jobs)}</div></section>
+  <h2>${esc(t('j_market'))}</h2><div class="stats"><div><span>${esc(t('jobs_live'))}</span><b class="big">${A.total}</b></div><div><span>${esc(t('j_active'))}</span><b class="big">${A.active}</b></div><div><span>${esc(t('j_expired'))}</span><b class="big">${A.expired}</b></div><div><span>${esc(t('j_reposted'))}</span><b class="big">${A.reposted}</b></div><div><span>${esc(t('j_manual'))}</span><b class="big">${A.manual}</b></div><div><span>${esc(t('j_email'))}</span><b class="big">${A.fromEmail}</b></div></div>
   <div class="calc"><div><h3>${esc(t('j_cert_demand'))}</h3>${Object.keys(A.cert).length ? `<table><thead><tr><th></th><th>${esc(t('j_req'))}</th><th>${esc(t('j_pref'))}</th><th>${esc(t('j_ment'))}</th></tr></thead><tbody>${Object.entries(A.cert).map(([c, v]) => `<tr><th scope="row">${esc(c.toUpperCase())}</th><td>${v.required}</td><td>${v.preferred}</td><td>${v.mentioned}</td></tr>`).join('')}</tbody></table>` : `<p class="meta">${esc(t('no_data'))}</p>`}
     <p class="meta">${esc(t('j_related'))}: ${A.relatedOnly}</p></div>
-   <div><h3>${esc(t('j_country'))}</h3>${bars(A.byCountry)}<h3>${esc(t('j_source'))}</h3>${bars(A.bySource)}</div></div>
-  <section><table class="stack"><thead><tr><th>${esc(t('j_title'))}</th><th>${esc(t('j_company1'))}</th><th>${esc(t('j_loc'))}</th><th>${esc(t('j_certs'))}</th><th>${esc(t('source'))}</th><th>${esc(t('j_detected'))}</th><th>${esc(t('status'))}</th></tr></thead><tbody>
-  ${jobs.map(j => `<tr><td><a href="${esc(j.url)}" target="_blank" rel="noopener"><b>${esc(j.title)}</b></a></td><td>${esc(j.company || '—')}</td><td>${esc(j.location || j.country || '—')}</td>
-   <td>${Object.entries(j.certs || {}).map(([c, l]) => `${esc(c.toUpperCase())} (${esc(t(l === 'required' ? 'j_req' : l === 'preferred' ? 'j_pref' : 'j_ment'))})`).join(', ') || '—'}</td><td>${esc(j.source)}${j.local ? ` · <i>${esc(t('j_local'))}</i>` : ''}</td><td>${esc(fmtDay(j.firstDetected))}</td><td>${pill(j.status === 'active' ? 'active' : 'archived', t('st_' + j.status))}</td></tr>`).join('')}</tbody></table></section>`
+   <div><h3>${esc(t('j_country'))}</h3>${bars(A.byCountry)}<h3>${esc(t('j_source'))}</h3>${bars(A.bySource)}</div></div>`
   : `<div class="empty"><h3>${esc(t('jobs_empty'))}</h3><p>${esc(t('jobs_empty_text'))}</p><a class="btn ghost" href="#admin" data-goimport="1">${esc(t('a_import'))}</a></div>`}
   ${marketCard()}
   ${isAdmin() ? `<section><h2>${esc(t('nav_sources'))} <span class="meta">(${esc(t('admin_only'))})</span></h2><table class="stack"><thead><tr><th>${esc(t('s_name'))}</th><th>${esc(t('s_status'))}</th><th>${esc(t('s_access'))}</th></tr></thead><tbody>
@@ -693,6 +712,7 @@ function bind() {
     else if (d.review) { const r = store.get('review', {}); r[d.review] = d.v; store.set('review', r); route(); }
     else if (d.verify) { const v = store.get('verified', {}); v[d.verify] = new Date().toISOString(); store.set('verified', v); D.certs.find(c => c.id === d.verify).lastVerified = v[d.verify]; route(); }
     else if (b.id === 'impbtn') { const r = parseImport($('#imp').value); const cur = store.get('jobsLocal', []); const ids = new Set(cur.map(j => j.id)); const add = r.jobs.filter(j => !ids.has(j.id)).map(j => ({ ...j, local: true })); store.set('jobsLocal', [...cur, ...add]); route(); $('#impmsg').textContent = `${t('imp_done')}: ${add.length} · ${t('imp_err')}: ${r.errors.length + r.jobs.length - add.length}${r.errors.length ? ' (' + r.errors.join('; ') + ')' : ''}`; }
+    else if (b.id === 'jreset') { Object.keys(JF).forEach(k => JF[k] = ''); route(); }
     else if (b.id === 'impclr') { store.set('jobsLocal', []); route(); }
     else if (b.id === 'clrlog') { store.set('searchlog', []); route(); }
     else if (b.id === 'copyrfq') { const txt = RFQ.map((x, i) => `[${store.get('rfq', [])[i] ? 'x' : ' '}] ${x}`).join('\n'); navigator.clipboard?.writeText(txt).then(() => b.textContent = t('copied')).catch(() => {}); }
@@ -711,11 +731,13 @@ function bind() {
     else if (d.sav) { SAV[d.sav] = el.value; store.set('sav', SAV); drawTools(); }
     else if (el.id === 'gq') drawGlossary();
     else if (el.id === 'rq') { LQ.r = el.value; const tps = D.rtopics.topics || []; const cur = store.get('rtopic', tps[0]?.id); $('#paperlist').innerHTML = paperList(((D.papers.topics || []).find(x => x.id === cur) || {}).items || []); }
+    else if (el.id === 'jq') { JF.q = el.value; $('#joblist').innerHTML = jobRows(allJobs()); }
     else if (el.id === 'cq') { LQ.c = el.value; const all = D.cases.cases || [], ct = store.get('casetopic', 'all'); $('#caselist').innerHTML = caseResults(ct === 'all' ? all : all.filter(c => c.topics.includes(ct))); }
   });
   document.addEventListener('change', e => {
     const el = e.target;
     if (el.id === 'preset' && PRESETS[el.value]) { W = { ...PRESETS[el.value] }; store.set('weights', W); route(); }
+    if (el.dataset.jf) { JF[el.dataset.jf] = el.value; if (el.dataset.jf === 'country') { JF.city = ''; route(); } else $('#joblist').innerHTML = jobRows(allJobs()); }
     if (el.dataset.rfq) { const r = store.get('rfq', []); r[el.dataset.rfq] = el.checked; store.set('rfq', r); }
   });
 }

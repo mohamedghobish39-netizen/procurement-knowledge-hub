@@ -348,3 +348,13 @@ Object.assign(T.ar, {
 // v0.7b: keyword search in the library.
 Object.assign(T.en, { res_find: 'Search the papers collected here', res_find_ph: 'e.g. supplier selection, blockchain, Saudi', cases_find: 'Search the case studies', cases_find_ph: 'e.g. recall, ERP, Saudi, single source', lib_found: '{n} result(s)', lib_nomatch: 'Nothing matches these words. Try fewer or different words.' });
 Object.assign(T.ar, { res_find: 'ابحث في الأبحاث المجمعة هنا', res_find_ph: 'مثال: supplier selection أو blockchain أو Saudi', cases_find: 'ابحث في دراسات الحالة', cases_find_ph: 'مثال: سحب، ERP، السعودية، مصدر واحد', lib_found: '{n} نتيجة', lib_nomatch: 'لا توجد نتائج لهذه الكلمات. جرّب كلمات أقل أو مختلفة.' });
+
+// v0.8: jobs search and filters.
+Object.assign(T.en, { j_market: 'Market snapshot', j_browse: 'Browse jobs', j_find: 'Search jobs', j_find_ph: 'Title, company, city… e.g. procurement Riyadh', j_showing: 'Showing {n} of {m} jobs', j_nomatch: 'No jobs match these filters. Try fewer filters or other words.',
+  jff_country: 'Country', jff_city: 'City', jff_field: 'Field', jff_level: 'Level', jff_cert: 'Certification', jff_anycert: 'Any certification mentioned', jff_days: 'Posted / detected', jff_d7: 'Last 7 days', jff_d30: 'Last 30 days', jff_source: 'Source', jff_reset: 'Clear filters',
+  jf_procurement: 'Procurement & purchasing', jf_supplychain: 'Supply chain (general)', jf_logistics: 'Logistics & transport', jf_planning: 'Planning & inventory', jf_warehouse: 'Warehousing',
+  jl_entry: 'Entry / internship', jl_mid: 'Specialist / officer', jl_senior: 'Senior / supervisor', jl_manager: 'Manager / lead', jl_exec: 'Director and above' });
+Object.assign(T.ar, { j_market: 'لمحة عن السوق', j_browse: 'تصفح الوظائف', j_find: 'ابحث في الوظائف', j_find_ph: 'المسمى أو الشركة أو المدينة… مثال: مشتريات الرياض', j_showing: 'معروض {n} من {m} وظيفة', j_nomatch: 'لا توجد وظائف مطابقة. جرّب فلاتر أقل أو كلمات أخرى.',
+  jff_country: 'الدولة', jff_city: 'المدينة', jff_field: 'المجال', jff_level: 'المستوى', jff_cert: 'الشهادة', jff_anycert: 'أي شهادة مذكورة', jff_days: 'تاريخ النشر / الاكتشاف', jff_d7: 'آخر 7 أيام', jff_d30: 'آخر 30 يومًا', jff_source: 'المصدر', jff_reset: 'مسح الفلاتر',
+  jf_procurement: 'المشتريات والتوريد', jf_supplychain: 'سلاسل الإمداد (عام)', jf_logistics: 'اللوجستيات والنقل', jf_planning: 'التخطيط والمخزون', jf_warehouse: 'المستودعات',
+  jl_entry: 'مبتدئ / تدريب', jl_mid: 'أخصائي / موظف', jl_senior: 'أول / مشرف', jl_manager: 'مدير / قائد فريق', jl_exec: 'مدير عام فأعلى' });
