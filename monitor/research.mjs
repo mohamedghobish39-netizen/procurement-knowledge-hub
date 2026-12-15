@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Research collector: recent peer-reviewed articles per topic from the OpenAlex API (free, open, no key).
 // Stores metadata only (title, authors, journal, date, DOI, open-access link). No abstracts or full text.
-// Usage: node monitor/research.mjs [dataDir]
+// Usage: node monitor/research.mjs [dataDir]. Optional env OPENALEX_API_KEY (free key from openalex.org/settings/api) raises the daily quota.
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import path from 'node:path';
 
@@ -9,7 +9,7 @@ const API = 'https://api.openalex.org/works';
 const UA = 'ProcXpertKnowledgeHub/0.6 (research listing; metadata only)';
 const SELECT = 'id,doi,display_name,publication_date,authorships,primary_location,open_access,cited_by_count,type';
 
-export function buildUrl(topic, { windowDays = 365, now = new Date(), per = 200 } = {}) {
+export function buildUrl(topic, { windowDays = 365, now = new Date(), per = 200, key = '' } = {}) {
   const from = new Date(now.getTime() - windowDays * 864e5).toISOString().slice(0, 10);
   const to = now.toISOString().slice(0, 10);
   const u = new URL(API);
@@ -17,6 +17,7 @@ export function buildUrl(topic, { windowDays = 365, now = new Date(), per = 200 
   u.searchParams.set('filter', `from_publication_date:${from},to_publication_date:${to},type:article,primary_location.source.type:journal`);
   u.searchParams.set('per_page', String(per));
   u.searchParams.set('select', SELECT);
+  if (key) u.searchParams.set('api_key', key);
   return u.toString();
 }
 
@@ -43,12 +44,14 @@ export function toPapers(topic, results, { now = new Date(), windowDays = 365 } 
   return out.filter(p => !seen.has(p.doi) && seen.add(p.doi)).sort((a, b) => (b.core - a.core) || b.date.localeCompare(a.date));
 }
 
-export async function collect(cfg, fetchImpl = fetch, now = new Date()) {
+export async function collect(cfg, fetchImpl = fetch, now = new Date(), key = process.env.OPENALEX_API_KEY || '') {
   const at = now.toISOString(), topics = [], runs = [];
   for (const tp of cfg.topics) {
     const run = { topic: tp.id, at, result: '', http: null, items: 0 };
     try {
-      const res = await fetchImpl(buildUrl(tp, { windowDays: cfg.windowDays, now }), { headers: { 'user-agent': UA, accept: 'application/json' }, signal: AbortSignal.timeout(30000) });
+      const get = () => fetchImpl(buildUrl(tp, { windowDays: cfg.windowDays, now, key }), { headers: { 'user-agent': UA, accept: 'application/json' }, signal: AbortSignal.timeout(30000) });
+      let res = await get();
+      if (res.status === 429 && fetchImpl === fetch) { await new Promise(r => setTimeout(r, 15000)); res = await get(); }
       run.http = res.status;
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const j = await res.json();
