@@ -11,7 +11,7 @@ const dataDir = path.resolve(process.argv[2] || path.join(root, 'data'));
 const readJson = async (f, d) => { try { return JSON.parse(await readFile(f, 'utf8')); } catch { return d; } };
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
-export async function collect(cfg, env = process.env, fetchImpl = fetch, now = new Date(), readInbox = defaultInbox) {
+export async function collect(cfg, env = process.env, fetchImpl = fetch, now = new Date(), readInbox = defaultInbox, log = []) {
   const runs = [], batch = [];
   const run = async (source, fn) => {
     const r = { source, at: now.toISOString(), result: 'ok', fetched: 0, relevant: 0 };
@@ -22,7 +22,11 @@ export async function collect(cfg, env = process.env, fetchImpl = fetch, now = n
   const need = k => { if (!env[k]) { const e = new Error(`Set ${k} to enable`); e.code = 'NOKEY'; throw e; } return env[k]; };
   const getJson = async (url, opts = {}) => { const res = await fetchImpl(url, { ...opts, signal: AbortSignal.timeout(20000) }); if (!res.ok) throw new Error(`HTTP ${res.status}`); return res.json(); };
 
-  if (cfg.jooble?.enabled) await run('jooble', async () => {
+  // Jooble limits how many requests a key may send, so it runs at most every cfg.jooble.everyHours.
+  const lastJooble = log.find(r => r.source === 'jooble' && r.result === 'ok' && r.fetched > 0);
+  const joobleDue = !cfg.jooble?.everyHours || !lastJooble || now - new Date(lastJooble.at) >= cfg.jooble.everyHours * 3600e3 - 600e3;
+  if (cfg.jooble?.enabled && !joobleDue) console.log(`jooble: skipped, last run ${lastJooble.at}`);
+  if (cfg.jooble?.enabled && joobleDue) await run('jooble', async () => {
     // Each location may name its Jooble country site (e.g. sa.jooble.org); the global jooble.org indexes few Gulf jobs.
     // A Jooble key works only on the site it was issued for, so a country site needs its own key (l.keyEnv); without it that site is skipped.
     const main = need(cfg.jooble.keyEnv), all = [], errs = [], per = {};
@@ -31,18 +35,18 @@ export async function collect(cfg, env = process.env, fetchImpl = fetch, now = n
       const host = typeof l === 'string' ? 'jooble.org' : l.host || 'jooble.org', loc = typeof l === 'string' ? l : l.location || '';
       const key = typeof l === 'string' || !l.keyEnv ? main : env[l.keyEnv];
       if (!key) continue;
-      for (const kw of cfg.keywords) {
+      for (const kw of cfg.jooble.keywords || cfg.keywords) {
         calls++;
         try {
           const r = await getJson(`https://${host}/api/${encodeURIComponent(key)}`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ keywords: kw, location: loc }) });
           const got = adapters.jooble(r, now, host); all.push(...got); per[host] = (per[host] || 0) + got.length;
         } catch (e) { errs.push(`${host}: ${e.message || e}`); }
-        await sleep(300);
+        await sleep(fetchImpl === fetch ? 1200 : 0);
       }
     }
     if (env.JOBS_VERBOSE !== '0') for (const [h, n] of Object.entries(per)) console.log(`jooble ${h}: ${n} results`);
     if (errs.length) console.log(`jooble: ${errs.length}/${calls} queries failed, e.g. ${[...new Set(errs)].slice(0, 3).join('; ')}`);
-    if (errs.length === calls) throw new Error(errs[0]);
+    if (errs.length * 2 > calls) throw new Error(`${errs.length}/${calls} queries failed, e.g. ${errs[0]}`);
     return all;
   });
   if (cfg.adzuna?.enabled) await run('adzuna', async () => {
@@ -78,7 +82,7 @@ async function main() {
   const cfg = await readJson(path.join(dataDir, 'job-sources.json'), {});
   const out = path.join(dataDir, 'jobs'); await mkdir(out, { recursive: true });
   const store = await readJson(path.join(out, 'jobs.json'), []), log = await readJson(path.join(out, 'runs.json'), []);
-  const { runs, batch } = await collect(cfg);
+  const { runs, batch } = await collect(cfg, process.env, fetch, new Date(), defaultInbox, log);
   const ok = runs.filter(r => r.result === 'ok').map(r => r.source);
   const merged = merge(store, batch, ok);
   await writeFile(path.join(out, 'jobs.json'), JSON.stringify(merged, null, 1));

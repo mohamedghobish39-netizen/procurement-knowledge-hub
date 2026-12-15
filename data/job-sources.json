@@ -1,10 +1,75 @@
 {
-  "keywords": ["procurement", "purchasing", "supply chain", "logistics", "buyer", "category manager", "contracts"],
-  "jooble": { "enabled": true, "keyEnv": "JOOBLE_API_KEY", "note": "Country sites need their own free key from <cc>.jooble.org/api/about, saved as the repo secret named in keyEnv.", "locations": ["Saudi Arabia", "Riyadh", "Jeddah", "Dammam", "Dubai", "Abu Dhabi", "Doha", "Kuwait", "Muscat", "Manama", "Cairo", "Egypt",
-   { "host": "sa.jooble.org", "keyEnv": "JOOBLE_API_KEY_SA" }, { "host": "ae.jooble.org", "keyEnv": "JOOBLE_API_KEY_AE" }, { "host": "eg.jooble.org", "keyEnv": "JOOBLE_API_KEY_EG" },
-   { "host": "qa.jooble.org", "keyEnv": "JOOBLE_API_KEY_QA" }, { "host": "kw.jooble.org", "keyEnv": "JOOBLE_API_KEY_KW" }, { "host": "om.jooble.org", "keyEnv": "JOOBLE_API_KEY_OM" }, { "host": "bh.jooble.org", "keyEnv": "JOOBLE_API_KEY_BH" }] },
-  "adzuna": { "enabled": false, "idEnv": "ADZUNA_APP_ID", "keyEnv": "ADZUNA_APP_KEY", "countries": ["gb", "us", "in", "sg"], "note": "Adzuna does not list Saudi Arabia or the GCC among its API countries; useful for the Global tier only." },
-  "greenhouse": [],
-  "lever": [],
-  "emailDir": "inbox"
+ "keywords": [
+  "procurement",
+  "purchasing",
+  "supply chain",
+  "logistics",
+  "buyer",
+  "category manager",
+  "contracts"
+ ],
+ "jooble": {
+  "enabled": true,
+  "keyEnv": "JOOBLE_API_KEY",
+  "note": "Country sites need their own free key from <cc>.jooble.org/api/about, saved as the repo secret named in keyEnv.",
+  "locations": [
+   "Saudi Arabia",
+   "United Arab Emirates",
+   "Qatar",
+   "Kuwait",
+   "Oman",
+   "Bahrain",
+   "Egypt",
+   {
+    "host": "sa.jooble.org",
+    "keyEnv": "JOOBLE_API_KEY_SA"
+   },
+   {
+    "host": "ae.jooble.org",
+    "keyEnv": "JOOBLE_API_KEY_AE"
+   },
+   {
+    "host": "eg.jooble.org",
+    "keyEnv": "JOOBLE_API_KEY_EG"
+   },
+   {
+    "host": "qa.jooble.org",
+    "keyEnv": "JOOBLE_API_KEY_QA"
+   },
+   {
+    "host": "kw.jooble.org",
+    "keyEnv": "JOOBLE_API_KEY_KW"
+   },
+   {
+    "host": "om.jooble.org",
+    "keyEnv": "JOOBLE_API_KEY_OM"
+   },
+   {
+    "host": "bh.jooble.org",
+    "keyEnv": "JOOBLE_API_KEY_BH"
+   }
+  ],
+  "everyHours": 12,
+  "keywords": [
+   "procurement",
+   "purchasing",
+   "supply chain",
+   "logistics"
+  ]
+ },
+ "adzuna": {
+  "enabled": false,
+  "idEnv": "ADZUNA_APP_ID",
+  "keyEnv": "ADZUNA_APP_KEY",
+  "countries": [
+   "gb",
+   "us",
+   "in",
+   "sg"
+  ],
+  "note": "Adzuna does not list Saudi Arabia or the GCC among its API countries; useful for the Global tier only."
+ },
+ "greenhouse": [],
+ "lever": [],
+ "emailDir": "inbox"
 }
