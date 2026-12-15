@@ -23,11 +23,23 @@ export async function collect(cfg, env = process.env, fetchImpl = fetch, now = n
   const getJson = async (url, opts = {}) => { const res = await fetchImpl(url, { ...opts, signal: AbortSignal.timeout(20000) }); if (!res.ok) throw new Error(`HTTP ${res.status}`); return res.json(); };
 
   if (cfg.jooble?.enabled) await run('jooble', async () => {
-    const key = need(cfg.jooble.keyEnv), all = [];
-    for (const loc of cfg.jooble.locations) for (const kw of cfg.keywords) {
-      const r = await getJson(`https://jooble.org/api/${encodeURIComponent(key)}`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ keywords: kw, location: loc }) });
-      all.push(...adapters.jooble(r, now)); await sleep(300);
+    // Each location may name its Jooble country site (e.g. sa.jooble.org); the global jooble.org indexes few Gulf jobs.
+    const key = need(cfg.jooble.keyEnv), all = [], errs = [], per = {};
+    let calls = 0;
+    for (const l of cfg.jooble.locations) {
+      const host = typeof l === 'string' ? 'jooble.org' : l.host || 'jooble.org', loc = typeof l === 'string' ? l : l.location || '';
+      for (const kw of cfg.keywords) {
+        calls++;
+        try {
+          const r = await getJson(`https://${host}/api/${encodeURIComponent(key)}`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ keywords: kw, location: loc }) });
+          const got = adapters.jooble(r, now, host); all.push(...got); per[host] = (per[host] || 0) + got.length;
+        } catch (e) { errs.push(`${host}: ${e.message || e}`); }
+        await sleep(300);
+      }
     }
+    if (env.JOBS_VERBOSE !== '0') for (const [h, n] of Object.entries(per)) console.log(`jooble ${h}: ${n} results`);
+    if (errs.length) console.log(`jooble: ${errs.length}/${calls} queries failed, e.g. ${[...new Set(errs)].slice(0, 3).join('; ')}`);
+    if (errs.length === calls) throw new Error(errs[0]);
     return all;
   });
   if (cfg.adzuna?.enabled) await run('adzuna', async () => {

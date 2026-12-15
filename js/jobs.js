@@ -59,7 +59,7 @@ export function dedupeKey(j) { return boardId(j.url) || `${norm(j.title)}|${norm
 
 // ---- adapters: map documented public API shapes into one record shape ----
 export const adapters = {
-  jooble: (r, now) => (r.jobs || []).map(j => rec({ source: 'jooble', externalId: String(j.id), title: j.title, company: j.company, location: j.location,
+  jooble: (r, now, host = '') => (r.jobs || []).map(j => rec({ source: 'jooble', externalId: String(j.id), title: j.title, company: j.company, location: j.location, country: country(j.location) || HOSTC[host.split('.')[0]] || null,
     url: j.link, published: j.updated, salary: j.salary || null, description: j.snippet }, now)),
   adzuna: (r, now) => (r.results || []).map(j => rec({ source: 'adzuna', externalId: String(j.id), title: j.title, company: j.company?.display_name, location: j.location?.display_name,
     url: j.redirect_url, published: j.created, salary: j.salary_is_predicted === '1' ? null : (j.salary_min ? `${j.salary_min}-${j.salary_max}` : null), description: j.description }, now)),
@@ -72,7 +72,9 @@ const decodeEntities = s => s.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replac
 
 const GCC = { 'saudi': 'Saudi Arabia', 'ksa': 'Saudi Arabia', 'riyadh': 'Saudi Arabia', 'jeddah': 'Saudi Arabia', 'dammam': 'Saudi Arabia', 'khobar': 'Saudi Arabia', 'neom': 'Saudi Arabia',
   'uae': 'United Arab Emirates', 'dubai': 'United Arab Emirates', 'abu dhabi': 'United Arab Emirates', 'qatar': 'Qatar', 'doha': 'Qatar', 'kuwait': 'Kuwait', 'bahrain': 'Bahrain', 'manama': 'Bahrain', 'oman': 'Oman', 'muscat': 'Oman',
-  'السعودية': 'Saudi Arabia', 'الرياض': 'Saudi Arabia', 'جدة': 'Saudi Arabia', 'الدمام': 'Saudi Arabia' };
+  'السعودية': 'Saudi Arabia', 'الرياض': 'Saudi Arabia', 'جدة': 'Saudi Arabia', 'الدمام': 'Saudi Arabia',
+  'egypt': 'Egypt', 'cairo': 'Egypt', 'giza': 'Egypt', 'alexandria': 'Egypt', 'مصر': 'Egypt', 'القاهرة': 'Egypt' };
+const HOSTC = { sa: 'Saudi Arabia', ae: 'United Arab Emirates', qa: 'Qatar', kw: 'Kuwait', om: 'Oman', bh: 'Bahrain', eg: 'Egypt' };
 export function country(location) {
   const l = String(location || '').toLowerCase();
   for (const [k, v] of Object.entries(GCC)) if (l.includes(k)) return v;

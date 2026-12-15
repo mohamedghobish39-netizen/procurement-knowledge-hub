@@ -1,6 +1,9 @@
 {
   "keywords": ["procurement", "purchasing", "supply chain", "logistics", "buyer", "category manager", "contracts"],
-  "jooble": { "enabled": true, "keyEnv": "JOOBLE_API_KEY", "locations": ["Saudi Arabia", "Riyadh", "Jeddah", "Dammam", "Dubai", "Abu Dhabi", "Doha", "Kuwait", "Muscat", "Manama"] },
+  "jooble": { "enabled": true, "keyEnv": "JOOBLE_API_KEY", "locations": [
+   { "host": "sa.jooble.org", "location": "" }, { "host": "ae.jooble.org", "location": "" }, { "host": "qa.jooble.org", "location": "" },
+   { "host": "kw.jooble.org", "location": "" }, { "host": "om.jooble.org", "location": "" }, { "host": "bh.jooble.org", "location": "" },
+   { "host": "eg.jooble.org", "location": "" }, { "host": "jooble.org", "location": "Saudi Arabia" }, { "host": "jooble.org", "location": "Dubai" } ] },
   "adzuna": { "enabled": false, "idEnv": "ADZUNA_APP_ID", "keyEnv": "ADZUNA_APP_KEY", "countries": ["gb", "us", "in", "sg"], "note": "Adzuna does not list Saudi Arabia or the GCC among its API countries; useful for the Global tier only." },
   "greenhouse": [],
   "lever": [],
