@@ -364,7 +364,7 @@ V.about = () => {
   ${(T[L].about_body || T.en.about_body).map(p => `<p>${esc(p)}</p>`).join('')}
   <h2>${esc(t('about_offer_h'))}</h2><div class="grid">${(T[L].about_offer || T.en.about_offer).map(([h, d]) => `<div class="card"><h3>${esc(h)}</h3><p class="meta">${esc(d)}</p></div>`).join('')}</div>
   <h2>${esc(t('about_prin_h'))}</h2><ul class="ticks">${(T[L].about_prin || T.en.about_prin).map(p => `<li>${esc(p)}</li>`).join('')}</ul>
-  ${F && F.name ? `<h2>${esc(t('about_founder_h'))}</h2><div class="founder">${F.photo ? `<img src="${esc(F.photo)}" alt="${esc(F.name)}" width="160" height="160">` : ''}<div><h3>${esc(F.name)}</h3><p class="meta">${esc(tx(F.role))}</p><p>${esc(tx(F.bio))}</p>${F.linkedin ? `<a class="btn sm ghost" href="${esc(F.linkedin)}" target="_blank" rel="noopener">LinkedIn ↗</a>` : ''}</div></div>` : ''}
+  ${F && F.name ? `<h2>${esc(t('about_founder_h'))}</h2><div class="founder">${F.photo ? `<img src="${esc(F.photo)}" alt="${esc(tx(F.name))}" width="160" height="160">` : ''}<div><h3>${esc(tx(F.name))}</h3><p class="meta">${esc(tx(F.role))}</p><p>${esc(tx(F.bio))}</p>${F.linkedin ? `<a class="btn sm ghost" href="${esc(F.linkedin)}" target="_blank" rel="noopener">LinkedIn ↗</a>` : ''}</div></div>` : ''}
   <h2>${esc(t('about_legal_h'))}</h2><p class="meta">${esc(t('independent'))} ${esc(t('about_legal'))}</p>
   <p class="row"><a class="btn" href="#account">${esc(t('a_signup'))}</a><a class="btn ghost" href="#privacy">${esc(t('privacy'))}</a></p></div>`;
 };
