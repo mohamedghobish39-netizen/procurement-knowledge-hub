@@ -1,6 +1,22 @@
 [
  {
   "source": "jooble",
+  "at": "2026-12-15T04:56:47.158Z",
+  "result": "not-configured",
+  "fetched": 0,
+  "relevant": 0,
+  "error": "Set JOOBLE_API_KEY to enable"
+ },
+ {
+  "source": "email-alerts",
+  "at": "2026-12-15T04:56:47.158Z",
+  "result": "not-configured",
+  "fetched": 0,
+  "relevant": 0,
+  "error": "No alert emails in inbox/ yet (mailbox not connected)"
+ },
+ {
+  "source": "jooble",
   "at": "2026-12-15T01:58:18.698Z",
   "result": "not-configured",
   "fetched": 0,
