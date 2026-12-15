@@ -22,11 +22,12 @@ export async function collect(cfg, env = process.env, fetchImpl = fetch, now = n
   const need = k => { if (!env[k]) { const e = new Error(`Set ${k} to enable`); e.code = 'NOKEY'; throw e; } return env[k]; };
   const getJson = async (url, opts = {}) => { const res = await fetchImpl(url, { ...opts, signal: AbortSignal.timeout(20000) }); if (!res.ok) throw new Error(`HTTP ${res.status}`); return res.json(); };
 
-  // Jooble limits how many requests a key may send, so it runs at most every cfg.jooble.everyHours.
-  const lastJooble = log.find(r => r.source === 'jooble' && r.result === 'ok' && r.fetched > 0 && r.paced);
-  const joobleDue = !cfg.jooble?.everyHours || !lastJooble || now - new Date(lastJooble.at) >= cfg.jooble.everyHours * 3600e3 - 600e3;
-  if (cfg.jooble?.enabled && !joobleDue) console.log(`jooble: skipped, last run ${lastJooble.at}`);
-  if (cfg.jooble?.enabled && joobleDue) await run('jooble', async () => {
+  // Jooble limits how many requests a key may send, so each Jooble site is queried at most every cfg.jooble.everyHours.
+  const hostLast = {};
+  for (const r of [...log].reverse()) if (r.source === 'jooble' && r.hostsOk) Object.assign(hostLast, r.hostsOk);
+  const due = h => !cfg.jooble?.everyHours || !hostLast[h] || now - new Date(hostLast[h]) >= cfg.jooble.everyHours * 3600e3 - 600e3;
+  const hostsOk = {};
+  if (cfg.jooble?.enabled) await run('jooble', async () => {
     // Each location may name its Jooble country site (e.g. sa.jooble.org); the global jooble.org indexes few Gulf jobs.
     // A Jooble key works only on the site it was issued for, so a country site needs its own key (l.keyEnv); without it that site is skipped.
     const main = need(cfg.jooble.keyEnv), all = [], errs = [], per = {};
@@ -35,11 +36,12 @@ export async function collect(cfg, env = process.env, fetchImpl = fetch, now = n
       const host = typeof l === 'string' ? 'jooble.org' : l.host || 'jooble.org', loc = typeof l === 'string' ? l : l.location || '';
       const key = typeof l === 'string' || !l.keyEnv ? main : env[l.keyEnv];
       if (!key) continue;
+      if (!due(host)) { console.log(`jooble ${host}: skipped, last run ${hostLast[host]}`); continue; }
       for (const kw of cfg.jooble.keywords || cfg.keywords) {
         calls++;
         try {
           const r = await getJson(`https://${host}/api/${encodeURIComponent(key)}`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ keywords: kw, location: loc }) });
-          const got = adapters.jooble(r, now, host); all.push(...got); per[host] = (per[host] || 0) + got.length;
+          const got = adapters.jooble(r, now, host); all.push(...got); per[host] = (per[host] || 0) + got.length; hostsOk[host] = now.toISOString();
         } catch (e) { errs.push(`${host}: ${e.message || e}`); }
         await sleep(fetchImpl === fetch ? 1200 : 0);
       }
@@ -47,11 +49,11 @@ export async function collect(cfg, env = process.env, fetchImpl = fetch, now = n
     if (env.JOBS_VERBOSE !== '0') for (const [h, n] of Object.entries(per)) console.log(`jooble ${h}: ${n} results`);
     if (errs.length) console.log(`jooble: ${errs.length}/${calls} queries failed, e.g. ${[...new Set(errs)].slice(0, 3).join('; ')}`);
     // Fail the run when every site was blocked; a site that worked still counts (keys have separate limits).
-    const okHosts = Object.keys(per).length;
-    if (!okHosts || errs.length * 2 > calls && !all.length) throw new Error(`${errs.length}/${calls} queries failed, e.g. ${errs[0]}`);
+    if (!calls) return all;
+    if (!Object.keys(hostsOk).length) throw new Error(`${errs.length}/${calls} queries failed, e.g. ${errs[0]}`);
     return all;
   });
-  if (runs.at(-1)?.source === 'jooble') runs.at(-1).paced = true;
+  if (runs.at(-1)?.source === 'jooble' && Object.keys(hostsOk).length) runs.at(-1).hostsOk = hostsOk;
   if (cfg.adzuna?.enabled) await run('adzuna', async () => {
     const id = need(cfg.adzuna.idEnv), key = need(cfg.adzuna.keyEnv), all = [];
     for (const c of cfg.adzuna.countries) for (const kw of cfg.keywords) {
