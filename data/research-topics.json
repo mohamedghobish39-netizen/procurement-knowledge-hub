@@ -1,0 +1,14 @@
+{
+ "_note": "Research feed from OpenAlex (free, open scholarly index, no key). We store title, authors, journal, date, DOI and open-access link only. Google Scholar has no public API and does not allow automated collection, so the site links out to Google Scholar searches instead.",
+ "windowDays": 365,
+ "perTopic": 30,
+ "topics": [
+  {"id": "procurement", "query": "procurement OR purchasing OR \"strategic sourcing\" OR \"supplier selection\"", "must": "procure|purchas|sourcing|supplier|tender|buyer", "scholar": "procurement OR \"strategic sourcing\" OR \"supplier selection\""},
+  {"id": "supply-chain", "query": "\"supply chain management\" OR \"supply chain\"", "must": "supply chain", "scholar": "\"supply chain management\""},
+  {"id": "ai-procurement", "query": "(procurement OR \"supply chain\") AND (\"artificial intelligence\" OR \"machine learning\" OR \"generative AI\")", "must": "(procure|purchas|supply chain|sourcing).*(artificial intelligence|machine learning|\\bAI\\b|generative|deep learning|LLM)|(artificial intelligence|machine learning|\\bAI\\b|generative|deep learning|LLM).*(procure|purchas|supply chain|sourcing)", "scholar": "\"artificial intelligence\" procurement OR \"supply chain\""},
+  {"id": "public-procurement", "query": "\"public procurement\" OR \"government procurement\" OR \"public tendering\"", "must": "public procurement|government procurement|public tender|e-procurement|tender", "scholar": "\"public procurement\""},
+  {"id": "logistics", "query": "logistics OR \"freight transport\" OR warehousing OR \"maritime shipping\"", "must": "logistic|freight|warehous|shipping|transport|port", "scholar": "logistics OR \"freight transport\" OR warehousing"},
+  {"id": "risk-resilience", "query": "\"supply chain risk\" OR \"supply chain resilience\" OR \"supply chain disruption\"", "must": "risk|resilien|disrupt", "scholar": "\"supply chain resilience\" OR \"supply chain risk\""},
+  {"id": "sustainability", "query": "\"sustainable procurement\" OR \"green supply chain\" OR \"sustainable supply chain\"", "must": "sustainab|green|circular|carbon|emission|ESG", "scholar": "\"sustainable procurement\" OR \"green supply chain\""}
+ ]
+}

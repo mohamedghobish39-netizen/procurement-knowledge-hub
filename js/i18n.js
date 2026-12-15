@@ -238,3 +238,95 @@ Object.assign(T.ar, {
 });
 Object.assign(T.en, { adv_cips_h: 'If you choose CIPS, start at', adv_cips_match: 'Best CIPS level for your work and experience.', adv_cips_experience: 'Your work is outside procurement, so this level is based on your years of experience only.', adv_saved: 'Saved to your account.', u_advised: 'Advisor result', u_noadvice: 'Not used yet' });
 Object.assign(T.ar, { adv_cips_h: 'لو اخترت CIPS ابدأ من', adv_cips_match: 'أنسب مستوى CIPS لطبيعة عملك وخبرتك.', adv_cips_experience: 'عملك خارج مجال المشتريات، لذلك هذا المستوى مبني على سنوات خبرتك فقط.', adv_saved: 'تم الحفظ في حسابك.', u_advised: 'نتيجة أداة الترشيح', u_noadvice: 'لم يستخدمها بعد' });
+
+// v0.6: brand home, sectors, research library, case studies, About page.
+Object.assign(T.en, {
+  brandSub: 'Procurement & Supply Chain Knowledge Hub',
+  hero_eyebrow: 'ProcXpert · free for every procurement and supply chain professional',
+  hero_title: 'Grow your procurement and supply chain career with knowledge you can trust.',
+  hero_lead: 'ProcXpert brings certifications, official curricula, sector news, peer-reviewed research and real case studies into one bilingual place, built for professionals in Saudi Arabia, Egypt, the GCC and beyond.',
+  k_offers: 'certifications listed', k_bodies: 'issuing bodies', k_news: 'headlines this month', k_research: 'research papers & cases',
+  hero_b1: 'Find the certification that fits your experience and role', hero_b2: 'Official curricula: CIPS, ASCM, IPSCMI and more', hero_b3: 'News by sector, updated every two hours', hero_b4: 'Latest peer-reviewed research and real case studies', hero_b5: 'English and Arabic, free, no paywalls',
+  cases_title: 'Real case studies', home_paths: 'Start here',
+  home_p_adv: 'Answer a few questions and get your best-fit certifications and CIPS level.', home_p_certs: 'Every certification grouped by issuing body, procurement and supply chain tracks.', home_p_cur: 'Module-by-module syllabi taken from official documents and pages.',
+  home_p_lib: 'Articles, research by topic and verified case studies.', home_p_cmp: 'Compare certifications side by side with your own weights.', home_p_jobs: 'Procurement and supply chain job market signals.',
+  lib_lead: 'Practical articles, the latest peer-reviewed research by topic, and real case studies with their sources.',
+  lib_t_articles: 'Articles', lib_t_research: 'Research', lib_t_cases: 'Case studies',
+  cases_lead: 'Real, publicly documented events. Every figure is taken from the linked sources; the lessons are ProcXpert\'s analysis.',
+  cases_policy: 'Case studies use only public, verifiable sources, linked at the end of each case. If you spot an error, tell us and we will correct it.',
+  case_sourced: 'Sourced', case_label: 'Case study', case_facts: 'What happened', case_lessons: 'Lessons for procurement and supply chain',
+  res_lead: 'Recent peer-reviewed articles (last 12 months) by topic, from the open OpenAlex index. Use the Google Scholar buttons to search deeper.',
+  'rt_procurement': 'Procurement', 'rt_supply-chain': 'Supply chain', 'rt_ai-procurement': 'AI in procurement & SCM', 'rt_public-procurement': 'Public procurement', 'rt_logistics': 'Logistics', 'rt_risk-resilience': 'Risk & resilience', 'rt_sustainability': 'Sustainability',
+  res_scholar_ph: 'Search Google Scholar, e.g. supplier selection AHP', res_scholar_btn: 'Search Google Scholar', res_scholar_topic: 'This topic on Google Scholar',
+  res_updated: 'List updated', res_from: 'from', res_never: 'The research list fills in after the first daily run.', res_failed: 'last update failed, showing the previous list',
+  res_cited: 'cited by', res_oa: 'Open access', res_paywall: 'Publisher access', res_read_free: 'Read free copy', res_empty: 'No papers listed yet for this topic', res_empty2: 'The list is refreshed daily. Meanwhile, use the Google Scholar button above.',
+  res_policy: 'We list title, authors, journal, date and DOI link only. Papers open on the publisher\'s site. Google Scholar is linked, not copied: it has no public API and does not allow automated collection.',
+  sec_procurement: 'Procurement', 'sec_supply-chain': 'Supply chain', sec_logistics: 'Logistics & shipping', sec_tech: 'AI & digital', sec_risk: 'Risk & trade', sec_sustainability: 'Sustainability', sec_mena: 'Saudi, Egypt & GCC',
+  news_sector: 'Sector', news_src_count: 'Headlines from {n} active sources.', admin_only: 'visible to admins only',
+  type_case: 'Case study', type_paper: 'Research paper', 'pv_official-website': 'Official website',
+  about_h: 'About ProcXpert',
+  about_lead: 'ProcXpert is a free, bilingual knowledge hub for procurement and supply chain professionals. It exists to make good career decisions and good practice easier, especially for people working in Arabic-speaking markets.',
+  about_body: [
+    'Procurement and supply chain people spend hours piecing together scattered information: which certification fits, what an exam really covers, which news matters this week, what the research says. Much of it is in English only, out of date, or written to sell a course.',
+    'ProcXpert puts it in one place and keeps it honest. Certification details come from the issuing bodies\' own documents and websites, with the source and check date shown. News is collected automatically from public feeds every two hours and sorted by sector. Research comes from an open scholarly index, and case studies are built only from public, verifiable sources.',
+    'The site is free and will stay free for users. It is independent: it is not affiliated with, endorsed by or paid by any certification body or training provider.'
+  ],
+  about_offer_h: 'What you get',
+  about_offer: [
+    ['Find my certification', 'A short questionnaire on your experience, role and region that suggests the best-fit certifications and your CIPS entry level.'],
+    ['Certifications by issuing body', 'CIPS, ASCM, ISM, IPSCMI and more, split into procurement and supply chain tracks, each with its source.'],
+    ['Official curricula', 'Module-by-module syllabi and learning outcomes taken from official documents and pages.'],
+    ['News by sector', 'Procurement, supply chain, logistics, AI and digital, risk and trade, sustainability, and Saudi, Egypt and GCC news, in English and Arabic.'],
+    ['Research and case studies', 'The latest peer-reviewed papers by topic, Google Scholar shortcuts, and real case studies with lessons you can apply.'],
+    ['Career signals', 'Job market information from permitted sources, built up over time.']
+  ],
+  about_prin_h: 'How we work',
+  about_prin: ['Every fact shows where it came from and when it was checked.', 'No invented data: if we do not know, we say so.', 'No paywalls, no premium tier, no selling your data.', 'Your personal data follows Saudi PDPL principles: consent, export and deletion are yours.'],
+  about_founder_h: 'Founder', about_legal_h: 'Independence and trademarks',
+  about_legal: 'Certification names and logos belong to their owners and are used only to identify them. Curriculum content is summarised from official sources with attribution.'
+});
+Object.assign(T.ar, {
+  brandSub: 'مركز المعرفة في المشتريات وسلاسل الإمداد',
+  hero_eyebrow: 'ProcXpert · مجاني لكل متخصص في المشتريات وسلاسل الإمداد',
+  hero_title: 'طوّر مسيرتك في المشتريات وسلاسل الإمداد بمعرفة موثوقة.',
+  hero_lead: 'تجمع ProcXpert الشهادات المهنية والمناهج الرسمية وأخبار القطاع والأبحاث المحكّمة ودراسات الحالة الواقعية في مكان واحد وبلغتين، لمتخصصي المشتريات وسلاسل الإمداد في السعودية ومصر والخليج والعالم.',
+  k_offers: 'شهادة مدرجة', k_bodies: 'جهة مانحة', k_news: 'خبرًا هذا الشهر', k_research: 'بحثًا ودراسة حالة',
+  hero_b1: 'اعرف الشهادة الأنسب لخبرتك ووظيفتك', hero_b2: 'مناهج رسمية: CIPS وASCM وIPSCMI وغيرها', hero_b3: 'أخبار مقسمة حسب القطاع وتتحدث كل ساعتين', hero_b4: 'أحدث الأبحاث المحكّمة ودراسات حالة واقعية', hero_b5: 'بالعربي والإنجليزي، مجانًا وبدون اشتراكات',
+  cases_title: 'دراسات حالة واقعية', home_paths: 'ابدأ من هنا',
+  home_p_adv: 'جاوب على أسئلة قليلة واعرف أنسب الشهادات لك ومستواك في CIPS.', home_p_certs: 'كل الشهادات مقسمة حسب الجهة المانحة ومساري المشتريات وسلاسل الإمداد.', home_p_cur: 'مناهج تفصيلية وحدة بوحدة من الوثائق والصفحات الرسمية.',
+  home_p_lib: 'مقالات وأبحاث حسب الموضوع ودراسات حالة موثقة.', home_p_cmp: 'قارن بين الشهادات جنبًا إلى جنب بأوزانك الخاصة.', home_p_jobs: 'مؤشرات سوق العمل في المشتريات وسلاسل الإمداد.',
+  lib_lead: 'مقالات عملية، وأحدث الأبحاث المحكّمة حسب الموضوع، ودراسات حالة واقعية مع مصادرها.',
+  lib_t_articles: 'مقالات', lib_t_research: 'أبحاث علمية', lib_t_cases: 'دراسات حالة',
+  cases_lead: 'أحداث حقيقية موثقة علنًا. كل رقم مأخوذ من المصادر المرفقة، والدروس المستفادة تحليل من ProcXpert.',
+  cases_policy: 'دراسات الحالة تعتمد فقط على مصادر عامة يمكن التحقق منها، ومذكورة في آخر كل حالة. لو لاحظت خطأ، أخبرنا وسنصححه.',
+  case_sourced: 'موثقة بالمصادر', case_label: 'دراسة حالة', case_facts: 'ماذا حدث', case_lessons: 'دروس للمشتريات وسلاسل الإمداد',
+  res_lead: 'أحدث الأبحاث المحكّمة (آخر 12 شهرًا) حسب الموضوع، من فهرس OpenAlex المفتوح. استخدم أزرار الباحث العلمي من Google للبحث الأعمق.',
+  'rt_procurement': 'المشتريات', 'rt_supply-chain': 'سلاسل الإمداد', 'rt_ai-procurement': 'الذكاء الاصطناعي في المشتريات', 'rt_public-procurement': 'المشتريات الحكومية', 'rt_logistics': 'اللوجستيات', 'rt_risk-resilience': 'المخاطر والمرونة', 'rt_sustainability': 'الاستدامة',
+  res_scholar_ph: 'ابحث في الباحث العلمي من Google، مثلًا supplier selection AHP', res_scholar_btn: 'ابحث في Google Scholar', res_scholar_topic: 'هذا الموضوع على الباحث العلمي',
+  res_updated: 'آخر تحديث للقائمة', res_from: 'من', res_never: 'قائمة الأبحاث تمتلئ بعد أول تشغيل يومي.', res_failed: 'فشل آخر تحديث، نعرض القائمة السابقة',
+  res_cited: 'عدد الاستشهادات', res_oa: 'وصول مفتوح', res_paywall: 'من موقع الناشر', res_read_free: 'اقرأ النسخة المجانية', res_empty: 'لا توجد أبحاث لهذا الموضوع بعد', res_empty2: 'القائمة تتحدث يوميًا. حتى ذلك الحين استخدم زر الباحث العلمي بالأعلى.',
+  res_policy: 'نعرض العنوان والمؤلفين والمجلة والتاريخ ورابط DOI فقط، والبحث يفتح على موقع الناشر. الباحث العلمي من Google مرتبط برابط فقط ولا ننسخ منه، لأنه لا يوفر واجهة برمجية عامة ولا يسمح بالجمع الآلي.',
+  sec_procurement: 'المشتريات', 'sec_supply-chain': 'سلاسل الإمداد', sec_logistics: 'اللوجستيات والشحن', sec_tech: 'الذكاء الاصطناعي والتحول الرقمي', sec_risk: 'المخاطر والتجارة', sec_sustainability: 'الاستدامة', sec_mena: 'السعودية ومصر والخليج',
+  news_sector: 'القطاع', news_src_count: 'أخبار من {n} مصدرًا نشطًا.', admin_only: 'تظهر للمشرفين فقط',
+  type_case: 'دراسة حالة', type_paper: 'بحث علمي', 'pv_official-website': 'الموقع الرسمي',
+  about_h: 'عن ProcXpert',
+  about_lead: 'ProcXpert منصة معرفة مجانية وثنائية اللغة لمتخصصي المشتريات وسلاسل الإمداد. هدفها أن تجعل قراراتك المهنية وممارساتك اليومية أسهل وأدق، خصوصًا لمن يعمل في الأسواق العربية.',
+  about_body: [
+    'متخصصو المشتريات وسلاسل الإمداد يقضون ساعات في تجميع معلومات متفرقة: أي شهادة تناسبهم، ماذا يغطي الاختبار فعلًا، أي خبر يهمهم هذا الأسبوع، وماذا تقول الأبحاث. وكثير من هذه المعلومات بالإنجليزية فقط، أو قديمة، أو مكتوبة لبيع دورة.',
+    'ProcXpert تجمع كل ذلك في مكان واحد وبأمانة. تفاصيل الشهادات مأخوذة من وثائق ومواقع الجهات المانحة نفسها مع ذكر المصدر وتاريخ المراجعة. الأخبار تُجمع آليًا من مصادر عامة كل ساعتين ومقسمة حسب القطاع. الأبحاث من فهرس علمي مفتوح، ودراسات الحالة مبنية فقط على مصادر عامة يمكن التحقق منها.',
+    'المنصة مجانية وستظل مجانية للمستخدمين، ومستقلة: غير تابعة لأي جهة مانحة للشهادات أو مركز تدريب، ولا تتلقى منهم تمويلًا.'
+  ],
+  about_offer_h: 'ماذا تقدم المنصة',
+  about_offer: [
+    ['اختر شهادتك', 'استبيان قصير عن خبرتك ووظيفتك ومنطقتك يقترح عليك أنسب الشهادات ومستوى دخولك في CIPS.'],
+    ['الشهادات حسب الجهة المانحة', 'CIPS وASCM وISM وIPSCMI وغيرها، مقسمة إلى مساري المشتريات وسلاسل الإمداد، ولكل منها مصدره.'],
+    ['المناهج الرسمية', 'مناهج تفصيلية ونواتج تعلم وحدة بوحدة من الوثائق والصفحات الرسمية.'],
+    ['أخبار حسب القطاع', 'المشتريات، سلاسل الإمداد، اللوجستيات، الذكاء الاصطناعي، المخاطر والتجارة، الاستدامة، وأخبار السعودية ومصر والخليج، بالعربي والإنجليزي.'],
+    ['أبحاث ودراسات حالة', 'أحدث الأبحاث المحكّمة حسب الموضوع، واختصارات للباحث العلمي من Google، ودراسات حالة واقعية بدروس قابلة للتطبيق.'],
+    ['مؤشرات سوق العمل', 'معلومات عن الوظائف من مصادر مسموح بها، تتراكم مع الوقت.']
+  ],
+  about_prin_h: 'كيف نعمل',
+  about_prin: ['كل معلومة توضح مصدرها ومتى رُوجعت.', 'لا بيانات مختلقة: إذا لم نعرف، نقول ذلك.', 'لا اشتراكات مدفوعة ولا بيع لبياناتك.', 'بياناتك الشخصية تتبع مبادئ نظام حماية البيانات الشخصية السعودي: الموافقة والتصدير والحذف بيدك.'],
+  about_founder_h: 'المؤسس', about_legal_h: 'الاستقلالية والعلامات التجارية',
+  about_legal: 'أسماء الشهادات وشعاراتها ملك لأصحابها وتُستخدم للتعريف بها فقط. محتوى المناهج ملخص من المصادر الرسمية مع ذكرها.'
+});

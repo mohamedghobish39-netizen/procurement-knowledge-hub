@@ -1,4 +1,4 @@
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#111,#f2f2f2);--mute:light-dark(#5d5d5d,#a8a8a8);--line:light-dark(#dedede,#2c2c2c);--soft:light-dark(#f3f3f3,#181818);--red:#e4002b;--redink:light-dark(#c20025,#ff4d6a);--ok:light-dark(#0b7a3b,#4ccf84);--warn:light-dark(#9a5b00,#f3b34a);--info:light-dark(#2453a6,#87aef5);
+:root{color-scheme:light dark;--bg:light-dark(#fbfbf6,#121211);--ink:light-dark(#2b2a28,#f0f0e8);--mute:light-dark(#5c5b57,#a9a8a0);--line:light-dark(#e2e1d6,#2e2d2a);--soft:light-dark(#f3f3e8,#1b1b19);--red:#079f56;--redink:light-dark(#067a42,#3fd08a);--ok:light-dark(#0b7a3b,#4ccf84);--warn:light-dark(#9a5b00,#f3b34a);--info:light-dark(#2453a6,#87aef5);--charcoal:#343331;--cream:#f5f5e9;
 --f:'Archivo','IBM Plex Sans Arabic',system-ui,sans-serif}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 :root[lang=ar]{--f:'IBM Plex Sans Arabic','Archivo',system-ui,sans-serif}
@@ -151,3 +151,24 @@ ol.picks{list-style:none;padding:0;display:grid;gap:14px}ol.picks .card ul{margi
 .gate{max-width:720px}.gate-list{margin:18px 0;padding-inline-start:20px;line-height:1.9}
 nav.main .lock{font-size:11px;opacity:.6}
 .cipsrec{border-inline-start:4px solid var(--red);margin:12px 0}.cipsrec p{margin:4px 0 0}
+
+/* v0.6 brand */
+.btn:hover{background:var(--red);border-color:var(--red);color:#fff}
+.logo img{height:34px;width:auto;display:block}
+.logo .logo-sub{font-size:13px;font-weight:600;color:var(--mute);border-inline-start:2px solid var(--red);padding-inline-start:10px;max-width:12em;line-height:1.2}
+@media(max-width:860px){.logo .logo-sub{display:none}}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--redink);margin-bottom:10px}
+.brandcard{background:var(--soft);border:1px solid var(--line);border-top:6px solid var(--red);padding:28px}
+.brandcard img{width:100%;max-width:360px;height:auto;display:block;margin:6px auto 18px}
+ul.ticks{list-style:none;padding:0;margin:0}ul.ticks li{position:relative;padding:8px 0;padding-inline-start:28px;border-top:1px solid var(--line)}ul.ticks li:first-child{border-top:0}
+ul.ticks li::before{content:"";position:absolute;inset-inline-start:2px;top:13px;width:12px;height:7px;border-left:3px solid var(--red);border-bottom:3px solid var(--red);transform:rotate(-45deg)}
+.pathcard{text-decoration:none;display:block;border-top:4px solid var(--red)}.pathcard:hover{background:var(--soft);color:inherit}
+.tabs{display:flex;gap:0;border-bottom:2px solid var(--line);margin:18px 0}
+.tab{min-height:46px;padding:10px 18px;border:0;background:none;font-weight:700;cursor:pointer;border-bottom:4px solid transparent;margin-bottom:-2px}
+.tab[aria-selected=true]{border-bottom-color:var(--red);color:var(--redink)}
+form.scholar{gap:0;margin:12px 0;max-width:640px}form.scholar input{flex:1;border-inline-end:0}form.scholar .btn{border-radius:0}
+ol.papers{padding:0;list-style:none;margin:0}ol.papers li{padding:14px 0;border-top:1px solid var(--line);display:grid;gap:4px}
+.chips.sectors .chip b{font-weight:600;color:var(--mute);margin-inline-start:4px}
+.about-logo{width:260px;height:auto;margin:34px 0 10px}
+.founder{display:flex;gap:20px;align-items:flex-start;flex-wrap:wrap}.founder img{width:160px;height:160px;object-fit:cover;border:4px solid var(--red)}
+.hero h1{font-size:clamp(32px,4.2vw,48px)}

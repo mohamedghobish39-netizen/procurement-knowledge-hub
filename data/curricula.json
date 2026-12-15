@@ -3130,13 +3130,14 @@
    "cert": "cipp",
    "org": "IPSCMI",
    "name": "CIPP Certification Body of Knowledge",
-   "version": "Not stated",
+   "version": "ipscmi.org, checked 2026-12-15",
    "provenance": {
-    "kind": "owner-pasted-text",
-    "document": "Pasted text labelled \"CIPP Certification BOK\"",
-    "receivedFrom": "Project owner",
-    "received": "2026-12-14",
-    "note": "Presented as the certifying body's body of knowledge. Source page and date not supplied; verify against IPSCMI."
+    "kind": "official-website",
+    "document": "IPSCMI official website: https://www.ipscmi.org/Purchasing/CIPP/",
+    "url": "https://www.ipscmi.org/Purchasing/CIPP/",
+    "receivedFrom": "ipscmi.org (read by ProcXpert)",
+    "received": "2026-12-15",
+    "note": "Checked against the official page on 2026-12-15. Fees are not published on the page; contact IPSCMI."
    },
    "modules": [
     {
@@ -3519,6 +3520,13 @@
       }
      ]
     }
+   ],
+   "facts": [
+    "Level 1 of the Purchasing Management Series (CIPP → CIPM → CIPC).",
+    "Audience: current and future purchasing professionals.",
+    "Eligibility: AA degree OR more than three years of experience in purchasing/supply chain management.",
+    "Exam: 80-question multiple-choice, 3 hours, based on the International Purchasing Management Body of Knowledge (IPMBOK).",
+    "Fees and pass mark: not stated on the page."
    ]
   },
   {
@@ -3526,23 +3534,20 @@
    "cert": "cipm",
    "org": "IPSCMI",
    "name": "CIPM Certification Body of Knowledge",
-   "version": "Not stated",
+   "version": "ipscmi.org, checked 2026-12-15",
    "provenance": {
-    "kind": "owner-pasted-text",
-    "document": "Pasted text labelled \"CIPM Certification BOK\"",
-    "receivedFrom": "Project owner",
-    "received": "2026-12-14",
-    "note": "Topic list only. Verify against IPSCMI."
+    "kind": "official-website",
+    "document": "IPSCMI official website: https://www.ipscmi.org/Purchasing/CIPM/",
+    "url": "https://www.ipscmi.org/Purchasing/CIPM/",
+    "receivedFrom": "ipscmi.org (read by ProcXpert)",
+    "received": "2026-12-15",
+    "note": "Checked against the official page on 2026-12-15. Fees are not published on the page; contact IPSCMI."
    },
    "modules": [
     {
      "code": "CIPM-BOK",
      "title": "Body of knowledge topics",
      "los": [
-      {
-       "no": "86",
-       "text": "Measure supplier performance using rating systems and/or predetermined standards. \" .....     CIPM \"Certification BOK"
-      },
       {
        "no": "1",
        "text": "Differences: Domestic and Global Purchasing"
@@ -3697,6 +3702,13 @@
       }
      ]
     }
+   ],
+   "facts": [
+    "Level 2 (advanced) of the Purchasing Management Series.",
+    "Eligibility: AA degree OR more than three years of experience in purchasing/supply chain management, plus CIPP or equivalent.",
+    "Exam: 80-question multiple-choice, 3 hours, based on IPMBOK.",
+    "Focus: global sourcing, total landed cost, international contracts, payment and currency risk, Incoterms and shipping documents, cross-cultural negotiation.",
+    "Fees and pass mark: not stated on the page."
    ]
   },
   {
@@ -3704,13 +3716,14 @@
    "cert": "cipc",
    "org": "IPSCMI",
    "name": "CIPC Program Outline",
-   "version": "Not stated",
+   "version": "ipscmi.org, checked 2026-12-15",
    "provenance": {
-    "kind": "owner-pasted-text",
-    "document": "Pasted CIPC programme description",
-    "receivedFrom": "Project owner",
-    "received": "2026-12-14",
-    "note": "Stated requirements: AA degree or 3+ years in business; CIPM or equivalent; 3-hour exam on the IPCBOK. Verify against IPSCMI."
+    "kind": "official-website",
+    "document": "IPSCMI official website: https://www.ipscmi.org/Purchasing/CIPC/",
+    "url": "https://www.ipscmi.org/Purchasing/CIPC/",
+    "receivedFrom": "ipscmi.org (read by ProcXpert)",
+    "received": "2026-12-15",
+    "note": "Checked against the official page on 2026-12-15. Fees are not published on the page; contact IPSCMI."
    },
    "modules": [
     {
@@ -3866,6 +3879,12 @@
      "title": "Depth in Specialist Technical/Professional Skills",
      "los": []
     }
+   ],
+   "facts": [
+    "Level 3, the highest level of the Purchasing Management Series.",
+    "Who should attend: purchasing, materials and supply chain professionals; business and contract managers; import-export dealers; international marketing and sales staff; anyone training in international purchasing consulting.",
+    "Eligibility: AA degree OR more than three years of business experience, plus CIPM or equivalent.",
+    "Exam: 3-hour multiple-choice. Requirements must be completed within a five-year maximum."
    ]
   },
   {
@@ -3873,13 +3892,14 @@
    "cert": "ciscp",
    "org": "IPSCMI",
    "name": "CISCP Modules",
-   "version": "Not stated",
+   "version": "ipscmi.org, checked 2026-12-15",
    "provenance": {
-    "kind": "owner-pasted-text",
-    "document": "Pasted text \"Modules for CISCP Certification\"",
-    "receivedFrom": "Project owner",
-    "received": "2026-12-14",
-    "note": "Module titles and first sentence of each description. Verify against IPSCMI."
+    "kind": "official-website",
+    "document": "IPSCMI official website: https://www.ipscmi.org/Supplychain/CISCP/",
+    "url": "https://www.ipscmi.org/Supplychain/CISCP/",
+    "receivedFrom": "ipscmi.org (read by ProcXpert)",
+    "received": "2026-12-15",
+    "note": "Checked against the official page on 2026-12-15. Fees are not published on the page; contact IPSCMI."
    },
    "modules": [
     {
@@ -3924,6 +3944,12 @@
      "summary": "The Module covers the relationship between supply chain/logistics strategy and the structure of the organization; the influence of organizational structure on supply chain/logistics performance; and the changing appearance of logistics and ",
      "los": []
     }
+   ],
+   "facts": [
+    "Level 1 (entry) of the Supply Chain Management Series (CISCP → CISCM → CISCC).",
+    "Eligibility: AA degree OR more than three years of experience in purchasing/supply chain management.",
+    "Exam: 80-question multiple-choice, 3 hours.",
+    "Fees and pass mark: not stated on the page."
    ]
   },
   {
@@ -3931,13 +3957,14 @@
    "cert": "ciscm",
    "org": "IPSCMI",
    "name": "CISCM Modules",
-   "version": "Not stated",
+   "version": "ipscmi.org, checked 2026-12-15",
    "provenance": {
-    "kind": "owner-pasted-text",
-    "document": "Pasted text \"Modules for CISCM Certification\"",
-    "receivedFrom": "Project owner",
-    "received": "2026-12-14",
-    "note": "Verify against IPSCMI."
+    "kind": "official-website",
+    "document": "IPSCMI official website: https://www.ipscmi.org/Supplychain/CISCM/",
+    "url": "https://www.ipscmi.org/Supplychain/CISCM/",
+    "receivedFrom": "ipscmi.org (read by ProcXpert)",
+    "received": "2026-12-15",
+    "note": "Checked against the official page on 2026-12-15. Fees are not published on the page; contact IPSCMI."
    },
    "modules": [
     {
@@ -4144,6 +4171,12 @@
       }
      ]
     }
+   ],
+   "facts": [
+    "Level 2 (advanced) of the Supply Chain Management Series.",
+    "Who should attend: supply chain professionals, managers, officers and directors growing into senior management.",
+    "Eligibility: AA degree OR more than three years of experience in purchasing/supply chain management, plus CISCP or equivalent.",
+    "Exam: 80-question multiple-choice, 3 hours, on the International Supply Chain Management Body of Knowledge."
    ]
   },
   {
@@ -4151,13 +4184,14 @@
    "cert": "ciscc",
    "org": "IPSCMI",
    "name": "CISCC Program Outline",
-   "version": "Not stated",
+   "version": "ipscmi.org, checked 2026-12-15",
    "provenance": {
-    "kind": "owner-pasted-text",
-    "document": "Pasted CISCC programme description",
-    "receivedFrom": "Project owner",
-    "received": "2026-12-14",
-    "note": "Prerequisite stated: CISCM or equivalent. Verify against IPSCMI."
+    "kind": "official-website",
+    "document": "IPSCMI official website: https://www.ipscmi.org/Supplychain/CISCC/",
+    "url": "https://www.ipscmi.org/Supplychain/CISCC/",
+    "receivedFrom": "ipscmi.org (read by ProcXpert)",
+    "received": "2026-12-15",
+    "note": "Checked against the official page on 2026-12-15. Fees are not published on the page; contact IPSCMI."
    },
    "modules": [
     {
@@ -4205,6 +4239,12 @@
      "title": "Personal and interpersonal attributes of a management consultant",
      "los": []
     }
+   ],
+   "facts": [
+    "Level 3, the highest level of the Supply Chain Management Series.",
+    "Who should attend: supply chain professionals who want to consult or teach outside their own employer.",
+    "Eligibility: CISCM or equivalent.",
+    "Exam format: not stated on the page."
    ]
   },
   {
@@ -4693,6 +4733,728 @@
        "text": "تحليل البيانات لتطوير الأداء"
       }
      ]
+    }
+   ]
+  },
+  {
+   "id": "ipscmi-x-ciccm",
+   "cert": "ciccm",
+   "org": "IPSCMI",
+   "name": "Certified International Commercial Contracts Manager (CICCM)",
+   "version": "ipscmi.org, checked 2026-12-15",
+   "provenance": {
+    "kind": "official-website",
+    "document": "IPSCMI official website: https://www.ipscmi.org/Other_Certifications/CICCM/",
+    "url": "https://www.ipscmi.org/Other_Certifications/CICCM/",
+    "receivedFrom": "ipscmi.org (read by ProcXpert)",
+    "received": "2026-12-15",
+    "note": "Module headings from the official page. Fees are not published unless stated."
+   },
+   "facts": [
+    "Purpose: Contract management in international commercial settings, from preparation through administration.",
+    "Who should attend: US and international business practitioners building commercial contract skills.",
+    "Eligibility: AA degree OR 3+ years of business experience.",
+    "Exam: 3-hour proctored multiple-choice exam on the ICCMBOK."
+   ],
+   "modules": [
+    {
+     "code": "CICCM-1",
+     "title": "Contract Planning (Contract Initiation)",
+     "los": []
+    },
+    {
+     "code": "CICCM-2",
+     "title": "Bid Phase",
+     "los": []
+    },
+    {
+     "code": "CICCM-3",
+     "title": "Development Phase",
+     "los": []
+    },
+    {
+     "code": "CICCM-4",
+     "title": "Negotiate Phase",
+     "los": []
+    },
+    {
+     "code": "CICCM-5",
+     "title": "Manage Phase",
+     "los": []
+    },
+    {
+     "code": "CICCM-6",
+     "title": "Advanced Topics",
+     "los": []
+    }
+   ]
+  },
+  {
+   "id": "ipscmi-x-cipn",
+   "cert": "cipn",
+   "org": "IPSCMI",
+   "name": "Certified International Professional Negotiator (CIPN)",
+   "version": "ipscmi.org, checked 2026-12-15",
+   "provenance": {
+    "kind": "official-website",
+    "document": "IPSCMI official website: https://www.ipscmi.org/Other_Certifications/CIPN/",
+    "url": "https://www.ipscmi.org/Other_Certifications/CIPN/",
+    "receivedFrom": "ipscmi.org (read by ProcXpert)",
+    "received": "2026-12-15",
+    "note": "Module headings from the official page. Fees are not published unless stated."
+   },
+   "facts": [
+    "Purpose: International business negotiation skills.",
+    "Who should attend: Negotiation managers, import-export dealers, global purchasers, international sales and marketing staff.",
+    "Eligibility: AA degree OR 3+ years of business negotiation experience.",
+    "Exam: 3-hour exam on the Body of Negotiation Knowledge (6-course programme)."
+   ],
+   "modules": [
+    {
+     "code": "CIPN-1",
+     "title": "Introduction",
+     "los": []
+    },
+    {
+     "code": "CIPN-2",
+     "title": "Distributive & Integrative Negotiation",
+     "los": []
+    },
+    {
+     "code": "CIPN-3",
+     "title": "Individual Differences",
+     "los": []
+    },
+    {
+     "code": "CIPN-4",
+     "title": "Global Negotiation",
+     "los": []
+    },
+    {
+     "code": "CIPN-5",
+     "title": "Science of Negotiation",
+     "los": []
+    },
+    {
+     "code": "CIPN-6",
+     "title": "Negotiation Tactics",
+     "los": []
+    },
+    {
+     "code": "CIPN-7",
+     "title": "Managing Conflicts",
+     "los": []
+    },
+    {
+     "code": "CIPN-8",
+     "title": "E-Negotiation",
+     "los": []
+    }
+   ]
+  },
+  {
+   "id": "ipscmi-x-citlp",
+   "cert": "citlp",
+   "org": "IPSCMI",
+   "name": "Certified International Trade, Shipping & Logistics Professional (CITLP)",
+   "version": "ipscmi.org, checked 2026-12-15",
+   "provenance": {
+    "kind": "official-website",
+    "document": "IPSCMI official website: https://www.ipscmi.org/Other_Certifications/CITLP/",
+    "url": "https://www.ipscmi.org/Other_Certifications/CITLP/",
+    "receivedFrom": "ipscmi.org (read by ProcXpert)",
+    "received": "2026-12-15",
+    "note": "Module headings from the official page. Fees are not published unless stated."
+   },
+   "facts": [
+    "Purpose: Logistics and supply chain certification aimed at India, the Middle East, Asia Pacific and North Africa.",
+    "Who should attend: Officers, junior managers and executives without formal training in international trade and shipping.",
+    "Eligibility: not stated on the page.",
+    "Exam: not stated on the page."
+   ],
+   "modules": [
+    {
+     "code": "CITLP-1",
+     "title": "Logistics and Supply Chain History & Concepts",
+     "los": []
+    },
+    {
+     "code": "CITLP-2",
+     "title": "International Trade",
+     "los": []
+    },
+    {
+     "code": "CITLP-3",
+     "title": "Forecasting",
+     "los": []
+    },
+    {
+     "code": "CITLP-4",
+     "title": "Inventory Management",
+     "los": []
+    },
+    {
+     "code": "CITLP-5",
+     "title": "Purchasing, Negotiating Skills",
+     "los": []
+    }
+   ]
+  },
+  {
+   "id": "ipscmi-x-cism",
+   "cert": "cism",
+   "org": "IPSCMI",
+   "name": "Certified International Sourcing Manager (CISM)",
+   "version": "ipscmi.org, checked 2026-12-15",
+   "provenance": {
+    "kind": "official-website",
+    "document": "IPSCMI official website: https://www.ipscmi.org/Other_Certifications/CISM/",
+    "url": "https://www.ipscmi.org/Other_Certifications/CISM/",
+    "receivedFrom": "ipscmi.org (read by ProcXpert)",
+    "received": "2026-12-15",
+    "note": "Module headings from the official page. Fees are not published unless stated."
+   },
+   "facts": [
+    "Purpose: Modern sourcing tools, supplier relationships, cost reduction and global sourcing.",
+    "Eligibility: not stated on the page.",
+    "Exam: 80-question multiple-choice exam, online."
+   ],
+   "modules": [
+    {
+     "code": "CISM-1",
+     "title": "Evolution of corporate role / strategic planning",
+     "los": []
+    },
+    {
+     "code": "CISM-2",
+     "title": "Strategic Sourcing",
+     "los": []
+    },
+    {
+     "code": "CISM-3",
+     "title": "Supplier Relationship Management",
+     "los": []
+    },
+    {
+     "code": "CISM-4",
+     "title": "Advanced Cost Management Techniques",
+     "los": []
+    }
+   ]
+  },
+  {
+   "id": "ipscmi-x-ciwim",
+   "cert": "ciwim",
+   "org": "IPSCMI",
+   "name": "Certified International Warehouse and Inventory Manager (CIWIM)",
+   "version": "ipscmi.org, checked 2026-12-15",
+   "provenance": {
+    "kind": "official-website",
+    "document": "IPSCMI official website: https://www.ipscmi.org/Other_Certifications/CIWIM/",
+    "url": "https://www.ipscmi.org/Other_Certifications/CIWIM/",
+    "receivedFrom": "ipscmi.org (read by ProcXpert)",
+    "received": "2026-12-15",
+    "note": "Module headings from the official page. Fees are not published unless stated."
+   },
+   "facts": [
+    "Purpose: Warehouse and inventory operations, processes and strategy in a global supply chain.",
+    "Who should attend: Plant, materials, distribution and logistics managers; purchasing and shipping staff; stores and warehouse staff; freight forwarders.",
+    "Eligibility: not stated on the page.",
+    "Exam: not stated on the page."
+   ],
+   "modules": [
+    {
+     "code": "CIWIM-1",
+     "title": "Warehouse Operational Principles",
+     "los": []
+    },
+    {
+     "code": "CIWIM-2",
+     "title": "Warehouse Technology",
+     "los": []
+    },
+    {
+     "code": "CIWIM-3",
+     "title": "Inventory Management Principles",
+     "los": []
+    },
+    {
+     "code": "CIWIM-4",
+     "title": "Stock Control, Verification and Reporting",
+     "los": []
+    },
+    {
+     "code": "CIWIM-5",
+     "title": "Human Resource Management",
+     "los": []
+    }
+   ]
+  },
+  {
+   "id": "ipscmi-x-csqm",
+   "cert": "csqm",
+   "org": "IPSCMI",
+   "name": "Certified Supplier Quality Manager (CSQM)",
+   "version": "ipscmi.org, checked 2026-12-15",
+   "provenance": {
+    "kind": "official-website",
+    "document": "IPSCMI official website: https://www.ipscmi.org/Other_Certifications/CSQM/",
+    "url": "https://www.ipscmi.org/Other_Certifications/CSQM/",
+    "receivedFrom": "ipscmi.org (read by ProcXpert)",
+    "received": "2026-12-15",
+    "note": "Module headings from the official page. Fees are not published unless stated."
+   },
+   "facts": [
+    "Purpose: Supplier quality: selection, development, audits and relationships.",
+    "Eligibility: not stated on the page.",
+    "Exam: not stated on the page."
+   ],
+   "modules": [
+    {
+     "code": "CSQM-1",
+     "title": "Development and conceptual change of supplier quality management",
+     "los": []
+    },
+    {
+     "code": "CSQM-2",
+     "title": "Development process of suppliers (introducing new suppliers)",
+     "los": []
+    },
+    {
+     "code": "CSQM-3",
+     "title": "Supplier selection management",
+     "los": []
+    },
+    {
+     "code": "CSQM-4",
+     "title": "Early-stage project development and batch management",
+     "los": []
+    },
+    {
+     "code": "CSQM-5",
+     "title": "Dynamic performance assessment and strategic partnership with suppliers",
+     "los": []
+    },
+    {
+     "code": "CSQM-6",
+     "title": "Supplier auditing and related skills",
+     "los": []
+    }
+   ]
+  },
+  {
+   "id": "ipscmi-x-cmpo",
+   "cert": "cmpo",
+   "org": "IPSCMI",
+   "name": "Certified Manager of Production Operation (CMPO)",
+   "version": "ipscmi.org, checked 2026-12-15",
+   "provenance": {
+    "kind": "official-website",
+    "document": "IPSCMI official website: https://www.ipscmi.org/Other_Certifications/CMPO/",
+    "url": "https://www.ipscmi.org/Other_Certifications/CMPO/",
+    "receivedFrom": "ipscmi.org (read by ProcXpert)",
+    "received": "2026-12-15",
+    "note": "Module headings from the official page. Fees are not published unless stated."
+   },
+   "facts": [
+    "Purpose: Production and inventory planning skills.",
+    "Eligibility: AA degree OR 3+ years of business experience.",
+    "Exam: 80-question multiple-choice, 3 hours, on the Production Operation Body of Knowledge. Page lists $50 testing and $220 certification fees."
+   ],
+   "modules": [
+    {
+     "code": "CMPO-1",
+     "title": "Basics of Supply Chain Management",
+     "los": []
+    },
+    {
+     "code": "CMPO-2",
+     "title": "Master Planning",
+     "los": []
+    },
+    {
+     "code": "CMPO-3",
+     "title": "Detailed Scheduling and Planning",
+     "los": []
+    },
+    {
+     "code": "CMPO-4",
+     "title": "Production Activity Control",
+     "los": []
+    },
+    {
+     "code": "CMPO-5",
+     "title": "Strategic Management of Resources",
+     "los": []
+    },
+    {
+     "code": "CMPO-6",
+     "title": "Material and Capacity Requirements",
+     "los": []
+    },
+    {
+     "code": "CMPO-7",
+     "title": "Just-In-Time (JIT) Manufacturing",
+     "los": []
+    },
+    {
+     "code": "CMPO-8",
+     "title": "Manufacturing Systems and Technologies",
+     "los": []
+    },
+    {
+     "code": "CMPO-9",
+     "title": "Inventory Control",
+     "los": []
+    }
+   ]
+  },
+  {
+   "id": "ipscmi-x-ciccpa",
+   "cert": "ciccpa",
+   "org": "IPSCMI",
+   "name": "Certified International Contract Cost/Price Analyst (CICCPA)",
+   "version": "ipscmi.org, checked 2026-12-15",
+   "provenance": {
+    "kind": "official-website",
+    "document": "IPSCMI official website: https://www.ipscmi.org/Other_Certifications/CICCPA/",
+    "url": "https://www.ipscmi.org/Other_Certifications/CICCPA/",
+    "receivedFrom": "ipscmi.org (read by ProcXpert)",
+    "received": "2026-12-15",
+    "note": "Module headings from the official page. Fees are not published unless stated."
+   },
+   "facts": [
+    "Purpose: Cost estimating and contract pricing: should-cost, fair price, protecting buyer and seller.",
+    "Eligibility: not stated on the page.",
+    "Exam: not stated on the page."
+   ],
+   "modules": [
+    {
+     "code": "CICCPA-1",
+     "title": "Cost Estimation: Methods, Processes, and Sources of Risk",
+     "los": []
+    },
+    {
+     "code": "CICCPA-2",
+     "title": "Cost Estimating Fundamentals",
+     "los": []
+    },
+    {
+     "code": "CICCPA-3",
+     "title": "Cost Analysis: Tools and Techniques",
+     "los": []
+    },
+    {
+     "code": "CICCPA-4",
+     "title": "Profit Analysis: Tools and Techniques",
+     "los": []
+    },
+    {
+     "code": "CICCPA-5",
+     "title": "Contract Pricing: Strategies, Methods, and Best Practices",
+     "los": []
+    },
+    {
+     "code": "CICCPA-6",
+     "title": "Fixed Price and Cost Reimbursement Pricing Arrangements",
+     "los": []
+    },
+    {
+     "code": "CICCPA-7",
+     "title": "Time and Materials and Labor-Hour Pricing Arrangements",
+     "los": []
+    },
+    {
+     "code": "CICCPA-8",
+     "title": "Price Analysis: Tools, Techniques, and Best Practices",
+     "los": []
+    }
+   ]
+  },
+  {
+   "id": "ipscmi-x-pmppc",
+   "cert": "pmppc",
+   "org": "IPSCMI",
+   "name": "Project Management Professional in Procurement and Contracting (PMPPC)",
+   "version": "ipscmi.org, checked 2026-12-15",
+   "provenance": {
+    "kind": "official-website",
+    "document": "IPSCMI official website: https://www.ipscmi.org/Other_Certifications/PMPPC/",
+    "url": "https://www.ipscmi.org/Other_Certifications/PMPPC/",
+    "receivedFrom": "ipscmi.org (read by ProcXpert)",
+    "received": "2026-12-15",
+    "note": "Module headings from the official page. Fees are not published unless stated."
+   },
+   "facts": [
+    "Purpose: Project management applied to procurement and contract management.",
+    "Eligibility: not stated on the page.",
+    "Exam: not stated on the page."
+   ],
+   "modules": [
+    {
+     "code": "PMPPC-1",
+     "title": "Introduction to Project Management",
+     "los": []
+    },
+    {
+     "code": "PMPPC-2",
+     "title": "Project Initiation",
+     "los": []
+    },
+    {
+     "code": "PMPPC-3",
+     "title": "Project Planning",
+     "los": []
+    },
+    {
+     "code": "PMPPC-4",
+     "title": "Project Execution",
+     "los": []
+    },
+    {
+     "code": "PMPPC-5",
+     "title": "Project Monitoring and Control",
+     "los": []
+    },
+    {
+     "code": "PMPPC-6",
+     "title": "Project Closing",
+     "los": []
+    }
+   ]
+  },
+  {
+   "id": "ipscmi-x-cipa",
+   "cert": "cipa",
+   "org": "IPSCMI",
+   "name": "Certified International Procurement Auditor (CIPA)",
+   "version": "ipscmi.org, checked 2026-12-15",
+   "provenance": {
+    "kind": "official-website",
+    "document": "IPSCMI official website: https://www.ipscmi.org/Other_Certifications/CIPA/",
+    "url": "https://www.ipscmi.org/Other_Certifications/CIPA/",
+    "receivedFrom": "ipscmi.org (read by ProcXpert)",
+    "received": "2026-12-15",
+    "note": "Module headings from the official page. Fees are not published unless stated."
+   },
+   "facts": [
+    "Purpose: Procurement audit theory and practice.",
+    "Eligibility: not stated on the page.",
+    "Exam: 80-question multiple-choice exam after the course."
+   ],
+   "modules": [
+    {
+     "code": "CIPA-1",
+     "title": "Introduction",
+     "los": []
+    },
+    {
+     "code": "CIPA-2",
+     "title": "Procurement Audit Flowchart",
+     "los": []
+    },
+    {
+     "code": "CIPA-3",
+     "title": "Planning and Organizing the Audit",
+     "los": []
+    },
+    {
+     "code": "CIPA-4",
+     "title": "Conducting the Audit",
+     "los": []
+    },
+    {
+     "code": "CIPA-5",
+     "title": "Leading & Controlling the Audit Team",
+     "los": []
+    }
+   ]
+  },
+  {
+   "id": "ipscmi-x-cicm",
+   "cert": "cicm",
+   "org": "IPSCMI",
+   "name": "Certified International Category Manager (CICM)",
+   "version": "ipscmi.org, checked 2026-12-15",
+   "provenance": {
+    "kind": "official-website",
+    "document": "IPSCMI official website: https://www.ipscmi.org/Other_Certifications/CICM/",
+    "url": "https://www.ipscmi.org/Other_Certifications/CICM/",
+    "receivedFrom": "ipscmi.org (read by ProcXpert)",
+    "received": "2026-12-15",
+    "note": "Module headings from the official page. Fees are not published unless stated."
+   },
+   "facts": [
+    "Purpose: Category management tools for procurement and sourcing.",
+    "Eligibility: not stated on the page.",
+    "Exam: 80-question multiple-choice exam at the end of the course."
+   ],
+   "modules": [
+    {
+     "code": "CICM-1",
+     "title": "Introducing category management",
+     "los": []
+    },
+    {
+     "code": "CICM-2",
+     "title": "The principles of category management",
+     "los": []
+    },
+    {
+     "code": "CICM-3",
+     "title": "The stages of category management",
+     "los": []
+    },
+    {
+     "code": "CICM-4",
+     "title": "Stage 1: Initiation",
+     "los": []
+    },
+    {
+     "code": "CICM-5",
+     "title": "Stage 2: Insight",
+     "los": []
+    },
+    {
+     "code": "CICM-6",
+     "title": "Stage 3: Innovation",
+     "los": []
+    },
+    {
+     "code": "CICM-7",
+     "title": "Stage 4: Implementation",
+     "los": []
+    },
+    {
+     "code": "CICM-8",
+     "title": "Stage 5: Improvement",
+     "los": []
+    },
+    {
+     "code": "CICM-9",
+     "title": "Making category management happen",
+     "los": []
+    },
+    {
+     "code": "CICM-10",
+     "title": "What the future holds",
+     "los": []
+    }
+   ]
+  },
+  {
+   "id": "ipscmi-x-caipscm",
+   "cert": "caipscm",
+   "org": "IPSCMI",
+   "name": "Certified in Artificial Intelligence in Procurement and Supply Chain Management (CAIPSCM)",
+   "version": "ipscmi.org, checked 2026-12-15",
+   "provenance": {
+    "kind": "official-website",
+    "document": "IPSCMI official website: https://www.ipscmi.org/Other_Certifications/CAIPSCM/",
+    "url": "https://www.ipscmi.org/Other_Certifications/CAIPSCM/",
+    "receivedFrom": "ipscmi.org (read by ProcXpert)",
+    "received": "2026-12-15",
+    "note": "Module headings from the official page. Fees are not published unless stated."
+   },
+   "facts": [
+    "Purpose: Applying AI in procurement, inventory, transport, forecasting and risk, with hands-on practice.",
+    "Who should attend: Mid-to-senior procurement and supply chain leaders, planners, digital transformation leads, consultants and researchers.",
+    "Eligibility: not stated on the page.",
+    "Exam: not stated on the page."
+   ],
+   "modules": [
+    {
+     "code": "CAIPSCM-1",
+     "title": "Foundations of AI in Procurement and SCM",
+     "los": []
+    },
+    {
+     "code": "CAIPSCM-2",
+     "title": "The Automation of Work and the Future of Jobs",
+     "los": []
+    },
+    {
+     "code": "CAIPSCM-3",
+     "title": "The Automation of Procurement",
+     "los": []
+    },
+    {
+     "code": "CAIPSCM-4",
+     "title": "Procurement Analytics and Data-Driven Decision Making",
+     "los": []
+    },
+    {
+     "code": "CAIPSCM-5",
+     "title": "Fundamentals of AI in Logistics and SCM",
+     "los": []
+    },
+    {
+     "code": "CAIPSCM-6",
+     "title": "Impact of AI on Supply Chain Management and Capstone Concepts",
+     "los": []
+    }
+   ]
+  },
+  {
+   "id": "ipscmi-x-cobafp",
+   "cert": "cobaf-p",
+   "org": "IPSCMI",
+   "name": "Certified Operational Business Accounting & Finance - Procurement (COBAF-P)",
+   "version": "ipscmi.org, checked 2026-12-15",
+   "provenance": {
+    "kind": "official-website",
+    "document": "IPSCMI official website: https://www.ipscmi.org/Other_Certifications/COBAF_P/",
+    "url": "https://www.ipscmi.org/Other_Certifications/COBAF_P/",
+    "receivedFrom": "ipscmi.org (read by ProcXpert)",
+    "received": "2026-12-15",
+    "note": "Module headings from the official page. Fees are not published unless stated."
+   },
+   "facts": [
+    "Purpose: Accounting and finance skills for managing purchasing operations internationally.",
+    "Who should attend: Current and future purchasing managers.",
+    "Eligibility: 3+ years of procurement or supply chain experience and an associate degree or higher.",
+    "Exam: 3-hour exam after training."
+   ],
+   "modules": [
+    {
+     "code": "COBAF-P-1",
+     "title": "Introduction and Overview; Terms & Concepts",
+     "los": []
+    },
+    {
+     "code": "COBAF-P-2",
+     "title": "Financial Reports; Posting to Ledgers",
+     "los": []
+    },
+    {
+     "code": "COBAF-P-3",
+     "title": "Cash Flow; Working Capital",
+     "los": []
+    },
+    {
+     "code": "COBAF-P-4",
+     "title": "Measuring Supplier Financials (tools & techniques; outcomes)",
+     "los": []
+    },
+    {
+     "code": "COBAF-P-5",
+     "title": "Balanced Scorecard; Capital Budgeting",
+     "los": []
+    },
+    {
+     "code": "COBAF-P-6",
+     "title": "Cost Estimating; Cost Reduction; Cost Volume Profit Analysis",
+     "los": []
+    },
+    {
+     "code": "COBAF-P-7",
+     "title": "Price and Cost Analysis",
+     "los": []
+    },
+    {
+     "code": "COBAF-P-8",
+     "title": "Make or Buy; Price Index Analysis; Total Landed Cost",
+     "los": []
     }
    ]
   }

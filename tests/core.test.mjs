@@ -71,7 +71,7 @@ test('data integrity: no certification shows unverified fees; every record has a
   const cur = JSON.parse(readFileSync(new URL('../data/curricula.json', import.meta.url)));
   const pids = new Set(cur.programmes.map(p => p.id));
   for (const c of certs) for (const id of c.curricula || []) assert.ok(pids.has(id), `${c.id} -> ${id}`);
-  for (const p of cur.programmes) { assert.ok(['official-document','official-webpage-screenshot','owner-pasted-text','training-provider-outline'].includes(p.provenance.kind), p.id); assert.ok(p.modules.length, p.id); for (const m of p.modules) for (const l of m.los) assert.ok(l.text && l.text.length > 2, `${p.id} ${m.code} ${l.no}`); }
+  for (const p of cur.programmes) { assert.ok(['official-document','official-website','official-webpage-screenshot','owner-pasted-text','training-provider-outline'].includes(p.provenance.kind), p.id); if (p.provenance.kind === 'official-website') assert.match(p.provenance.url, /^https:\/\/www\.ipscmi\.org\//, p.id); assert.ok(p.modules.length, p.id); for (const m of p.modules) for (const l of m.los) assert.ok(l.text && l.text.length > 2, `${p.id} ${m.code} ${l.no}`); }
   const cips = cur.programmes.filter(p => p.cert === 'cips');
   assert.deepEqual(cips.map(p => p.level), [2, 3, 4, 5, 6]);
   for (const p of cips.filter(p => p.level < 6)) for (const m of p.modules) { assert.match(m.code, /^L\dM\d+$/); assert.ok(m.title && m.los.length, m.code); for (const l of m.los) for (const a of l.acs) assert.ok(a.text.length > 8 && a.text.length < 260, `${m.code} ${a.no}`); }

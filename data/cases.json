@@ -1,0 +1,121 @@
+{
+ "_note": "Real, publicly documented cases only. Every figure below is taken from the linked sources; where sources differ, the wording says 'reported'. Summaries are written by ProcXpert; no article text is copied.",
+ "cases": [
+  {
+   "id": "nokia-ericsson-2000",
+   "year": 2000,
+   "topics": ["risk", "procurement"],
+   "title": {"en": "One fire, two outcomes: Nokia vs Ericsson (2000)", "ar": "حريق واحد ونتيجتان: نوكيا وإريكسون (2000)"},
+   "summary": {"en": "A small fire at a Philips chip plant in Albuquerque hit two phone makers that bought from it. Nokia secured alternative capacity within weeks; Ericsson, single-sourced, lost months of production.", "ar": "حريق صغير في مصنع رقائق تابع لفيليبس في ألباكركي أصاب شركتين تشتريان منه. نوكيا أمّنت طاقة بديلة خلال أسابيع، بينما خسرت إريكسون، المعتمدة على مورد وحيد، شهورًا من الإنتاج."},
+   "facts": {
+    "en": ["Date: 17 March 2000, Philips semiconductor plant, Albuquerque, New Mexico.", "Smoke and water contaminated almost the plant's entire stock of chips.", "Nokia escalated early, took spare capacity at other Philips plants and other suppliers, and redesigned some chips to use Japanese and US sources.", "Ericsson accepted early assurances, had single-sourced key components and had no fallback. Analyses citing the Wall Street Journal report about $400 million in lost sales.", "In 2001 Ericsson moved its handset business into a joint venture with Sony (Sony Ericsson)."],
+    "ar": ["التاريخ: 17 مارس 2000، مصنع أشباه موصلات تابع لفيليبس في ألباكركي، نيو مكسيكو.", "الدخان والمياه أفسدا تقريبًا كل مخزون الرقائق في المصنع.", "نوكيا صعّدت المشكلة مبكرًا، وحجزت الطاقة الفائضة في مصانع فيليبس الأخرى ولدى موردين آخرين، وأعادت تصميم بعض القطع لتعمل بمصادر يابانية وأمريكية.", "إريكسون قبلت التطمينات الأولى، وكانت تعتمد على مورد وحيد لمكونات أساسية بلا بديل. تحليلات تستند إلى وول ستريت جورنال تذكر خسارة مبيعات بنحو 400 مليون دولار.", "في 2001 نقلت إريكسون نشاط الهواتف إلى مشروع مشترك مع سوني (Sony Ericsson)."]
+   },
+   "lessons": {
+    "en": ["Single sourcing of critical parts needs a tested fallback plan.", "Speed of escalation matters more than the size of the incident.", "Supplier monitoring and close relationships buy you first claim on scarce capacity."],
+    "ar": ["الاعتماد على مورد وحيد للقطع الحرجة يحتاج خطة بديلة مُختبرة.", "سرعة التصعيد أهم من حجم الحادث نفسه.", "متابعة الموردين وقوة العلاقة معهم تعطيك الأولوية على الطاقة الإنتاجية الشحيحة."]
+   },
+   "sources": [
+    {"label": "Husdal: Ericsson versus Nokia, the classic case of supply chain disruption (cites WSJ 29 Jan 2001 and Norrman & Jansson 2004)", "url": "https://husdal.com/2008/10/18/ericsson-versus-nokia-the-now-classic-case-of-supply-chain-disruption/"},
+    {"label": "Wall Street Journal article reproduced for MIT course 15.795", "url": "https://stuff.mit.edu/afs/athena/course/15/15.795/WSJ_Nokia%20HandlesSupplyChainShock.pdf"},
+    {"label": "HBS Working Knowledge: The Resilient Enterprise (Sheffi)", "url": "https://hbswk.hbs.edu/archive/the-resilient-enterprise"}
+   ]
+  },
+  {
+   "id": "kfc-uk-2018",
+   "year": 2018,
+   "topics": ["logistics", "procurement"],
+   "title": {"en": "KFC UK runs out of chicken after a distributor switch (2018)", "ar": "KFC بريطانيا تنفد منها الدجاج بعد تغيير شركة التوزيع (2018)"},
+   "summary": {"en": "Months after moving its UK distribution contract to DHL, KFC had to close most of its restaurants for days because deliveries failed.", "ar": "بعد شهور من نقل عقد التوزيع في بريطانيا إلى DHL، اضطرت KFC لإغلاق معظم مطاعمها لأيام بسبب تعثر التوريد."},
+   "facts": {
+    "en": ["DHL had taken over the distribution contract from Bidvest about four months earlier.", "On 19 February 2018 Fortune reported 562 of about 900 UK restaurants closed and 338 open.", "DHL said that 'due to operational issues a number of deliveries in recent days have been incomplete or delayed'. KFC called it 'teething problems'."],
+    "ar": ["DHL استلمت عقد التوزيع من Bidvest قبل نحو أربعة أشهر.", "في 19 فبراير 2018 ذكرت Fortune أن 562 مطعمًا من نحو 900 في بريطانيا مغلقة و338 مفتوحة.", "قالت DHL إن بعض الشحنات خلال الأيام الأخيرة كانت ناقصة أو متأخرة بسبب مشاكل تشغيلية، ووصفتها KFC بأنها «مشاكل بداية»."]
+   },
+   "lessons": {
+    "en": ["Treat a logistics provider change as a project with a parallel run and exit criteria, not a contract signature.", "Price is not the only award criterion: test capacity and contingency before go-live.", "Keep the incumbent's knowledge (routes, volumes, constraints) through the transition."],
+    "ar": ["تغيير مزود الخدمات اللوجستية مشروع له فترة تشغيل متوازي ومعايير انتقال، وليس مجرد توقيع عقد.", "السعر ليس المعيار الوحيد للترسية: اختبر الطاقة وخطط الطوارئ قبل التشغيل.", "حافظ على خبرة المزود السابق (المسارات والكميات والقيود) خلال فترة الانتقال."]
+   },
+   "sources": [
+    {"label": "Fortune, 19 Feb 2018: KFC closed stores over chicken shortage", "url": "https://fortune.com/2018/02/19/kfc-closed-chicken-shortage/"},
+    {"label": "CILT (UK): KFC shortages to continue all week", "url": "https://ciltuk.org.uk/News/News-Centre/ArtMID/7018/ArticleID/15544/KFC-shortages-to-continue-all-week"}
+   ]
+  },
+  {
+   "id": "maersk-notpetya-2017",
+   "year": 2017,
+   "topics": ["risk", "logistics", "tech"],
+   "title": {"en": "Maersk and the NotPetya cyberattack (2017)", "ar": "ميرسك وهجوم NotPetya الإلكتروني (2017)"},
+   "summary": {"en": "Malware spread through Maersk's IT systems at the end of June 2017 and disrupted the world's largest container line, its terminals and its logistics arm.", "ar": "برمجية خبيثة انتشرت في أنظمة ميرسك أواخر يونيو 2017 وعطّلت أكبر خط حاويات في العالم ومحطاته وذراعه اللوجستية."},
+   "facts": {
+    "en": ["Affected units: Maersk Line, APM Terminals and Damco.", "Maersk's CEO estimated a negative impact of USD 200 to 300 million on results.", "Bookings from existing customers resumed after two days and operations returned to normal over the following week; volumes were hit for a couple of weeks in July."],
+    "ar": ["الوحدات المتأثرة: Maersk Line وAPM Terminals وDamco.", "قدّر الرئيس التنفيذي لميرسك الأثر السلبي على النتائج بين 200 و300 مليون دولار.", "استؤنفت الحجوزات من العملاء الحاليين بعد يومين، وعادت العمليات لطبيعتها خلال الأسبوع التالي، وتأثرت الكميات لأسبوعين في يوليو."]
+   },
+   "lessons": {
+    "en": ["Cyber risk is supply chain risk: include IT continuity in supplier and logistics risk registers.", "Ask key carriers and 3PLs about their recovery plans, not only their rates.", "Manual fallback procedures for bookings and documents shorten the outage."],
+    "ar": ["المخاطر السيبرانية جزء من مخاطر سلسلة الإمداد: أدرج استمرارية الأنظمة في سجل مخاطر الموردين والنقل.", "اسأل شركات الشحن ومزودي الخدمات اللوجستية عن خطط التعافي، لا عن الأسعار فقط.", "وجود إجراءات يدوية بديلة للحجوزات والمستندات يقصّر فترة التوقف."]
+   },
+   "sources": [
+    {"label": "CNBC, 16 Aug 2017: Maersk says NotPetya could cost up to $300 million", "url": "https://www.cnbc.com/2017/08/16/maersk-says-notpetya-cyberattack-could-cost-300-million.html"},
+    {"label": "SupplyChainBrain: Cyberattack cost Maersk $300M and disrupted operations for two weeks", "url": "https://www.supplychainbrain.com/articles/26658-cyberattack-cost-maersk-300m-and-disrupted-operations-for-two-weeks"}
+   ]
+  },
+  {
+   "id": "ever-given-2021",
+   "year": 2021,
+   "topics": ["logistics", "risk", "mena"],
+   "title": {"en": "Ever Given blocks the Suez Canal (2021)", "ar": "السفينة Ever Given تسد قناة السويس (2021)"},
+   "summary": {"en": "A 400-metre container ship ran aground in the Suez Canal on 23 March 2021 and stopped traffic on one of the world's busiest trade routes for six days.", "ar": "سفينة حاويات طولها 400 متر جنحت في قناة السويس يوم 23 مارس 2021 وأوقفت الملاحة في أحد أهم طرق التجارة في العالم لستة أيام."},
+   "facts": {
+    "en": ["The ship grounded on 23 March 2021 and was refloated on 29 March 2021.", "Based on Lloyd's List figures, Bloomberg estimated about $9.6 billion of ship traffic held up per day (about $5.1 billion westbound, $4.5 billion eastbound).", "Hundreds of ships queued at both ends; some carriers diverted around the Cape of Good Hope."],
+    "ar": ["جنحت السفينة يوم 23 مارس 2021 وأُعيد تعويمها يوم 29 مارس 2021.", "بناءً على أرقام Lloyd's List، قدّرت بلومبرغ حركة السفن المتوقفة بنحو 9.6 مليار دولار يوميًا (نحو 5.1 مليار باتجاه الغرب و4.5 مليار باتجاه الشرق).", "اصطفت مئات السفن عند طرفي القناة، وغيّرت بعض الخطوط مسارها حول رأس الرجاء الصالح."]
+   },
+   "lessons": {
+    "en": ["Map which of your inbound lanes depend on a single chokepoint (Suez, Bab el-Mandeb, Hormuz).", "Build lead-time buffers and safety stock for critical items on exposed lanes.", "Check force majeure, delay and demurrage clauses before you need them."],
+    "ar": ["حدد أي مسارات توريد تعتمد على ممر واحد (السويس، باب المندب، هرمز).", "أضف هامشًا في مدد التوريد ومخزون أمان للأصناف الحرجة على المسارات المعرّضة.", "راجع بنود القوة القاهرة والتأخير والغرامات قبل أن تحتاجها."]
+   },
+   "sources": [
+    {"label": "Al Jazeera / Bloomberg, 25 Mar 2021: Suez blockage halts $9.6bn a day of ship traffic", "url": "https://www.aljazeera.com/economy/2021/3/25/suez-blockage-seen-halting-9-6-billion-a-day-of-ship-traffic"},
+    {"label": "Port Economics, Management and Policy: Blockage of the Suez Canal, March 2021", "url": "https://porteconomicsmanagement.org/suez-canal-blockage-2021/"},
+    {"label": "Wikipedia: 2021 Suez Canal obstruction (overview and references)", "url": "https://en.wikipedia.org/wiki/2021_Suez_Canal_obstruction"}
+   ]
+  },
+  {
+   "id": "horsemeat-2013",
+   "year": 2013,
+   "topics": ["procurement", "risk", "sustainability"],
+   "title": {"en": "The European horsemeat scandal (2013)", "ar": "فضيحة لحوم الخيل في أوروبا (2013)"},
+   "summary": {"en": "Tests in Ireland found horse DNA in beefburgers sold by major supermarkets, exposing long and opaque meat supply chains across several countries.", "ar": "اختبارات في أيرلندا وجدت حمض الخيل النووي في برغر لحم بقري تبيعه متاجر كبرى، وكشفت سلاسل توريد لحوم طويلة وغامضة عبر عدة دول."},
+   "facts": {
+    "en": ["15 January 2013: the Food Safety Authority of Ireland reported horse DNA in 10 of 27 beefburger samples (37%); one Tesco product tested at 29.1% horse DNA.", "The chain later traced in reporting ran through a Romanian slaughterhouse, a Cyprus-based trader, a French processor and a Luxembourg factory.", "EU ministers agreed a testing plan on 19 February 2013: 2,500 random horse DNA tests and 4,000 tests for phenylbutazone.", "Tesco's market value fell by a reported €360 million."],
+    "ar": ["15 يناير 2013: أعلنت هيئة سلامة الغذاء الأيرلندية وجود حمض الخيل في 10 من 27 عينة برغر (37%)، ومنتج واحد لتيسكو احتوى على 29.1%.", "السلسلة التي تتبعتها التقارير لاحقًا مرت بمسلخ في رومانيا وتاجر في قبرص ومصنّع في فرنسا ومصنع في لوكسمبورغ.", "اتفق وزراء الاتحاد الأوروبي يوم 19 فبراير 2013 على خطة فحص: 2,500 اختبار عشوائي لحمض الخيل و4,000 اختبار لمادة الفينيل بيوتازون.", "انخفضت القيمة السوقية لتيسكو بنحو 360 مليون يورو حسب التقارير."]
+   },
+   "lessons": {
+    "en": ["You are accountable for what your suppliers' suppliers do: map tier-2 and tier-3.", "Specifications need verification (testing, audits), not just declarations.", "Very low prices on commodity inputs are a fraud risk signal."],
+    "ar": ["أنت مسؤول عما يفعله موردو موردك: ارسم خريطة المستوى الثاني والثالث.", "المواصفات تحتاج تحققًا (فحوص وتدقيق)، لا مجرد إقرارات.", "الأسعار المنخفضة جدًا في السلع الأساسية علامة على خطر الغش."]
+   },
+   "sources": [
+    {"label": "Wikipedia: 2013 horse meat scandal (with references to FSAI and EU documents)", "url": "https://en.wikipedia.org/wiki/2013_horse_meat_scandal"},
+    {"label": "Irish Times, 2023: A decade on, how the horsemeat scandal changed food safety", "url": "https://www.irishtimes.com/health/2023/01/07/a-decade-on-how-the-horsemeat-scandal-changed-the-way-the-world-thinks-of-food-safety"}
+   ]
+  },
+  {
+   "id": "boeing-787",
+   "year": 2011,
+   "topics": ["procurement", "supply-chain"],
+   "title": {"en": "Boeing 787 Dreamliner: when outsourcing goes too far", "ar": "بوينغ 787 دريملاينر: عندما يتجاوز الإسناد الخارجي حدوده"},
+   "summary": {"en": "Boeing gave suppliers a far larger share of design and build on the 787 than on earlier aircraft. Integration problems pushed the programme about three years behind schedule.", "ar": "أعطت بوينغ الموردين حصة أكبر بكثير من التصميم والتصنيع في طائرة 787 مقارنة بالطائرات السابقة، فأدت مشاكل التكامل إلى تأخر البرنامج نحو ثلاث سنوات."},
+   "facts": {
+    "en": ["Boeing said outsourcing partners contributed about 65% of the 787 airframe (YaleGlobal, 2011).", "The aircraft was nearly three years behind schedule and billions of dollars over budget.", "The first 787 was delivered to All Nippon Airways in September 2011."],
+    "ar": ["قالت بوينغ إن شركاء الإسناد ساهموا بنحو 65% من هيكل الطائرة 787 (YaleGlobal، 2011).", "تأخرت الطائرة قرابة ثلاث سنوات وتجاوزت الميزانية بمليارات الدولارات.", "سُلّمت أول طائرة 787 إلى الخطوط اليابانية ANA في سبتمبر 2011."]
+   },
+   "lessons": {
+    "en": ["Outsource work, not accountability: keep integration capability in-house.", "Tier-1 suppliers need the capability to manage their own tier-2 base; check it before award.", "Make-or-buy decisions should weigh coordination cost and knowledge loss, not only unit cost."],
+    "ar": ["أسند العمل لا المسؤولية: احتفظ بقدرة التكامل داخل الشركة.", "الموردون الرئيسيون يحتاجون قدرة على إدارة مورديهم؛ تحقق منها قبل الترسية.", "قرار التصنيع أو الشراء يجب أن يحسب تكلفة التنسيق وفقدان المعرفة، لا تكلفة الوحدة فقط."]
+   },
+   "sources": [
+    {"label": "YaleGlobal Online, 2011: A wing and a prayer, outsourcing at Boeing", "url": "https://archive-yaleglobal.yale.edu/content/wing-and-prayer-outsourcing-boeing"},
+    {"label": "NBC News: Boeing's 787 finally gets a customer", "url": "https://www.nbcnews.com/business/markets/boeings-787-murphys-law-airplanes-finally-gets-customer-flna1c6438012"}
+   ]
+  }
+ ]
+}

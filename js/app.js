@@ -1,9 +1,10 @@
 import { T } from './i18n.js';
 import { freshness, sourceHealth, rank, tco, savings, search } from './core.js';
 import { parseImport, merge, analytics } from './jobs.js';
-import { SUPABASE, POLICY_VERSION, ACCESS } from './config.js';
+import { SUPABASE, POLICY_VERSION, ACCESS, FOUNDER } from './config.js';
 import { validateProfile, validPassword, toCSV, EMAIL_RE } from './account.js';
 import { advise, AREAS } from './advisor.js';
+import { SECTORS, sectorsOf } from './sectors.js';
 
 const $ = s => document.querySelector(s);
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
@@ -32,6 +33,7 @@ async function load() {
     get('data/certifications.json', []), get('data/articles.json', []), get('data/glossary.json', []),
     get('data/sources.json', []), get('data/monitor/state.json', {}), get('data/monitor/checks.json', []), get('data/monitor/changes.json', []), get('data/monitor/updates.json', [])]);
   [D.news, D.newsRuns, D.newsSrc, D.bodies] = await Promise.all([get('data/news/news.json', []), get('data/news/runs.json', []), get('data/news-sources.json', { sources: [] }), get('data/bodies.json', { bodies: [] })]);
+  [D.cases, D.papers, D.rtopics] = await Promise.all([get('data/cases.json', { cases: [] }), get('data/research/papers.json', { topics: [] }), get('data/research-topics.json', { topics: [] })]);
   [D.jobs, D.jobRuns, D.cur, D.market] = await Promise.all([get('data/jobs/jobs.json', []), get('data/jobs/runs.json', []), get('data/curricula.json', { programmes: [] }), get('data/market-reference.json', null)]);
   // Apply admin verification overrides saved in this browser (preview only).
   const ver = store.get('verified', {});
@@ -50,9 +52,8 @@ function searchDocs() {
   }
   for (const b of D.bodies.bodies || []) for (const o of b.offerings) docs.push({ type: 'cert', id: o.cert ? 'cert-' + o.cert : 'certifications', title: `${o.code} · ${o.name} (${b.short})`, text: [b.name.en, b.name.ar, o.details?.en, o.details?.ar].join(' ') });
   for (const a of D.articles) docs.push({ type: 'article', id: 'article-' + a.id, title: tx(a.title), text: [a.title.en, a.title.ar, a.summary.en, a.summary.ar, ...a.body, t('lcat_' + a.category)].join(' ') });
-  for (const g of D.glossary) docs.push({ type: 'term', id: 'glossary', title: `${g.en} · ${g.ar}`, text: g.def.en + ' ' + g.def.ar });
-  for (const u of D.updates) docs.push({ type: 'update', id: 'updates', title: `${u.sourceName}: ${u.title}`, text: u.sourceName });
-  for (const s of D.sources) docs.push({ type: 'source', id: 'sources', title: s.name, text: s.access + ' ' + s.category });
+  for (const c of D.cases.cases || []) docs.push({ type: 'case', id: 'case-' + c.id, title: tx(c.title), text: [c.title.en, c.title.ar, c.summary.en, c.summary.ar, ...c.facts.en, ...c.lessons.en, ...c.facts.ar].join(' ') });
+  for (const tp of D.papers.topics || []) for (const x of tp.items || []) docs.push({ type: 'paper', id: 'library', title: x.title, text: x.journal + ' ' + x.authors.join(' '), url: x.doi });
   return docs;
 }
 
@@ -61,20 +62,19 @@ const V = {};
 let searchQ = '';
 
 V.home = () => {
-  const live = D.sources.filter(s => s.connection === 'active');
-  const latest = D.updates.slice(0, 4);
+  const offers = (D.bodies.bodies || []).reduce((n, b) => n + b.offerings.length, 0);
+  const papers = (D.papers.topics || []).reduce((n, tp) => n + (tp.items || []).length, 0);
+  const cases = (D.cases.cases || []).length;
   return `<div class="hero">
-    <div><h1>${esc(t('hero_title'))}</h1><p class="lead">${esc(t('hero_lead'))}</p>
-      <div class="row"><a class="btn" href="#advisor">${esc(t('adv_cta'))}</a><a class="btn ghost" href="#compare">${esc(t('hero_cta'))}</a><a class="btn ghost" href="#library">${esc(t('hero_cta2'))}</a></div>
-      <div class="kpis"><div><b>${D.certs.length}</b><span>${esc(t('k_certs'))}</span></div><div><b>${D.articles.length}</b><span>${esc(t('k_articles'))}</span></div><div><b>${D.glossary.length}</b><span>${esc(t('k_terms'))}</span></div><div><b>${live.length}<small style="font-size:.4em;color:var(--mute)"> / ${D.sources.length}</small></b><span>${esc(t('k_live'))}</span></div></div>
+    <div><p class="eyebrow">${esc(t('hero_eyebrow'))}</p><h1>${esc(t('hero_title'))}</h1><p class="lead">${esc(t('hero_lead'))}</p>
+      <div class="row"><a class="btn" href="#advisor">${esc(t('adv_cta'))}</a><a class="btn ghost" href="#certifications">${esc(t('nav_certs'))}</a><a class="btn ghost" href="#news">${esc(t('nav_news'))}</a></div>
+      <div class="kpis"><div><b>${offers}</b><span>${esc(t('k_offers'))}</span></div><div><b>${(D.bodies.bodies || []).length}</b><span>${esc(t('k_bodies'))}</span></div><div><b>${D.news.length}</b><span>${esc(t('k_news'))}</span></div><div><b>${papers + cases}</b><span>${esc(t('k_research'))}</span></div></div>
     </div>
-    <div class="board" aria-label="${esc(t('board_title'))}"><h2>${esc(t('board_title'))}<small>${esc(t('last_checked'))}: ${esc(fmtDate(lastCheckAll()))}</small></h2>
-      ${D.sources.slice(0, 7).map(s => { const st = D.state[s.id]; const h = sourceHealth(s, st); return `<div class="brow"><span class="n">${esc(s.name)}</span>${cnPill(h)}<span class="m">${esc(t('m_' + s.method))} · ${st?.lastSuccess ? esc(t('s_success')) + ': ' + esc(fmtDate(st.lastSuccess)) : esc(s.access)}</span></div>`; }).join('')}
-      <p style="margin:14px 0 0;font-size:13px;color:#a8a8a8">${esc(t('board_note'))} <a href="#sources" style="color:#fff">${esc(t('view_all'))}</a></p>
-    </div></div>
-  <section><div class="row" style="justify-content:space-between"><h2>${esc(t('news_title'))}</h2><a href="#news">${esc(t('view_all'))}</a></div>${D.news.length ? `<ol class="news">${D.news.slice(0, 5).map(n => `<li><a href="${esc(n.link)}" target="_blank" rel="noopener nofollow">${esc(n.title)}</a><span class="meta">${esc(n.publisher)} · ${esc(fmtDate(n.published || n.firstSeen))}</span></li>`).join('')}</ol>` : `<p class="meta">${esc(t('news_never'))}</p>`}</section>
-  <section><div class="row" style="justify-content:space-between"><h2>${esc(t('latest'))}</h2><a href="#updates">${esc(t('view_all'))}</a></div>${updateCards(latest)}</section>
-  <section><h2>${esc(t('certs_title'))}</h2>${certGrid()}</section>
+    <div class="brandcard"><picture><source srcset="assets/logo-dark.png" media="(prefers-color-scheme: dark)"><img src="assets/logo.png" alt="ProcXpert" width="420" height="154"></picture>
+      <ul class="ticks">${['hero_b1', 'hero_b2', 'hero_b3', 'hero_b4', 'hero_b5'].map(k => `<li>${esc(t(k))}</li>`).join('')}</ul></div></div>
+  <section><div class="row" style="justify-content:space-between"><h2>${esc(t('news_title'))}</h2><a href="#news">${esc(t('view_all'))}</a></div>${D.news.length ? `<ol class="news">${D.news.slice(0, 6).map(n => `<li><a href="${esc(n.link)}" target="_blank" rel="noopener nofollow" ${n.lang === 'ar' ? 'dir="rtl" lang="ar"' : 'dir="ltr" lang="en"'}>${esc(n.title)}</a><span class="meta">${esc(n.publisher)} · ${esc(fmtDate(n.published || n.firstSeen))}</span></li>`).join('')}</ol>` : `<p class="meta">${esc(t('news_never'))}</p>`}</section>
+  <section><div class="row" style="justify-content:space-between"><h2>${esc(t('cases_title'))}</h2><a href="#library" data-libtab-link="cases">${esc(t('view_all'))}</a></div>${caseGrid((D.cases.cases || []).slice(0, 3))}</section>
+  <section><h2>${esc(t('home_paths'))}</h2><div class="grid">${[['advisor', 'adv_title', 'home_p_adv'], ['certifications', 'certs_title', 'home_p_certs'], ['curricula', 'cur_title', 'home_p_cur'], ['library', 'lib_title', 'home_p_lib'], ['compare', 'cmp_title', 'home_p_cmp'], ['jobs', 'jobs_title', 'home_p_jobs']].map(([h, a, b]) => `<a class="card pathcard" href="#${h}"><h3>${esc(t(a))}</h3><p class="meta">${esc(t(b))}</p></a>`).join('')}</div></section>
   <section><div class="flag red">${esc(t('free_note'))} ${esc(t('independent'))}</div></section>`;
 };
 
@@ -123,7 +123,7 @@ V.cert = id => {
   <p style="margin-top:20px"><button class="btn" data-cmp="${esc(c.id)}">${esc(t('compare_add'))}</button></p>`;
 };
 
-const PROV = { 'official-document': 'p-ok', 'official-webpage-screenshot': 'p-info', 'owner-pasted-text': 'p-warn', 'training-provider-outline': 'p-mute' };
+const PROV = { 'official-document': 'p-ok', 'official-website': 'p-ok', 'official-webpage-screenshot': 'p-info', 'owner-pasted-text': 'p-warn', 'training-provider-outline': 'p-mute' };
 const provPill = p => pill(PROV[p.provenance.kind] === 'p-ok' ? 'active' : PROV[p.provenance.kind] === 'p-info' ? 'demo' : PROV[p.provenance.kind] === 'p-warn' ? 'under-review' : 'archived', t('pv_' + p.provenance.kind));
 const meta = m => [m.type, m.credits && `${m.credits} ${t('credits')}`, m.hours && `${m.hours} ${t('hours_learning')}`, m.exam, m.examHours && `${m.examHours}${t('hours')} ${t('exam')}`, m.passMark && `${t('pass')} ${m.passMark}`, m.loCount && `${m.loCount} ${t('los')}`].filter(Boolean).map(esc).join(' · ');
 function progTree(p, openFirst) {
@@ -135,7 +135,7 @@ function progTree(p, openFirst) {
 }
 function progHead(p) {
   return `<div class="row" style="margin:6px 0">${provPill(p)}<span class="meta">${esc(t('version'))}: ${esc(p.version)}${p.ref ? ' · Ref ' + esc(p.ref) : ''}</span></div>
-  <p class="meta" style="margin:0 0 6px">${esc(t('source'))}: ${esc(p.provenance.document)} · ${esc(t('received'))} ${esc(fmtDay(p.provenance.received))}</p>${p.provenance.note ? `<div class="flag">${esc(p.provenance.note)}</div>` : ''}
+  <p class="meta" style="margin:0 0 6px">${esc(t('source'))}: ${p.provenance.url ? `<a href="${esc(p.provenance.url)}" target="_blank" rel="noopener" dir="ltr">${esc(p.provenance.document)}</a>` : esc(p.provenance.document)} · ${esc(t('received'))} ${esc(fmtDay(p.provenance.received))}</p>${p.provenance.note ? `<div class="flag">${esc(p.provenance.note)}</div>` : ''}
   ${p.facts ? `<ul>${p.facts.map(f => `<li>${esc(f)}</li>`).join('')}</ul>` : ''}`;
 }
 const cipsProgs = () => D.cur.programmes.filter(p => p.cert === 'cips');
@@ -163,13 +163,51 @@ function marketCard() {
   return `<section><h2>${esc(t('mkt_title'))}</h2><p class="meta">${esc(m.source.title)} · ${esc(m.source.note)}</p><ul class="facts-list">${m.facts.map(f => `<li>${esc(tx(f))} <span class="meta">(PDF p.${f.page})</span></li>`).join('')}</ul></section>`;
 }
 
+const LIBTABS = ['articles', 'research', 'cases'];
 V.library = () => {
+  const tab = store.get('libtab', 'articles');
+  const head = `<h1 style="margin-top:36px">${esc(t('lib_title'))}</h1><p class="lead">${esc(t('lib_lead'))}</p>
+  <div class="tabs" role="tablist">${LIBTABS.map(x => `<button class="tab" role="tab" data-libtab="${x}" aria-selected="${x === tab}">${esc(t('lib_t_' + x))}</button>`).join('')}</div>`;
+  if (tab === 'research') return head + researchView();
+  if (tab === 'cases') return head + `<p class="meta">${esc(t('cases_lead'))}</p>${caseGrid(D.cases.cases || [])}<div class="flag">${esc(t('cases_policy'))}</div>`;
   const cats = [...new Set(D.articles.map(a => a.category))];
   const cur = store.get('libcat', 'all');
   const list = D.articles.filter(a => cur === 'all' || a.category === cur);
-  return `<h1 style="margin-top:36px">${esc(t('lib_title'))}</h1><p class="lead">${esc(t('lib_lead'))}</p>
-  <div class="chips" role="group">${['all', ...cats].map(c => `<button class="chip" data-libcat="${esc(c)}" aria-pressed="${c === cur}">${esc(c === 'all' ? t('all') : t('lcat_' + c))}</button>`).join('')}</div>
+  return head + `<div class="chips" role="group">${['all', ...cats].map(c => `<button class="chip" data-libcat="${esc(c)}" aria-pressed="${c === cur}">${esc(c === 'all' ? t('all') : t('lcat_' + c))}</button>`).join('')}</div>
   <div class="grid">${list.map(a => `<article class="card"><span class="tag">${esc(t('lcat_' + a.category))}</span><h3><a href="#article-${esc(a.id)}">${esc(tx(a.title))}</a></h3><p class="meta">${esc(tx(a.summary))}</p>${pill('under-review', t('v_author_draft'))}</article>`).join('')}</div>`;
+};
+const scholarUrl = q => 'https://scholar.google.com/scholar?as_ylo=' + (new Date().getFullYear() - 1) + '&q=' + encodeURIComponent(q);
+function researchView() {
+  const topics = D.rtopics.topics || [];
+  const cur = store.get('rtopic', topics[0]?.id || 'procurement');
+  const tp = topics.find(x => x.id === cur) || topics[0];
+  const data = (D.papers.topics || []).find(x => x.id === tp?.id);
+  const items = data?.items || [];
+  const run = (D.papers.runs || []).find(r => r.topic === tp?.id);
+  return `<p class="meta">${esc(t('res_lead'))}</p>
+  <div class="chips" role="group">${topics.map(x => `<button class="chip" data-rtopic="${esc(x.id)}" aria-pressed="${x === tp}">${esc(t('rt_' + x.id))}</button>`).join('')}</div>
+  <form class="scholar row" id="schform" role="search"><input name="q" type="search" dir="auto" aria-label="${esc(t('res_scholar_ph'))}" placeholder="${esc(t('res_scholar_ph'))}"><button class="btn">${esc(t('res_scholar_btn'))}</button></form>
+  ${tp ? `<p class="row"><a class="btn sm ghost" href="${esc(scholarUrl(tp.scholar))}" target="_blank" rel="noopener">${esc(t('res_scholar_topic'))}: ${esc(t('rt_' + tp.id))} ↗</a></p>` : ''}
+  <p class="meta">${D.papers.updated ? `${esc(t('res_updated'))}: ${esc(fmtDate(D.papers.updated))} · ${esc(t('res_from'))} <a href="https://openalex.org" target="_blank" rel="noopener">OpenAlex</a>` : esc(t('res_never'))}${run && run.result !== 'ok' ? ' · ' + esc(t('res_failed')) : ''}</p>
+  ${items.length ? `<ol class="papers">${items.map(x => `<li><a href="${esc(x.doi)}" target="_blank" rel="noopener" dir="ltr" lang="en"><b>${esc(x.title)}</b></a>
+    <span class="meta" dir="ltr">${esc(x.authors.join(', '))}${x.moreAuthors ? ' et al.' : ''} · <i>${esc(x.journal)}</i> · ${esc(fmtDay(x.date))}${x.cited ? ' · ' + esc(t('res_cited')) + ' ' + x.cited : ''}</span>
+    <span class="row">${x.oa ? pill('active', t('res_oa')) : pill('archived', t('res_paywall'))}${x.oaUrl ? `<a class="meta" href="${esc(x.oaUrl)}" target="_blank" rel="noopener">${esc(t('res_read_free'))} ↗</a>` : ''}</span></li>`).join('')}</ol>`
+    : `<div class="empty"><h3>${esc(t('res_empty'))}</h3><p>${esc(t('res_empty2'))}</p></div>`}
+  <div class="flag">${esc(t('res_policy'))}</div>`;
+}
+function caseGrid(list) {
+  if (!list.length) return `<div class="empty">${esc(t('no_data'))}</div>`;
+  return `<div class="grid">${list.map(c => `<article class="card"><span class="tag">${esc(c.year)} · ${c.topics.map(x => esc(t('sec_' + x))).join(' · ')}</span><h3><a href="#case-${esc(c.id)}">${esc(tx(c.title))}</a></h3><p class="meta">${esc(tx(c.summary))}</p>${pill('verified', t('case_sourced') + ' (' + c.sources.length + ')')}</article>`).join('')}</div>`;
+}
+V.case = id => {
+  const c = (D.cases.cases || []).find(x => x.id === id); if (!c) return V.notfound();
+  const L2 = L === 'ar' ? 'ar' : 'en';
+  return `<div class="article"><p style="margin-top:28px"><a href="#library" data-libtab-link="cases">← ${esc(t('cases_title'))}</a></p><span class="tag" style="color:var(--redink);font-weight:700">${esc(t('case_label'))} · ${esc(c.year)}</span>
+  <h1>${esc(tx(c.title))}</h1><p class="lead">${esc(tx(c.summary))}</p>
+  <h3>${esc(t('case_facts'))}</h3><ul>${c.facts[L2].map(f => `<li>${esc(f)}</li>`).join('')}</ul>
+  <h3>${esc(t('case_lessons'))}</h3><ul class="ticks">${c.lessons[L2].map(f => `<li>${esc(f)}</li>`).join('')}</ul>
+  <h3>${esc(t('references'))}</h3><ol>${c.sources.map(r => `<li><a href="${esc(r.url)}" target="_blank" rel="noopener" dir="ltr">${esc(r.label)}</a></li>`).join('')}</ol>
+  <div class="flag">${esc(t('cases_policy'))}</div></div>`;
 };
 
 V.article = id => {
@@ -244,9 +282,9 @@ V.jobs = () => {
    <td>${Object.entries(j.certs || {}).map(([c, l]) => `${esc(c.toUpperCase())} (${esc(t(l === 'required' ? 'j_req' : l === 'preferred' ? 'j_pref' : 'j_ment'))})`).join(', ') || '—'}</td><td>${esc(j.source)}${j.local ? ` · <i>${esc(t('j_local'))}</i>` : ''}</td><td>${esc(fmtDay(j.firstDetected))}</td><td>${pill(j.status === 'active' ? 'active' : 'archived', t('st_' + j.status))}</td></tr>`).join('')}</tbody></table></section>`
   : `<div class="empty"><h3>${esc(t('jobs_empty'))}</h3><p>${esc(t('jobs_empty_text'))}</p><a class="btn ghost" href="#admin" data-goimport="1">${esc(t('a_import'))}</a></div>`}
   ${marketCard()}
-  <section><h2>${esc(t('nav_sources'))}</h2><table class="stack"><thead><tr><th>${esc(t('s_name'))}</th><th>${esc(t('s_status'))}</th><th>${esc(t('s_access'))}</th></tr></thead><tbody>
+  ${isAdmin() ? `<section><h2>${esc(t('nav_sources'))} <span class="meta">(${esc(t('admin_only'))})</span></h2><table class="stack"><thead><tr><th>${esc(t('s_name'))}</th><th>${esc(t('s_status'))}</th><th>${esc(t('s_access'))}</th></tr></thead><tbody>
   ${js.map(s => `<tr><td><b>${esc(s.name)}</b></td><td>${cnPill(sourceHealth(s, D.state[s.id]))}</td><td>${esc(s.access)}</td></tr>`).join('')}</tbody></table>
-  ${D.jobRuns.length ? `<h3 style="margin-top:20px">${esc(t('j_runs'))}</h3><table class="stack"><thead><tr><th>${esc(t('source'))}</th><th>${esc(t('last_checked'))}</th><th>${esc(t('status'))}</th><th>${esc(t('s_error'))}</th></tr></thead><tbody>${D.jobRuns.slice(0, 8).map(r => `<tr><td>${esc(r.source)}</td><td>${esc(fmtDate(r.at))}</td><td>${esc(r.result)} (${r.relevant}/${r.fetched})</td><td>${esc(r.error || '—')}</td></tr>`).join('')}</tbody></table>` : ''}</section>`;
+  ${D.jobRuns.length ? `<h3 style="margin-top:20px">${esc(t('j_runs'))}</h3><table class="stack"><thead><tr><th>${esc(t('source'))}</th><th>${esc(t('last_checked'))}</th><th>${esc(t('status'))}</th><th>${esc(t('s_error'))}</th></tr></thead><tbody>${D.jobRuns.slice(0, 8).map(r => `<tr><td>${esc(r.source)}</td><td>${esc(fmtDate(r.at))}</td><td>${esc(r.result)} (${r.relevant}/${r.fetched})</td><td>${esc(r.error || '—')}</td></tr>`).join('')}</tbody></table>` : ''}</section>` : ''}`;
 };
 
 // ---- tools ----
@@ -319,20 +357,26 @@ function checksTable(rows) {
   return `<table class="stack"><thead><tr><th>${esc(t('source'))}</th><th>${esc(t('last_checked'))}</th><th>${esc(t('status'))}</th><th>HTTP</th><th>Items</th></tr></thead><tbody>${rows.map(c => `<tr><td>${esc(c.source)}</td><td>${esc(fmtDate(c.at))}</td><td>${esc(c.result)}${c.error ? ' · ' + esc(c.error) : ''}</td><td>${esc(c.http ?? '—')}</td><td>${esc(c.items)}</td></tr>`).join('')}</tbody></table>`;
 }
 
-V.about = () => `<div class="article"><h1 style="margin-top:36px">${esc(t('about_title'))}</h1>
-  <p class="lead">${esc(t('free_note'))}</p><p>${esc(t('independent'))}</p>
-  <div dir="ltr" lang="en"><h3>Privacy (preview)</h3><p>This preview has no accounts and sends no personal data anywhere. Preferences, compare selections, calculator inputs and your own search history are kept only in this browser's local storage and can be cleared at any time from the Admin page or your browser settings. No analytics or tracking scripts are loaded. Fonts are loaded from Google Fonts.</p>
-  <p>The production version will follow Saudi PDPL principles: separate consent for marketing, data export, correction and deletion, minimal IP retention, and declared location kept separate from estimated location.</p>
-  <h3>Sources and copyright</h3><p>Certification names belong to their owners and are used only to identify them. Curriculum content will be added only from documents the owner is authorised to use, with attribution.</p></div>
-  <p class="meta">${esc(t('designed'))}</p></div>`;
+V.about = () => {
+  const F = FOUNDER;
+  return `<div class="article about"><picture><source srcset="assets/logo-dark.png" media="(prefers-color-scheme: dark)"><img class="about-logo" src="assets/logo.png" alt="ProcXpert" width="300" height="110"></picture>
+  <h1>${esc(t('about_h'))}</h1><p class="lead">${esc(t('about_lead'))}</p>
+  ${(T[L].about_body || T.en.about_body).map(p => `<p>${esc(p)}</p>`).join('')}
+  <h2>${esc(t('about_offer_h'))}</h2><div class="grid">${(T[L].about_offer || T.en.about_offer).map(([h, d]) => `<div class="card"><h3>${esc(h)}</h3><p class="meta">${esc(d)}</p></div>`).join('')}</div>
+  <h2>${esc(t('about_prin_h'))}</h2><ul class="ticks">${(T[L].about_prin || T.en.about_prin).map(p => `<li>${esc(p)}</li>`).join('')}</ul>
+  ${F && F.name ? `<h2>${esc(t('about_founder_h'))}</h2><div class="founder">${F.photo ? `<img src="${esc(F.photo)}" alt="${esc(F.name)}" width="160" height="160">` : ''}<div><h3>${esc(F.name)}</h3><p class="meta">${esc(tx(F.role))}</p><p>${esc(tx(F.bio))}</p>${F.linkedin ? `<a class="btn sm ghost" href="${esc(F.linkedin)}" target="_blank" rel="noopener">LinkedIn ↗</a>` : ''}</div></div>` : ''}
+  <h2>${esc(t('about_legal_h'))}</h2><p class="meta">${esc(t('independent'))} ${esc(t('about_legal'))}</p>
+  <p class="row"><a class="btn" href="#account">${esc(t('a_signup'))}</a><a class="btn ghost" href="#privacy">${esc(t('privacy'))}</a></p></div>`;
+};
 
 V.notfound = () => `<div class="empty" style="margin-top:36px"><h3>404</h3><a href="#home">${esc(t('nav_home'))}</a></div>`;
 
 // ---------- news ----------
 const NEWS_STALE_H = 6;
 V.news = () => {
-  const lang = store.get('newslang', 'all');
+  const lang = store.get('newslang', 'all'), sec = store.get('newssec', 'all');
   const srcs = D.newsSrc.sources || [];
+  const srcOf = id => srcs.find(s => s.id === id);
   const lastOk = {}, lastRun = {};
   for (const r of D.newsRuns) { lastRun[r.source] = r; if (r.result === 'ok') lastOk[r.source] = r.at; }
   const latestOk = Object.values(lastOk).sort().pop();
@@ -340,14 +384,19 @@ V.news = () => {
   const head = !latestOk ? `<div class="flag">${esc(t('news_never'))}</div>`
     : ageH > NEWS_STALE_H ? `<div class="flag red">${esc(t('news_stale'))}: ${esc(fmtDate(latestOk))}</div>`
     : `<p class="meta">${pill('active', t('news_fresh'))} ${esc(t('news_last'))}: ${esc(fmtDate(latestOk))}</p>`;
-  const items = D.news.filter(n => lang === 'all' || n.lang === lang).slice(0, 120);
-  const sname = id => (srcs.find(s => s.id === id) || {}).name || id;
+  const tagged = D.news.map(n => ({ ...n, sectors: sectorsOf(n, srcOf(n.source)) }));
+  const byLang = tagged.filter(n => lang === 'all' || n.lang === lang);
+  const count = k => byLang.filter(n => k === 'all' || n.sectors.includes(k)).length;
+  const items = byLang.filter(n => sec === 'all' || n.sectors.includes(sec)).slice(0, 150);
+  const sname = id => srcOf(id)?.name || id;
+  const okN = srcs.filter(s => s.enabled !== false && lastOk[s.id]).length;
   return `<h1 style="margin-top:36px">${esc(t('news_title'))}</h1><p class="lead">${esc(t('news_lead'))}</p>${head}
+  <div class="chips sectors" role="group" aria-label="${esc(t('news_sector'))}">${['all', ...SECTORS].map(x => `<button class="chip" data-newssec="${x}" aria-pressed="${x === sec}">${esc(x === 'all' ? t('all') : t('sec_' + x))} <b>${count(x)}</b></button>`).join('')}</div>
   <div class="chips">${['all', 'en', 'ar'].map(x => `<button class="chip" data-newslang="${x}" aria-pressed="${x === lang}">${esc(t('news_l_' + x))}</button>`).join('')}</div>
-  ${items.length ? `<ol class="news">${items.map(n => `<li><a href="${esc(n.link)}" target="_blank" rel="noopener nofollow" ${n.lang === 'ar' ? 'dir="rtl" lang="ar"' : 'dir="ltr" lang="en"'}>${esc(n.title)}</a><span class="meta">${esc(n.publisher)} · ${esc(fmtDate(n.published || n.firstSeen))}${n.publisher !== sname(n.source) ? ' · ' + esc(t('news_via')) + ' ' + esc(sname(n.source)) : ''}</span></li>`).join('')}</ol>`
+  ${items.length ? `<ol class="news">${items.map(n => `<li><a href="${esc(n.link)}" target="_blank" rel="noopener nofollow" ${n.lang === 'ar' ? 'dir="rtl" lang="ar"' : 'dir="ltr" lang="en"'}>${esc(n.title)}</a><span class="meta">${esc(n.publisher)} · ${esc(fmtDate(n.published || n.firstSeen))}${n.publisher !== sname(n.source) ? ' · ' + esc(t('news_via')) + ' ' + esc(sname(n.source)) : ''}${n.sectors.length ? ' · ' + n.sectors.map(x => esc(t('sec_' + x))).join(', ') : ''}</span></li>`).join('')}</ol>`
     : `<div class="empty"><h3>${esc(t('news_empty'))}</h3><p>${esc(t('news_empty2'))}</p></div>`}
-  <h2>${esc(t('news_sources'))}</h2><table class="stack"><thead><tr><th>${esc(t('source'))}</th><th>${esc(t('last_checked'))}</th><th>${esc(t('status'))}</th><th>Items</th></tr></thead><tbody>${srcs.map(s => { const r = lastRun[s.id]; return `<tr><td><a href="${esc(s.site)}" target="_blank" rel="noopener">${esc(s.name)}</a></td><td>${esc(r ? fmtDate(r.at) : t('never'))}</td><td>${s.enabled === false ? pill('archived', t('news_paused') + (s.statusNote ? ': ' + s.statusNote : '')) : r ? (r.result === 'ok' ? pill('active', 'OK') : pill('error', r.error || 'error')) : pill('never-checked', t('news_unverified'))}</td><td>${esc(r ? r.items : '—')}</td></tr>`; }).join('')}</tbody></table>
-  <p class="meta">${esc(t('news_policy'))}</p>`;
+  <p class="meta">${esc(t('news_src_count').replace('{n}', okN))} ${esc(t('news_policy'))}</p>
+  ${isAdmin() ? `<h2>${esc(t('news_sources'))} <span class="meta">(${esc(t('admin_only'))})</span></h2><table class="stack"><thead><tr><th>${esc(t('source'))}</th><th>${esc(t('last_checked'))}</th><th>${esc(t('status'))}</th><th>Items</th></tr></thead><tbody>${srcs.map(s => { const r = lastRun[s.id]; return `<tr><td><a href="${esc(s.site)}" target="_blank" rel="noopener">${esc(s.name)}</a></td><td>${esc(r ? fmtDate(r.at) : t('never'))}</td><td>${s.enabled === false ? pill('archived', t('news_paused') + (s.statusNote ? ': ' + s.statusNote : '')) : r ? (r.result === 'ok' ? pill('active', 'OK') : pill('error', r.error || 'error')) : pill('never-checked', t('news_unverified'))}</td><td>${esc(r ? r.items : '—')}</td></tr>`; }).join('')}</tbody></table>` : ''}`;
 };
 
 // ---------- account (Supabase) ----------
@@ -502,18 +551,20 @@ async function saveAdvice(a) {
 // ---------- access gate ----------
 // Which sections are open without an account is set in js/config.js (ACCESS.publicRoutes).
 // This is a convenience gate in the browser: the content files themselves are public on GitHub Pages.
-const AUTH = { checked: false, mode: 'pending', signedIn: false, hasProfile: false };
+const AUTH = { checked: false, mode: 'pending', signedIn: false, hasProfile: false, isAdmin: false };
+// Admin-only sections (sources, admin tools). With no backend configured (local copy, tests) they stay visible.
+const isAdmin = () => AUTH.isAdmin || AUTH.mode === 'config';
 async function refreshAuth() {
   const c = await sb();
-  if (!c) { Object.assign(AUTH, { checked: true, mode: SBerr, signedIn: false, hasProfile: false }); return AUTH; }
+  if (!c) { Object.assign(AUTH, { checked: true, mode: SBerr, signedIn: false, hasProfile: false, isAdmin: false }); return AUTH; }
   const { data: { session } } = await c.auth.getSession();
-  let hasProfile = false;
-  if (session) { const r = await c.from('profiles').select('id').eq('id', session.user.id).maybeSingle(); hasProfile = !!r.data; }
-  Object.assign(AUTH, { checked: true, mode: 'live', signedIn: !!session, hasProfile });
+  let hasProfile = false, admin = false;
+  if (session) { const [r, a] = await Promise.all([c.from('profiles').select('id').eq('id', session.user.id).maybeSingle(), c.rpc('is_admin')]); hasProfile = !!r.data; admin = a.data === true; }
+  Object.assign(AUTH, { checked: true, mode: 'live', signedIn: !!session, hasProfile, isAdmin: admin });
   return AUTH;
 }
-const sectionOf = h => h.startsWith('cert-') ? 'certifications' : h.startsWith('article-') ? 'library' : h.startsWith('prog-') ? 'curricula' : h === 'glossary' ? 'tools' : h;
-const isOpen = h => ACCESS.publicRoutes.includes(sectionOf(h)) || !V[sectionOf(h)] && !/^(cert|article|prog)-/.test(h);
+const sectionOf = h => h.startsWith('cert-') ? 'certifications' : h.startsWith('article-') || h.startsWith('case-') ? 'library' : h.startsWith('prog-') ? 'curricula' : h === 'glossary' ? 'tools' : h;
+const isOpen = h => ACCESS.publicRoutes.includes(sectionOf(h)) || !V[sectionOf(h)] && !/^(cert|article|prog|case)-/.test(h);
 // 'config' (no backend in this copy) and 'unreachable' (e.g. the Claude preview) leave the site open and say so.
 const gateActive = () => AUTH.mode === 'live' || (AUTH.mode === 'pending' && !!SUPABASE.url);
 const allowed = h => isOpen(h) || !gateActive() || (AUTH.signedIn && (!ACCESS.requireProfile || AUTH.hasProfile));
@@ -533,12 +584,15 @@ V.gate = h => {
 const GATE_WAIT = () => `<div class="skel"></div><div class="skel"></div>`;
 
 // ---------- shell ----------
-const NAV = ['home', 'news', 'advisor', 'certifications', 'cips', 'curricula', 'library', 'compare', 'updates', 'sources', 'jobs', 'tools', 'account', 'admin', 'about'];
+const NAV = ['home', 'news', 'advisor', 'certifications', 'cips', 'curricula', 'library', 'compare', 'jobs', 'account', 'about', 'sources', 'admin'];
+const ADMIN_ONLY = ['sources', 'admin'];
+// Parked for later (owner's request): the views stay in the code but are not reachable.
+const PARKED = ['updates', 'tools', 'glossary'];
 const NAVKEY = { advisor: 'nav_adv', news: 'nav_news', account: 'nav_account', privacy: 'privacy', home: 'nav_home', certifications: 'nav_certs', cips: 'nav_cips', curricula: 'nav_cur', library: 'nav_library', compare: 'nav_compare', updates: 'nav_updates', sources: 'nav_sources', jobs: 'nav_jobs', tools: 'nav_tools', admin: 'nav_admin', about: 'nav_about' };
 
 function shell() {
   document.documentElement.lang = L; document.documentElement.dir = L === 'ar' ? 'rtl' : 'ltr';
-  $('#brand').textContent = t('brand'); $('#brand2').textContent = t('brandShort'); $('#q').placeholder = t('search_ph'); $('#q').setAttribute('aria-label', t('search'));
+  $('#brand').textContent = t('brandSub'); $('#brand2').textContent = t('brandShort'); $('#q').placeholder = t('search_ph'); $('#q').setAttribute('aria-label', t('search'));
   $('#sbtn').textContent = t('search'); $('#lang').textContent = t('lang'); $('#burger').textContent = t('menu');
   $('#foot').innerHTML = `<p><b>${esc(t('brand'))}</b></p><p>${esc(t('designed'))}</p><p>${esc(t('free_note'))} ${esc(t('independent'))}</p>`;
 }
@@ -547,22 +601,24 @@ function route() {
   const h = (location.hash || '#home').slice(1);
   let html, key = h;
   const gated = !isOpen(h) && !allowed(h);
-  if (gated) { html = AUTH.checked ? V.gate(h) : GATE_WAIT(); key = sectionOf(h); }
+  if (PARKED.includes(h)) html = V.notfound();
+  else if (ADMIN_ONLY.includes(h) && !isAdmin()) html = AUTH.checked ? V.notfound() : GATE_WAIT();
+  else if (gated) { html = AUTH.checked ? V.gate(h) : GATE_WAIT(); key = sectionOf(h); }
   else if (h.startsWith('cert-')) { html = V.cert(h.slice(5)); key = 'certifications'; }
   else if (h.startsWith('article-')) { html = V.article(h.slice(8)); key = 'library'; }
+  else if (h.startsWith('case-')) { html = V.case(h.slice(5)); key = 'library'; }
   else if (h.startsWith('prog-')) { html = V.prog(h.slice(5)); key = 'curricula'; }
   else if (h === 'search') html = V.search();
   else html = (V[h] || V.notfound)();
   if (h === 'glossary') key = 'tools';
   const lock = n => gateActive() && !allowed(n) ? ' <span class="lock" aria-label="' + esc(t('gate_locked')) + '">🔒</span>' : '';
-  $('#nav').innerHTML = NAV.map(n => `<a href="#${n}" class="${n === key ? 'on' : ''}" ${n === key ? 'aria-current="page"' : ''}>${esc(t(NAVKEY[n]))}${lock(n)}</a>`).join('');
+  $('#nav').innerHTML = NAV.filter(n => !ADMIN_ONLY.includes(n) || isAdmin()).map(n => `<a href="#${n}" class="${n === key ? 'on' : ''}" ${n === key ? 'aria-current="page"' : ''}>${esc(t(NAVKEY[n]))}${lock(n)}</a>`).join('');
   $('#app').innerHTML = html;
   document.title = `${t(NAVKEY[key] || 'nav_home')} · ${t('brand')}`;
   if (gated) { $('#nav').classList.remove('open'); return; }
   if (h === 'compare') drawCompare();
-  if (h === 'tools' || h === 'glossary') drawTools();
   if (h === 'account') drawAccount();
-  if (h === 'admin' && ATAB === 'users') drawUsers();
+  if (h === 'admin' && ATAB === 'users' && isAdmin()) drawUsers();
   if (h === 'privacy') key = 'account';
   $('#nav').classList.remove('open'); $('#burger').setAttribute('aria-expanded', 'false');
 }
@@ -581,12 +637,16 @@ function bind() {
     const al = e.target.closest('[data-amode-link]'); if (al) AMODE = al.dataset.amodeLink;
     const j = e.target.closest('[data-jump]'); if (j) { e.preventDefault(); document.getElementById(j.dataset.jump)?.scrollIntoView({ behavior: 'smooth' }); return; }
     if (e.target.closest('[data-goimport]')) ATAB = 'import';
+    const lt = e.target.closest('[data-libtab-link]'); if (lt) store.set('libtab', lt.dataset.libtabLink);
     const b = e.target.closest('button'); if (!b) return;
     const d = b.dataset;
     if (d.cmp) { if (!SEL.includes(d.cmp)) SEL.push(d.cmp); store.set('cmpsel', SEL); location.hash = 'compare'; }
     else if (d.sel) { SEL = SEL.includes(d.sel) ? SEL.filter(x => x !== d.sel) : [...SEL, d.sel]; store.set('cmpsel', SEL); b.setAttribute('aria-pressed', SEL.includes(d.sel)); drawCompare(); }
     else if (d.lvl) { store.set('cipslvl', +d.lvl); route(); }
     else if (d.libcat) { store.set('libcat', d.libcat); route(); }
+    else if (d.libtab) { store.set('libtab', d.libtab); route(); }
+    else if (d.rtopic) { store.set('rtopic', d.rtopic); route(); }
+    else if (d.newssec) { store.set('newssec', d.newssec); route(); }
     else if (d.atab) { ATAB = d.atab; route(); }
     else if (d.track) { store.set('track', d.track); route(); }
     else if (d.newslang) { store.set('newslang', d.newslang); route(); }
@@ -605,6 +665,7 @@ function bind() {
   });
   document.addEventListener('submit', e => {
     if (e.target.id === 'pform') { e.preventDefault(); saveProfile(e.target); }
+    else if (e.target.id === 'schform') { e.preventDefault(); const q = e.target.elements.q.value.trim(); if (q) window.open(scholarUrl(q), '_blank', 'noopener'); }
     else if (e.target.id === 'advform') { e.preventDefault(); const f = e.target; const a = { years: f.elements.years.value, title: f.elements.title.value.trim(), description: f.elements.description.value.trim(), region: f.elements.region.value, student: f.elements.student.checked, areas: [...f.querySelectorAll('[name=areas]:checked')].map(x => x.value), done: true }; store.set('adv', a); $('#advout').innerHTML = advResults(a); saveAdvice(a); $('#advout').scrollIntoView({ behavior: 'smooth', block: 'start' }); }
     else if (e.target.id === 'aform') { e.preventDefault(); authSubmit(e.target); }
     else if (e.target.id === 'rform') { e.preventDefault(); const pw = e.target.elements.password.value; if (!validPassword(pw)) { $('#rmsg').textContent = t('v_password'); return; } sb().then(c => c.auth.updateUser({ password: pw })).then(r => { if (r.error) { $('#rmsg').textContent = r.error.message; return; } RECOVER = false; drawAccount(); }); }

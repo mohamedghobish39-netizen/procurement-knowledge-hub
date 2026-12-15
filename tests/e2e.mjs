@@ -19,13 +19,17 @@ const go = async h => { await p.goto(base + '#' + h); await p.waitForSelector('m
 
 await go('home');
 ok('home renders hero and KPIs', await p.isVisible('.hero h1') && (await p.$$('.kpis b')).length === 4);
-ok('source board shows real active sources', (await p.textContent('.board')).includes('Active and verified'));
-ok('latest updates come from fetched feed', (await p.$$eval('section .card a[href^="https://pypi.org"]', a => a.length)) > 0);
+ok('home shows the ProcXpert brand card, no source monitor strip', await p.isVisible('.brandcard img[alt=ProcXpert]') && !(await p.$('.board')) && !(await p.textContent('main')).includes('Source monitor'));
+ok('home lists real case studies and header uses the logo', (await p.$$('main a[href^="#case-"]')).length === 3 && await p.isVisible('header .logo img'));
 await p.screenshot({ path: shots + '01-home-en-desktop.png', fullPage: false });
 
-for (const r of ['certifications', 'cert-cips', 'cips', 'curricula', 'prog-ipscmi-cipp-bok', 'prog-provider-cipm-diploma-ar', 'cert-cipp', 'library', 'article-tco', 'compare', 'updates', 'sources', 'jobs', 'tools', 'admin', 'about', 'news', 'account', 'privacy', 'advisor']) {
+for (const r of ['certifications', 'cert-cips', 'cips', 'curricula', 'prog-ipscmi-cipp-bok', 'prog-ipscmi-x-caipscm', 'prog-provider-cipm-diploma-ar', 'cert-cipp', 'library', 'article-tco', 'case-kfc-uk-2018', 'compare', 'jobs', 'about', 'news', 'account', 'privacy']) {
   await go(r); ok(`route #${r} renders`, (await p.textContent('main')).length > 100);
 }
+for (const r of ['updates', 'tools', 'glossary', 'sources', 'admin']) { await go(r); ok(`#${r} is hidden from visitors (parked or admin-only)`, (await p.textContent('main h3')) === '404'); }
+ok('nav hides Updates, Tools, Sources and Admin from visitors', !(await p.$('nav.main a[href="#updates"], nav.main a[href="#tools"], nav.main a[href="#sources"], nav.main a[href="#admin"]')));
+await go('prog-ipscmi-ciscm');
+ok('IPSCMI syllabus cites the official website page', (await p.textContent('main')).includes('Official website') && !!(await p.$('main a[href="https://www.ipscmi.org/Supplychain/CISCM/"]')));
 await go('cips');
 ok('CIPS hub shows L4 modules with LOs and ACs', (await p.textContent('main')).includes('L4M1') && (await p.$$('ol.los li')).length > 10);
 await p.click('[data-lvl="5"]'); await p.waitForTimeout(100);
@@ -48,12 +52,16 @@ ok('compare: logistics preset with CLTD selected ranks CLTD first', top === 'CLT
 ok('compare: no-data criteria shown as No data, not zero', (await p.$$('#matrix td.na')).length > 0);
 await p.screenshot({ path: shots + '03-compare.png', fullPage: true });
 
-await go('tools');
-ok('TCO: example verdict says option B cheaper', (await p.textContent('#tco-v')).includes('Option B'));
-await p.fill('[data-tco="b.price"]', '90000'); await p.waitForTimeout(50);
-ok('TCO recalculates on input', (await p.textContent('#tco-v')).includes('Option A'));
-await p.fill('#gq', 'incoterms'); ok('glossary filter', (await p.$$('#gl dt')).length === 1);
-await p.screenshot({ path: shots + '04-tools.png' });
+await go('library');
+ok('library has Articles, Research and Case studies tabs', (await p.$$('.tabs [data-libtab]')).length === 3);
+await p.click('[data-libtab="research"]'); await p.waitForTimeout(100);
+ok('research tab: topic chips and a Google Scholar link (no scraping)', (await p.$$('[data-rtopic]')).length === 7 && !!(await p.$('a[href^="https://scholar.google.com/scholar?"]')));
+await p.click('[data-libtab="cases"]'); await p.waitForTimeout(100);
+ok('case studies tab lists sourced cases', (await p.$$('main a[href^="#case-"]')).length >= 6);
+await go('case-ever-given-2021');
+ok('case page shows facts, lessons and external sources', (await p.textContent('main')).includes('Lessons for procurement') && (await p.$$('main ol li a[href^="https://"]')).length >= 2);
+await p.screenshot({ path: shots + '04-case.png' });
+await go('library'); await p.click('[data-libtab="articles"]');
 
 await p.fill('#q', 'negotiation'); await p.press('#q', 'Enter'); await p.waitForSelector('main h1');
 ok('global search finds the negotiation article', (await p.textContent('main')).includes('Preparing a negotiation'));
@@ -61,10 +69,6 @@ await p.fill('#q', 'whole-life costing'); await p.press('#q', 'Enter'); await p.
 ok('search finds CIPS learning outcomes', (await p.textContent('main')).includes('L4M7'));
 await p.fill('#q', 'zzzqqq'); await p.press('#q', 'Enter'); await p.waitForTimeout(100);
 ok('search empty state', (await p.textContent('main')).includes('No results'));
-await go('admin'); await p.click('[data-atab="search"]');
-ok('admin search analytics records zero-result query', (await p.textContent('main')).includes('zzzqqq'));
-await p.click('[data-atab="overview"]'); await p.screenshot({ path: shots + '05-admin.png', fullPage: true });
-await go('sources'); await p.screenshot({ path: shots + '06-sources.png', fullPage: true });
 
 // Arabic / RTL
 await go('home'); await p.click('#lang'); await p.waitForTimeout(150);
@@ -78,7 +82,7 @@ ok('language persists after reload', await (async () => { await p.reload(); awai
 
 // Mobile
 const m = await page({ width: 390, height: 844 });
-for (const [h, f] of [['home', '09-mobile-home.png'], ['sources', '10-mobile-sources.png'], ['compare', '11-mobile-compare.png']]) {
+for (const [h, f] of [['home', '09-mobile-home.png'], ['news', '10-mobile-news.png'], ['compare', '11-mobile-compare.png']]) {
   await m.goto(base + '#' + h); await m.waitForSelector('main h1');
   const wide = await m.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1);
   ok(`mobile #${h} has no horizontal overflow`, !wide);
@@ -91,13 +95,7 @@ ok('mobile menu navigates and closes', (await m.textContent('main h1')).includes
 // Jobs: empty state is honest, then admin import shows the record (test-only input in this throwaway browser)
 await go('jobs'); if (await p.evaluate(() => document.documentElement.dir === 'rtl')) { await p.click('#lang'); await p.waitForTimeout(150); }
 ok('jobs page shows honest empty state and coverage', (await p.textContent('main')).includes('No job advertisements collected yet') && (await p.textContent('main')).includes('Coverage'));
-await p.click('[data-goimport]'); await p.waitForSelector('#imp');
-await p.fill('#imp', 'Procurement Lead | ACME Test | Riyadh | https://example.com/job/1\nno link');
-await p.click('#impbtn'); await p.waitForTimeout(100);
-ok('admin import reports imported and skipped lines', /Imported: 1.*Skipped: 1/.test(await p.textContent('#impmsg')));
-await go('jobs');
-ok('imported job appears with Saudi Arabia country and link', (await p.textContent('main')).includes('Procurement Lead') && (await p.textContent('main')).includes('Saudi Arabia'));
-await p.screenshot({ path: shots + '12-jobs.png', fullPage: true });
+ok('jobs page hides the sources table from visitors', !(await p.textContent('main')).includes('visible to admins only'));
 
 // Certifications grouped by issuing body with track filter
 await go('certifications');
@@ -123,7 +121,12 @@ await p.click('#lang'); await p.waitForTimeout(150);
 
 // News: honest empty state before the first scheduled run
 await go('news');
-ok('news page lists collected headlines with fetch time, 8 feeds and paused ones explained', (await p.$$('ol.news li')).length > 50 && /Last successful fetch|behind schedule/.test(await p.textContent('main')) && (await p.$$('main table tbody tr')).length === 8 && (await p.textContent('main table')).includes('Paused'));
+ok('news page lists headlines with fetch time; sources table hidden from visitors', (await p.$$('ol.news li')).length > 50 && /Last successful fetch|behind schedule/.test(await p.textContent('main')) && !(await p.$('main table')));
+ok('news sector chips (7 sectors + all)', (await p.$$('[data-newssec]')).length === 8);
+const allN = (await p.$$('ol.news li')).length; await p.click('[data-newssec="logistics"]'); await p.waitForTimeout(100);
+const logN = (await p.$$('ol.news li')).length;
+ok('news logistics sector filters the list', logN > 0 && logN < allN && (await p.$$eval('ol.news li .meta', a => a.every(x => /Logistics/.test(x.textContent)))), `${logN}/${allN}`);
+await p.click('[data-newssec="all"]'); await p.waitForTimeout(50);
 await p.click('[data-newslang="ar"]'); await p.waitForTimeout(100);
 ok('news Arabic filter shows only Arabic headlines', (await p.$$eval('ol.news li a', a => a.every(x => x.lang === 'ar'))) && (await p.$$('ol.news li')).length > 10);
 await p.click('[data-newslang="all"]');
@@ -151,6 +154,7 @@ ok('privacy notice states no GPS and separate consents', (await p.textContent('m
     const json = (o, status = 200) => r.fulfill({ status, contentType: 'application/json', headers: hdr, body: JSON.stringify(o) });
     if (m === 'OPTIONS') return r.fulfill({ status: 200, headers: hdr });
     if (u.pathname === '/rest/v1/rpc/ping') return json('ok');
+    if (u.pathname === '/rest/v1/rpc/is_admin') return json(!!sent.profile);
     if (u.pathname === '/auth/v1/signup') return json({ access_token: jwt, token_type: 'bearer', expires_in: 3600, expires_at: exp, refresh_token: 'r', user });
     if (u.pathname === '/auth/v1/user') return json(user);
     if (u.pathname === '/rest/v1/profiles' && m === 'GET') return json(sent.profile ? [sent.profile] : []);
@@ -163,7 +167,7 @@ ok('privacy notice states no GPS and separate consents', (await p.textContent('m
     return json({ message: 'unmocked ' + u.pathname }, 404);
   });
   await q.goto(base + '#certifications'); await q.waitForSelector('.gate', { timeout: 10000 });
-  ok('gate: certifications asks visitors to register, nav shows locks, news stays open', (await q.textContent('main h1')).includes('Create your free account') && (await q.$$('nav.main .lock')).length >= 8 && !(await q.$('nav.main a[href="#news"] .lock')));
+  ok('gate: certifications asks visitors to register, nav shows locks, news stays open', (await q.textContent('main h1')).includes('Create your free account') && (await q.$$('nav.main .lock')).length >= 7 && !(await q.$('nav.main a[href="#admin"]')) && !(await q.$('nav.main a[href="#news"] .lock')));
   await q.goto(base + '#news'); await q.waitForSelector('ol.news li');
   ok('gate: news page is open without an account', (await q.$$('ol.news li')).length > 10);
   await q.goto(base + '#account'); await q.waitForSelector('#aform', { timeout: 10000 });
@@ -193,6 +197,18 @@ ok('privacy notice states no GPS and separate consents', (await p.textContent('m
   const [dl] = await Promise.all([q.waitForEvent('download'), q.click('#ucsv')]);
   const csv = await (await import('node:fs/promises')).readFile(await dl.path(), 'utf8');
   ok('users CSV downloads with header and row', csv.includes('full_name,email') && csv.includes('Test Person') && csv.includes('advised_cips') && csv.includes('CIPS L4'));
+  ok('admin (is_admin true) sees Sources and Admin in the menu', !!(await q.$('nav.main a[href="#sources"]')) && !!(await q.$('nav.main a[href="#admin"]')));
+  await q.goto(base + '#admin'); await q.waitForSelector('[data-atab="import"]'); await q.click('[data-atab="import"]'); await q.waitForSelector('#imp');
+  await q.fill('#imp', 'Procurement Lead | ACME Test | Riyadh | https://example.com/job/1\nno link');
+  await q.click('#impbtn'); await q.waitForTimeout(100);
+  ok('admin import reports imported and skipped lines', /Imported: 1.*Skipped: 1/.test(await q.textContent('#impmsg')));
+  await q.goto(base + '#jobs'); await q.waitForSelector('main h1');
+  ok('imported job appears with Saudi Arabia; admin sees job sources', (await q.textContent('main')).includes('Procurement Lead') && (await q.textContent('main')).includes('Saudi Arabia') && (await q.textContent('main')).includes('visible to admins only'));
+  await q.goto(base + '#news'); await q.waitForSelector('ol.news li');
+  ok('admin sees the news source status table', (await q.$$('main table tbody tr')).length >= 20);
+  await q.goto(base + '#sources'); await q.waitForSelector('main h1');
+  ok('admin can open Sources', (await q.$$('main table tbody tr')).length > 3);
+  await q.screenshot({ path: shots + '06-sources.png', fullPage: false });
   await ctx.close();
 }
 ok('no JavaScript errors in console', errors.length === 0, errors.slice(0, 3).join(' | '));

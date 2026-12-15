@@ -241,50 +241,49 @@
     "ar": "المعهد الدولي لإدارة المشتريات وسلاسل الإمداد"
    },
    "country": null,
-   "url": null,
-   "urlPending": true,
+   "url": "https://www.ipscmi.org",
    "tracks": [
     "procurement",
     "supply-chain"
    ],
    "about": {
-    "en": "Offers a procurement ladder (CIPP, CIPM, CIPC) and a supply chain ladder (CISCP, CISCM, CISCC). Details come from text the owner supplied; the official website is not yet confirmed.",
-    "ar": "يقدم سلّمًا للمشتريات (CIPP وCIPM وCIPC) وسلّمًا لسلاسل الإمداد (CISCP وCISCM وCISCC). التفاصيل من نص قدّمه صاحب الموقع؛ الموقع الرسمي لم يُؤكد بعد."
+    "en": "Offers two three-level ladders, Purchasing Management (CIPP → CIPM → CIPC) and Supply Chain Management (CISCP → CISCM → CISCC), plus 13 specialist certifications in contracts, negotiation, sourcing, category management, audit, cost/price analysis, warehousing, production and AI. Details below were checked on ipscmi.org on 15 Dec 2026. Fees are mostly not published; contact IPSCMI.",
+    "ar": "يقدم سلّمين من ثلاثة مستويات: إدارة المشتريات (CIPP ← CIPM ← CIPC) وإدارة سلاسل الإمداد (CISCP ← CISCM ← CISCC)، إضافة إلى 13 شهادة تخصصية في العقود والتفاوض والتوريد وإدارة الفئات والتدقيق وتحليل التكلفة والسعر والمستودعات والإنتاج والذكاء الاصطناعي. التفاصيل مُراجعة من ipscmi.org بتاريخ 15 ديسمبر 2026. الرسوم غالبًا غير منشورة؛ تواصل مع المعهد."
    },
    "offerings": [
     {
      "code": "CIPP",
      "name": "Certified International Purchasing/Procurement Professional",
      "track": "procurement",
-     "status": "owner-supplied",
+     "status": "listed-official",
      "cert": "cipp",
      "prog": "ipscmi-cipp-bok",
      "details": {
-      "en": "Professional level. Body of knowledge: 6 modules, 86 objectives.",
-      "ar": "المستوى المهني. مجال المعرفة: 6 وحدات و86 هدفًا."
+      "en": "Level 1 · 80 MCQ, 3 h · AA degree or 3+ yrs · 6 modules, 86 topics",
+      "ar": "المستوى 1 · 80 سؤال اختيار من متعدد، 3 ساعات · دبلوم أو خبرة +3 سنوات · 6 وحدات و86 موضوعًا"
      }
     },
     {
      "code": "CIPM",
      "name": "Certified International Purchasing/Procurement Manager",
      "track": "procurement",
-     "status": "owner-supplied",
+     "status": "listed-official",
      "cert": "cipm",
      "prog": "ipscmi-cipm-bok",
      "details": {
-      "en": "Manager level. Body of knowledge: 38 items.",
-      "ar": "مستوى المدير. مجال المعرفة: 38 بندًا."
+      "en": "Level 2 · 80 MCQ, 3 h · needs CIPP or equivalent · 38 topics on global sourcing",
+      "ar": "المستوى 2 · 80 سؤالًا، 3 ساعات · يتطلب CIPP أو ما يعادلها · 38 موضوعًا في التوريد الدولي"
      }
     },
     {
      "code": "CIPC",
      "name": "Certified International Purchasing/Procurement Consultant",
      "track": "procurement",
-     "status": "owner-supplied",
+     "status": "listed-official",
      "cert": "cipc",
      "details": {
-      "en": "Consultant level. Outline supplied by the owner.",
-      "ar": "مستوى الاستشاري. المخطط من صاحب الموقع."
+      "en": "Level 3 · 3 h MCQ · needs CIPM or equivalent · 8 areas for consultants",
+      "ar": "المستوى 3 · اختبار 3 ساعات · يتطلب CIPM أو ما يعادلها · 8 محاور للاستشاريين"
      },
      "prog": "ipscmi-cipc"
     },
@@ -292,11 +291,11 @@
      "code": "CISCP",
      "name": "Certified International Supply Chain Professional",
      "track": "supply-chain",
-     "status": "owner-supplied",
+     "status": "listed-official",
      "cert": "ciscp",
      "details": {
-      "en": "Professional level, supply chain ladder.",
-      "ar": "المستوى المهني، سلّم سلاسل الإمداد."
+      "en": "Level 1 · 80 MCQ, 3 h · AA degree or 3+ yrs · 7 modules",
+      "ar": "المستوى 1 · 80 سؤالًا، 3 ساعات · دبلوم أو خبرة +3 سنوات · 7 وحدات"
      },
      "prog": "ipscmi-ciscp"
     },
@@ -304,11 +303,11 @@
      "code": "CISCM",
      "name": "Certified International Supply Chain Manager",
      "track": "supply-chain",
-     "status": "owner-supplied",
+     "status": "listed-official",
      "cert": "ciscm",
      "details": {
-      "en": "Manager level, supply chain ladder.",
-      "ar": "مستوى المدير، سلّم سلاسل الإمداد."
+      "en": "Level 2 · 80 MCQ, 3 h · needs CISCP or equivalent · 4 modules (planning, design, execution, control)",
+      "ar": "المستوى 2 · 80 سؤالًا، 3 ساعات · يتطلب CISCP · 4 وحدات (تخطيط، تصميم، تنفيذ، رقابة)"
      },
      "prog": "ipscmi-ciscm"
     },
@@ -316,13 +315,156 @@
      "code": "CISCC",
      "name": "Certified International Supply Chain Consultant",
      "track": "supply-chain",
-     "status": "owner-supplied",
+     "status": "listed-official",
      "cert": "ciscc",
      "details": {
-      "en": "Consultant level, supply chain ladder.",
-      "ar": "مستوى الاستشاري، سلّم سلاسل الإمداد."
+      "en": "Level 3 · needs CISCM or equivalent · 9 consulting areas",
+      "ar": "المستوى 3 · يتطلب CISCM أو ما يعادلها · 9 محاور استشارية"
      },
      "prog": "ipscmi-ciscc"
+    },
+    {
+     "code": "CICCM",
+     "name": "Certified International Commercial Contracts Manager",
+     "track": "procurement",
+     "status": "listed-official",
+     "prog": "ipscmi-x-ciccm",
+     "details": {
+      "en": "Contract management in international commercial settings, from preparation through administration. 6 modules · 3-hour proctored multiple-choice exam on the ICCMBOK.",
+      "ar": null
+     }
+    },
+    {
+     "code": "CIPN",
+     "name": "Certified International Professional Negotiator",
+     "track": "procurement",
+     "status": "listed-official",
+     "prog": "ipscmi-x-cipn",
+     "details": {
+      "en": "International business negotiation skills. 8 modules · 3-hour exam on the Body of Negotiation Knowledge (6-course programme).",
+      "ar": null
+     }
+    },
+    {
+     "code": "CITLP",
+     "name": "Certified International Trade, Shipping & Logistics Professional",
+     "track": "supply-chain",
+     "status": "listed-official",
+     "prog": "ipscmi-x-citlp",
+     "details": {
+      "en": "Logistics and supply chain certification aimed at India, the Middle East, Asia Pacific and North Africa. 5 modules",
+      "ar": null
+     }
+    },
+    {
+     "code": "CISM",
+     "name": "Certified International Sourcing Manager",
+     "track": "procurement",
+     "status": "listed-official",
+     "prog": "ipscmi-x-cism",
+     "details": {
+      "en": "Modern sourcing tools, supplier relationships, cost reduction and global sourcing. 4 modules · 80-question multiple-choice exam, online.",
+      "ar": null
+     }
+    },
+    {
+     "code": "CIWIM",
+     "name": "Certified International Warehouse and Inventory Manager",
+     "track": "supply-chain",
+     "status": "listed-official",
+     "prog": "ipscmi-x-ciwim",
+     "details": {
+      "en": "Warehouse and inventory operations, processes and strategy in a global supply chain. 5 modules",
+      "ar": null
+     }
+    },
+    {
+     "code": "CSQM",
+     "name": "Certified Supplier Quality Manager",
+     "track": "procurement",
+     "status": "listed-official",
+     "prog": "ipscmi-x-csqm",
+     "details": {
+      "en": "Supplier quality: selection, development, audits and relationships. 6 modules",
+      "ar": null
+     }
+    },
+    {
+     "code": "CMPO",
+     "name": "Certified Manager of Production Operation",
+     "track": "supply-chain",
+     "status": "listed-official",
+     "prog": "ipscmi-x-cmpo",
+     "details": {
+      "en": "Production and inventory planning skills. 9 modules · 80-question multiple-choice, 3 hours, on the Production Operation Body of Knowledge. Page lists $50 testing and $220 certification fees.",
+      "ar": null
+     }
+    },
+    {
+     "code": "CICCPA",
+     "name": "Certified International Contract Cost/Price Analyst",
+     "track": "procurement",
+     "status": "listed-official",
+     "prog": "ipscmi-x-ciccpa",
+     "details": {
+      "en": "Cost estimating and contract pricing: should-cost, fair price, protecting buyer and seller. 8 modules",
+      "ar": null
+     }
+    },
+    {
+     "code": "PMPPC",
+     "name": "Project Management Professional in Procurement and Contracting",
+     "track": "procurement",
+     "status": "listed-official",
+     "prog": "ipscmi-x-pmppc",
+     "details": {
+      "en": "Project management applied to procurement and contract management. 6 modules",
+      "ar": null
+     }
+    },
+    {
+     "code": "CIPA",
+     "name": "Certified International Procurement Auditor",
+     "track": "procurement",
+     "status": "listed-official",
+     "prog": "ipscmi-x-cipa",
+     "details": {
+      "en": "Procurement audit theory and practice. 5 modules · 80-question multiple-choice exam after the course.",
+      "ar": null
+     }
+    },
+    {
+     "code": "CICM",
+     "name": "Certified International Category Manager",
+     "track": "procurement",
+     "status": "listed-official",
+     "prog": "ipscmi-x-cicm",
+     "details": {
+      "en": "Category management tools for procurement and sourcing. 10 modules · 80-question multiple-choice exam at the end of the course.",
+      "ar": null
+     }
+    },
+    {
+     "code": "CAIPSCM",
+     "name": "Certified in Artificial Intelligence in Procurement and Supply Chain Management",
+     "track": "procurement",
+     "status": "listed-official",
+     "prog": "ipscmi-x-caipscm",
+     "details": {
+      "en": "Applying AI in procurement, inventory, transport, forecasting and risk, with hands-on practice. 6 modules",
+      "ar": null
+     }
+    },
+    {
+     "code": "COBAF-P",
+     "name": "Certified Operational Business Accounting & Finance - Procurement",
+     "track": "procurement",
+     "status": "listed-official",
+     "prog": "ipscmi-x-cobafp",
+     "details": {
+      "en": "Accounting and finance skills for managing purchasing operations internationally. 8 modules · 3-hour exam after training.",
+      "ar": null
+     }
     }
    ]
   },

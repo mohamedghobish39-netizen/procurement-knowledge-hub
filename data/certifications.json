@@ -308,29 +308,28 @@
    "ar": "محترف المشتريات الدولية المعتمد CIPP من IPSCMI"
   },
   "org": "International Purchasing and Supply Chain Management Institute (IPSCMI)",
-  "url": null,
-  "urlPending": true,
+  "url": "https://www.ipscmi.org",
   "focus": "procurement",
   "summary": {
    "en": "Level 1 of the IPSCMI purchasing management series, for current and future purchasing professionals.",
    "ar": "المستوى الأول في سلسلة إدارة المشتريات من IPSCMI، للعاملين والراغبين في العمل بالمشتريات."
   },
   "audience": {
-   "en": "See programme description supplied by the owner.",
-   "ar": "راجع وصف البرنامج المقدم من المالك."
+   "en": "See the official IPSCMI page. Checked against ipscmi.org on 15 Dec 2026.",
+   "ar": "راجع صفحة IPSCMI الرسمية. مُراجعة من ipscmi.org بتاريخ 15 ديسمبر 2026."
   },
   "structure": {
-   "en": "Level 1 of 3 (CIPP → CIPM → CIPC). Details below come from text supplied by the owner and are pending verification against IPSCMI.",
-   "ar": "Level 1 of 3 (CIPP → CIPM → CIPC). التفاصيل أدناه من نص قدمه المالك وبانتظار التحقق من IPSCMI."
+   "en": "Level 1 of 3 (CIPP → CIPM → CIPC). Checked against ipscmi.org on 15 Dec 2026.",
+   "ar": "Level 1 of 3 (CIPP → CIPM → CIPC). مُراجعة من ipscmi.org بتاريخ 15 ديسمبر 2026."
   },
   "exams": null,
   "fees": null,
   "renewal": null,
   "duration": null,
   "membership": null,
-  "lastVerified": null,
+  "lastVerified": "2026-12-15T08:00:00Z",
   "verifyEveryDays": 30,
-  "factStatus": "owner-supplied",
+  "factStatus": "listed-official",
   "scores": {
    "difficulty": null,
    "relevance": null,
@@ -353,29 +352,28 @@
    "ar": "مدير المشتريات الدولية المعتمد CIPM من IPSCMI"
   },
   "org": "International Purchasing and Supply Chain Management Institute (IPSCMI)",
-  "url": null,
-  "urlPending": true,
+  "url": "https://www.ipscmi.org",
   "focus": "procurement",
   "summary": {
    "en": "Advanced level (Level 2) of the IPSCMI purchasing management series, focused on international sourcing.",
    "ar": "المستوى المتقدم (الثاني) في سلسلة إدارة المشتريات من IPSCMI، مع تركيز على التوريد الدولي."
   },
   "audience": {
-   "en": "See programme description supplied by the owner.",
-   "ar": "راجع وصف البرنامج المقدم من المالك."
+   "en": "See the official IPSCMI page. Checked against ipscmi.org on 15 Dec 2026.",
+   "ar": "راجع صفحة IPSCMI الرسمية. مُراجعة من ipscmi.org بتاريخ 15 ديسمبر 2026."
   },
   "structure": {
-   "en": "Level 2 of 3. Details below come from text supplied by the owner and are pending verification against IPSCMI.",
-   "ar": "Level 2 of 3. التفاصيل أدناه من نص قدمه المالك وبانتظار التحقق من IPSCMI."
+   "en": "Level 2 of 3. Checked against ipscmi.org on 15 Dec 2026.",
+   "ar": "Level 2 of 3. مُراجعة من ipscmi.org بتاريخ 15 ديسمبر 2026."
   },
   "exams": null,
   "fees": null,
   "renewal": null,
   "duration": null,
   "membership": null,
-  "lastVerified": null,
+  "lastVerified": "2026-12-15T08:00:00Z",
   "verifyEveryDays": 30,
-  "factStatus": "owner-supplied",
+  "factStatus": "listed-official",
   "scores": {
    "difficulty": null,
    "relevance": null,
@@ -398,29 +396,28 @@
    "ar": "مستشار المشتريات الدولية المعتمد CIPC من IPSCMI"
   },
   "org": "International Purchasing and Supply Chain Management Institute (IPSCMI)",
-  "url": null,
-  "urlPending": true,
+  "url": "https://www.ipscmi.org",
   "focus": "procurement",
   "summary": {
    "en": "Highest level (Level 3) of the IPSCMI purchasing series, for consulting or teaching purchasing.",
    "ar": "أعلى مستوى (الثالث) في سلسلة المشتريات من IPSCMI، للاستشارات أو تدريس المشتريات."
   },
   "audience": {
-   "en": "See programme description supplied by the owner.",
-   "ar": "راجع وصف البرنامج المقدم من المالك."
+   "en": "See the official IPSCMI page. Checked against ipscmi.org on 15 Dec 2026.",
+   "ar": "راجع صفحة IPSCMI الرسمية. مُراجعة من ipscmi.org بتاريخ 15 ديسمبر 2026."
   },
   "structure": {
-   "en": "Level 3 of 3. Stated prerequisite: CIPM or equivalent; 3-hour exam. Details below come from text supplied by the owner and are pending verification against IPSCMI.",
-   "ar": "Level 3 of 3. Stated prerequisite: CIPM or equivalent; 3-hour exam. التفاصيل أدناه من نص قدمه المالك وبانتظار التحقق من IPSCMI."
+   "en": "Level 3 of 3. Stated prerequisite: CIPM or equivalent; 3-hour exam. Checked against ipscmi.org on 15 Dec 2026.",
+   "ar": "Level 3 of 3. Stated prerequisite: CIPM or equivalent; 3-hour exam. مُراجعة من ipscmi.org بتاريخ 15 ديسمبر 2026."
   },
   "exams": null,
   "fees": null,
   "renewal": null,
   "duration": null,
   "membership": null,
-  "lastVerified": null,
+  "lastVerified": "2026-12-15T08:00:00Z",
   "verifyEveryDays": 30,
-  "factStatus": "owner-supplied",
+  "factStatus": "listed-official",
   "scores": {
    "difficulty": null,
    "relevance": null,
@@ -442,29 +439,28 @@
    "ar": "محترف سلاسل الإمداد الدولية المعتمد CISCP من IPSCMI"
   },
   "org": "International Purchasing and Supply Chain Management Institute (IPSCMI)",
-  "url": null,
-  "urlPending": true,
+  "url": "https://www.ipscmi.org",
   "focus": "supply-chain",
   "summary": {
    "en": "Level 1 of the IPSCMI supply chain management series.",
    "ar": "المستوى الأول في سلسلة إدارة سلاسل الإمداد من IPSCMI."
   },
   "audience": {
-   "en": "See programme description supplied by the owner.",
-   "ar": "راجع وصف البرنامج المقدم من المالك."
+   "en": "See the official IPSCMI page. Checked against ipscmi.org on 15 Dec 2026.",
+   "ar": "راجع صفحة IPSCMI الرسمية. مُراجعة من ipscmi.org بتاريخ 15 ديسمبر 2026."
   },
   "structure": {
-   "en": "Level 1 of 3 (CISCP → CISCM → CISCC). Details below come from text supplied by the owner and are pending verification against IPSCMI.",
-   "ar": "Level 1 of 3 (CISCP → CISCM → CISCC). التفاصيل أدناه من نص قدمه المالك وبانتظار التحقق من IPSCMI."
+   "en": "Level 1 of 3 (CISCP → CISCM → CISCC). Checked against ipscmi.org on 15 Dec 2026.",
+   "ar": "Level 1 of 3 (CISCP → CISCM → CISCC). مُراجعة من ipscmi.org بتاريخ 15 ديسمبر 2026."
   },
   "exams": null,
   "fees": null,
   "renewal": null,
   "duration": null,
   "membership": null,
-  "lastVerified": null,
+  "lastVerified": "2026-12-15T08:00:00Z",
   "verifyEveryDays": 30,
-  "factStatus": "owner-supplied",
+  "factStatus": "listed-official",
   "scores": {
    "difficulty": null,
    "relevance": null,
@@ -486,29 +482,28 @@
    "ar": "مدير سلاسل الإمداد الدولية المعتمد CISCM من IPSCMI"
   },
   "org": "International Purchasing and Supply Chain Management Institute (IPSCMI)",
-  "url": null,
-  "urlPending": true,
+  "url": "https://www.ipscmi.org",
   "focus": "supply-chain",
   "summary": {
    "en": "Level 2 of the IPSCMI supply chain management series.",
    "ar": "المستوى الثاني في سلسلة إدارة سلاسل الإمداد من IPSCMI."
   },
   "audience": {
-   "en": "See programme description supplied by the owner.",
-   "ar": "راجع وصف البرنامج المقدم من المالك."
+   "en": "See the official IPSCMI page. Checked against ipscmi.org on 15 Dec 2026.",
+   "ar": "راجع صفحة IPSCMI الرسمية. مُراجعة من ipscmi.org بتاريخ 15 ديسمبر 2026."
   },
   "structure": {
-   "en": "Level 2 of 3. Details below come from text supplied by the owner and are pending verification against IPSCMI.",
-   "ar": "Level 2 of 3. التفاصيل أدناه من نص قدمه المالك وبانتظار التحقق من IPSCMI."
+   "en": "Level 2 of 3. Checked against ipscmi.org on 15 Dec 2026.",
+   "ar": "Level 2 of 3. مُراجعة من ipscmi.org بتاريخ 15 ديسمبر 2026."
   },
   "exams": null,
   "fees": null,
   "renewal": null,
   "duration": null,
   "membership": null,
-  "lastVerified": null,
+  "lastVerified": "2026-12-15T08:00:00Z",
   "verifyEveryDays": 30,
-  "factStatus": "owner-supplied",
+  "factStatus": "listed-official",
   "scores": {
    "difficulty": null,
    "relevance": null,
@@ -530,29 +525,28 @@
    "ar": "مستشار سلاسل الإمداد الدولية المعتمد CISCC من IPSCMI"
   },
   "org": "International Purchasing and Supply Chain Management Institute (IPSCMI)",
-  "url": null,
-  "urlPending": true,
+  "url": "https://www.ipscmi.org",
   "focus": "supply-chain",
   "summary": {
    "en": "Highest level (Level 3) of the IPSCMI supply chain series, for consulting or teaching.",
    "ar": "أعلى مستوى (الثالث) في سلسلة سلاسل الإمداد من IPSCMI، للاستشارات أو التدريس."
   },
   "audience": {
-   "en": "See programme description supplied by the owner.",
-   "ar": "راجع وصف البرنامج المقدم من المالك."
+   "en": "See the official IPSCMI page. Checked against ipscmi.org on 15 Dec 2026.",
+   "ar": "راجع صفحة IPSCMI الرسمية. مُراجعة من ipscmi.org بتاريخ 15 ديسمبر 2026."
   },
   "structure": {
-   "en": "Level 3 of 3. Stated prerequisite: CISCM or equivalent. Details below come from text supplied by the owner and are pending verification against IPSCMI.",
-   "ar": "Level 3 of 3. Stated prerequisite: CISCM or equivalent. التفاصيل أدناه من نص قدمه المالك وبانتظار التحقق من IPSCMI."
+   "en": "Level 3 of 3. Stated prerequisite: CISCM or equivalent. Checked against ipscmi.org on 15 Dec 2026.",
+   "ar": "Level 3 of 3. Stated prerequisite: CISCM or equivalent. مُراجعة من ipscmi.org بتاريخ 15 ديسمبر 2026."
   },
   "exams": null,
   "fees": null,
   "renewal": null,
   "duration": null,
   "membership": null,
-  "lastVerified": null,
+  "lastVerified": "2026-12-15T08:00:00Z",
   "verifyEveryDays": 30,
-  "factStatus": "owner-supplied",
+  "factStatus": "listed-official",
   "scores": {
    "difficulty": null,
    "relevance": null,

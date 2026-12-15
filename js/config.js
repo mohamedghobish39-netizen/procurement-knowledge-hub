@@ -11,3 +11,8 @@ export const ACCESS = {
   publicRoutes: ['home', 'news', 'account', 'privacy', 'about'],
   requireProfile: true
 };
+
+// Founder card on the About page. Leave null to hide it. Example:
+// export const FOUNDER = { name: '…', photo: 'assets/founder.jpg', linkedin: 'https://www.linkedin.com/in/…',
+//   role: { en: 'Founder, ProcXpert · CIPS', ar: 'مؤسس ProcXpert · CIPS' }, bio: { en: '…', ar: '…' } };
+export const FOUNDER = null;
