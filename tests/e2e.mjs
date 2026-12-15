@@ -59,7 +59,10 @@ ok('library has Articles, Research and Case studies tabs', (await p.$$('.tabs [d
 await p.click('[data-libtab="research"]'); await p.waitForTimeout(100);
 ok('research tab: topic chips and a Google Scholar link (no scraping)', (await p.$$('[data-rtopic]')).length === 7 && !!(await p.$('a[href^="https://scholar.google.com/scholar?"]')));
 await p.click('[data-libtab="cases"]'); await p.waitForTimeout(100);
-ok('case studies tab lists sourced cases', (await p.$$('main a[href^="#case-"]')).length >= 6);
+ok('case studies tab lists sourced cases', (await p.$$('main a[href^="#case-"]')).length >= 24);
+await p.click('[data-casetopic="mena"]'); await p.waitForTimeout(100);
+ok('case studies filter by sector (MENA shows Abqaiq and the Red Sea)', !!(await p.$('a[href="#case-abqaiq-2019"]')) && !!(await p.$('a[href="#case-red-sea-2023"]')) && !(await p.$('a[href="#case-hershey-erp-1999"]')));
+await p.click('[data-casetopic="all"]'); await p.waitForTimeout(50);
 await go('case-ever-given-2021');
 ok('case page shows facts, lessons and external sources', (await p.textContent('main')).includes('Lessons for procurement') && (await p.$$('main ol li a[href^="https://"]')).length >= 2);
 await p.screenshot({ path: shots + '04-case.png' });
@@ -96,7 +99,7 @@ ok('mobile menu navigates and closes', (await m.textContent('main h1')).includes
 
 // Jobs: empty state is honest, then admin import shows the record (test-only input in this throwaway browser)
 await go('jobs'); if (await p.evaluate(() => document.documentElement.dir === 'rtl')) { await p.click('#lang'); await p.waitForTimeout(150); }
-ok('jobs page shows honest empty state and coverage', (await p.textContent('main')).includes('No job advertisements collected yet') && (await p.textContent('main')).includes('Coverage'));
+ok('jobs page shows collected jobs (or an honest empty state) and coverage', ((await p.$$('main a[href^="https://jooble.org"], main a[href*=".jooble.org"]')).length > 0 || (await p.textContent('main')).includes('No job advertisements collected yet')) && (await p.textContent('main')).includes('Coverage'));
 ok('jobs page hides the sources table from visitors', !(await p.textContent('main')).includes('visible to admins only'));
 
 // Certifications grouped by issuing body with track filter

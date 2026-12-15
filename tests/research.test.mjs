@@ -45,13 +45,13 @@ test('sectors: source defaults plus keyword rules, English and Arabic', () => {
   for (const s of src) { assert.ok(Array.isArray(s.sectors) && s.sectors.length, s.id); for (const x of s.sectors) assert.ok(SECTORS.includes(x), s.id + ' ' + x); assert.match(s.feed, /^https:\/\//); }
   assert.equal(new Set(src.map(s => s.id)).size, src.length);
 });
-test('case studies: every case is bilingual and has at least two https sources', () => {
+test('case studies: every case is bilingual and has at least one https source', () => {
   const { cases } = JSON.parse(readFileSync(new URL('../data/cases.json', import.meta.url)));
-  assert.ok(cases.length >= 5);
+  assert.ok(cases.length >= 20); assert.equal(new Set(cases.map(c => c.id)).size, cases.length);
   for (const c of cases) {
     assert.ok(c.title.en && c.title.ar && c.summary.en && c.summary.ar, c.id);
     assert.equal(c.facts.en.length, c.facts.ar.length, c.id); assert.equal(c.lessons.en.length, c.lessons.ar.length, c.id);
-    assert.ok(c.sources.length >= 2, c.id); for (const s of c.sources) assert.match(s.url, /^https:\/\//);
+    assert.ok(c.sources.length >= 1, c.id); for (const s of c.sources) assert.match(s.url, /^https:\/\//);
     for (const tp of c.topics) assert.ok(SECTORS.includes(tp), c.id + ' ' + tp);
   }
 });

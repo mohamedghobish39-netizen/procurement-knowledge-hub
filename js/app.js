@@ -170,7 +170,12 @@ V.library = () => {
   const head = `<h1 style="margin-top:36px">${esc(t('lib_title'))}</h1><p class="lead">${esc(t('lib_lead'))}</p>
   <div class="tabs" role="tablist">${LIBTABS.map(x => `<button class="tab" role="tab" data-libtab="${x}" aria-selected="${x === tab}">${esc(t('lib_t_' + x))}</button>`).join('')}</div>`;
   if (tab === 'research') return head + researchView();
-  if (tab === 'cases') return head + `<p class="meta">${esc(t('cases_lead'))}</p>${caseGrid(D.cases.cases || [])}<div class="flag">${esc(t('cases_policy'))}</div>`;
+  if (tab === 'cases') {
+    const all = D.cases.cases || [], ct = store.get('casetopic', 'all');
+    const tps = SECTORS.filter(x => all.some(c => c.topics.includes(x)));
+    const list = ct === 'all' ? all : all.filter(c => c.topics.includes(ct));
+    return head + `<p class="meta">${esc(t('cases_lead'))}</p><div class="chips sectors" role="group"><button class="chip" data-casetopic="all" aria-pressed="${ct === 'all'}">${esc(t('all'))} (${all.length})</button>${tps.map(x => `<button class="chip" data-casetopic="${x}" aria-pressed="${ct === x}">${esc(t('sec_' + x))} (${all.filter(c => c.topics.includes(x)).length})</button>`).join('')}</div>${caseGrid(list)}<div class="flag">${esc(t('cases_policy'))}</div>`;
+  }
   const cats = [...new Set(D.articles.map(a => a.category))];
   const cur = store.get('libcat', 'all');
   const list = D.articles.filter(a => cur === 'all' || a.category === cur);
@@ -647,6 +652,7 @@ function bind() {
     else if (d.libcat) { store.set('libcat', d.libcat); route(); }
     else if (d.libtab) { store.set('libtab', d.libtab); route(); }
     else if (d.rtopic) { store.set('rtopic', d.rtopic); route(); }
+    else if (d.casetopic) { store.set('casetopic', d.casetopic); route(); }
     else if (d.newssec) { store.set('newssec', d.newssec); route(); }
     else if (d.atab) { ATAB = d.atab; route(); }
     else if (d.track) { store.set('track', d.track); route(); }

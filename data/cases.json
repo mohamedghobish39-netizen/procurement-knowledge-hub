@@ -2,119 +2,1169 @@
  "_note": "Real, publicly documented cases only. Every figure below is taken from the linked sources; where sources differ, the wording says 'reported'. Summaries are written by ProcXpert; no article text is copied.",
  "cases": [
   {
-   "id": "nokia-ericsson-2000",
-   "year": 2000,
-   "topics": ["risk", "procurement"],
-   "title": {"en": "One fire, two outcomes: Nokia vs Ericsson (2000)", "ar": "حريق واحد ونتيجتان: نوكيا وإريكسون (2000)"},
-   "summary": {"en": "A small fire at a Philips chip plant in Albuquerque hit two phone makers that bought from it. Nokia secured alternative capacity within weeks; Ericsson, single-sourced, lost months of production.", "ar": "حريق صغير في مصنع رقائق تابع لفيليبس في ألباكركي أصاب شركتين تشتريان منه. نوكيا أمّنت طاقة بديلة خلال أسابيع، بينما خسرت إريكسون، المعتمدة على مورد وحيد، شهورًا من الإنتاج."},
+   "id": "key-bridge-2024",
+   "year": 2024,
+   "topics": [
+    "logistics",
+    "risk"
+   ],
+   "title": {
+    "en": "Baltimore's Key Bridge collapse shuts a major US port for 11 weeks (2024)",
+    "ar": "انهيار جسر Key في بالتيمور يغلق ميناءً أمريكيًا كبيرًا 11 أسبوعًا (2024)"
+   },
+   "summary": {
+    "en": "A container ship lost power and hit the bridge, blocking the busiest US port for cars.",
+    "ar": "سفينة حاويات فقدت الطاقة واصطدمت بالجسر، فأغلقت أكبر ميناء أمريكي للسيارات."
+   },
    "facts": {
-    "en": ["Date: 17 March 2000, Philips semiconductor plant, Albuquerque, New Mexico.", "Smoke and water contaminated almost the plant's entire stock of chips.", "Nokia escalated early, took spare capacity at other Philips plants and other suppliers, and redesigned some chips to use Japanese and US sources.", "Ericsson accepted early assurances, had single-sourced key components and had no fallback. Analyses citing the Wall Street Journal report about $400 million in lost sales.", "In 2001 Ericsson moved its handset business into a joint venture with Sony (Sony Ericsson)."],
-    "ar": ["التاريخ: 17 مارس 2000، مصنع أشباه موصلات تابع لفيليبس في ألباكركي، نيو مكسيكو.", "الدخان والمياه أفسدا تقريبًا كل مخزون الرقائق في المصنع.", "نوكيا صعّدت المشكلة مبكرًا، وحجزت الطاقة الفائضة في مصانع فيليبس الأخرى ولدى موردين آخرين، وأعادت تصميم بعض القطع لتعمل بمصادر يابانية وأمريكية.", "إريكسون قبلت التطمينات الأولى، وكانت تعتمد على مورد وحيد لمكونات أساسية بلا بديل. تحليلات تستند إلى وول ستريت جورنال تذكر خسارة مبيعات بنحو 400 مليون دولار.", "في 2001 نقلت إريكسون نشاط الهواتف إلى مشروع مشترك مع سوني (Sony Ericsson)."]
+    "en": [
+     "The bridge collapsed on 26 March 2024 after the container ship Dali, carrying about 4,700 forty-foot containers, lost power and struck a pier.",
+     "Most shipping to and from the Port of Baltimore was blocked for 11 weeks; the channel reopened on 10 June 2024. The closure was estimated to cost $15 million a day.",
+     "In 2023 the port handled more than 847,000 vehicles, the top US port for cars for 13 years, and was the second-largest US coal port."
+    ],
+    "ar": [
+     "انهار الجسر في 26 مارس 2024 بعد أن فقدت سفينة الحاويات Dali، التي كانت تحمل نحو 4,700 حاوية 40 قدمًا، الطاقة واصطدمت بإحدى الركائز.",
+     "توقفت معظم حركة الشحن من وإلى ميناء بالتيمور 11 أسبوعًا، وأعيد فتح القناة الملاحية في 10 يونيو 2024، وقُدّرت تكلفة الإغلاق بـ15 مليون دولار يوميًا.",
+     "في 2023 تعامل الميناء مع أكثر من 847,000 مركبة، وكان الأول في أمريكا للسيارات 13 عامًا متتالية، وثاني أكبر ميناء أمريكي للفحم."
+    ]
    },
    "lessons": {
-    "en": ["Single sourcing of critical parts needs a tested fallback plan.", "Speed of escalation matters more than the size of the incident.", "Supplier monitoring and close relationships buy you first claim on scarce capacity."],
-    "ar": ["الاعتماد على مورد وحيد للقطع الحرجة يحتاج خطة بديلة مُختبرة.", "سرعة التصعيد أهم من حجم الحادث نفسه.", "متابعة الموردين وقوة العلاقة معهم تعطيك الأولوية على الطاقة الإنتاجية الشحيحة."]
+    "en": [
+     "Single-port dependence is a risk: pre-agree diversion ports and inland transport.",
+     "Port disruption hits specialised cargo (cars, bulk) hardest.",
+     "Review force majeure and diversion cost clauses before you need them."
+    ],
+    "ar": [
+     "الاعتماد على ميناء واحد خطر: اتفق مسبقًا على موانئ بديلة ونقل بري.",
+     "تعطل الموانئ يضرب البضائع المتخصصة (السيارات والسوائب) أكثر من غيرها.",
+     "راجع بنود القوة القاهرة وتكاليف تحويل المسار قبل أن تحتاجها."
+    ]
    },
    "sources": [
-    {"label": "Husdal: Ericsson versus Nokia, the classic case of supply chain disruption (cites WSJ 29 Jan 2001 and Norrman & Jansson 2004)", "url": "https://husdal.com/2008/10/18/ericsson-versus-nokia-the-now-classic-case-of-supply-chain-disruption/"},
-    {"label": "Wall Street Journal article reproduced for MIT course 15.795", "url": "https://stuff.mit.edu/afs/athena/course/15/15.795/WSJ_Nokia%20HandlesSupplyChainShock.pdf"},
-    {"label": "HBS Working Knowledge: The Resilient Enterprise (Sheffi)", "url": "https://hbswk.hbs.edu/archive/the-resilient-enterprise"}
+    {
+     "label": "Wikipedia: Francis Scott Key Bridge collapse",
+     "url": "https://en.wikipedia.org/wiki/Francis_Scott_Key_Bridge_collapse"
+    }
    ]
   },
   {
-   "id": "kfc-uk-2018",
-   "year": 2018,
-   "topics": ["logistics", "procurement"],
-   "title": {"en": "KFC UK runs out of chicken after a distributor switch (2018)", "ar": "KFC بريطانيا تنفد منها الدجاج بعد تغيير شركة التوزيع (2018)"},
-   "summary": {"en": "Months after moving its UK distribution contract to DHL, KFC had to close most of its restaurants for days because deliveries failed.", "ar": "بعد شهور من نقل عقد التوزيع في بريطانيا إلى DHL، اضطرت KFC لإغلاق معظم مطاعمها لأيام بسبب تعثر التوريد."},
+   "id": "red-sea-2023",
+   "year": 2023,
+   "topics": [
+    "logistics",
+    "mena",
+    "risk"
+   ],
+   "title": {
+    "en": "Red Sea attacks send container ships around Africa (2023-2024)",
+    "ar": "هجمات البحر الأحمر تحوّل سفن الحاويات حول أفريقيا (2023-2024)"
+   },
+   "summary": {
+    "en": "Attacks on ships pushed carriers to the Cape of Good Hope, adding time and cost and cutting Suez Canal traffic.",
+    "ar": "دفعت الهجمات على السفن شركات الشحن إلى رأس الرجاء الصالح، ما أضاف وقتًا وتكلفة وخفّض حركة قناة السويس."
+   },
    "facts": {
-    "en": ["DHL had taken over the distribution contract from Bidvest about four months earlier.", "On 19 February 2018 Fortune reported 562 of about 900 UK restaurants closed and 338 open.", "DHL said that 'due to operational issues a number of deliveries in recent days have been incomplete or delayed'. KFC called it 'teething problems'."],
-    "ar": ["DHL استلمت عقد التوزيع من Bidvest قبل نحو أربعة أشهر.", "في 19 فبراير 2018 ذكرت Fortune أن 562 مطعمًا من نحو 900 في بريطانيا مغلقة و338 مفتوحة.", "قالت DHL إن بعض الشحنات خلال الأيام الأخيرة كانت ناقصة أو متأخرة بسبب مشاكل تشغيلية، ووصفتها KFC بأنها «مشاكل بداية»."]
+    "en": [
+     "Attacks on shipping began on 19 November 2023; by 21 December over 100 container ships had been rerouted around Africa, about 6,000 nautical miles and roughly ten days longer.",
+     "UNCTAD found Shanghai-Europe spot container rates rose 256% on average from December 2023 to February 2024.",
+     "Suez Canal transits fell from 2,068 in November 2023 to about 877 in October 2024; annual revenue fell to $7.2 billion in 2023-24 from about $9.4 billion."
+    ],
+    "ar": [
+     "بدأت الهجمات على السفن في 19 نوفمبر 2023، وبحلول 21 ديسمبر تحولت أكثر من 100 سفينة حاويات حول أفريقيا، بزيادة نحو 6,000 ميل بحري وقرابة عشرة أيام.",
+     "وجدت UNCTAD أن أسعار الشحن الفورية من شنغهاي إلى أوروبا ارتفعت 256% في المتوسط من ديسمبر 2023 إلى فبراير 2024.",
+     "انخفضت عبور قناة السويس من 2,068 في نوفمبر 2023 إلى نحو 877 في أكتوبر 2024، وانخفضت الإيرادات السنوية إلى 7.2 مليار دولار في 2023-24 من نحو 9.4 مليار."
+    ]
    },
    "lessons": {
-    "en": ["Treat a logistics provider change as a project with a parallel run and exit criteria, not a contract signature.", "Price is not the only award criterion: test capacity and contingency before go-live.", "Keep the incumbent's knowledge (routes, volumes, constraints) through the transition."],
-    "ar": ["تغيير مزود الخدمات اللوجستية مشروع له فترة تشغيل متوازي ومعايير انتقال، وليس مجرد توقيع عقد.", "السعر ليس المعيار الوحيد للترسية: اختبر الطاقة وخطط الطوارئ قبل التشغيل.", "حافظ على خبرة المزود السابق (المسارات والكميات والقيود) خلال فترة الانتقال."]
+    "en": [
+     "Add route-disruption scenarios (extra 10+ days) to lead times and safety stock.",
+     "Check Incoterms and contracts: who pays surcharges and who owns delay risk?",
+     "Regional suppliers in MENA can shorten exposed sea legs."
+    ],
+    "ar": [
+     "أضف سيناريوهات تعطل المسارات (10 أيام أو أكثر) إلى مدد التوريد ومخزون الأمان.",
+     "راجع Incoterms والعقود: من يدفع الرسوم الإضافية ومن يتحمل خطر التأخير؟",
+     "الموردون الإقليميون في المنطقة يقللون المسافات البحرية المعرّضة للخطر."
+    ]
    },
    "sources": [
-    {"label": "Fortune, 19 Feb 2018: KFC closed stores over chicken shortage", "url": "https://fortune.com/2018/02/19/kfc-closed-chicken-shortage/"},
-    {"label": "CILT (UK): KFC shortages to continue all week", "url": "https://ciltuk.org.uk/News/News-Centre/ArtMID/7018/ArticleID/15544/KFC-shortages-to-continue-all-week"}
+    {
+     "label": "Wikipedia: Red Sea crisis",
+     "url": "https://en.wikipedia.org/wiki/Red_Sea_crisis"
+    }
    ]
   },
   {
-   "id": "maersk-notpetya-2017",
-   "year": 2017,
-   "topics": ["risk", "logistics", "tech"],
-   "title": {"en": "Maersk and the NotPetya cyberattack (2017)", "ar": "ميرسك وهجوم NotPetya الإلكتروني (2017)"},
-   "summary": {"en": "Malware spread through Maersk's IT systems at the end of June 2017 and disrupted the world's largest container line, its terminals and its logistics arm.", "ar": "برمجية خبيثة انتشرت في أنظمة ميرسك أواخر يونيو 2017 وعطّلت أكبر خط حاويات في العالم ومحطاته وذراعه اللوجستية."},
+   "id": "panama-drought-2023",
+   "year": 2023,
+   "topics": [
+    "logistics",
+    "risk",
+    "sustainability"
+   ],
+   "title": {
+    "en": "Drought limits Panama Canal transits (2023-2024)",
+    "ar": "الجفاف يقيّد العبور في قناة بنما (2023-2024)"
+   },
+   "summary": {
+    "en": "Low water in Gatun Lake forced the canal to cut daily transits, delaying ships and raising costs.",
+    "ar": "انخفاض المياه في بحيرة جاتون أجبر القناة على تقليل العبور اليومي، ما أخّر السفن ورفع التكاليف."
+   },
    "facts": {
-    "en": ["Affected units: Maersk Line, APM Terminals and Damco.", "Maersk's CEO estimated a negative impact of USD 200 to 300 million on results.", "Bookings from existing customers resumed after two days and operations returned to normal over the following week; volumes were hit for a couple of weeks in July."],
-    "ar": ["الوحدات المتأثرة: Maersk Line وAPM Terminals وDamco.", "قدّر الرئيس التنفيذي لميرسك الأثر السلبي على النتائج بين 200 و300 مليون دولار.", "استؤنفت الحجوزات من العملاء الحاليين بعد يومين، وعادت العمليات لطبيعتها خلال الأسبوع التالي، وتأثرت الكميات لأسبوعين في يوليو."]
+    "en": [
+     "Gatun Lake's unusually low water, from drought linked to El Niño, led the canal to restrict transits; October 2023 was the driest October on record for the watershed.",
+     "From December 2023 the limit was 22 vessels a day (6 Neopanamax, 16 Panamax).",
+     "The canal raised it to 24 a day from 16 January 2024 as conditions improved."
+    ],
+    "ar": [
+     "انخفاض غير معتاد في مياه بحيرة جاتون بسبب جفاف مرتبط بظاهرة النينيو دفع القناة لتقييد العبور، وكان أكتوبر 2023 الأكثر جفافًا على الإطلاق في حوض القناة.",
+     "من ديسمبر 2023 كان الحد 22 سفينة يوميًا (6 Neopanamax و16 Panamax).",
+     "رفعت القناة الحد إلى 24 سفينة يوميًا من 16 يناير 2024 مع تحسن الظروف."
+    ]
    },
    "lessons": {
-    "en": ["Cyber risk is supply chain risk: include IT continuity in supplier and logistics risk registers.", "Ask key carriers and 3PLs about their recovery plans, not only their rates.", "Manual fallback procedures for bookings and documents shorten the outage."],
-    "ar": ["المخاطر السيبرانية جزء من مخاطر سلسلة الإمداد: أدرج استمرارية الأنظمة في سجل مخاطر الموردين والنقل.", "اسأل شركات الشحن ومزودي الخدمات اللوجستية عن خطط التعافي، لا عن الأسعار فقط.", "وجود إجراءات يدوية بديلة للحجوزات والمستندات يقصّر فترة التوقف."]
+    "en": [
+     "Climate risk now affects chokepoints, not only factories.",
+     "Keep alternative routings and ports in your logistics plan.",
+     "Watch official canal and port advisories as early warning signals."
+    ],
+    "ar": [
+     "مخاطر المناخ أصبحت تؤثر على الممرات الحيوية، وليس المصانع فقط.",
+     "احتفظ بمسارات وموانئ بديلة في خطتك اللوجستية.",
+     "تابع النشرات الرسمية للقنوات والموانئ كإنذار مبكر."
+    ]
    },
    "sources": [
-    {"label": "CNBC, 16 Aug 2017: Maersk says NotPetya could cost up to $300 million", "url": "https://www.cnbc.com/2017/08/16/maersk-says-notpetya-cyberattack-could-cost-300-million.html"},
-    {"label": "SupplyChainBrain: Cyberattack cost Maersk $300M and disrupted operations for two weeks", "url": "https://www.supplychainbrain.com/articles/26658-cyberattack-cost-maersk-300m-and-disrupted-operations-for-two-weeks"}
+    {
+     "label": "Panama Canal Authority: Panama Canal to increase daily transits to 24 starting in January",
+     "url": "https://pancanal.com/en/panama-canal-to-increase-daily-transits-to-24-starting-in-january/"
+    }
+   ]
+  },
+  {
+   "id": "infant-formula-2022",
+   "year": 2022,
+   "topics": [
+    "procurement",
+    "risk",
+    "supply-chain"
+   ],
+   "title": {
+    "en": "One plant shutdown empties US shelves of baby formula (2022)",
+    "ar": "إغلاق مصنع واحد يُفرغ رفوف حليب الأطفال في أمريكا (2022)"
+   },
+   "summary": {
+    "en": "In a market where four makers produce 90% of supply, a single plant recall caused a national shortage.",
+    "ar": "في سوق ينتج فيه أربعة مصنعين 90% من الإمداد، تسبب سحب مصنع واحد في نقص على مستوى الدولة."
+   },
+   "facts": {
+    "en": [
+     "Four companies make 90% of US infant formula; Abbott makes 43%.",
+     "Abbott shut its Sturgis, Michigan plant in February 2022 after an FDA recall over possible bacterial contamination.",
+     "Out-of-stock rates reached 70% by 22 May 2022 (normal is about 10%); on 18 May the US invoked the Defense Production Act and launched Operation Fly Formula."
+    ],
+    "ar": [
+     "أربع شركات تنتج 90% من حليب الأطفال في أمريكا، وAbbott وحدها تنتج 43%.",
+     "أغلقت Abbott مصنعها في ستورجيس بولاية ميشيغان في فبراير 2022 بعد سحب من FDA بسبب احتمال تلوث بكتيري.",
+     "وصلت نسبة نفاد المخزون إلى 70% بحلول 22 مايو 2022 (الطبيعي نحو 10%)، وفي 18 مايو فعّلت أمريكا قانون الإنتاج الدفاعي وأطلقت عملية Fly Formula."
+    ]
+   },
+   "lessons": {
+    "en": [
+     "Concentrated markets need resilience rules: second sources, approved imports, buffer stock.",
+     "Supplier quality failures become availability failures.",
+     "Public buyers should map single points of failure for essential goods."
+    ],
+    "ar": [
+     "الأسواق المتركزة تحتاج قواعد مرونة: مصادر ثانية واستيراد معتمد ومخزون احتياطي.",
+     "فشل الجودة لدى المورد يتحول إلى فشل في التوافر.",
+     "على المشترين الحكوميين رسم نقاط الفشل الفردية للسلع الأساسية."
+    ]
+   },
+   "sources": [
+    {
+     "label": "Wikipedia: 2022 United States infant formula shortage",
+     "url": "https://en.wikipedia.org/wiki/2022_United_States_infant_formula_shortage"
+    }
    ]
   },
   {
    "id": "ever-given-2021",
    "year": 2021,
-   "topics": ["logistics", "risk", "mena"],
-   "title": {"en": "Ever Given blocks the Suez Canal (2021)", "ar": "السفينة Ever Given تسد قناة السويس (2021)"},
-   "summary": {"en": "A 400-metre container ship ran aground in the Suez Canal on 23 March 2021 and stopped traffic on one of the world's busiest trade routes for six days.", "ar": "سفينة حاويات طولها 400 متر جنحت في قناة السويس يوم 23 مارس 2021 وأوقفت الملاحة في أحد أهم طرق التجارة في العالم لستة أيام."},
+   "topics": [
+    "logistics",
+    "risk",
+    "mena"
+   ],
+   "title": {
+    "en": "Ever Given blocks the Suez Canal (2021)",
+    "ar": "السفينة Ever Given تسد قناة السويس (2021)"
+   },
+   "summary": {
+    "en": "A 400-metre container ship ran aground in the Suez Canal on 23 March 2021 and stopped traffic on one of the world's busiest trade routes for six days.",
+    "ar": "سفينة حاويات طولها 400 متر جنحت في قناة السويس يوم 23 مارس 2021 وأوقفت الملاحة في أحد أهم طرق التجارة في العالم لستة أيام."
+   },
    "facts": {
-    "en": ["The ship grounded on 23 March 2021 and was refloated on 29 March 2021.", "Based on Lloyd's List figures, Bloomberg estimated about $9.6 billion of ship traffic held up per day (about $5.1 billion westbound, $4.5 billion eastbound).", "Hundreds of ships queued at both ends; some carriers diverted around the Cape of Good Hope."],
-    "ar": ["جنحت السفينة يوم 23 مارس 2021 وأُعيد تعويمها يوم 29 مارس 2021.", "بناءً على أرقام Lloyd's List، قدّرت بلومبرغ حركة السفن المتوقفة بنحو 9.6 مليار دولار يوميًا (نحو 5.1 مليار باتجاه الغرب و4.5 مليار باتجاه الشرق).", "اصطفت مئات السفن عند طرفي القناة، وغيّرت بعض الخطوط مسارها حول رأس الرجاء الصالح."]
+    "en": [
+     "The ship grounded on 23 March 2021 and was refloated on 29 March 2021.",
+     "Based on Lloyd's List figures, Bloomberg estimated about $9.6 billion of ship traffic held up per day (about $5.1 billion westbound, $4.5 billion eastbound).",
+     "Hundreds of ships queued at both ends; some carriers diverted around the Cape of Good Hope."
+    ],
+    "ar": [
+     "جنحت السفينة يوم 23 مارس 2021 وأُعيد تعويمها يوم 29 مارس 2021.",
+     "بناءً على أرقام Lloyd's List، قدّرت بلومبرغ حركة السفن المتوقفة بنحو 9.6 مليار دولار يوميًا (نحو 5.1 مليار باتجاه الغرب و4.5 مليار باتجاه الشرق).",
+     "اصطفت مئات السفن عند طرفي القناة، وغيّرت بعض الخطوط مسارها حول رأس الرجاء الصالح."
+    ]
    },
    "lessons": {
-    "en": ["Map which of your inbound lanes depend on a single chokepoint (Suez, Bab el-Mandeb, Hormuz).", "Build lead-time buffers and safety stock for critical items on exposed lanes.", "Check force majeure, delay and demurrage clauses before you need them."],
-    "ar": ["حدد أي مسارات توريد تعتمد على ممر واحد (السويس، باب المندب، هرمز).", "أضف هامشًا في مدد التوريد ومخزون أمان للأصناف الحرجة على المسارات المعرّضة.", "راجع بنود القوة القاهرة والتأخير والغرامات قبل أن تحتاجها."]
+    "en": [
+     "Map which of your inbound lanes depend on a single chokepoint (Suez, Bab el-Mandeb, Hormuz).",
+     "Build lead-time buffers and safety stock for critical items on exposed lanes.",
+     "Check force majeure, delay and demurrage clauses before you need them."
+    ],
+    "ar": [
+     "حدد أي مسارات توريد تعتمد على ممر واحد (السويس، باب المندب، هرمز).",
+     "أضف هامشًا في مدد التوريد ومخزون أمان للأصناف الحرجة على المسارات المعرّضة.",
+     "راجع بنود القوة القاهرة والتأخير والغرامات قبل أن تحتاجها."
+    ]
    },
    "sources": [
-    {"label": "Al Jazeera / Bloomberg, 25 Mar 2021: Suez blockage halts $9.6bn a day of ship traffic", "url": "https://www.aljazeera.com/economy/2021/3/25/suez-blockage-seen-halting-9-6-billion-a-day-of-ship-traffic"},
-    {"label": "Port Economics, Management and Policy: Blockage of the Suez Canal, March 2021", "url": "https://porteconomicsmanagement.org/suez-canal-blockage-2021/"},
-    {"label": "Wikipedia: 2021 Suez Canal obstruction (overview and references)", "url": "https://en.wikipedia.org/wiki/2021_Suez_Canal_obstruction"}
+    {
+     "label": "Al Jazeera / Bloomberg, 25 Mar 2021: Suez blockage halts $9.6bn a day of ship traffic",
+     "url": "https://www.aljazeera.com/economy/2021/3/25/suez-blockage-seen-halting-9-6-billion-a-day-of-ship-traffic"
+    },
+    {
+     "label": "Port Economics, Management and Policy: Blockage of the Suez Canal, March 2021",
+     "url": "https://porteconomicsmanagement.org/suez-canal-blockage-2021/"
+    },
+    {
+     "label": "Wikipedia: 2021 Suez Canal obstruction (overview and references)",
+     "url": "https://en.wikipedia.org/wiki/2021_Suez_Canal_obstruction"
+    }
+   ]
+  },
+  {
+   "id": "chip-shortage-2021",
+   "year": 2021,
+   "topics": [
+    "supply-chain",
+    "tech",
+    "risk"
+   ],
+   "title": {
+    "en": "The global chip shortage stalls car production (2020-2023)",
+    "ar": "أزمة الرقائق العالمية توقف إنتاج السيارات (2020-2023)"
+   },
+   "summary": {
+    "en": "Automakers cancelled chip orders early in the pandemic, then could not get them back when demand returned.",
+    "ar": "ألغت شركات السيارات طلبات الرقائق في بداية الجائحة، ثم لم تستطع استعادتها عندما عاد الطلب."
+   },
+   "facts": {
+    "en": [
+     "Car makers wrongly predicted falling sales at the start of the pandemic, cancelled chip orders and were unprepared when demand returned.",
+     "A March 2021 fire at a Renesas plant (about 30% of the global car microcontroller market) needed at least 100 days to recover; a February 2021 Texas storm closed three Austin plants.",
+     "The shortage was expected to cost the auto industry $210 billion in revenue in 2021; the US CHIPS Act (9 August 2022) gave $52.7 billion for domestic chip making."
+    ],
+    "ar": [
+     "توقعت شركات السيارات خطأً انخفاض المبيعات في بداية الجائحة، فألغت طلبات الرقائق ولم تكن مستعدة عند عودة الطلب.",
+     "حريق في مصنع Renesas في مارس 2021 (نحو 30% من سوق متحكمات السيارات) احتاج 100 يوم على الأقل للتعافي، وعاصفة تكساس في فبراير 2021 أغلقت ثلاثة مصانع في أوستن.",
+     "كان متوقعًا أن تكلف الأزمة صناعة السيارات 210 مليارات دولار من الإيرادات في 2021، وخصص قانون CHIPS الأمريكي (9 أغسطس 2022) 52.7 مليار دولار لصناعة الرقائق محليًا."
+    ]
+   },
+   "lessons": {
+    "en": [
+     "Cancelling orders with long-lead suppliers can lose your capacity slot for months.",
+     "Know your tier-2 and tier-3 chip sources; your tier-1 may not.",
+     "Strategic buffers and long-term agreements fit parts with long lead times and few makers."
+    ],
+    "ar": [
+     "إلغاء الطلبات مع موردين بمدد توريد طويلة قد يُفقدك مكانك في الطاقة الإنتاجية لشهور.",
+     "اعرف مصادر الرقائق في المستوى الثاني والثالث؛ مورد المستوى الأول قد لا يعرفها.",
+     "المخزون الاستراتيجي والاتفاقيات طويلة الأجل تناسب القطع ذات مدد التوريد الطويلة والمصنعين القليلين."
+    ]
+   },
+   "sources": [
+    {
+     "label": "Wikipedia: 2020–2023 global chip shortage",
+     "url": "https://en.wikipedia.org/wiki/2020%E2%80%932023_global_chip_shortage"
+    }
+   ]
+  },
+  {
+   "id": "uk-ppe-2020",
+   "year": 2020,
+   "topics": [
+    "procurement",
+    "risk"
+   ],
+   "title": {
+    "en": "UK pandemic procurement: £10.5 billion awarded without competition (2020)",
+    "ar": "مشتريات بريطانيا في الجائحة: 10.5 مليار جنيه بدون منافسة (2020)"
+   },
+   "summary": {
+    "en": "The National Audit Office found emergency contracts poorly documented and a \"high-priority lane\" that favoured referred suppliers.",
+    "ar": "وجد مكتب التدقيق الوطني أن العقود الطارئة سيئة التوثيق وأن \"المسار عالي الأولوية\" فضّل موردين بتوصيات."
+   },
+   "facts": {
+    "en": [
+     "By 31 July 2020 over 8,600 pandemic contracts worth £18.0 billion had been awarded; £10.5 billion of new contracts were direct awards without competition.",
+     "About 1 in 10 suppliers (47 of 493) in the high-priority lane won contracts, against fewer than 1 in 100 (104 of 14,892) in the ordinary lane.",
+     "Of 1,644 contracts over £25,000, 55% had no details published on Contracts Finder by 10 November 2020; key decisions were often not documented."
+    ],
+    "ar": [
+     "بحلول 31 يوليو 2020 أُرسي أكثر من 8,600 عقد مرتبط بالجائحة بقيمة 18 مليار جنيه، منها 10.5 مليار جنيه عقود جديدة بالإسناد المباشر دون منافسة.",
+     "نحو مورد من كل 10 (47 من 493) في المسار عالي الأولوية فاز بعقود، مقابل أقل من 1 من كل 100 (104 من 14,892) في المسار العادي.",
+     "من 1,644 عقدًا تزيد على 25,000 جنيه، 55% لم تُنشر تفاصيلها على Contracts Finder حتى 10 نوفمبر 2020، وكثير من القرارات الأساسية لم يُوثّق."
+    ]
+   },
+   "lessons": {
+    "en": [
+     "Emergency procurement still needs a written reason for each award.",
+     "Treat all suppliers through the same due-diligence route.",
+     "Publish awards on time: transparency protects buyers too."
+    ],
+    "ar": [
+     "مشتريات الطوارئ تحتاج أيضًا سببًا مكتوبًا لكل ترسية.",
+     "عامل كل الموردين بنفس مسار الفحص والتحقق.",
+     "انشر الترسيات في موعدها: الشفافية تحمي المشتري أيضًا."
+    ]
+   },
+   "sources": [
+    {
+     "label": "National Audit Office: Investigation into government procurement during the COVID-19 pandemic",
+     "url": "https://www.nao.org.uk/press-releases/investigation-into-government-procurement-during-the-covid-19-pandemic/"
+    }
+   ]
+  },
+  {
+   "id": "abqaiq-2019",
+   "year": 2019,
+   "topics": [
+    "mena",
+    "risk",
+    "supply-chain"
+   ],
+   "title": {
+    "en": "Abqaiq and Khurais attack cuts Saudi oil output by half (2019)",
+    "ar": "هجوم أبقيق وخريص يخفض إنتاج النفط السعودي إلى النصف (2019)"
+   },
+   "summary": {
+    "en": "Drone strikes on two Saudi Aramco facilities removed about 5% of world oil supply overnight; output came back within weeks.",
+    "ar": "ضربات بطائرات مسيرة على منشأتين لأرامكو أخرجت نحو 5% من إمدادات النفط العالمية في ليلة واحدة، وعاد الإنتاج خلال أسابيع."
+   },
+   "facts": {
+    "en": [
+     "On 14 September 2019 drones hit Saudi Aramco's Abqaiq and Khurais facilities.",
+     "Saudi output fell from 9.8 to about 4.1 million barrels a day, about 5% of global production; Brent futures jumped almost 20% on 16 September.",
+     "Abqaiq was producing 2 million barrels a day within 48 hours, and the ministry said full output could return by the end of September."
+    ],
+    "ar": [
+     "في 14 سبتمبر 2019 ضربت طائرات مسيرة منشأتي أبقيق وخريص التابعتين لأرامكو السعودية.",
+     "انخفض الإنتاج السعودي من 9.8 إلى نحو 4.1 مليون برميل يوميًا، أي نحو 5% من الإنتاج العالمي، وقفزت عقود برنت نحو 20% في 16 سبتمبر.",
+     "عادت أبقيق لإنتاج مليوني برميل يوميًا خلال 48 ساعة، وقالت الوزارة إن الإنتاج الكامل قد يعود بنهاية سبتمبر."
+    ]
+   },
+   "lessons": {
+    "en": [
+     "Critical nodes need physical security and redundancy planned in advance.",
+     "Inventory and alternative supply (storage, other fields) protect customer commitments.",
+     "Price-sensitive buyers should have hedging or index-linked contracts for energy."
+    ],
+    "ar": [
+     "النقاط الحرجة تحتاج حماية مادية وبدائل مخطط لها مسبقًا.",
+     "المخزون والإمداد البديل (التخزين وحقول أخرى) يحميان الالتزامات تجاه العملاء.",
+     "المشترون الحساسون للأسعار يحتاجون تحوطًا أو عقودًا مرتبطة بمؤشرات للطاقة."
+    ]
+   },
+   "sources": [
+    {
+     "label": "Wikipedia: Abqaiq–Khurais attack",
+     "url": "https://en.wikipedia.org/wiki/Abqaiq%E2%80%93Khurais_attack"
+    }
+   ]
+  },
+  {
+   "id": "kfc-uk-2018",
+   "year": 2018,
+   "topics": [
+    "logistics",
+    "procurement"
+   ],
+   "title": {
+    "en": "KFC UK runs out of chicken after a distributor switch (2018)",
+    "ar": "KFC بريطانيا تنفد منها الدجاج بعد تغيير شركة التوزيع (2018)"
+   },
+   "summary": {
+    "en": "Months after moving its UK distribution contract to DHL, KFC had to close most of its restaurants for days because deliveries failed.",
+    "ar": "بعد شهور من نقل عقد التوزيع في بريطانيا إلى DHL، اضطرت KFC لإغلاق معظم مطاعمها لأيام بسبب تعثر التوريد."
+   },
+   "facts": {
+    "en": [
+     "DHL had taken over the distribution contract from Bidvest about four months earlier.",
+     "On 19 February 2018 Fortune reported 562 of about 900 UK restaurants closed and 338 open.",
+     "DHL said that 'due to operational issues a number of deliveries in recent days have been incomplete or delayed'. KFC called it 'teething problems'."
+    ],
+    "ar": [
+     "DHL استلمت عقد التوزيع من Bidvest قبل نحو أربعة أشهر.",
+     "في 19 فبراير 2018 ذكرت Fortune أن 562 مطعمًا من نحو 900 في بريطانيا مغلقة و338 مفتوحة.",
+     "قالت DHL إن بعض الشحنات خلال الأيام الأخيرة كانت ناقصة أو متأخرة بسبب مشاكل تشغيلية، ووصفتها KFC بأنها «مشاكل بداية»."
+    ]
+   },
+   "lessons": {
+    "en": [
+     "Treat a logistics provider change as a project with a parallel run and exit criteria, not a contract signature.",
+     "Price is not the only award criterion: test capacity and contingency before go-live.",
+     "Keep the incumbent's knowledge (routes, volumes, constraints) through the transition."
+    ],
+    "ar": [
+     "تغيير مزود الخدمات اللوجستية مشروع له فترة تشغيل متوازي ومعايير انتقال، وليس مجرد توقيع عقد.",
+     "السعر ليس المعيار الوحيد للترسية: اختبر الطاقة وخطط الطوارئ قبل التشغيل.",
+     "حافظ على خبرة المزود السابق (المسارات والكميات والقيود) خلال فترة الانتقال."
+    ]
+   },
+   "sources": [
+    {
+     "label": "Fortune, 19 Feb 2018: KFC closed stores over chicken shortage",
+     "url": "https://fortune.com/2018/02/19/kfc-closed-chicken-shortage/"
+    },
+    {
+     "label": "CILT (UK): KFC shortages to continue all week",
+     "url": "https://ciltuk.org.uk/News/News-Centre/ArtMID/7018/ArticleID/15544/KFC-shortages-to-continue-all-week"
+    }
+   ]
+  },
+  {
+   "id": "lidl-sap-2018",
+   "year": 2018,
+   "topics": [
+    "tech",
+    "procurement"
+   ],
+   "title": {
+    "en": "Lidl drops a €500 million SAP project (2018)",
+    "ar": "Lidl توقف مشروع SAP بقيمة 500 مليون يورو (2018)"
+   },
+   "summary": {
+    "en": "After going live in Austria in 2015, Lidl stopped its SAP Retail rollout because its goals would cost more than it wanted.",
+    "ar": "بعد التشغيل في النمسا عام 2015، أوقفت Lidl تعميم SAP Retail لأن تحقيق أهدافه سيكلف أكثر مما تريد."
+   },
+   "facts": {
+    "en": [
+     "Lidl planned to replace its in-house merchandise management system with SAP Retail on HANA across 10,000 stores and more than 140 logistics hubs.",
+     "It first went live in Austrian stores in May 2015 and dropped the project about three years later (reported August 2018).",
+     "A memo attributed to Lidl's head said the goals could not be achieved without spending more than the retailer wanted; reports put the project at €500 million."
+    ],
+    "ar": [
+     "خططت Lidl لاستبدال نظامها الداخلي لإدارة البضائع بـ SAP Retail على HANA في 10,000 متجر وأكثر من 140 مركزًا لوجستيًا.",
+     "بدأ التشغيل في متاجر النمسا في مايو 2015 وأوقفت المشروع بعد نحو ثلاث سنوات (نُشر في أغسطس 2018).",
+     "مذكرة منسوبة لرئيس Lidl قالت إن الأهداف لا يمكن تحقيقها دون إنفاق أكثر مما تريد الشركة، والتقارير قدّرت المشروع بـ500 مليون يورو."
+    ]
+   },
+   "lessons": {
+    "en": [
+     "Decide early whether to change your processes to fit standard software or to customise it heavily.",
+     "Use stage gates with clear stop criteria in large IT purchases.",
+     "Total cost of ownership includes change and integration, not licences only."
+    ],
+    "ar": [
+     "قرر مبكرًا: هل تغيّر عملياتك لتناسب البرنامج القياسي أم تعدّل البرنامج بشكل كبير؟",
+     "استخدم مراحل اعتماد بمعايير توقف واضحة في مشتريات تقنية المعلومات الكبيرة.",
+     "التكلفة الإجمالية للملكية تشمل التغيير والتكامل، وليس التراخيص فقط."
+    ]
+   },
+   "sources": [
+    {
+     "label": "Computer Weekly: Lidl dumps €500m SAP project",
+     "url": "https://www.computerweekly.com/news/252446965/Lidl-dumps-500m-SAP-project"
+    },
+    {
+     "label": "Consultancy.uk: Lidl cancels SAP introduction having sunk €500 million into it",
+     "url": "https://www.consultancy.uk/news/18243/lidl-cancels-sap-introduction-having-sunk-500-million-into-it"
+    }
+   ]
+  },
+  {
+   "id": "maersk-notpetya-2017",
+   "year": 2017,
+   "topics": [
+    "risk",
+    "logistics",
+    "tech"
+   ],
+   "title": {
+    "en": "Maersk and the NotPetya cyberattack (2017)",
+    "ar": "ميرسك وهجوم NotPetya الإلكتروني (2017)"
+   },
+   "summary": {
+    "en": "Malware spread through Maersk's IT systems at the end of June 2017 and disrupted the world's largest container line, its terminals and its logistics arm.",
+    "ar": "برمجية خبيثة انتشرت في أنظمة ميرسك أواخر يونيو 2017 وعطّلت أكبر خط حاويات في العالم ومحطاته وذراعه اللوجستية."
+   },
+   "facts": {
+    "en": [
+     "Affected units: Maersk Line, APM Terminals and Damco.",
+     "Maersk's CEO estimated a negative impact of USD 200 to 300 million on results.",
+     "Bookings from existing customers resumed after two days and operations returned to normal over the following week; volumes were hit for a couple of weeks in July."
+    ],
+    "ar": [
+     "الوحدات المتأثرة: Maersk Line وAPM Terminals وDamco.",
+     "قدّر الرئيس التنفيذي لميرسك الأثر السلبي على النتائج بين 200 و300 مليون دولار.",
+     "استؤنفت الحجوزات من العملاء الحاليين بعد يومين، وعادت العمليات لطبيعتها خلال الأسبوع التالي، وتأثرت الكميات لأسبوعين في يوليو."
+    ]
+   },
+   "lessons": {
+    "en": [
+     "Cyber risk is supply chain risk: include IT continuity in supplier and logistics risk registers.",
+     "Ask key carriers and 3PLs about their recovery plans, not only their rates.",
+     "Manual fallback procedures for bookings and documents shorten the outage."
+    ],
+    "ar": [
+     "المخاطر السيبرانية جزء من مخاطر سلسلة الإمداد: أدرج استمرارية الأنظمة في سجل مخاطر الموردين والنقل.",
+     "اسأل شركات الشحن ومزودي الخدمات اللوجستية عن خطط التعافي، لا عن الأسعار فقط.",
+     "وجود إجراءات يدوية بديلة للحجوزات والمستندات يقصّر فترة التوقف."
+    ]
+   },
+   "sources": [
+    {
+     "label": "CNBC, 16 Aug 2017: Maersk says NotPetya could cost up to $300 million",
+     "url": "https://www.cnbc.com/2017/08/16/maersk-says-notpetya-cyberattack-could-cost-300-million.html"
+    },
+    {
+     "label": "SupplyChainBrain: Cyberattack cost Maersk $300M and disrupted operations for two weeks",
+     "url": "https://www.supplychainbrain.com/articles/26658-cyberattack-cost-maersk-300m-and-disrupted-operations-for-two-weeks"
+    }
+   ]
+  },
+  {
+   "id": "takata-airbags",
+   "year": 2017,
+   "topics": [
+    "procurement",
+    "risk"
+   ],
+   "title": {
+    "en": "Takata airbag inflators: the largest auto safety recall (2013-2017)",
+    "ar": "وسائد Takata الهوائية: أكبر سحب أمان في صناعة السيارات (2013-2017)"
+   },
+   "summary": {
+    "en": "Inflators made with a cheaper, less stable propellant led to recalls of over 100 million units and the supplier's bankruptcy.",
+    "ar": "نافخات مصنوعة بمادة دافعة أرخص وأقل ثباتًا أدت إلى سحب أكثر من 100 مليون وحدة وإفلاس المورد."
+   },
+   "facts": {
+    "en": [
+     "Takata's inflators used ammonium nitrate, a cheaper but less stable propellant that moisture could destabilise.",
+     "NHTSA ordered a US recall of more than 42 million cars; by January 2024 over 100 million inflators had been recalled worldwide. 28 deaths in the US and 35 globally were attributed to them (as of September 2024).",
+     "Takata agreed in January 2017 to plead guilty and pay $1 billion, filed for bankruptcy on 25 June 2017, and its assets were sold to Key Safety Systems for about $1.6 billion."
+    ],
+    "ar": [
+     "استخدمت Takata نترات الأمونيوم، وهي مادة دافعة أرخص وأقل ثباتًا يمكن أن تتأثر بالرطوبة.",
+     "أمرت هيئة NHTSA بسحب أكثر من 42 مليون سيارة في أمريكا، وبحلول يناير 2024 سُحب أكثر من 100 مليون نافخ عالميًا، ونُسبت إليها 28 حالة وفاة في أمريكا و35 عالميًا (حتى سبتمبر 2024).",
+     "وافقت Takata في يناير 2017 على الإقرار بالذنب ودفع مليار دولار، وأشهرت إفلاسها في 25 يونيو 2017، وبيعت أصولها لـ Key Safety Systems بنحو 1.6 مليار دولار."
+    ]
+   },
+   "lessons": {
+    "en": [
+     "For safety-critical parts, cost savings in materials need engineering sign-off by the buyer.",
+     "Request test data over the product life (ageing, humidity), not only at delivery.",
+     "A dominant supplier's failure becomes an industry failure."
+    ],
+    "ar": [
+     "في القطع الحرجة للسلامة، أي توفير في الخامات يحتاج موافقة هندسية من المشتري.",
+     "اطلب بيانات اختبار على عمر المنتج (التقادم والرطوبة)، وليس عند التسليم فقط.",
+     "فشل مورد مهيمن يصبح فشلًا لصناعة كاملة."
+    ]
+   },
+   "sources": [
+    {
+     "label": "Wikipedia: Takata Corporation",
+     "url": "https://en.wikipedia.org/wiki/Takata_Corporation"
+    }
+   ]
+  },
+  {
+   "id": "hanjin-2016",
+   "year": 2016,
+   "topics": [
+    "logistics",
+    "risk"
+   ],
+   "title": {
+    "en": "Hanjin Shipping collapses with ships and cargo stuck at sea (2016)",
+    "ar": "انهيار Hanjin Shipping والسفن والبضائع عالقة في البحر (2016)"
+   },
+   "summary": {
+    "en": "When South Korea's largest container line went under, ports refused its ships and shippers lost access to their cargo.",
+    "ar": "عندما انهارت أكبر شركة حاويات كورية، رفضت الموانئ سفنها وفقد الشاحنون الوصول إلى بضائعهم."
+   },
+   "facts": {
+    "en": [
+     "Hanjin filed for receivership on 31 August 2016; it was one of the world's top ten container carriers.",
+     "Fortune reported more than half of its 141 ships blocked from docking and about $14 billion of cargo tied up; Hanjin carried 7.8% of trans-Pacific volume to the US.",
+     "It was declared bankrupt on 17 February 2017; asset sales covered only about 2% of the $10.5 billion owed."
+    ],
+    "ar": [
+     "تقدمت Hanjin بطلب الحراسة القضائية في 31 أغسطس 2016، وكانت من أكبر عشر شركات حاويات في العالم.",
+     "ذكرت Fortune أن أكثر من نصف سفنها الـ141 مُنعت من الرسو وأن بضائع بنحو 14 مليار دولار علقت، وكانت تنقل 7.8% من حجم التجارة عبر المحيط الهادئ إلى أمريكا.",
+     "أُعلن إفلاسها في 17 فبراير 2017، وغطت مبيعات الأصول نحو 2% فقط من ديون 10.5 مليار دولار."
+    ]
+   },
+   "lessons": {
+    "en": [
+     "Carrier financial health is a sourcing criterion for logistics, like any supplier.",
+     "Spread volume across carriers and alliances.",
+     "Know what your contract and insurance say about cargo stuck by a carrier's insolvency."
+    ],
+    "ar": [
+     "الوضع المالي لشركة الشحن معيار اختيار مثل أي مورد.",
+     "وزّع الشحنات على أكثر من خط وتحالف.",
+     "اعرف ما يقوله عقدك وتأمينك عن البضائع العالقة بسبب إفلاس الناقل."
+    ]
+   },
+   "sources": [
+    {
+     "label": "Fortune, 11 Sep 2016: Hanjin Shipping collapse in numbers",
+     "url": "https://fortune.com/2016/09/11/hanjin-shipping-collapse-numbers/"
+    },
+    {
+     "label": "Wikipedia: Hanjin Shipping",
+     "url": "https://en.wikipedia.org/wiki/Hanjin_Shipping"
+    }
+   ]
+  },
+  {
+   "id": "target-canada-2015",
+   "year": 2015,
+   "topics": [
+    "supply-chain",
+    "tech",
+    "logistics"
+   ],
+   "title": {
+    "en": "Target Canada closes all 133 stores after supply chain failures (2013-2015)",
+    "ar": "Target كندا تغلق كل متاجرها الـ133 بعد فشل سلسلة الإمداد (2013-2015)"
+   },
+   "summary": {
+    "en": "Empty shelves, a new inventory system with bad data and a rushed launch led to one of retail's biggest exits.",
+    "ar": "رفوف فارغة ونظام مخزون جديد ببيانات خاطئة وإطلاق متسرع أدت إلى أحد أكبر انسحابات تجارة التجزئة."
+   },
+   "facts": {
+    "en": [
+     "Target opened its first Canadian stores on 5 March 2013 and had 133 by January 2015.",
+     "Some early stores had empty shelves; the new SAP inventory system had problems and the launch was not delayed to fix them. Canada had three distribution centres and US warehouses could not serve the stores.",
+     "The chain lost $2.1 billion; it filed for court-supervised restructuring on 15 January 2015 and the last stores closed on 12 April 2015."
+    ],
+    "ar": [
+     "افتتحت Target أول متاجرها في كندا في 5 مارس 2013 ووصلت إلى 133 متجرًا بحلول يناير 2015.",
+     "بعض المتاجر في البداية كانت رفوفها فارغة، ونظام SAP الجديد للمخزون كانت به مشاكل ولم يُؤجَّل الإطلاق لإصلاحها. كان لديها ثلاثة مراكز توزيع، ولم تستطع مستودعات أمريكا خدمة المتاجر.",
+     "خسرت السلسلة 2.1 مليار دولار، وتقدمت بطلب إعادة هيكلة تحت إشراف المحكمة في 15 يناير 2015، وأُغلقت آخر المتاجر في 12 أبريل 2015."
+    ]
+   },
+   "lessons": {
+    "en": [
+     "Item master data (sizes, case packs, lead times) is supply chain infrastructure: clean it before go-live.",
+     "Do not let an opening date override readiness of systems and distribution.",
+     "Pilot a few stores before scaling to over a hundred."
+    ],
+    "ar": [
+     "بيانات الأصناف الأساسية (المقاسات وعبوات الكرتون ومدد التوريد) بنية تحتية لسلسلة الإمداد: نظّفها قبل التشغيل.",
+     "لا تجعل موعد الافتتاح يتغلب على جاهزية الأنظمة والتوزيع.",
+     "جرّب على عدد قليل من المتاجر قبل التوسع إلى أكثر من مئة."
+    ]
+   },
+   "sources": [
+    {
+     "label": "Wikipedia: Target Canada",
+     "url": "https://en.wikipedia.org/wiki/Target_Canada"
+    }
    ]
   },
   {
    "id": "horsemeat-2013",
    "year": 2013,
-   "topics": ["procurement", "risk", "sustainability"],
-   "title": {"en": "The European horsemeat scandal (2013)", "ar": "فضيحة لحوم الخيل في أوروبا (2013)"},
-   "summary": {"en": "Tests in Ireland found horse DNA in beefburgers sold by major supermarkets, exposing long and opaque meat supply chains across several countries.", "ar": "اختبارات في أيرلندا وجدت حمض الخيل النووي في برغر لحم بقري تبيعه متاجر كبرى، وكشفت سلاسل توريد لحوم طويلة وغامضة عبر عدة دول."},
+   "topics": [
+    "procurement",
+    "risk",
+    "sustainability"
+   ],
+   "title": {
+    "en": "The European horsemeat scandal (2013)",
+    "ar": "فضيحة لحوم الخيل في أوروبا (2013)"
+   },
+   "summary": {
+    "en": "Tests in Ireland found horse DNA in beefburgers sold by major supermarkets, exposing long and opaque meat supply chains across several countries.",
+    "ar": "اختبارات في أيرلندا وجدت حمض الخيل النووي في برغر لحم بقري تبيعه متاجر كبرى، وكشفت سلاسل توريد لحوم طويلة وغامضة عبر عدة دول."
+   },
    "facts": {
-    "en": ["15 January 2013: the Food Safety Authority of Ireland reported horse DNA in 10 of 27 beefburger samples (37%); one Tesco product tested at 29.1% horse DNA.", "The chain later traced in reporting ran through a Romanian slaughterhouse, a Cyprus-based trader, a French processor and a Luxembourg factory.", "EU ministers agreed a testing plan on 19 February 2013: 2,500 random horse DNA tests and 4,000 tests for phenylbutazone.", "Tesco's market value fell by a reported €360 million."],
-    "ar": ["15 يناير 2013: أعلنت هيئة سلامة الغذاء الأيرلندية وجود حمض الخيل في 10 من 27 عينة برغر (37%)، ومنتج واحد لتيسكو احتوى على 29.1%.", "السلسلة التي تتبعتها التقارير لاحقًا مرت بمسلخ في رومانيا وتاجر في قبرص ومصنّع في فرنسا ومصنع في لوكسمبورغ.", "اتفق وزراء الاتحاد الأوروبي يوم 19 فبراير 2013 على خطة فحص: 2,500 اختبار عشوائي لحمض الخيل و4,000 اختبار لمادة الفينيل بيوتازون.", "انخفضت القيمة السوقية لتيسكو بنحو 360 مليون يورو حسب التقارير."]
+    "en": [
+     "15 January 2013: the Food Safety Authority of Ireland reported horse DNA in 10 of 27 beefburger samples (37%); one Tesco product tested at 29.1% horse DNA.",
+     "The chain later traced in reporting ran through a Romanian slaughterhouse, a Cyprus-based trader, a French processor and a Luxembourg factory.",
+     "EU ministers agreed a testing plan on 19 February 2013: 2,500 random horse DNA tests and 4,000 tests for phenylbutazone.",
+     "Tesco's market value fell by a reported €360 million."
+    ],
+    "ar": [
+     "15 يناير 2013: أعلنت هيئة سلامة الغذاء الأيرلندية وجود حمض الخيل في 10 من 27 عينة برغر (37%)، ومنتج واحد لتيسكو احتوى على 29.1%.",
+     "السلسلة التي تتبعتها التقارير لاحقًا مرت بمسلخ في رومانيا وتاجر في قبرص ومصنّع في فرنسا ومصنع في لوكسمبورغ.",
+     "اتفق وزراء الاتحاد الأوروبي يوم 19 فبراير 2013 على خطة فحص: 2,500 اختبار عشوائي لحمض الخيل و4,000 اختبار لمادة الفينيل بيوتازون.",
+     "انخفضت القيمة السوقية لتيسكو بنحو 360 مليون يورو حسب التقارير."
+    ]
    },
    "lessons": {
-    "en": ["You are accountable for what your suppliers' suppliers do: map tier-2 and tier-3.", "Specifications need verification (testing, audits), not just declarations.", "Very low prices on commodity inputs are a fraud risk signal."],
-    "ar": ["أنت مسؤول عما يفعله موردو موردك: ارسم خريطة المستوى الثاني والثالث.", "المواصفات تحتاج تحققًا (فحوص وتدقيق)، لا مجرد إقرارات.", "الأسعار المنخفضة جدًا في السلع الأساسية علامة على خطر الغش."]
+    "en": [
+     "You are accountable for what your suppliers' suppliers do: map tier-2 and tier-3.",
+     "Specifications need verification (testing, audits), not just declarations.",
+     "Very low prices on commodity inputs are a fraud risk signal."
+    ],
+    "ar": [
+     "أنت مسؤول عما يفعله موردو موردك: ارسم خريطة المستوى الثاني والثالث.",
+     "المواصفات تحتاج تحققًا (فحوص وتدقيق)، لا مجرد إقرارات.",
+     "الأسعار المنخفضة جدًا في السلع الأساسية علامة على خطر الغش."
+    ]
    },
    "sources": [
-    {"label": "Wikipedia: 2013 horse meat scandal (with references to FSAI and EU documents)", "url": "https://en.wikipedia.org/wiki/2013_horse_meat_scandal"},
-    {"label": "Irish Times, 2023: A decade on, how the horsemeat scandal changed food safety", "url": "https://www.irishtimes.com/health/2023/01/07/a-decade-on-how-the-horsemeat-scandal-changed-the-way-the-world-thinks-of-food-safety"}
+    {
+     "label": "Wikipedia: 2013 horse meat scandal (with references to FSAI and EU documents)",
+     "url": "https://en.wikipedia.org/wiki/2013_horse_meat_scandal"
+    },
+    {
+     "label": "Irish Times, 2023: A decade on, how the horsemeat scandal changed food safety",
+     "url": "https://www.irishtimes.com/health/2023/01/07/a-decade-on-how-the-horsemeat-scandal-changed-the-way-the-world-thinks-of-food-safety"
+    }
+   ]
+  },
+  {
+   "id": "rana-plaza-2013",
+   "year": 2013,
+   "topics": [
+    "procurement",
+    "sustainability",
+    "risk"
+   ],
+   "title": {
+    "en": "Rana Plaza collapse kills more than 1,100 garment workers (2013)",
+    "ar": "انهيار مبنى رانا بلازا يقتل أكثر من 1,100 عامل ملابس (2013)"
+   },
+   "summary": {
+    "en": "A building housing factories that supplied global fashion brands collapsed a day after cracks were found.",
+    "ar": "انهار مبنى يضم مصانع تورّد لعلامات أزياء عالمية بعد يوم من اكتشاف تشققات فيه."
+   },
+   "facts": {
+    "en": [
+     "The nine-storey Rana Plaza in Savar, near Dhaka, collapsed on 24 April 2013; large cracks had been found the day before and warnings were ignored.",
+     "1,134 people died and about 2,500 injured people were rescued.",
+     "Its five garment factories made clothing for brands including Benetton, Zara, Primark and Walmart; over 200 brands then joined the legally binding Bangladesh Accord on Fire and Building Safety."
+    ],
+    "ar": [
+     "انهار مبنى رانا بلازا المكون من تسعة طوابق في سافار قرب دكا يوم 24 أبريل 2013، بعد اكتشاف تشققات كبيرة في اليوم السابق وتجاهل التحذيرات.",
+     "توفي 1,134 شخصًا وأُنقذ نحو 2,500 مصاب.",
+     "مصانع الملابس الخمسة فيه كانت تنتج لعلامات منها Benetton وZara وPrimark وWalmart، ثم انضمت أكثر من 200 علامة إلى اتفاق بنغلاديش الملزم للسلامة من الحرائق والمباني."
+    ]
+   },
+   "lessons": {
+    "en": [
+     "Social and safety audits of suppliers are a buyer's duty, not only the factory's.",
+     "Know your tier-1 and tier-2 sites; unauthorised subcontracting hides risk.",
+     "Industry-wide agreements can fix what one buyer cannot."
+    ],
+    "ar": [
+     "تدقيق السلامة والجوانب الاجتماعية لدى الموردين مسؤولية المشتري أيضًا، وليس المصنع فقط.",
+     "اعرف مواقع موردي المستوى الأول والثاني؛ التعاقد الباطن غير المصرح به يخفي المخاطر.",
+     "الاتفاقيات على مستوى الصناعة تصلح ما لا يستطيعه مشترٍ واحد."
+    ]
+   },
+   "sources": [
+    {
+     "label": "Wikipedia: 2013 Savar building collapse",
+     "url": "https://en.wikipedia.org/wiki/2013_Savar_building_collapse"
+    }
    ]
   },
   {
    "id": "boeing-787",
    "year": 2011,
-   "topics": ["procurement", "supply-chain"],
-   "title": {"en": "Boeing 787 Dreamliner: when outsourcing goes too far", "ar": "بوينغ 787 دريملاينر: عندما يتجاوز الإسناد الخارجي حدوده"},
-   "summary": {"en": "Boeing gave suppliers a far larger share of design and build on the 787 than on earlier aircraft. Integration problems pushed the programme about three years behind schedule.", "ar": "أعطت بوينغ الموردين حصة أكبر بكثير من التصميم والتصنيع في طائرة 787 مقارنة بالطائرات السابقة، فأدت مشاكل التكامل إلى تأخر البرنامج نحو ثلاث سنوات."},
+   "topics": [
+    "procurement",
+    "supply-chain"
+   ],
+   "title": {
+    "en": "Boeing 787 Dreamliner: when outsourcing goes too far",
+    "ar": "بوينغ 787 دريملاينر: عندما يتجاوز الإسناد الخارجي حدوده"
+   },
+   "summary": {
+    "en": "Boeing gave suppliers a far larger share of design and build on the 787 than on earlier aircraft. Integration problems pushed the programme about three years behind schedule.",
+    "ar": "أعطت بوينغ الموردين حصة أكبر بكثير من التصميم والتصنيع في طائرة 787 مقارنة بالطائرات السابقة، فأدت مشاكل التكامل إلى تأخر البرنامج نحو ثلاث سنوات."
+   },
    "facts": {
-    "en": ["Boeing said outsourcing partners contributed about 65% of the 787 airframe (YaleGlobal, 2011).", "The aircraft was nearly three years behind schedule and billions of dollars over budget.", "The first 787 was delivered to All Nippon Airways in September 2011."],
-    "ar": ["قالت بوينغ إن شركاء الإسناد ساهموا بنحو 65% من هيكل الطائرة 787 (YaleGlobal، 2011).", "تأخرت الطائرة قرابة ثلاث سنوات وتجاوزت الميزانية بمليارات الدولارات.", "سُلّمت أول طائرة 787 إلى الخطوط اليابانية ANA في سبتمبر 2011."]
+    "en": [
+     "Boeing said outsourcing partners contributed about 65% of the 787 airframe (YaleGlobal, 2011).",
+     "The aircraft was nearly three years behind schedule and billions of dollars over budget.",
+     "The first 787 was delivered to All Nippon Airways in September 2011."
+    ],
+    "ar": [
+     "قالت بوينغ إن شركاء الإسناد ساهموا بنحو 65% من هيكل الطائرة 787 (YaleGlobal، 2011).",
+     "تأخرت الطائرة قرابة ثلاث سنوات وتجاوزت الميزانية بمليارات الدولارات.",
+     "سُلّمت أول طائرة 787 إلى الخطوط اليابانية ANA في سبتمبر 2011."
+    ]
    },
    "lessons": {
-    "en": ["Outsource work, not accountability: keep integration capability in-house.", "Tier-1 suppliers need the capability to manage their own tier-2 base; check it before award.", "Make-or-buy decisions should weigh coordination cost and knowledge loss, not only unit cost."],
-    "ar": ["أسند العمل لا المسؤولية: احتفظ بقدرة التكامل داخل الشركة.", "الموردون الرئيسيون يحتاجون قدرة على إدارة مورديهم؛ تحقق منها قبل الترسية.", "قرار التصنيع أو الشراء يجب أن يحسب تكلفة التنسيق وفقدان المعرفة، لا تكلفة الوحدة فقط."]
+    "en": [
+     "Outsource work, not accountability: keep integration capability in-house.",
+     "Tier-1 suppliers need the capability to manage their own tier-2 base; check it before award.",
+     "Make-or-buy decisions should weigh coordination cost and knowledge loss, not only unit cost."
+    ],
+    "ar": [
+     "أسند العمل لا المسؤولية: احتفظ بقدرة التكامل داخل الشركة.",
+     "الموردون الرئيسيون يحتاجون قدرة على إدارة مورديهم؛ تحقق منها قبل الترسية.",
+     "قرار التصنيع أو الشراء يجب أن يحسب تكلفة التنسيق وفقدان المعرفة، لا تكلفة الوحدة فقط."
+    ]
    },
    "sources": [
-    {"label": "YaleGlobal Online, 2011: A wing and a prayer, outsourcing at Boeing", "url": "https://archive-yaleglobal.yale.edu/content/wing-and-prayer-outsourcing-boeing"},
-    {"label": "NBC News: Boeing's 787 finally gets a customer", "url": "https://www.nbcnews.com/business/markets/boeings-787-murphys-law-airplanes-finally-gets-customer-flna1c6438012"}
+    {
+     "label": "YaleGlobal Online, 2011: A wing and a prayer, outsourcing at Boeing",
+     "url": "https://archive-yaleglobal.yale.edu/content/wing-and-prayer-outsourcing-boeing"
+    },
+    {
+     "label": "NBC News: Boeing's 787 finally gets a customer",
+     "url": "https://www.nbcnews.com/business/markets/boeings-787-murphys-law-airplanes-finally-gets-customer-flna1c6438012"
+    }
+   ]
+  },
+  {
+   "id": "thailand-floods-2011",
+   "year": 2011,
+   "topics": [
+    "supply-chain",
+    "risk",
+    "tech"
+   ],
+   "title": {
+    "en": "Thailand floods double hard-disk prices worldwide (2011)",
+    "ar": "فيضانات تايلاند تضاعف أسعار الأقراص الصلبة عالميًا (2011)"
+   },
+   "summary": {
+    "en": "Floods inundated industrial estates that made a large share of the world's hard disk drives and car parts.",
+    "ar": "غمرت الفيضانات مناطق صناعية تنتج حصة كبيرة من الأقراص الصلبة وقطع السيارات في العالم."
+   },
+   "facts": {
+    "en": [
+     "Seven major industrial estates were flooded, some under as much as 3 metres of water.",
+     "Thailand made about 25% of the world's hard disk drives; most drive prices almost doubled and took about two years to recover.",
+     "Western Digital's flood costs were estimated at $225-275 million, and Honda's plant was left almost inaccessible."
+    ],
+    "ar": [
+     "غُمرت سبع مناطق صناعية كبرى، بعضها تحت مياه وصل عمقها إلى 3 أمتار.",
+     "كانت تايلاند تنتج نحو 25% من الأقراص الصلبة في العالم، وتضاعفت أسعار معظمها تقريبًا واستغرقت نحو عامين لتعود.",
+     "قُدّرت تكاليف Western Digital من الفيضانات بـ225-275 مليون دولار، وأصبح مصنع هوندا شبه معزول."
+    ]
+   },
+   "lessons": {
+    "en": [
+     "Geographic concentration is a risk: ask where your suppliers' plants are, not only who they are.",
+     "Natural hazard maps belong in supplier risk assessment.",
+     "Dual sourcing across regions costs less than a two-year price shock."
+    ],
+    "ar": [
+     "التركز الجغرافي خطر: اسأل أين مصانع مورديك، وليس من هم فقط.",
+     "خرائط المخاطر الطبيعية جزء من تقييم مخاطر الموردين.",
+     "التوريد المزدوج من مناطق مختلفة أرخص من صدمة أسعار لعامين."
+    ]
+   },
+   "sources": [
+    {
+     "label": "Wikipedia: 2011 Thailand floods",
+     "url": "https://en.wikipedia.org/wiki/2011_Thailand_floods"
+    }
+   ]
+  },
+  {
+   "id": "peanut-corp-2009",
+   "year": 2009,
+   "topics": [
+    "procurement",
+    "risk"
+   ],
+   "title": {
+    "en": "Peanut Corporation of America ships contaminated product: a record US food recall (2009)",
+    "ar": "شركة Peanut Corporation of America تشحن منتجًا ملوثًا: أكبر سحب أغذية في أمريكا (2009)"
+   },
+   "summary": {
+    "en": "A small ingredient supplier knowingly shipped Salmonella-positive peanut products used by hundreds of food companies.",
+    "ar": "مورد مكونات صغير شحن عن علم منتجات فول سوداني ملوثة بالسالمونيلا استخدمتها مئات شركات الأغذية."
+   },
+   "facts": {
+    "en": [
+     "Nine people died and at least 714 fell ill in the late-2008 to early-2009 outbreak.",
+     "The recall involved more than 360 companies and more than 3,900 products in 46 states.",
+     "Internal tests had found Salmonella more than 12 times in 2007-2008; the CEO was sentenced to 28 years in prison in September 2015."
+    ],
+    "ar": [
+     "توفي تسعة أشخاص ومرض 714 على الأقل في التفشي من أواخر 2008 حتى أوائل 2009.",
+     "شمل السحب أكثر من 360 شركة وأكثر من 3,900 منتج في 46 ولاية.",
+     "اختبارات الشركة الداخلية وجدت السالمونيلا أكثر من 12 مرة في 2007-2008، وحُكم على الرئيس التنفيذي بالسجن 28 عامًا في سبتمبر 2015."
+    ]
+   },
+   "lessons": {
+    "en": [
+     "One small ingredient can hit hundreds of brands: know where common ingredients come from.",
+     "Audit suppliers' test records, not only their certificates.",
+     "Supplier ethics is a selection criterion, not a formality."
+    ],
+    "ar": [
+     "مكوّن صغير واحد قد يضرب مئات العلامات: اعرف مصدر المكونات المشتركة.",
+     "راجع سجلات اختبارات المورد، وليس شهاداته فقط.",
+     "أخلاقيات المورد معيار اختيار وليست إجراءً شكليًا."
+    ]
+   },
+   "sources": [
+    {
+     "label": "Wikipedia: Peanut Corporation of America",
+     "url": "https://en.wikipedia.org/wiki/Peanut_Corporation_of_America"
+    }
+   ]
+  },
+  {
+   "id": "mattel-recall-2007",
+   "year": 2007,
+   "topics": [
+    "procurement",
+    "risk"
+   ],
+   "title": {
+    "en": "Mattel recalls millions of toys over lead paint from a supplier (2007)",
+    "ar": "Mattel تسحب ملايين الألعاب بسبب طلاء بالرصاص من أحد الموردين (2007)"
+   },
+   "summary": {
+    "en": "Toys made by a Chinese supplier were recalled because of lead paint, showing the limits of trusting sub-tier suppliers without checks.",
+    "ar": "سُحبت ألعاب صنعها مورد صيني بسبب طلاء يحتوي على الرصاص، ما أظهر خطورة الثقة في موردي المستويات الأدنى بدون تحقق."
+   },
+   "facts": {
+    "en": [
+     "In August 2007 millions of Chinese-made Mattel toys, including Fisher-Price items, were recalled for lead paint.",
+     "Mattel blamed its supplier Lee Der Toy Company for lead paint on Sesame Street and Dora the Explorer toys.",
+     "Lee Der's co-owner was found dead at one of his factories on 11 August 2007."
+    ],
+    "ar": [
+     "في أغسطس 2007 سُحبت ملايين الألعاب المصنوعة في الصين من Mattel، منها منتجات Fisher-Price، بسبب طلاء بالرصاص.",
+     "حمّلت Mattel مورّدها Lee Der Toy Company مسؤولية الطلاء في ألعاب Sesame Street وDora the Explorer.",
+     "عُثر على الشريك المالك في Lee Der متوفى في أحد مصانعه في 11 أغسطس 2007."
+    ]
+   },
+   "lessons": {
+    "en": [
+     "Your supplier's suppliers (paint, materials) are your risk too: map and test sub-tiers.",
+     "Put material specifications and testing rights in the contract and use them.",
+     "Independent incoming tests are cheaper than a recall."
+    ],
+    "ar": [
+     "موردو مورّدك (الطلاء والخامات) هم خطرك أيضًا: ارسم خريطة المستويات الأدنى واختبرها.",
+     "ضع مواصفات الخامات وحق الاختبار في العقد واستخدمه فعلًا.",
+     "الفحص المستقل عند الاستلام أرخص من سحب المنتج."
+    ]
+   },
+   "sources": [
+    {
+     "label": "Wikipedia: 2007 Chinese export recalls",
+     "url": "https://en.wikipedia.org/wiki/2007_Chinese_export_recalls"
+    }
+   ]
+  },
+  {
+   "id": "cisco-inventory-2001",
+   "year": 2001,
+   "topics": [
+    "supply-chain",
+    "tech"
+   ],
+   "title": {
+    "en": "Cisco writes off about $2.2 billion of inventory after forecasts miss the downturn (2001)",
+    "ar": "Cisco تشطب مخزونًا بنحو 2.2 مليار دولار بعد أن فشلت التوقعات في رؤية الركود (2001)"
+   },
+   "summary": {
+    "en": "Growth-biased forecasts and long purchase commitments with partners left Cisco with excess components when demand collapsed.",
+    "ar": "توقعات منحازة للنمو والتزامات شراء طويلة مع الشركاء تركت Cisco بمكونات زائدة عندما انهار الطلب."
+   },
+   "facts": {
+    "en": [
+     "Cisco built component inventory in 2000 and signed long-term commitments with contract manufacturers and component makers based on very high forecasts.",
+     "Cisco did not react to the downturn until 15 December 2000.",
+     "It wrote off about $2.2 billion of inventory in its third fiscal quarter of 2001 and laid off 8,500 people that year."
+    ],
+    "ar": [
+     "بنت Cisco مخزونًا من المكونات في 2000 ووقعت التزامات طويلة مع المصنعين وموردي المكونات بناءً على توقعات مرتفعة جدًا.",
+     "لم تتحرك Cisco تجاه الركود إلا في 15 ديسمبر 2000.",
+     "شطبت نحو 2.2 مليار دولار من المخزون في الربع المالي الثالث 2001 وسرّحت 8,500 موظف في ذلك العام."
+    ]
+   },
+   "lessons": {
+    "en": [
+     "Long purchase commitments turn a forecast error into a supplier liability: add flexibility clauses.",
+     "Check forecasts against market signals, not only past growth.",
+     "Ask partners to raise alarms early when orders look inflated (double ordering)."
+    ],
+    "ar": [
+     "التزامات الشراء الطويلة تحوّل خطأ التوقع إلى التزام تجاه الموردين: أضف بنود مرونة.",
+     "راجع التوقعات مقابل مؤشرات السوق، وليس النمو السابق فقط.",
+     "اطلب من الشركاء التنبيه مبكرًا عندما تبدو الطلبات مضخمة (الطلب المزدوج)."
+    ]
+   },
+   "sources": [
+    {
+     "label": "CIO: What went wrong at Cisco in 2001",
+     "url": "https://www.cio.com/article/266552/it-organization-what-went-wrong-at-cisco-in-2001.html"
+    }
+   ]
+  },
+  {
+   "id": "nokia-ericsson-2000",
+   "year": 2000,
+   "topics": [
+    "risk",
+    "procurement"
+   ],
+   "title": {
+    "en": "One fire, two outcomes: Nokia vs Ericsson (2000)",
+    "ar": "حريق واحد ونتيجتان: نوكيا وإريكسون (2000)"
+   },
+   "summary": {
+    "en": "A small fire at a Philips chip plant in Albuquerque hit two phone makers that bought from it. Nokia secured alternative capacity within weeks; Ericsson, single-sourced, lost months of production.",
+    "ar": "حريق صغير في مصنع رقائق تابع لفيليبس في ألباكركي أصاب شركتين تشتريان منه. نوكيا أمّنت طاقة بديلة خلال أسابيع، بينما خسرت إريكسون، المعتمدة على مورد وحيد، شهورًا من الإنتاج."
+   },
+   "facts": {
+    "en": [
+     "Date: 17 March 2000, Philips semiconductor plant, Albuquerque, New Mexico.",
+     "Smoke and water contaminated almost the plant's entire stock of chips.",
+     "Nokia escalated early, took spare capacity at other Philips plants and other suppliers, and redesigned some chips to use Japanese and US sources.",
+     "Ericsson accepted early assurances, had single-sourced key components and had no fallback. Analyses citing the Wall Street Journal report about $400 million in lost sales.",
+     "In 2001 Ericsson moved its handset business into a joint venture with Sony (Sony Ericsson)."
+    ],
+    "ar": [
+     "التاريخ: 17 مارس 2000، مصنع أشباه موصلات تابع لفيليبس في ألباكركي، نيو مكسيكو.",
+     "الدخان والمياه أفسدا تقريبًا كل مخزون الرقائق في المصنع.",
+     "نوكيا صعّدت المشكلة مبكرًا، وحجزت الطاقة الفائضة في مصانع فيليبس الأخرى ولدى موردين آخرين، وأعادت تصميم بعض القطع لتعمل بمصادر يابانية وأمريكية.",
+     "إريكسون قبلت التطمينات الأولى، وكانت تعتمد على مورد وحيد لمكونات أساسية بلا بديل. تحليلات تستند إلى وول ستريت جورنال تذكر خسارة مبيعات بنحو 400 مليون دولار.",
+     "في 2001 نقلت إريكسون نشاط الهواتف إلى مشروع مشترك مع سوني (Sony Ericsson)."
+    ]
+   },
+   "lessons": {
+    "en": [
+     "Single sourcing of critical parts needs a tested fallback plan.",
+     "Speed of escalation matters more than the size of the incident.",
+     "Supplier monitoring and close relationships buy you first claim on scarce capacity."
+    ],
+    "ar": [
+     "الاعتماد على مورد وحيد للقطع الحرجة يحتاج خطة بديلة مُختبرة.",
+     "سرعة التصعيد أهم من حجم الحادث نفسه.",
+     "متابعة الموردين وقوة العلاقة معهم تعطيك الأولوية على الطاقة الإنتاجية الشحيحة."
+    ]
+   },
+   "sources": [
+    {
+     "label": "Husdal: Ericsson versus Nokia, the classic case of supply chain disruption (cites WSJ 29 Jan 2001 and Norrman & Jansson 2004)",
+     "url": "https://husdal.com/2008/10/18/ericsson-versus-nokia-the-now-classic-case-of-supply-chain-disruption/"
+    },
+    {
+     "label": "Wall Street Journal article reproduced for MIT course 15.795",
+     "url": "https://stuff.mit.edu/afs/athena/course/15/15.795/WSJ_Nokia%20HandlesSupplyChainShock.pdf"
+    },
+    {
+     "label": "HBS Working Knowledge: The Resilient Enterprise (Sheffi)",
+     "url": "https://hbswk.hbs.edu/archive/the-resilient-enterprise"
+    }
+   ]
+  },
+  {
+   "id": "hershey-erp-1999",
+   "year": 1999,
+   "topics": [
+    "tech",
+    "supply-chain"
+   ],
+   "title": {
+    "en": "Hershey's new order system misses the holiday season (1999)",
+    "ar": "نظام الطلبات الجديد في Hershey يضيّع موسم الأعياد (1999)"
+   },
+   "summary": {
+    "en": "Hershey switched on a $112 million SAP-based system in July 1999; order-processing problems hit deliveries in its busiest season.",
+    "ar": "شغّلت Hershey نظامًا جديدًا مبنيًا على SAP بتكلفة 112 مليون دولار في يوليو 1999، ومشاكل معالجة الطلبات ضربت التسليم في أهم مواسمها."
+   },
+   "facts": {
+    "en": [
+     "The $112 million system, based on SAP R/3 with Manugistics and Siebel software, went live in July 1999.",
+     "Order-processing problems led to a 12-day delivery cycle that autumn, and expected new retailer orders did not come.",
+     "Fourth-quarter 1999 sales fell 11% to $1.11 billion and profit fell to $98 million; third-quarter profit had dropped 19%."
+    ],
+    "ar": [
+     "النظام بتكلفة 112 مليون دولار، مبني على SAP R/3 مع برامج Manugistics وSiebel، وبدأ التشغيل في يوليو 1999.",
+     "مشاكل معالجة الطلبات أدت إلى دورة تسليم 12 يومًا في الخريف، ولم تأتِ طلبات تجار التجزئة الجديدة المتوقعة.",
+     "انخفضت مبيعات الربع الرابع 1999 بنسبة 11% إلى 1.11 مليار دولار وانخفض الربح إلى 98 مليون دولار، بعد هبوط ربح الربع الثالث 19%."
+    ]
+   },
+   "lessons": {
+    "en": [
+     "Never go live on a core system just before your peak season.",
+     "Test end-to-end order-to-delivery, not modules one by one.",
+     "Plan a fallback (manual or old system) for the first weeks."
+    ],
+    "ar": [
+     "لا تشغّل نظامًا أساسيًا قبل موسم الذروة مباشرة.",
+     "اختبر الدورة كاملة من الطلب حتى التسليم، وليس كل وحدة منفصلة.",
+     "جهّز بديلًا (يدويًا أو النظام القديم) للأسابيع الأولى."
+    ]
+   },
+   "sources": [
+    {
+     "label": "Computerworld: IT woes contribute to Hershey sales, profits decline",
+     "url": "https://www.computerworld.com/article/1377294/it-woes-contribute-to-hershey-sales-profits-decline.html"
+    }
+   ]
+  },
+  {
+   "id": "aisin-fire-1997",
+   "year": 1997,
+   "topics": [
+    "supply-chain",
+    "risk",
+    "procurement"
+   ],
+   "title": {
+    "en": "Toyota recovers in days after its only brake-valve plant burns (Aisin, 1997)",
+    "ar": "تويوتا تتعافى خلال أيام بعد احتراق المصنع الوحيد لصمامات الفرامل (Aisin، 1997)"
+   },
+   "summary": {
+    "en": "A fire destroyed the Aisin plant that made almost all of Toyota's brake P-valves; the supplier network rebuilt output within days.",
+    "ar": "حريق دمّر مصنع Aisin الذي كان يصنع كل صمامات الفرامل تقريبًا لتويوتا، وشبكة الموردين أعادت الإنتاج خلال أيام."
+   },
+   "facts": {
+    "en": [
+     "The fire broke out on 1 February 1997 at Aisin Seiki's Factory No. 10 in Kariya, Japan.",
+     "About 99% of Toyota's brake proportioning valves (P-valves) came from that plant; Toyota's car plants reportedly held only about four hours of stock.",
+     "Many suppliers in the Toyota group added engineers and overtime to make the part; the first usable valves arrived on 5 February and production was set back only about five days."
+    ],
+    "ar": [
+     "اندلع الحريق في 1 فبراير 1997 في المصنع رقم 10 لشركة Aisin Seiki في كاريا باليابان.",
+     "نحو 99% من صمامات الفرامل (P-valves) لتويوتا كانت تأتي من هذا المصنع، وكانت مصانع تويوتا تحتفظ بمخزون يكفي نحو أربع ساعات فقط حسب ما نُشر.",
+     "موردون كثيرون في مجموعة تويوتا أضافوا مهندسين وساعات عمل لتصنيع القطعة، ووصلت أول صمامات صالحة في 5 فبراير وتأخر الإنتاج نحو خمسة أيام فقط."
+    ]
+   },
+   "lessons": {
+    "en": [
+     "Single sourcing with very low stock is efficient but fragile: know which parts have one source.",
+     "Trust and shared know-how across the supplier network can be the real recovery plan.",
+     "Keep drawings and process knowledge shareable so other suppliers can step in fast."
+    ],
+    "ar": [
+     "التوريد من مصدر واحد مع مخزون قليل جدًا كفء لكنه هش: اعرف القطع التي لها مصدر واحد.",
+     "الثقة وتبادل المعرفة داخل شبكة الموردين قد يكونان خطة التعافي الحقيقية.",
+     "اجعل الرسومات ومعرفة العملية قابلة للمشاركة حتى يتدخل موردون آخرون بسرعة."
+    ]
+   },
+   "sources": [
+    {
+     "label": "Wikipedia: 1997 Aisin fire",
+     "url": "https://en.wikipedia.org/wiki/1997_Aisin_fire"
+    },
+    {
+     "label": "MIT Sloan Management Review: The Toyota Group and the Aisin Fire",
+     "url": "https://sloanreview.mit.edu/article/the-toyota-group-and-the-aisin-fire"
+    }
    ]
   }
  ]
