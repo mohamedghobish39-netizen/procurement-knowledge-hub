@@ -300,7 +300,8 @@ V.jobs = () => {
   const js = D.sources.filter(s => s.category === 'jobs');
   const ok = js.filter(s => s.connection === 'active' || (s.id === 'admin-import' && store.get('jobsLocal', []).length)).map(s => s.name);
   const no = js.filter(s => !ok.includes(s.name)).length;
-  const bars = rows => rows.length ? rows.slice(0, 8).map(([k, n]) => `<div class="wt"><span>${esc(k)}</span><output>${n}</output><div class="bar-t" style="grid-column:1/-1"><i style="width:${n / rows[0][1] * 100}%"></i></div></div>`).join('') : `<p class="meta">${esc(t('no_data'))}</p>`;
+  const CTRY_AR = { 'Saudi Arabia': 'السعودية', 'United Arab Emirates': 'الإمارات', 'Egypt': 'مصر', 'Qatar': 'قطر', 'Kuwait': 'الكويت', 'Oman': 'عُمان', 'Bahrain': 'البحرين' };
+  const bars = rows => rows.length ? rows.slice(0, 8).map(([k, n]) => `<div class="wt"><span>${esc(L === 'ar' && CTRY_AR[k] || k)}</span><output>${n}</output><div class="bar-t" style="grid-column:1/-1"><i style="width:${n / rows[0][1] * 100}%"></i></div></div>`).join('') : `<p class="meta">${esc(t('no_data'))}</p>`;
   const dates = jobs.map(j => j.firstDetected).filter(Boolean).sort();
   return `<h1 style="margin-top:36px">${esc(t('jobs_title'))}</h1><p class="lead">${esc(t('jobs_lead'))}</p>
   <div class="flag"><b>${esc(t('j_coverage'))}:</b> ${esc(t('j_cov_text').replace('{ok}', ok.length ? ok.join(', ') : t('none')).replace('{no}', no))}
