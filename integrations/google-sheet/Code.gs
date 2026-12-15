@@ -1,5 +1,5 @@
 /**
- * Knowledge Hub → Google Sheet daily sync + summary email.
+ * Knowledge Hub → Google Sheet: hourly sync, welcome email to each new member, daily summary email to the owner.
  * Paste into the spreadsheet's Extensions > Apps Script, save, then run setup() once.
  * Free: uses your own Google account (UrlFetchApp + MailApp, 100 emails/day limit).
  * The secret token is created here and kept in this script's private properties;
@@ -7,11 +7,12 @@
  */
 const SIGNUPS = 'Website sign-ups';
 const SETTINGS = 'Hub sync settings';
+const WELCOME_COL = 19; // column S: when the welcome email was sent
 const COLS = ['created_at', 'full_name', 'email', 'mobile', 'country', 'city', 'job_title', 'industry', 'years_experience',
   'current_certs', 'desired_certs', 'interests', 'career_goals', 'may_contact', 'newsletter', 'advised_cips', 'advised_top', 'advised_at'];
 
 function onOpen() {
-  SpreadsheetApp.getUi().createMenu('Knowledge Hub').addItem('Sync now', 'dailySync').addToUi();
+  SpreadsheetApp.getUi().createMenu('Knowledge Hub').addItem('Sync now', 'hourlySync').addItem('Send me a test welcome email', 'testWelcome').addToUi();
 }
 
 function setup() {
@@ -23,12 +24,20 @@ function setup() {
     props.setProperty('HUB_TOKEN', token);
   }
   s.getRange('B4').setValue(sha256Hex_(token));
-  ScriptApp.getProjectTriggers().filter(t => t.getHandlerFunction() === 'dailySync').forEach(t => ScriptApp.deleteTrigger(t));
-  ScriptApp.newTrigger('dailySync').timeBased().everyDays(1).atHour(8).create();
-  status_('Set up. Waiting for activation: send the token fingerprint (B4) to Claude.');
+  ScriptApp.getProjectTriggers().filter(t => ['dailySync', 'hourlySync', 'dailySummary'].includes(t.getHandlerFunction())).forEach(t => ScriptApp.deleteTrigger(t));
+  ScriptApp.newTrigger('hourlySync').timeBased().everyHours(1).create();
+  ScriptApp.newTrigger('dailySummary').timeBased().everyDays(1).atHour(8).create();
+  // Welcome email settings (rows 10-14). Existing values are kept.
+  const labels = [['Welcome email on? (Yes/No)', 'No'], ['Webinar title', ''], ['Webinar date and time (with time zone)', ''], ['Webinar registration link', ''], ['LinkedIn link', 'https://www.linkedin.com/in/mohamed-ghebish-5a2695182/']];
+  labels.forEach((l, i) => { s.getRange(10 + i, 1).setValue(l[0]); if (s.getRange(10 + i, 2).getValue() === '') s.getRange(10 + i, 2).setValue(l[1]); });
+  const sh = sheet_(SIGNUPS); if (!sh.getRange(1, WELCOME_COL).getValue()) sh.getRange(1, WELCOME_COL).setValue('welcome_sent');
+  status_(s.getRange('B4').getValue() ? 'Set up: hourly sync + daily summary at 8.' : 'Set up. Waiting for activation: send the token fingerprint (B4) to Claude.');
 }
 
-function dailySync() {
+// Old name kept so an existing daily trigger still works until setup() is run again.
+function dailySync() { hourlySync(); }
+
+function hourlySync() {
   const s = sheet_(SETTINGS);
   const url = String(s.getRange('B2').getValue()).replace(/\/$/, '');
   const key = String(s.getRange('B3').getValue());
@@ -45,7 +54,7 @@ function dailySync() {
   s.getRange('B7').setValue(new Date());
   if (code !== 200) {
     status_(code === 401 || code === 403 ? 'Not activated yet (or token revoked). HTTP ' + code : 'Error HTTP ' + code + ': ' + res.getContentText().slice(0, 200));
-    if (code >= 500 || code === 0) sendSummary_([], 'The sync could not reach the database (HTTP ' + code + '). It will try again tomorrow.');
+    PropertiesService.getScriptProperties().setProperty('LAST_PROBLEM', 'The sync could not reach the database (HTTP ' + code + ').');
     return;
   }
   const rows = JSON.parse(res.getContentText());
@@ -60,18 +69,74 @@ function dailySync() {
     // Update the member's existing row (matched by email) or add a new one.
     const last = sh.getLastRow();
     const emails = last > 1 ? sh.getRange(2, 3, last - 1, 1).getValues().map(r => String(r[0]).toLowerCase()) : [];
-    values.forEach(v => {
+    values.forEach((v, k) => {
       const i = emails.indexOf(String(v[2]).toLowerCase());
       const row = i >= 0 ? i + 2 : sh.getLastRow() + 1;
       if (i < 0) emails.push(String(v[2]).toLowerCase());
       sh.getRange(row, 1, 1, COLS.length).setNumberFormat('@').setValues([v]);
+      // Welcome each member once, only if they signed up in the last 3 days (never back-fill old members).
+      const r = rows[k];
+      if (!sh.getRange(row, WELCOME_COL).getValue() && Date.now() - new Date(r.created_at).getTime() < 3 * 864e5) {
+        const sent = sendWelcome_(r);
+        if (sent) sh.getRange(row, WELCOME_COL).setNumberFormat('@').setValue(Utilities.formatDate(new Date(), 'UTC', 'yyyy-MM-dd HH:mm') + ' UTC' + (sent === 'invite' ? ' + webinar' : ''));
+      }
     });
     s.getRange('B5').setNumberFormat('@').setValue(rows[rows.length - 1].changed_at);
   }
   const since0 = new Date(since).getTime();
   const fresh = rows.filter(r => new Date(r.created_at).getTime() > since0);
   status_('OK: ' + fresh.length + ' new sign-up(s), ' + (rows.length - fresh.length) + ' updated, on last run.');
-  sendSummary_(rows.map(r => Object.assign({ isNew: new Date(r.created_at).getTime() > since0 }, r)), '');
+  if (rows.length) {
+    const props = PropertiesService.getScriptProperties();
+    const pend = JSON.parse(props.getProperty('PENDING') || '[]');
+    rows.forEach(r => { const x = Object.assign({ isNew: new Date(r.created_at).getTime() > since0 }, r); const j = pend.findIndex(p => p.email === r.email); if (j >= 0) { x.isNew = x.isNew || pend[j].isNew; pend[j] = x; } else pend.push(x); });
+    props.setProperty('PENDING', JSON.stringify(pend.slice(-30).map(r => ({ isNew: r.isNew, full_name: r.full_name, email: r.email, mobile: r.mobile, country: r.country, job_title: r.job_title, years_experience: r.years_experience, advised_cips: r.advised_cips, advised_top: r.advised_top, may_contact: r.may_contact }))));
+  }
+}
+
+// Daily email to the owner with everything the hourly syncs collected since yesterday.
+function dailySummary() {
+  const props = PropertiesService.getScriptProperties();
+  const pend = JSON.parse(props.getProperty('PENDING') || '[]');
+  const problem = props.getProperty('LAST_PROBLEM') || '';
+  sendSummary_(pend, problem);
+  props.deleteProperty('PENDING'); props.deleteProperty('LAST_PROBLEM');
+}
+
+// Welcome email from the owner's own Gmail (free, MailApp). The webinar invite is added only for members who agreed to marketing messages.
+// Returns 'welcome', 'invite', or '' when not sent.
+function sendWelcome_(r) {
+  const s = sheet_(SETTINGS);
+  if (String(s.getRange('B10').getValue()).trim().toLowerCase() !== 'yes' || !r.email) return '';
+  if (MailApp.getRemainingDailyQuota() < 5) return '';
+  const esc = x => String(x == null ? '' : x).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+  const title = String(s.getRange('B11').getValue()).trim(), when = String(s.getRange('B12').getValue()).trim(), link = String(s.getRange('B13').getValue()).trim();
+  const li = String(s.getRange('B14').getValue()).trim();
+  const invite = !!(r.newsletter && title && link);
+  const first = String(r.full_name || '').trim().split(/\s+/)[0] || '';
+  const hub = 'https://mohamedghobish39-netizen.github.io/procurement-knowledge-hub/';
+  const html = '<div dir="rtl" style="font-family:Arial,Tahoma;font-size:15px;line-height:1.7;color:#343331;max-width:600px">' +
+    '<div style="border-top:4px solid #079F56;padding-top:12px"><b style="color:#079F56;font-size:18px">ProcXpert</b></div>' +
+    '<p>أهلًا ' + esc(first) + '،</p>' +
+    '<p>شكرًا إنك سجلت في <b>ProcXpert Knowledge Hub</b>. دلوقتي تقدر تستخدم الشهادات والمناهج وأداة "اختار شهادتي" والوظايف، وكله مجاني.</p>' +
+    '<p><a href="' + hub + '" style="color:#079F56">ادخل الموقع</a></p>' +
+    (invite ? '<div style="background:#F5F5E9;padding:14px;border-radius:8px;margin:16px 0"><p style="margin:0 0 6px">وعشان تستفيد أكتر، يسعدني أعزمك على الويبينار الجاي:</p>' +
+      '<p style="margin:0"><b>📌 ' + esc(title) + '</b></p>' + (when ? '<p style="margin:0">🗓️ ' + esc(when) + '</p>' : '') +
+      '<p style="margin:10px 0 0"><a href="' + esc(link) + '" style="background:#079F56;color:#fff;padding:8px 16px;border-radius:6px;text-decoration:none">سجّل في الويبينار</a></p></div>' : '') +
+    (li ? '<p>وتابعني على لينكدإن عشان توصلك المحتوى والمواعيد الجديدة أول بأول:<br><a href="' + esc(li) + '" style="color:#079F56">' + esc(li) + '</a></p>' : '') +
+    '<p>مع تحياتي،<br>محمد غبيش · ProcXpert</p>' +
+    '<p style="color:#888;font-size:12px">وصلك الإيميل ده لأنك سجلت في ProcXpert Knowledge Hub. لو مش عايز رسائل تانية، رد على الإيميل ده بكلمة "إلغاء".</p></div>';
+  MailApp.sendEmail({ to: r.email, subject: invite ? 'أهلًا بيك في ProcXpert 👋 ودعوة للويبينار الجاي' : 'أهلًا بيك في ProcXpert 👋', htmlBody: html, name: 'ProcXpert' });
+  return invite ? 'invite' : 'welcome';
+}
+
+// Sends the welcome email (with the webinar part) to you, so you can see it before turning it on.
+function testWelcome() {
+  const me = Session.getEffectiveUser().getEmail();
+  const s = sheet_(SETTINGS); const was = s.getRange('B10').getValue();
+  s.getRange('B10').setValue('Yes');
+  try { sendWelcome_({ email: me, full_name: 'Test', newsletter: true }); } finally { s.getRange('B10').setValue(was); }
+  status_('Test welcome email sent to ' + me);
 }
 
 function sendSummary_(rows, problem) {
