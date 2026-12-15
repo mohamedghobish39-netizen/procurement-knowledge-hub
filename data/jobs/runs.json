@@ -1,6 +1,22 @@
 [
  {
   "source": "jooble",
+  "at": "2026-12-15T13:58:50.524Z",
+  "result": "error",
+  "fetched": 0,
+  "relevant": 0,
+  "error": "28/28 queries failed, e.g. jooble.org: HTTP 429"
+ },
+ {
+  "source": "email-alerts",
+  "at": "2026-12-15T13:58:50.524Z",
+  "result": "not-configured",
+  "fetched": 0,
+  "relevant": 0,
+  "error": "No alert emails in inbox/ yet (mailbox not connected)"
+ },
+ {
+  "source": "jooble",
   "at": "2026-12-15T10:57:56.664Z",
   "result": "error",
   "fetched": 0,
