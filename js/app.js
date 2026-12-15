@@ -174,7 +174,9 @@ V.library = () => {
     const all = D.cases.cases || [], ct = store.get('casetopic', 'all');
     const tps = SECTORS.filter(x => all.some(c => c.topics.includes(x)));
     const list = ct === 'all' ? all : all.filter(c => c.topics.includes(ct));
-    return head + `<p class="meta">${esc(t('cases_lead'))}</p><div class="chips sectors" role="group"><button class="chip" data-casetopic="all" aria-pressed="${ct === 'all'}">${esc(t('all'))} (${all.length})</button>${tps.map(x => `<button class="chip" data-casetopic="${x}" aria-pressed="${ct === x}">${esc(t('sec_' + x))} (${all.filter(c => c.topics.includes(x)).length})</button>`).join('')}</div>${caseGrid(list)}<div class="flag">${esc(t('cases_policy'))}</div>`;
+    return head + `<p class="meta">${esc(t('cases_lead'))}</p><div class="chips sectors" role="group"><button class="chip" data-casetopic="all" aria-pressed="${ct === 'all'}">${esc(t('all'))} (${all.length})</button>${tps.map(x => `<button class="chip" data-casetopic="${x}" aria-pressed="${ct === x}">${esc(t('sec_' + x))} (${all.filter(c => c.topics.includes(x)).length})</button>`).join('')}</div>
+    <label class="fld libsearch"><span>${esc(t('cases_find'))}</span><input id="cq" type="search" dir="auto" value="${esc(LQ.c)}" placeholder="${esc(t('cases_find_ph'))}"></label>
+    <div id="caselist">${caseResults(list)}</div><div class="flag">${esc(t('cases_policy'))}</div>`;
   }
   const cats = [...new Set(D.articles.map(a => a.category))];
   const cur = store.get('libcat', 'all');
@@ -195,11 +197,35 @@ function researchView() {
   <form class="scholar row" id="schform" role="search"><input name="q" type="search" dir="auto" aria-label="${esc(t('res_scholar_ph'))}" placeholder="${esc(t('res_scholar_ph'))}"><button class="btn">${esc(t('res_scholar_btn'))}</button></form>
   ${tp ? `<p class="row"><a class="btn sm ghost" href="${esc(scholarUrl(tp.scholar))}" target="_blank" rel="noopener">${esc(t('res_scholar_topic'))}: ${esc(t('rt_' + tp.id))} ↗</a></p>` : ''}
   <p class="meta">${D.papers.updated ? `${esc(t('res_updated'))}: ${esc(fmtDate(D.papers.updated))} · ${esc(t('res_from'))} <a href="https://openalex.org" target="_blank" rel="noopener">OpenAlex</a>` : esc(t('res_never'))}${run && run.result !== 'ok' ? ' · ' + esc(t('res_failed')) : ''}</p>
-  ${items.length ? `<ol class="papers">${items.map(x => `<li><a href="${esc(x.doi)}" target="_blank" rel="noopener" dir="ltr" lang="en"><b>${esc(x.title)}</b></a>
+  <label class="fld libsearch"><span>${esc(t('res_find'))}</span><input id="rq" type="search" dir="auto" value="${esc(LQ.r)}" placeholder="${esc(t('res_find_ph'))}"></label>
+  <div id="paperlist">${paperList(items)}</div>
+  <div class="flag">${esc(t('res_policy'))}</div>`;
+}
+// Keyword search inside the library (research papers and case studies). Arabic letters are normalised.
+const LQ = { r: '', c: '' };
+const normQ = x => String(x || '').toLowerCase().replace(/[إأآ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي').replace(/[ًٌٍَُِّْـ]/g, '');
+// Latin words match at the start of a word ("erp" does not match "enterprise"); Arabic words match anywhere (prefixes like ال).
+const matchAll = (q, text) => { const h = normQ(text); return normQ(q).split(/\s+/).filter(Boolean).every(w => /^[a-z0-9]/.test(w) ? new RegExp('(^|[^a-z0-9])' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).test(h) : h.includes(w)); };
+function paperList(items) {
+  if (LQ.r.trim()) {
+    const seen = new Set(); items = [];
+    for (const tp of D.papers.topics || []) for (const x of tp.items || []) if (!seen.has(x.doi) && matchAll(LQ.r, [x.title, x.journal, ...(x.authors || [])].join(' '))) { seen.add(x.doi); items.push(x); }
+    if (!items.length) return `<div class="empty">${esc(t('lib_nomatch'))}</div>`;
+    return `<p class="meta">${esc(t('lib_found').replace('{n}', items.length))}</p>` + paperList0(items);
+  }
+  return paperList0(items);
+}
+function paperList0(items) {
+  return items.length ? `<ol class="papers">${items.map(x => `<li><a href="${esc(x.doi)}" target="_blank" rel="noopener" dir="ltr" lang="en"><b>${esc(x.title)}</b></a>
     <span class="meta" dir="ltr">${esc(x.authors.join(', '))}${x.moreAuthors ? ' et al.' : ''} · <i>${esc(x.journal)}</i> · ${esc(fmtDay(x.date))}${x.cited ? ' · ' + esc(t('res_cited')) + ' ' + x.cited : ''}</span>
     <span class="row">${x.core ? pill('verified', t('res_core')) : ''}${x.oa ? pill('active', t('res_oa')) : pill('archived', t('res_paywall'))}${x.oaUrl ? `<a class="meta" href="${esc(x.oaUrl)}" target="_blank" rel="noopener">${esc(t('res_read_free'))} ↗</a>` : ''}</span></li>`).join('')}</ol>`
-    : `<div class="empty"><h3>${esc(t('res_empty'))}</h3><p>${esc(t('res_empty2'))}</p></div>`}
-  <div class="flag">${esc(t('res_policy'))}</div>`;
+    : `<div class="empty"><h3>${esc(t('res_empty'))}</h3><p>${esc(t('res_empty2'))}</p></div>`;
+}
+function caseText(c) { return [...(c.tags || []), c.title.en, c.title.ar, c.summary.en, c.summary.ar, ...c.facts.en, ...c.facts.ar, ...c.lessons.en, ...c.lessons.ar, ...c.sources.map(x => x.label), String(c.year)].join(' '); }
+function caseResults(list) {
+  if (!LQ.c.trim()) return caseGrid(list);
+  const hit = list.filter(c => matchAll(LQ.c, caseText(c)));
+  return hit.length ? `<p class="meta">${esc(t('lib_found').replace('{n}', hit.length))}</p>` + caseGrid(hit) : `<div class="empty">${esc(t('lib_nomatch'))}</div>`;
 }
 function caseGrid(list) {
   if (!list.length) return `<div class="empty">${esc(t('no_data'))}</div>`;
@@ -683,6 +709,8 @@ function bind() {
     else if (d.tco) { const [o, f] = d.tco.split('.'); TCO_V[o][f] = el.value; store.set('tco', TCO_V); drawTools(); }
     else if (d.sav) { SAV[d.sav] = el.value; store.set('sav', SAV); drawTools(); }
     else if (el.id === 'gq') drawGlossary();
+    else if (el.id === 'rq') { LQ.r = el.value; const tps = D.rtopics.topics || []; const cur = store.get('rtopic', tps[0]?.id); $('#paperlist').innerHTML = paperList(((D.papers.topics || []).find(x => x.id === cur) || {}).items || []); }
+    else if (el.id === 'cq') { LQ.c = el.value; const all = D.cases.cases || [], ct = store.get('casetopic', 'all'); $('#caselist').innerHTML = caseResults(ct === 'all' ? all : all.filter(c => c.topics.includes(ct))); }
   });
   document.addEventListener('change', e => {
     const el = e.target;

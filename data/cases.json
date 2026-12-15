@@ -45,6 +45,12 @@
      "label": "Wikipedia: Francis Scott Key Bridge collapse",
      "url": "https://en.wikipedia.org/wiki/Francis_Scott_Key_Bridge_collapse"
     }
+   ],
+   "tags": [
+    "port",
+    "ميناء",
+    "shipping",
+    "شحن"
    ]
   },
   {
@@ -92,6 +98,14 @@
      "label": "Wikipedia: Red Sea crisis",
      "url": "https://en.wikipedia.org/wiki/Red_Sea_crisis"
     }
+   ],
+   "tags": [
+    "shipping",
+    "شحن",
+    "Suez",
+    "السويس",
+    "freight rates",
+    "أسعار الشحن"
    ]
   },
   {
@@ -139,6 +153,12 @@
      "label": "Panama Canal Authority: Panama Canal to increase daily transits to 24 starting in January",
      "url": "https://pancanal.com/en/panama-canal-to-increase-daily-transits-to-24-starting-in-january/"
     }
+   ],
+   "tags": [
+    "shipping",
+    "شحن",
+    "climate",
+    "مناخ"
    ]
   },
   {
@@ -186,6 +206,14 @@
      "label": "Wikipedia: 2022 United States infant formula shortage",
      "url": "https://en.wikipedia.org/wiki/2022_United_States_infant_formula_shortage"
     }
+   ],
+   "tags": [
+    "recall",
+    "سحب",
+    "single source",
+    "مصدر واحد",
+    "shortage",
+    "نقص"
    ]
   },
   {
@@ -288,6 +316,12 @@
      "label": "Wikipedia: 2020–2023 global chip shortage",
      "url": "https://en.wikipedia.org/wiki/2020%E2%80%932023_global_chip_shortage"
     }
+   ],
+   "tags": [
+    "shortage",
+    "نقص",
+    "semiconductors",
+    "رقائق"
    ]
   },
   {
@@ -334,6 +368,14 @@
      "label": "National Audit Office: Investigation into government procurement during the COVID-19 pandemic",
      "url": "https://www.nao.org.uk/press-releases/investigation-into-government-procurement-during-the-covid-19-pandemic/"
     }
+   ],
+   "tags": [
+    "public procurement",
+    "مشتريات حكومية",
+    "direct award",
+    "إسناد مباشر",
+    "transparency",
+    "شفافية"
    ]
   },
   {
@@ -381,6 +423,14 @@
      "label": "Wikipedia: Abqaiq–Khurais attack",
      "url": "https://en.wikipedia.org/wiki/Abqaiq%E2%80%93Khurais_attack"
     }
+   ],
+   "tags": [
+    "Saudi",
+    "السعودية",
+    "oil",
+    "نفط",
+    "Aramco",
+    "أرامكو"
    ]
   },
   {
@@ -481,6 +531,12 @@
      "label": "Consultancy.uk: Lidl cancels SAP introduction having sunk €500 million into it",
      "url": "https://www.consultancy.uk/news/18243/lidl-cancels-sap-introduction-having-sunk-500-million-into-it"
     }
+   ],
+   "tags": [
+    "ERP",
+    "SAP",
+    "IT implementation",
+    "تطبيق نظام"
    ]
   },
   {
@@ -578,6 +634,12 @@
      "label": "Wikipedia: Takata Corporation",
      "url": "https://en.wikipedia.org/wiki/Takata_Corporation"
     }
+   ],
+   "tags": [
+    "recall",
+    "سحب",
+    "quality",
+    "جودة"
    ]
   },
   {
@@ -628,6 +690,12 @@
      "label": "Wikipedia: Hanjin Shipping",
      "url": "https://en.wikipedia.org/wiki/Hanjin_Shipping"
     }
+   ],
+   "tags": [
+    "shipping",
+    "شحن",
+    "carrier bankruptcy",
+    "إفلاس"
    ]
   },
   {
@@ -675,6 +743,12 @@
      "label": "Wikipedia: Target Canada",
      "url": "https://en.wikipedia.org/wiki/Target_Canada"
     }
+   ],
+   "tags": [
+    "ERP",
+    "SAP",
+    "master data",
+    "بيانات الأصناف"
    ]
   },
   {
@@ -775,6 +849,14 @@
      "label": "Wikipedia: 2013 Savar building collapse",
      "url": "https://en.wikipedia.org/wiki/2013_Savar_building_collapse"
     }
+   ],
+   "tags": [
+    "ethics",
+    "أخلاقيات",
+    "audit",
+    "تدقيق",
+    "garments",
+    "ملابس"
    ]
   },
   {
@@ -872,6 +954,11 @@
      "label": "Wikipedia: 2011 Thailand floods",
      "url": "https://en.wikipedia.org/wiki/2011_Thailand_floods"
     }
+   ],
+   "tags": [
+    "natural disaster",
+    "كوارث طبيعية",
+    "single source"
    ]
   },
   {
@@ -918,6 +1005,12 @@
      "label": "Wikipedia: Peanut Corporation of America",
      "url": "https://en.wikipedia.org/wiki/Peanut_Corporation_of_America"
     }
+   ],
+   "tags": [
+    "recall",
+    "سحب",
+    "food safety",
+    "سلامة الغذاء"
    ]
   },
   {
@@ -964,6 +1057,12 @@
      "label": "Wikipedia: 2007 Chinese export recalls",
      "url": "https://en.wikipedia.org/wiki/2007_Chinese_export_recalls"
     }
+   ],
+   "tags": [
+    "recall",
+    "سحب",
+    "quality",
+    "جودة"
    ]
   },
   {
@@ -1010,6 +1109,11 @@
      "label": "CIO: What went wrong at Cisco in 2001",
      "url": "https://www.cio.com/article/266552/it-organization-what-went-wrong-at-cisco-in-2001.html"
     }
+   ],
+   "tags": [
+    "forecasting",
+    "bullwhip",
+    "التنبؤ"
    ]
   },
   {
@@ -1114,6 +1218,12 @@
      "label": "Computerworld: IT woes contribute to Hershey sales, profits decline",
      "url": "https://www.computerworld.com/article/1377294/it-woes-contribute-to-hershey-sales-profits-decline.html"
     }
+   ],
+   "tags": [
+    "ERP",
+    "SAP",
+    "IT implementation",
+    "تطبيق نظام"
    ]
   },
   {
@@ -1165,6 +1275,12 @@
      "label": "MIT Sloan Management Review: The Toyota Group and the Aisin Fire",
      "url": "https://sloanreview.mit.edu/article/the-toyota-group-and-the-aisin-fire"
     }
+   ],
+   "tags": [
+    "single source",
+    "مصدر واحد",
+    "fire",
+    "حريق"
    ]
   }
  ]

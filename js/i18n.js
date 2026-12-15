@@ -344,3 +344,7 @@ Object.assign(T.ar, {
   ar_warehouse: 'المستودعات والمخازن والمخزون', ar_trade: 'الاستيراد والتصدير والشحن', ar_ai: 'الذكاء الاصطناعي والأتمتة',
   why_spec: 'كورس متخصص مبني على مجال عملك الأساسي: {a}', prog_obj: 'ماذا ستتعلم', prog_aud: 'لمن هذا البرنامج'
 });
+
+// v0.7b: keyword search in the library.
+Object.assign(T.en, { res_find: 'Search the papers collected here', res_find_ph: 'e.g. supplier selection, blockchain, Saudi', cases_find: 'Search the case studies', cases_find_ph: 'e.g. recall, ERP, Saudi, single source', lib_found: '{n} result(s)', lib_nomatch: 'Nothing matches these words. Try fewer or different words.' });
+Object.assign(T.ar, { res_find: 'ابحث في الأبحاث المجمعة هنا', res_find_ph: 'مثال: supplier selection أو blockchain أو Saudi', cases_find: 'ابحث في دراسات الحالة', cases_find_ph: 'مثال: سحب، ERP، السعودية، مصدر واحد', lib_found: '{n} نتيجة', lib_nomatch: 'لا توجد نتائج لهذه الكلمات. جرّب كلمات أقل أو مختلفة.' });
