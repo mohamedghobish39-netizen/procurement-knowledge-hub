@@ -12,7 +12,7 @@ const w = (o = {}) => ({ id: 'https://openalex.org/W1', doi: 'https://doi.org/10
 test('research: URL has search, date window and article filter', () => {
   const u = new URL(buildUrl(cfg.topics[0], { now, windowDays: 365 }));
   assert.equal(u.hostname, 'api.openalex.org');
-  assert.equal(u.searchParams.get('filter'), 'from_publication_date:2025-12-15,to_publication_date:2026-12-15,type:article');
+  assert.equal(u.searchParams.get('filter'), 'from_publication_date:2025-12-15,to_publication_date:2026-12-15,type:article,primary_location.source.type:journal');
   assert.ok(u.searchParams.get('search').includes('procurement'));
 });
 test('research: keeps on-topic recent papers with DOI and journal; drops off-topic, future, hijacked, duplicates', () => {

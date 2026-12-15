@@ -191,7 +191,7 @@ function researchView() {
   <p class="meta">${D.papers.updated ? `${esc(t('res_updated'))}: ${esc(fmtDate(D.papers.updated))} · ${esc(t('res_from'))} <a href="https://openalex.org" target="_blank" rel="noopener">OpenAlex</a>` : esc(t('res_never'))}${run && run.result !== 'ok' ? ' · ' + esc(t('res_failed')) : ''}</p>
   ${items.length ? `<ol class="papers">${items.map(x => `<li><a href="${esc(x.doi)}" target="_blank" rel="noopener" dir="ltr" lang="en"><b>${esc(x.title)}</b></a>
     <span class="meta" dir="ltr">${esc(x.authors.join(', '))}${x.moreAuthors ? ' et al.' : ''} · <i>${esc(x.journal)}</i> · ${esc(fmtDay(x.date))}${x.cited ? ' · ' + esc(t('res_cited')) + ' ' + x.cited : ''}</span>
-    <span class="row">${x.oa ? pill('active', t('res_oa')) : pill('archived', t('res_paywall'))}${x.oaUrl ? `<a class="meta" href="${esc(x.oaUrl)}" target="_blank" rel="noopener">${esc(t('res_read_free'))} ↗</a>` : ''}</span></li>`).join('')}</ol>`
+    <span class="row">${x.core ? pill('verified', t('res_core')) : ''}${x.oa ? pill('active', t('res_oa')) : pill('archived', t('res_paywall'))}${x.oaUrl ? `<a class="meta" href="${esc(x.oaUrl)}" target="_blank" rel="noopener">${esc(t('res_read_free'))} ↗</a>` : ''}</span></li>`).join('')}</ol>`
     : `<div class="empty"><h3>${esc(t('res_empty'))}</h3><p>${esc(t('res_empty2'))}</p></div>`}
   <div class="flag">${esc(t('res_policy'))}</div>`;
 }

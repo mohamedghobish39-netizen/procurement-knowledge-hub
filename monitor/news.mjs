@@ -55,13 +55,17 @@ export function mergeNews(prev, fresh, { keep = 300, maxAgeDays = 30, now = new 
   return { items, added };
 }
 
-export async function collect(cfg, prev, fetchImpl = fetch, now = new Date()) {
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+export async function collect(cfg, prev, fetchImpl = fetch, now = new Date(), pause = fetchImpl === fetch ? 2500 : 0) {
   const at = now.toISOString(), runs = [];
   let fresh = [];
   for (const src of cfg.sources.filter(s => s.enabled !== false)) {
     const run = { source: src.id, at, result: '', http: null, items: 0 };
     try {
-      const res = await fetchImpl(src.feed, { headers: { 'user-agent': UA }, signal: AbortSignal.timeout(20000) });
+      // Google News rate-limits bursts: space aggregator requests out and retry once on HTTP 429.
+      if (src.aggregator && pause) await sleep(pause);
+      let res = await fetchImpl(src.feed, { headers: { 'user-agent': UA }, signal: AbortSignal.timeout(20000) });
+      if (res.status === 429 && pause) { await sleep(pause * 4); res = await fetchImpl(src.feed, { headers: { 'user-agent': UA }, signal: AbortSignal.timeout(20000) }); }
       run.http = res.status;
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const n = toNews(src, parseFeed(await res.text()), at);

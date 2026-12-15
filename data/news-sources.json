@@ -118,7 +118,7 @@
    ],
    "lang": "en",
    "kind": "trade-publication",
-   "status": "unverified"
+   "status": "verified-2026-12-15"
   },
   {
    "id": "sdcexec",
@@ -130,7 +130,7 @@
    ],
    "lang": "en",
    "kind": "trade-publication",
-   "status": "unverified"
+   "status": "verified-2026-12-15"
   },
   {
    "id": "scmr",
@@ -142,7 +142,9 @@
    ],
    "lang": "en",
    "kind": "trade-publication",
-   "status": "unverified"
+   "status": "refused",
+   "enabled": false,
+   "statusNote": "First run 2026-12-15: feed returned no items. Paused; headlines still reach the site through Google News."
   },
   {
    "id": "scdigest",
@@ -154,7 +156,9 @@
    ],
    "lang": "en",
    "kind": "trade-publication",
-   "status": "unverified"
+   "status": "refused",
+   "enabled": false,
+   "statusNote": "First run 2026-12-15: feed returned no items. Paused."
   },
   {
    "id": "scdigital",
@@ -167,7 +171,9 @@
    ],
    "lang": "en",
    "kind": "trade-publication",
-   "status": "unverified"
+   "status": "refused",
+   "enabled": false,
+   "statusNote": "First run 2026-12-15: HTTP 403 (site refuses automated access). Paused."
   },
   {
    "id": "loadstar",
@@ -179,7 +185,7 @@
    ],
    "lang": "en",
    "kind": "trade-publication",
-   "status": "unverified"
+   "status": "verified-2026-12-15"
   },
   {
    "id": "allthingssc",
@@ -191,7 +197,7 @@
    ],
    "lang": "en",
    "kind": "trade-publication",
-   "status": "unverified"
+   "status": "verified-2026-12-15"
   },
   {
    "id": "scworld",
@@ -203,7 +209,7 @@
    ],
    "lang": "en",
    "kind": "trade-publication",
-   "status": "unverified"
+   "status": "verified-2026-12-15"
   },
   {
    "id": "mhd",
@@ -215,7 +221,9 @@
    ],
    "lang": "en",
    "kind": "trade-publication",
-   "status": "unverified"
+   "status": "refused",
+   "enabled": false,
+   "statusNote": "First run 2026-12-15: HTTP 403 (site refuses automated access). Paused."
   },
   {
    "id": "scmdojo",
@@ -227,7 +235,9 @@
    ],
    "lang": "en",
    "kind": "trade-publication",
-   "status": "unverified"
+   "status": "refused",
+   "enabled": false,
+   "statusNote": "First run 2026-12-15: HTTP 403 (site refuses automated access). Paused."
   },
   {
    "id": "scdive-proc",
@@ -239,7 +249,7 @@
    ],
    "lang": "en",
    "kind": "trade-publication",
-   "status": "unverified"
+   "status": "verified-2026-12-15"
   },
   {
    "id": "gnews-proc",
@@ -265,7 +275,7 @@
    ],
    "lang": "en",
    "kind": "aggregator",
-   "status": "unverified"
+   "status": "verified-2026-12-15"
   },
   {
    "id": "gnews-log",
@@ -278,7 +288,7 @@
    ],
    "lang": "en",
    "kind": "aggregator",
-   "status": "unverified"
+   "status": "verified-2026-12-15"
   },
   {
    "id": "gnews-risk",
@@ -291,7 +301,7 @@
    ],
    "lang": "en",
    "kind": "aggregator",
-   "status": "unverified"
+   "status": "verified-2026-12-15"
   },
   {
    "id": "gnews-sus",
@@ -304,7 +314,7 @@
    ],
    "lang": "en",
    "kind": "aggregator",
-   "status": "unverified"
+   "status": "verified-2026-12-15"
   },
   {
    "id": "gnews-pubs",
@@ -331,7 +341,7 @@
     "mena"
    ],
    "kind": "aggregator",
-   "status": "unverified"
+   "status": "verified-2026-12-15"
   },
   {
    "id": "gnews-ar-tend",
@@ -345,7 +355,7 @@
     "mena"
    ],
    "kind": "aggregator",
-   "status": "unverified"
+   "status": "verified-2026-12-15"
   }
  ]
 }
