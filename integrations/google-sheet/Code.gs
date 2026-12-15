@@ -117,15 +117,31 @@ function sendWelcome_(r) {
   const invite = !!(r.newsletter && title && link && !ended);
   const first = String(r.full_name || '').trim().split(/\s+/)[0] || '';
   const hub = 'https://mohamedghobish39-netizen.github.io/procurement-knowledge-hub/';
+  const img = hub + 'assets/founder.png';
+  const feat = [
+    ['#advisor', 'اختار شهادتي', 'اكتب خبرتك وطبيعة شغلك، وتطلعلك الشهادات الأنسب ليك (CIPS وISM وASCM وIPSCMI وغيرها) مع سبب كل ترشيح، ومنها مستوى CIPS اللي تبدأ منه.'],
+    ['#certifications', 'الشهادات والمناهج', 'كل شهادة بجهتها ومتطلباتها، والمناهج بالوحدات والمواضيع، من المصادر الرسمية.'],
+    ['#jobs', 'الوظايف', 'وظايف مشتريات وسلاسل إمداد في السعودية والإمارات ومصر، بتتحدث تلقائيًا، وكل وظيفة بلينك إعلانها الأصلي.'],
+    ['#library', 'الأبحاث العلمية', 'أحدث الأبحاث المنشورة في مجلات علمية عن المشتريات وسلاسل الإمداد والذكاء الاصطناعي، مع بحث بالكلمات.'],
+    ['#library', 'دراسات حالة حقيقية', 'أحداث حقيقية زي أزمة الرقائق والبحر الأحمر، بالأرقام والمصادر والدروس المستفادة للمشتريات.'],
+    ['#news', 'الأخبار', 'أخبار المشتريات وسلاسل الإمداد من مصادر عالمية وعربية، متقسمة حسب القطاع.']
+  ];
   const html = '<div dir="rtl" style="font-family:Arial,Tahoma;font-size:15px;line-height:1.7;color:#343331;max-width:600px">' +
     '<div style="border-top:4px solid #079F56;padding-top:12px"><b style="color:#079F56;font-size:18px">ProcXpert</b></div>' +
     '<p>أهلًا ' + esc(first) + '،</p>' +
-    '<p>شكرًا إنك سجلت في <b>ProcXpert Knowledge Hub</b>. دلوقتي تقدر تستخدم الشهادات والمناهج وأداة "اختار شهادتي" والوظايف، وكله مجاني.</p>' +
-    '<p><a href="' + hub + '" style="color:#079F56">ادخل الموقع</a></p>' +
+    '<p>شكرًا إنك سجلت في <b>ProcXpert Knowledge Hub</b>، المنصة المجانية للمتخصصين في المشتريات وسلاسل الإمداد في العالم العربي. ده اللي مستنيك جوه:</p>' +
+    '<table role="presentation" cellpadding="0" cellspacing="0" style="width:100%;border-collapse:collapse">' +
+    feat.map(f => '<tr><td style="padding:8px 0;border-bottom:1px solid #e6e6dc;vertical-align:top;width:22px;color:#079F56;font-weight:bold">✓</td><td style="padding:8px 0;border-bottom:1px solid #e6e6dc"><a href="' + hub + f[0] + '" style="color:#079F56;font-weight:bold;text-decoration:none">' + f[1] + '</a><br><span style="font-size:14px">' + f[2] + '</span></td></tr>').join('') +
+    '</table>' +
+    '<p style="margin:16px 0"><a href="' + hub + '" style="background:#343331;color:#fff;padding:9px 18px;border-radius:6px;text-decoration:none">ادخل الموقع</a></p>' +
     (invite ? '<div style="background:#F5F5E9;padding:14px;border-radius:8px;margin:16px 0"><p style="margin:0 0 6px">وعشان تستفيد أكتر، يسعدني أعزمك على الويبينار الجاي:</p>' +
       '<p style="margin:0"><b>📌 ' + esc(title) + '</b></p>' + (when ? '<p style="margin:0">🗓️ ' + esc(when) + '</p>' : '') +
       '<p style="margin:10px 0 0"><a href="' + esc(link) + '" style="background:#079F56;color:#fff;padding:8px 16px;border-radius:6px;text-decoration:none">سجّل في الويبينار</a></p></div>' : '') +
-    (li ? '<p>وتابعني على لينكدإن عشان توصلك المحتوى والمواعيد الجديدة أول بأول:<br><a href="' + esc(li) + '" style="color:#079F56">' + esc(li) + '</a></p>' : '') +
+    '<table role="presentation" cellpadding="0" cellspacing="0" style="width:100%;margin:18px 0;border:1px solid #e6e6dc;border-radius:10px"><tr>' +
+    '<td style="padding:14px;width:96px;vertical-align:top"><img src="' + img + '" width="88" height="88" alt="محمد غبيش" style="border-radius:50%;display:block"></td>' +
+    '<td style="padding:14px 0 14px 14px;vertical-align:top"><b style="font-size:16px">محمد غبيش</b><br><span style="color:#079F56;font-size:13px">مهندس مشتريات · مدرّب CIPS · مؤسس ProcXpert</span>' +
+    '<p style="margin:8px 0 0;font-size:14px">مهندس مشتريات بخبرة عملية أكتر من 9 سنين، ومدرّب CIPS بيجهّز المتخصصين لشهاداتهم. أسست قناة ProcXpert عشان أشرح المشتريات وسلاسل الإمداد بالعربي بشكل بسيط، بقصص حقيقية وأمثلة عملية. والمنصة دي طلعت من الأسئلة اللي بسمعها كل يوم: أختار أنهي شهادة؟ أبدأ منين؟ وأتابع الجديد إزاي؟</p>' +
+    (li ? '<p style="margin:8px 0 0"><a href="' + esc(li) + '" style="color:#079F56">تابعني على لينكدإن</a></p>' : '') + '</td></tr></table>' +
     '<p>مع تحياتي،<br>محمد غبيش · ProcXpert</p>' +
     '<p style="color:#888;font-size:12px">وصلك الإيميل ده لأنك سجلت في ProcXpert Knowledge Hub. لو مش عايز رسائل تانية، رد على الإيميل ده بكلمة "إلغاء".</p></div>';
   MailApp.sendEmail({ to: r.email, subject: invite ? 'أهلًا بيك في ProcXpert 👋 ودعوة للويبينار الجاي' : 'أهلًا بيك في ProcXpert 👋', htmlBody: html, name: 'ProcXpert' });
