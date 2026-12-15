@@ -195,7 +195,7 @@ Object.assign(T.ar, {
   profiles_h: 'الملفات التفصيلية'
 });
 Object.assign(T.en, {
-  nav_adv: 'Find my certification', adv_cta: 'Find my certification',
+  nav_cv: 'CV review', nav_adv: 'Find my certification', adv_cta: 'Find my certification',
   adv_title: 'Which certification fits you?', adv_lead: 'Tell us about your experience and your work. We match it against the certifications in this hub and explain every suggestion. Nothing you type leaves your browser.',
   adv_years: 'Years of experience', adv_region: 'Where do you work or want to work?', adv_jt: 'Job title', adv_jt_ph: 'e.g. Procurement Engineer, Buyer, Inventory Planner',
   adv_desc: 'Describe your work in a sentence or two', adv_desc_ph: 'e.g. I prepare RFQs, compare supplier offers and negotiate subcontracts', adv_areas: 'What does your work involve? (optional, tick any)',
@@ -209,7 +209,7 @@ Object.assign(T.en, {
   adv_disclaimer: 'These are suggestions from this hub’s matching rules, not official advice. Experience bands are our guidance unless marked as a body’s rule. Check eligibility, fees and exam details on the awarding body’s website.'
 });
 Object.assign(T.ar, {
-  nav_adv: 'اختر شهادتك', adv_cta: 'اعرف الشهادة الأنسب لك',
+  nav_cv: 'مراجعة السيرة الذاتية', nav_adv: 'اختر شهادتك', adv_cta: 'اعرف الشهادة الأنسب لك',
   adv_title: 'أي شهادة تناسبك؟', adv_lead: 'اكتب خبرتك وطبيعة عملك، ونطابقها مع الشهادات الموجودة في الموقع ونشرح سبب كل اقتراح. لا يخرج أي شيء تكتبه من متصفحك.',
   adv_years: 'سنوات الخبرة', adv_region: 'أين تعمل أو تريد أن تعمل؟', adv_jt: 'المسمى الوظيفي', adv_jt_ph: 'مثال: مهندس مشتريات، مشتري، مخطط مخزون',
   adv_desc: 'اشرح عملك في جملة أو جملتين', adv_desc_ph: 'مثال: أجهز طلبات عروض الأسعار، أقارن عروض الموردين، وأتفاوض على عقود مقاولي الباطن', adv_areas: 'ما الذي يشمله عملك؟ (اختياري، اختر ما يناسب)',

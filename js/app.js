@@ -6,6 +6,7 @@ import { validateProfile, validPassword, toCSV, EMAIL_RE } from './account.js';
 import { advise, AREAS } from './advisor.js';
 import { SECTORS, sectorsOf } from './sectors.js';
 import { isOld, change, decimals, sparkPoints } from './prices.js';
+import { cvView, drawCV } from './cv-view.js';
 
 const $ = s => document.querySelector(s);
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
@@ -642,6 +643,9 @@ async function saveAdvice(a) {
 }
 
 
+// ---------- CV review (members-only, not in the menu yet: reach it at #cv-review) ----------
+V['cv-review'] = () => cvView(L);
+
 // ---------- access gate ----------
 // Which sections are open without an account is set in js/config.js (ACCESS.publicRoutes).
 // This is a convenience gate in the browser: the content files themselves are public on GitHub Pages.
@@ -682,7 +686,7 @@ const NAV = ['home', 'news', 'prices', 'advisor', 'certifications', 'cips', 'cur
 const ADMIN_ONLY = ['sources', 'admin'];
 // Parked for later (owner's request): the views stay in the code but are not reachable.
 const PARKED = ['updates', 'tools', 'glossary'];
-const NAVKEY = { prices: 'nav_prices', advisor: 'nav_adv', news: 'nav_news', account: 'nav_account', privacy: 'privacy', home: 'nav_home', certifications: 'nav_certs', cips: 'nav_cips', curricula: 'nav_cur', library: 'nav_library', compare: 'nav_compare', updates: 'nav_updates', sources: 'nav_sources', jobs: 'nav_jobs', tools: 'nav_tools', admin: 'nav_admin', about: 'nav_about' };
+const NAVKEY = { prices: 'nav_prices', advisor: 'nav_adv', news: 'nav_news', account: 'nav_account', privacy: 'privacy', home: 'nav_home', certifications: 'nav_certs', cips: 'nav_cips', curricula: 'nav_cur', library: 'nav_library', compare: 'nav_compare', updates: 'nav_updates', sources: 'nav_sources', jobs: 'nav_jobs', tools: 'nav_tools', admin: 'nav_admin', about: 'nav_about', 'cv-review': 'nav_cv' };
 
 function shell() {
   document.documentElement.lang = L; document.documentElement.dir = L === 'ar' ? 'rtl' : 'ltr';
@@ -712,6 +716,7 @@ function route() {
   if (gated) { $('#nav').classList.remove('open'); return; }
   if (h === 'compare') drawCompare();
   if (h === 'account') drawAccount();
+  if (h === 'cv-review') drawCV(L);
   if (h === 'admin' && ATAB === 'users' && isAdmin()) drawUsers();
   if (h === 'privacy') key = 'account';
   $('#nav').classList.remove('open'); $('#burger').setAttribute('aria-expanded', 'false');
