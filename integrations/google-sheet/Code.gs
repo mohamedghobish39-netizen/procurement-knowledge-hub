@@ -113,7 +113,7 @@ function sendWelcome_(r) {
   const title = String(s.getRange('B11').getValue()).trim(), when = String(s.getRange('B12').getValue()).trim(), link = String(s.getRange('B13').getValue()).trim();
   const li = String(s.getRange('B14').getValue()).trim();
   const endCell = s.getRange('B15').getValue();
-  const ended = endCell && new Date(endCell instanceof Date ? endCell : String(endCell) + 'T23:59:59').getTime() < Date.now();
+  const ended = endCell && (endCell instanceof Date ? endCell.getTime() + 864e5 : new Date(String(endCell) + 'T23:59:59').getTime()) < Date.now();
   const invite = !!(r.newsletter && title && link && !ended);
   const first = String(r.full_name || '').trim().split(/\s+/)[0] || '';
   const hub = 'https://mohamedghobish39-netizen.github.io/procurement-knowledge-hub/';
