@@ -102,7 +102,7 @@ docs/screenshots/               screenshots from the e2e run
 - **Tests:** 40/40 unit, 63/63 browser (account flow tested against a mocked Supabase API; the real API is unreachable from the build environment).
 - **Go-live steps for the owner:** `docs/GO_LIVE.md`.
 
-## CV review (2026-12-15, hidden route `#cv-review`, members only)
+## CV review (2026-12-15, menu tab `#cv-review`, members only)
 - Upload a CV (PDF or .docx) or paste text; get a score out of 100, a score per CV section (contact, summary, experience, education, skills, certifications) and per criterion (A–I), strengths, weaknesses, whole-CV fixes, and line-by-line red marks with a suggested rewrite built from the user's own words. Numbers are never invented: they are left as `[placeholders]`.
 - One click applies a suggestion; the user can edit the text, re-check, and export the edited CV (Word .docx, plain text) or print the marked-up report to PDF.
 - Everything runs in the browser: the file is never uploaded or stored. English and Arabic CVs (including Arabic PDFs stored in visual order) and two-column PDFs are handled.
