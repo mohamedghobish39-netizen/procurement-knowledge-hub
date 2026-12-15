@@ -331,7 +331,7 @@
      "prog": "ipscmi-x-ciccm",
      "details": {
       "en": "Contract management in international commercial settings, from preparation through administration. 6 modules · 3-hour proctored multiple-choice exam on the ICCMBOK.",
-      "ar": null
+      "ar": "إدارة العقود التجارية الدولية من الإعداد حتى الإدارة. 6 وحدات · اختبار اختيار من متعدد مراقَب لمدة 3 ساعات."
      }
     },
     {
@@ -342,7 +342,7 @@
      "prog": "ipscmi-x-cipn",
      "details": {
       "en": "International business negotiation skills. 8 modules · 3-hour exam on the Body of Negotiation Knowledge (6-course programme).",
-      "ar": null
+      "ar": "مهارات التفاوض في الأعمال الدولية. 8 وحدات · اختبار 3 ساعات على منهج التفاوض."
      }
     },
     {
@@ -353,7 +353,7 @@
      "prog": "ipscmi-x-citlp",
      "details": {
       "en": "Logistics and supply chain certification aimed at India, the Middle East, Asia Pacific and North Africa. 5 modules",
-      "ar": null
+      "ar": "شهادة في اللوجستيات والتجارة الدولية والشحن، موجّهة للهند والشرق الأوسط وآسيا وشمال أفريقيا. 5 وحدات."
      }
     },
     {
@@ -364,7 +364,7 @@
      "prog": "ipscmi-x-cism",
      "details": {
       "en": "Modern sourcing tools, supplier relationships, cost reduction and global sourcing. 4 modules · 80-question multiple-choice exam, online.",
-      "ar": null
+      "ar": "أدوات التوريد الحديثة وعلاقات الموردين وخفض التكاليف والتوريد العالمي. 4 وحدات · 80 سؤالًا أونلاين."
      }
     },
     {
@@ -375,7 +375,7 @@
      "prog": "ipscmi-x-ciwim",
      "details": {
       "en": "Warehouse and inventory operations, processes and strategy in a global supply chain. 5 modules",
-      "ar": null
+      "ar": "عمليات المستودعات والمخزون وإستراتيجياتها في سلسلة إمداد عالمية. 5 وحدات."
      }
     },
     {
@@ -386,7 +386,7 @@
      "prog": "ipscmi-x-csqm",
      "details": {
       "en": "Supplier quality: selection, development, audits and relationships. 6 modules",
-      "ar": null
+      "ar": "جودة الموردين: الاختيار والتطوير والتدقيق والعلاقات. 6 وحدات."
      }
     },
     {
@@ -397,7 +397,7 @@
      "prog": "ipscmi-x-cmpo",
      "details": {
       "en": "Production and inventory planning skills. 9 modules · 80-question multiple-choice, 3 hours, on the Production Operation Body of Knowledge. Page lists $50 testing and $220 certification fees.",
-      "ar": null
+      "ar": "تخطيط الإنتاج والمخزون. 9 وحدات · 80 سؤالًا في 3 ساعات. الصفحة تذكر 50$ رسوم اختبار و220$ رسوم شهادة."
      }
     },
     {
@@ -408,7 +408,7 @@
      "prog": "ipscmi-x-ciccpa",
      "details": {
       "en": "Cost estimating and contract pricing: should-cost, fair price, protecting buyer and seller. 8 modules",
-      "ar": null
+      "ar": "تقدير التكلفة وتسعير العقود: التكلفة المفترضة والسعر العادل. 8 وحدات."
      }
     },
     {
@@ -419,7 +419,7 @@
      "prog": "ipscmi-x-pmppc",
      "details": {
       "en": "Project management applied to procurement and contract management. 6 modules",
-      "ar": null
+      "ar": "إدارة المشروعات مطبّقة على المشتريات والتعاقدات. 6 وحدات."
      }
     },
     {
@@ -429,8 +429,8 @@
      "status": "listed-official",
      "prog": "ipscmi-x-cipa",
      "details": {
-      "en": "Procurement audit theory and practice. 5 modules · 80-question multiple-choice exam after the course.",
-      "ar": null
+      "en": "Procurement audit theory and practice. 3 parts · 80-question multiple-choice exam after the course.",
+      "ar": "تدقيق المشتريات نظريًا وعمليًا: التخطيط والتنفيذ والتقرير. اختبار 80 سؤالًا بعد الدورة."
      }
     },
     {
@@ -441,7 +441,7 @@
      "prog": "ipscmi-x-cicm",
      "details": {
       "en": "Category management tools for procurement and sourcing. 10 modules · 80-question multiple-choice exam at the end of the course.",
-      "ar": null
+      "ar": "أدوات إدارة الفئات في المشتريات والتوريد. 10 وحدات · 80 سؤالًا في نهاية الدورة."
      }
     },
     {
@@ -452,7 +452,7 @@
      "prog": "ipscmi-x-caipscm",
      "details": {
       "en": "Applying AI in procurement, inventory, transport, forecasting and risk, with hands-on practice. 6 modules",
-      "ar": null
+      "ar": "تطبيق الذكاء الاصطناعي في المشتريات والمخزون والنقل والتنبؤ والمخاطر مع تطبيق عملي. 6 وحدات."
      }
     },
     {
@@ -462,8 +462,8 @@
      "status": "listed-official",
      "prog": "ipscmi-x-cobafp",
      "details": {
-      "en": "Accounting and finance skills for managing purchasing operations internationally. 8 modules · 3-hour exam after training.",
-      "ar": null
+      "en": "Accounting and finance skills for managing purchasing operations internationally. 17 lessons · 3-hour exam after training.",
+      "ar": "مهارات المحاسبة والمالية لإدارة عمليات الشراء دوليًا. 17 درسًا · اختبار 3 ساعات بعد التدريب."
      }
     }
    ]

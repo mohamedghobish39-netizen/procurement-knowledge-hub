@@ -99,3 +99,16 @@ test('issuing bodies: every offering has a known track and status, and links res
     }
   }
 });
+
+test('IPSCMI: every course shows its content from the official site, no pasted outlines remain', () => {
+  const cur = JSON.parse(readFileSync(new URL('../data/curricula.json', import.meta.url)));
+  const ip = cur.programmes.filter(p => p.org === 'IPSCMI');
+  assert.equal(ip.length, 19);
+  for (const p of ip) {
+    assert.equal(p.provenance.kind, 'official-website', p.id);
+    const topics = p.modules.reduce((a, m) => a + m.los.length, 0);
+    const noSub = /without (further )?sub-topics/.test(p.provenance.note);
+    assert.ok(topics > 0 || noSub, `${p.id} has no topics`);
+  }
+  assert.ok(!cur.programmes.some(p => p.provenance.kind === 'training-provider-outline'));
+});

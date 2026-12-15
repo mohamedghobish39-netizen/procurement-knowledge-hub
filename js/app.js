@@ -128,7 +128,7 @@ const provPill = p => pill(PROV[p.provenance.kind] === 'p-ok' ? 'active' : PROV[
 const meta = m => [m.type, m.credits && `${m.credits} ${t('credits')}`, m.hours && `${m.hours} ${t('hours_learning')}`, m.exam, m.examHours && `${m.examHours}${t('hours')} ${t('exam')}`, m.passMark && `${t('pass')} ${m.passMark}`, m.loCount && `${m.loCount} ${t('los')}`].filter(Boolean).map(esc).join(' · ');
 function progTree(p, openFirst) {
   const dir = p.lang === 'ar' ? 'rtl' : 'ltr';
-  return `<div class="tree" dir="${dir}" lang="${p.lang || 'en'}">${p.modules.map((m, i) => `<details ${openFirst && !i ? 'open' : ''}><summary><b>${esc(m.code.replace(/^.*-/, ''))}</b><span>${esc(m.title)}<br><span class="meta" style="font-weight:400">${meta(m)}${m.page && p.provenance.kind === 'official-document' ? ` · ${esc(t('page'))} ${m.page}` : ''}</span></span></summary>
+  return `<div class="tree" dir="${dir}" lang="${p.lang || 'en'}">${p.modules.map((m, i) => `<details ${openFirst && (!i || p.org === 'IPSCMI') ? 'open' : ''}><summary><b>${esc(m.code.replace(/^.*-/, ''))}</b><span>${esc(m.title)}<br><span class="meta" style="font-weight:400">${meta(m)}${m.page && p.provenance.kind === 'official-document' ? ` · ${esc(t('page'))} ${m.page}` : ''}</span></span></summary>
     ${m.summary ? `<p class="sub">${esc(m.summary)}</p>` : ''}
     ${m.los.length ? `<ol class="los">${m.los.map(l => `<li><span class="no">${esc(l.no)}</span><div><b>${esc(l.text)}</b>${l.page ? ` <span class="meta">p.${l.page}</span>` : ''}
       ${l.acs && l.acs.length ? `<ul>${l.acs.map(a => `<li><span class="no">${esc(a.no)}</span>${esc(a.text)}</li>`).join('')}</ul>` : ''}</div></li>`).join('')}</ol>` : ''}</details>`).join('')}</div>`;
@@ -136,7 +136,8 @@ function progTree(p, openFirst) {
 function progHead(p) {
   return `<div class="row" style="margin:6px 0">${provPill(p)}<span class="meta">${esc(t('version'))}: ${esc(p.version)}${p.ref ? ' · Ref ' + esc(p.ref) : ''}</span></div>
   <p class="meta" style="margin:0 0 6px">${esc(t('source'))}: ${p.provenance.url ? `<a href="${esc(p.provenance.url)}" target="_blank" rel="noopener" dir="ltr">${esc(p.provenance.document)}</a>` : esc(p.provenance.document)} · ${esc(t('received'))} ${esc(fmtDay(p.provenance.received))}</p>${p.provenance.note ? `<div class="flag">${esc(p.provenance.note)}</div>` : ''}
-  ${p.facts ? `<ul>${p.facts.map(f => `<li>${esc(f)}</li>`).join('')}</ul>` : ''}`;
+  ${p.facts ? `<ul>${p.facts.map(f => `<li>${esc(f)}</li>`).join('')}</ul>` : ''}
+  ${p.objectives || p.audience ? `<div class="grid" style="margin:14px 0">${p.objectives ? `<article class="card"><h3>${esc(t('prog_obj'))}</h3><ul class="ticks" dir="ltr" lang="en">${p.objectives.map(f => `<li>${esc(f)}</li>`).join('')}</ul></article>` : ''}${p.audience ? `<article class="card"><h3>${esc(t('prog_aud'))}</h3><ul dir="ltr" lang="en">${p.audience.map(f => `<li>${esc(f)}</li>`).join('')}</ul></article>` : ''}</div>` : ''}`;
 }
 const cipsProgs = () => D.cur.programmes.filter(p => p.cert === 'cips');
 V.cips = () => {
@@ -150,7 +151,7 @@ V.cips = () => {
 };
 const ORG_ORDER = ['CIPS', 'ASCM', 'IPSCMI', 'Training provider'];
 V.curricula = () => `<h1 style="margin-top:36px">${esc(t('cur_title'))}</h1><p class="lead">${esc(t('cur_lead'))}</p>
-  <div class="row" style="margin-bottom:12px">${Object.keys(PROV).map(k => provPill({ provenance: { kind: k } })).join('')}</div>
+  <div class="row" style="margin-bottom:12px">${Object.keys(PROV).filter(k => D.cur.programmes.some(p => p.provenance.kind === k)).map(k => provPill({ provenance: { kind: k } })).join('')}</div>
   ${ORG_ORDER.map(o => { const ps = D.cur.programmes.filter(p => p.org === o); return ps.length ? `<section><h2>${esc(o === 'Training provider' ? t('pv_training-provider-outline') : o)}</h2><div class="grid">${ps.map(p => `<article class="card"><span class="tag">${esc(p.cert.toUpperCase())}</span><h3><a href="#prog-${esc(p.id)}">${esc(p.name)}</a></h3>
     <div>${provPill(p)}</div><span class="meta">${p.modules.length} ${esc(t('modules'))} · ${p.modules.reduce((a, m) => a + m.los.length, 0)} ${esc(t('items'))}</span></article>`).join('')}</div></section>` : ''; }).join('')}`;
 V.prog = id => {
@@ -527,7 +528,7 @@ V.advisor = () => {
 function advResults(a) {
   const r = advise(a);
   const det = Object.keys(r.detected);
-  const why = w => w.k === 'area' ? t('why_area').replace('{a}', t('ar_' + w.a)) : w.k === 'later' ? t('why_later').replace('{y}', w.y) : w.k === 'rule' ? t('rule_' + w.r) : t('why_' + w.k);
+  const why = w => w.k === 'spec' ? t('why_spec').replace('{a}', t('ar_' + w.a)) : w.k === 'area' ? t('why_area').replace('{a}', t('ar_' + w.a)) : w.k === 'later' ? t('why_later').replace('{y}', w.y) : w.k === 'rule' ? t('rule_' + w.r) : t('why_' + w.k);
   const bodyUrl = b => (D.bodies.bodies || []).find(x => x.short === b)?.url;
   return `<h2>${esc(t('adv_results'))}</h2>
   <p class="meta">${det.length ? `${esc(t('adv_detected'))}: ${det.map(x => `<span class="pill p-info">${esc(t('ar_' + x))}</span>`).join(' ')}` : esc(t('adv_none'))}</p>

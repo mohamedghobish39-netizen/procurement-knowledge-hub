@@ -340,8 +340,7 @@
    "development": null
   },
   "curricula": [
-   "ipscmi-cipp-bok",
-   "provider-cipp-course"
+   "ipscmi-cipp-bok"
   ]
  },
  {
@@ -384,8 +383,7 @@
    "development": null
   },
   "curricula": [
-   "ipscmi-cipm-bok",
-   "provider-cipm-diploma-ar"
+   "ipscmi-cipm-bok"
   ]
  },
  {

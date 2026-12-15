@@ -23,7 +23,7 @@ ok('home shows the ProcXpert brand card, no source monitor strip', await p.isVis
 ok('home lists real case studies and header uses the logo', (await p.$$('main a[href^="#case-"]')).length === 3 && await p.isVisible('header .logo img'));
 await p.screenshot({ path: shots + '01-home-en-desktop.png', fullPage: false });
 
-for (const r of ['certifications', 'cert-cips', 'cips', 'curricula', 'prog-ipscmi-cipp-bok', 'prog-ipscmi-x-caipscm', 'prog-provider-cipm-diploma-ar', 'cert-cipp', 'library', 'article-tco', 'case-kfc-uk-2018', 'compare', 'jobs', 'about', 'news', 'account', 'privacy']) {
+for (const r of ['certifications', 'cert-cips', 'cips', 'curricula', 'prog-ipscmi-cipp-bok', 'prog-ipscmi-x-caipscm', 'prog-ipscmi-x-cicm', 'prog-ipscmi-x-cobafp', 'cert-cipp', 'library', 'article-tco', 'case-kfc-uk-2018', 'compare', 'jobs', 'about', 'news', 'account', 'privacy']) {
   await go(r); ok(`route #${r} renders`, (await p.textContent('main')).length > 100);
 }
 for (const r of ['updates', 'tools', 'glossary', 'sources', 'admin']) { await go(r); ok(`#${r} is hidden from visitors (parked or admin-only)`, (await p.textContent('main h3')) === '404'); }
@@ -35,8 +35,10 @@ ok('CIPS hub shows L4 modules with LOs and ACs', (await p.textContent('main')).i
 await p.click('[data-lvl="5"]'); await p.waitForTimeout(100);
 ok('CIPS level switch to L5 shows Category Management', (await p.textContent('main')).includes('Category Management'));
 await p.screenshot({ path: shots + '13-cips-hub.png', fullPage: false });
-await go('prog-provider-cipp-course');
-ok('training-provider outline is labelled as not official', (await p.textContent('main')).includes('not the official syllabus'));
+await go('prog-ipscmi-x-cicm');
+ok('IPSCMI CICM shows module topics, objectives and audience from the official page', (await p.$$('ol.los li')).length > 40 && (await p.textContent('main')).includes('Opportunity analysis') && (await p.textContent('main')).includes('What you will be able to do'));
+await go('curricula');
+ok('curricula library has no training-provider outlines left', !(await p.textContent('main')).includes('preparation course outline') && (await p.textContent('main')).includes('CAIPSCM'));
 await go('cert-cips');
 ok('CIPS page cites salary guide facts with page refs', (await p.textContent('main')).includes('7,130') && (await p.textContent('main')).includes('PDF p.'));
 await go('cert-cpsm');
@@ -113,6 +115,11 @@ await p.fill('#advform input[name=years]', '5'); await p.fill('#advform input[na
 await p.fill('#advform textarea[name=description]', 'I prepare RFQs, compare supplier offers and negotiate subcontracts');
 await p.click('#advform button[type=submit]'); await p.waitForSelector('ol.picks li');
 ok('advisor recommends CIPS L4 first for a 5-year procurement engineer, with reasons', (await p.textContent('ol.picks li:first-child h3')).includes('CIPS L4') && (await p.$$('ol.picks li:first-child ul li')).length >= 2);
+await p.fill('#advform input[name=title]', 'Category manager'); await p.fill('#advform textarea[name=description]', 'category strategy and spend analysis');
+await p.click('#advform button[type=submit]'); await p.waitForTimeout(150);
+ok('advisor suggests the IPSCMI CICM course to a category manager, with a syllabus link', (await p.textContent('ol.picks li:first-child h3')).includes('CICM') && !!(await p.$('ol.picks li:first-child a[href="#prog-ipscmi-x-cicm"]')));
+await p.fill('#advform input[name=title]', 'Procurement Engineer'); await p.fill('#advform textarea[name=description]', 'I prepare RFQs, compare supplier offers and negotiate subcontracts');
+await p.click('#advform button[type=submit]'); await p.waitForTimeout(150);
 ok('advisor shows detected areas and the disclaimer', (await p.textContent('#advout')).includes('we detected') && (await p.textContent('#advout')).includes('not official advice'));
 await p.screenshot({ path: shots + '17-advisor.png', fullPage: true });
 await p.click('#lang'); await p.waitForTimeout(150);
@@ -191,7 +198,7 @@ ok('privacy notice states no GPS and separate consents', (await p.textContent('m
   await q.goto(base + '#advisor'); await q.waitForSelector('#advform');
   await q.fill('#advform input[name=years]', '5'); await q.fill('#advform input[name=title]', 'Procurement Engineer'); await q.click('#advform button[type=submit]');
   await q.waitForFunction(() => document.querySelector('#advsaved')?.textContent.includes('Saved'), null, { timeout: 10000 });
-  ok('signed-in advisor run is saved with the CIPS level and shown on screen', sent.advice.length === 1 && sent.advice[0].cips_level === 'CIPS L4' && sent.advice[0].picks.length === 3 && (await q.textContent('.cipsrec')).includes('CIPS L4'));
+  ok('signed-in advisor run is saved with the CIPS level and shown on screen', sent.advice.length === 1 && sent.advice[0].cips_level === 'CIPS L4' && sent.advice[0].picks.length >= 3 && sent.advice[0].picks.length <= 5 && (await q.textContent('.cipsrec')).includes('CIPS L4'));
   await q.goto(base + '#admin'); await q.waitForSelector('#ausers table', { timeout: 10000 });
   ok('admin users tab lists the registered user with contact consent', (await q.textContent('#ausers')).includes('Test Person') && (await q.textContent('#ausers')).includes('+20 1012345678') && (await q.textContent('#ausers')).includes('CIPS L4'));
   const [dl] = await Promise.all([q.waitForEvent('download'), q.click('#ucsv')]);

@@ -330,3 +330,17 @@ Object.assign(T.ar, {
   about_founder_h: 'المؤسس', about_legal_h: 'الاستقلالية والعلامات التجارية',
   about_legal: 'أسماء الشهادات وشعاراتها ملك لأصحابها وتُستخدم للتعريف بها فقط. محتوى المناهج ملخص من المصادر الرسمية مع ذكرها.'
 });
+
+// v0.7: full IPSCMI course content, wider advisor.
+Object.assign(T.en, {
+  ar_strategic: 'Sourcing strategy and supplier management', ar_category: 'Category management and spend analysis', ar_negotiation: 'Negotiation', ar_cost: 'Cost, price analysis and finance',
+  ar_quality: 'Supplier quality and inspection', ar_audit: 'Procurement audit and compliance', ar_projects: 'Project procurement (EPC / construction)', ar_production: 'Production and manufacturing',
+  ar_warehouse: 'Warehouses, stores and inventory', ar_trade: 'Import, export and shipping', ar_ai: 'AI and automation',
+  why_spec: 'Specialist course built around your main work: {a}', prog_obj: 'What you will be able to do', prog_aud: 'Who it is for'
+});
+Object.assign(T.ar, {
+  ar_strategic: 'استراتيجية التوريد وإدارة الموردين', ar_category: 'إدارة الفئات وتحليل الإنفاق', ar_negotiation: 'التفاوض', ar_cost: 'التكلفة وتحليل الأسعار والمالية',
+  ar_quality: 'جودة الموردين والفحص', ar_audit: 'تدقيق المشتريات والامتثال', ar_projects: 'مشتريات المشروعات (EPC / إنشاءات)', ar_production: 'الإنتاج والتصنيع',
+  ar_warehouse: 'المستودعات والمخازن والمخزون', ar_trade: 'الاستيراد والتصدير والشحن', ar_ai: 'الذكاء الاصطناعي والأتمتة',
+  why_spec: 'كورس متخصص مبني على مجال عملك الأساسي: {a}', prog_obj: 'ماذا ستتعلم', prog_aud: 'لمن هذا البرنامج'
+});

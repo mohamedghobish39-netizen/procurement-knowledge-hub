@@ -3723,7 +3723,7 @@
     "url": "https://www.ipscmi.org/Purchasing/CIPC/",
     "receivedFrom": "ipscmi.org (read by ProcXpert)",
     "received": "2026-12-15",
-    "note": "Checked against the official page on 2026-12-15. Fees are not published on the page; contact IPSCMI."
+    "note": "Topics summarised from the official ipscmi.org course page, checked 2026-12-15. Fees are not published unless stated."
    },
    "modules": [
     {
@@ -3885,6 +3885,22 @@
     "Who should attend: purchasing, materials and supply chain professionals; business and contract managers; import-export dealers; international marketing and sales staff; anyone training in international purchasing consulting.",
     "Eligibility: AA degree OR more than three years of business experience, plus CIPM or equivalent.",
     "Exam: 3-hour multiple-choice. Requirements must be completed within a five-year maximum."
+   ],
+   "objectives": [
+    "Analyse supplier financial information",
+    "Measure supplier performance with rating systems or standards",
+    "Plan, organise and run a negotiation meeting",
+    "Build global procurement plans from organisational goals",
+    "Apply forecasting methods used in purchasing",
+    "Resolve quality problems with suppliers and internal users",
+    "Explain how motivation affects productivity",
+    "Understand general management processes and functions"
+   ],
+   "audience": [
+    "Purchasing, materials and supply chain professionals",
+    "Business and contract managers",
+    "Import-export dealers",
+    "International marketing and sales staff"
    ]
   },
   {
@@ -3899,50 +3915,229 @@
     "url": "https://www.ipscmi.org/Supplychain/CISCP/",
     "receivedFrom": "ipscmi.org (read by ProcXpert)",
     "received": "2026-12-15",
-    "note": "Checked against the official page on 2026-12-15. Fees are not published on the page; contact IPSCMI."
+    "note": "Topics summarised from the official ipscmi.org course page, checked 2026-12-15. Fees are not published unless stated."
    },
    "modules": [
     {
      "code": "CISCP-M1",
      "title": "Introduction to Logistics and Supply Chain Management",
      "summary": "The module covers definitions and basic terminology, including supply chain, supply chain management, distribution channel, demand management, distribution management, and logistics management.",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Supply chain and supply chain management definitions"
+      },
+      {
+       "no": "2",
+       "text": "Functions of supply chain management and logistics"
+      },
+      {
+       "no": "3",
+       "text": "Motivations for supply chain management"
+      },
+      {
+       "no": "4",
+       "text": "Global and virtual supply chains"
+      },
+      {
+       "no": "5",
+       "text": "Logistics strategy and organizational structure"
+      },
+      {
+       "no": "6",
+       "text": "Logistics Bill of Rights"
+      },
+      {
+       "no": "7",
+       "text": "Cost trade-offs in logistics"
+      }
+     ]
     },
     {
      "code": "CISCP-M2",
      "title": "Relationship between Purchasing and Supply Chain Management",
      "summary": "The Module covers three major areas.",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Transportation comparison and routing decisions"
+      },
+      {
+       "no": "2",
+       "text": "Terms of sale and purchase"
+      },
+      {
+       "no": "3",
+       "text": "Four pre-award procurement processes"
+      },
+      {
+       "no": "4",
+       "text": "Two post-award contract administration processes"
+      },
+      {
+       "no": "5",
+       "text": "Methods of procurement and contract types"
+      },
+      {
+       "no": "6",
+       "text": "International contract law, INCOTERMS, documentation, payments"
+      }
+     ]
     },
     {
      "code": "CISCP-M3",
      "title": "the Domestic and International Transportation Systems",
      "summary": "The Module provides an appreciation of the macroeconomic and microeconomic roles of transportation; the characteristics of various transportation modes; and understanding of the economics of movement; and covers the changing environment in ",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Macroeconomic and microeconomic roles of transportation"
+      },
+      {
+       "no": "2",
+       "text": "Transportation modes and economics of movement"
+      },
+      {
+       "no": "3",
+       "text": "Transportation's role in supply chain operations"
+      },
+      {
+       "no": "4",
+       "text": "Complexity of international logistics"
+      },
+      {
+       "no": "5",
+       "text": "Globalization and business competitiveness"
+      },
+      {
+       "no": "6",
+       "text": "Incoterms"
+      }
+     ]
     },
     {
      "code": "CISCP-M4",
      "title": "Production Planning and Scheduling",
      "summary": "This Module covers the overall approach to producing goods and services and explains the various production-related decisions, including that of capital intensity, process flexibility, vertical integration, and customer involvement.",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Capital intensity, flexibility and vertical integration decisions"
+      },
+      {
+       "no": "2",
+       "text": "Project, mass, batch and continuous production methods"
+      },
+      {
+       "no": "3",
+       "text": "MRP, MRP II and just-in-time systems"
+      },
+      {
+       "no": "4",
+       "text": "Production scheduling of labour, equipment and facilities"
+      },
+      {
+       "no": "5",
+       "text": "Voluntary and involuntary product disposition"
+      },
+      {
+       "no": "6",
+       "text": "Location and site selection problems"
+      },
+      {
+       "no": "7",
+       "text": "Green logistics and reverse logistics"
+      }
+     ]
     },
     {
      "code": "CISCP-M5",
      "title": "Inventory Management and Warehousing",
      "summary": "The Module covers inventory management in detail.",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Purpose, benefits and costs of inventory"
+      },
+      {
+       "no": "2",
+       "text": "Inventory trade-offs and performance measurement"
+      },
+      {
+       "no": "3",
+       "text": "Replenishment model selection based on demand"
+      },
+      {
+       "no": "4",
+       "text": "Push versus pull inventory systems"
+      },
+      {
+       "no": "5",
+       "text": "Warehouse purpose, activities and strategies"
+      },
+      {
+       "no": "6",
+       "text": "Materials handling and product packaging"
+      }
+     ]
     },
     {
      "code": "CISCP-M6",
      "title": "Physical Distribution Management",
      "summary": "This Module is designed to provide students with an in-depth understanding of the operational, financial and managerial aspects of the physical distribution of industrial goods.",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Order processing, stock levels, warehousing, transportation"
+      },
+      {
+       "no": "2",
+       "text": "Marketing channels and distribution intermediaries"
+      },
+      {
+       "no": "3",
+       "text": "Demand management and forecasting"
+      },
+      {
+       "no": "4",
+       "text": "Order-fulfilment process and customer service"
+      }
+     ]
     },
     {
      "code": "CISCP-M7",
      "title": "Logistics Structure and Productivity, Quality Management, Statistical Process (Quality) Control, E-Commerce (E-Logistics) and Third Party Logistics",
      "summary": "The Module covers the relationship between supply chain/logistics strategy and the structure of the organization; the influence of organizational structure on supply chain/logistics performance; and the changing appearance of logistics and ",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Logistics strategy and organizational structure effects"
+      },
+      {
+       "no": "2",
+       "text": "E-logistics and productivity methods"
+      },
+      {
+       "no": "3",
+       "text": "Reconciling ERP systems with logistics needs"
+      },
+      {
+       "no": "4",
+       "text": "Third-party logistics services"
+      },
+      {
+       "no": "5",
+       "text": "Integrated package design"
+      },
+      {
+       "no": "6",
+       "text": "Public transportation policy reform"
+      },
+      {
+       "no": "7",
+       "text": "Statistical process control and total quality management"
+      }
+     ]
     }
    ],
    "facts": [
@@ -3950,6 +4145,19 @@
     "Eligibility: AA degree OR more than three years of experience in purchasing/supply chain management.",
     "Exam: 80-question multiple-choice, 3 hours.",
     "Fees and pass mark: not stated on the page."
+   ],
+   "objectives": [
+    "Define supply chain and related terminology",
+    "Describe types of supply chains and their components",
+    "Explain the role of information systems in supply chain management",
+    "Explain how to make supply chain decisions and compare supply chain designs",
+    "Explain global and virtual supply chains",
+    "Explain how strategy and organizational structure affect performance",
+    "Explain purchasing, transportation, inventory, production, distribution and MIS functions",
+    "Describe supply chain performance measurement and the future of SCM"
+   ],
+   "audience": [
+    "Entry-level candidates: AA degree or more than three years of purchasing / supply chain experience"
    ]
   },
   {
@@ -4191,7 +4399,7 @@
     "url": "https://www.ipscmi.org/Supplychain/CISCC/",
     "receivedFrom": "ipscmi.org (read by ProcXpert)",
     "received": "2026-12-15",
-    "note": "Checked against the official page on 2026-12-15. Fees are not published on the page; contact IPSCMI."
+    "note": "Topics summarised from the official ipscmi.org course page, checked 2026-12-15. The official page lists these consulting areas as headings, without further sub-topics. Fees are not published unless stated."
    },
    "modules": [
     {
@@ -4245,495 +4453,9 @@
     "Who should attend: supply chain professionals who want to consult or teach outside their own employer.",
     "Eligibility: CISCM or equivalent.",
     "Exam format: not stated on the page."
-   ]
-  },
-  {
-   "id": "provider-cipp-course",
-   "cert": "cipp",
-   "org": "Training provider",
-   "name": "CIPP preparation course outline (16 modules, 48 hours)",
-   "version": "Not stated",
-   "provenance": {
-    "kind": "training-provider-outline",
-    "document": "Pasted course web page",
-    "receivedFrom": "Project owner",
-    "received": "2026-12-14",
-    "note": "A training provider's course outline, not the awarding body's syllabus. Provider name not supplied."
-   },
-   "modules": [
-    {
-     "code": "C1",
-     "title": "Introduction to Purchasing and the Procurement Function",
-     "los": [
-      {
-       "no": "1",
-       "text": "The Role and Evolution of Purchasing"
-      },
-      {
-       "no": "2",
-       "text": "From Buying to Strategic Procurement"
-      },
-      {
-       "no": "3",
-       "text": "The Procurement Objectives and the Five Rights"
-      },
-      {
-       "no": "4",
-       "text": "Direct, Indirect and Services Spend"
-      }
-     ]
-    },
-    {
-     "code": "C2",
-     "title": "The Procure-to-Pay Cycle",
-     "los": [
-      {
-       "no": "1",
-       "text": "What Is Procure-to-Pay?"
-      },
-      {
-       "no": "2",
-       "text": "The P2P Process Flow, Step by Step"
-      },
-      {
-       "no": "3",
-       "text": "Requisitions, Purchase Orders and Receiving"
-      },
-      {
-       "no": "4",
-       "text": "Invoice Matching and Payment"
-      }
-     ]
-    },
-    {
-     "code": "C3",
-     "title": "Procurement Strategy and Category Management",
-     "los": [
-      {
-       "no": "1",
-       "text": "Aligning Procurement with Business Strategy"
-      },
-      {
-       "no": "2",
-       "text": "Spend Analysis and the Kraljic Matrix"
-      },
-      {
-       "no": "3",
-       "text": "Category Management Fundamentals"
-      },
-      {
-       "no": "4",
-       "text": "Make-versus-Buy and Outsourcing Decisions"
-      }
-     ]
-    },
-    {
-     "code": "C4",
-     "title": "Sourcing and Supplier Management",
-     "los": [
-      {
-       "no": "1",
-       "text": "Sources of Supply and Market Analysis"
-      },
-      {
-       "no": "2",
-       "text": "The Solicitation Process: RFI, RFQ and RFP"
-      },
-      {
-       "no": "3",
-       "text": "Supplier Evaluation and Selection"
-      },
-      {
-       "no": "4",
-       "text": "Single, Dual and Multiple Sourcing"
-      }
-     ]
-    },
-    {
-     "code": "C5",
-     "title": "Global Sourcing and International Procurement",
-     "los": [
-      {
-       "no": "1",
-       "text": "Drivers and Risks of Global Sourcing"
-      },
-      {
-       "no": "2",
-       "text": "Low-Cost Country Sourcing"
-      },
-      {
-       "no": "3",
-       "text": "Incoterms, Logistics and Customs"
-      },
-      {
-       "no": "4",
-       "text": "Currency, Duty and Landed-Cost Considerations"
-      }
-     ]
-    },
-    {
-     "code": "C6",
-     "title": "Supplier Responsibility and Rating Systems",
-     "los": [
-      {
-       "no": "1",
-       "text": "Supplier Responsibility and Codes of Conduct"
-      },
-      {
-       "no": "2",
-       "text": "Designing Supplier Rating and Scorecard Systems"
-      },
-      {
-       "no": "3",
-       "text": "Auditing and Assuring Supplier Compliance"
-      },
-      {
-       "no": "4",
-       "text": "Corrective Action and Supplier Development"
-      }
-     ]
-    },
-    {
-     "code": "C7",
-     "title": "Supplier Relationship Management and Performance",
-     "los": [
-      {
-       "no": "1",
-       "text": "Segmenting the Supplier Portfolio"
-      },
-      {
-       "no": "2",
-       "text": "Collaboration, Partnerships and Value Co-Creation"
-      },
-      {
-       "no": "3",
-       "text": "Managing Supplier Performance"
-      },
-      {
-       "no": "4",
-       "text": "Resolving Disputes and Exiting Relationships"
-      }
-     ]
-    },
-    {
-     "code": "C8",
-     "title": "Essentials of Negotiation",
-     "los": [
-      {
-       "no": "1",
-       "text": "Negotiation Fundamentals and Styles"
-      },
-      {
-       "no": "2",
-       "text": "Preparing for the Negotiation"
-      },
-      {
-       "no": "3",
-       "text": "Distributive versus Integrative Bargaining"
-      },
-      {
-       "no": "4",
-       "text": "Tactics, BATNA and the ZOPA"
-      }
-     ]
-    },
-    {
-     "code": "C9",
-     "title": "Contract Management and Administration",
-     "los": [
-      {
-       "no": "1",
-       "text": "Contract Types and Structures"
-      },
-      {
-       "no": "2",
-       "text": "Key Terms, Clauses and Service Levels"
-      },
-      {
-       "no": "3",
-       "text": "Contract Lifecycle Management"
-      },
-      {
-       "no": "4",
-       "text": "Managing Claims, Variations and Disputes"
-      }
-     ]
-    },
-    {
-     "code": "C10",
-     "title": "Procurement Risk Management",
-     "los": [
-      {
-       "no": "1",
-       "text": "The Procurement Risk Landscape"
-      },
-      {
-       "no": "2",
-       "text": "Supply Chain and Supplier Risk"
-      },
-      {
-       "no": "3",
-       "text": "Risk Assessment and Mitigation Strategies"
-      }
-     ]
-    },
-    {
-     "code": "C11",
-     "title": "Cost Management and Total Cost of Ownership",
-     "los": [
-      {
-       "no": "1",
-       "text": "Price versus Cost versus Value"
-      },
-      {
-       "no": "2",
-       "text": "Total Cost of Ownership Analysis"
-      },
-      {
-       "no": "3",
-       "text": "Cost-Reduction and Value-Analysis Techniques"
-      },
-      {
-       "no": "4",
-       "text": "Should-Cost Modelling and Price Analysis"
-      }
-     ]
-    },
-    {
-     "code": "C12",
-     "title": "E-Procurement and Procurement Technology",
-     "los": [
-      {
-       "no": "1",
-       "text": "What Is E-Procurement?"
-      },
-      {
-       "no": "2",
-       "text": "E-Procurement Tools and Platforms"
-      },
-      {
-       "no": "3",
-       "text": "E-Sourcing, E-Auctions and Catalogues"
-      },
-      {
-       "no": "4",
-       "text": "Implementing E-Procurement Successfully"
-      }
-     ]
-    },
-    {
-     "code": "C13",
-     "title": "Sustainable and Ethical Procurement",
-     "los": [
-      {
-       "no": "1",
-       "text": "The Case for Sustainable Procurement"
-      },
-      {
-       "no": "2",
-       "text": "Environmental, Social and Governance Criteria"
-      },
-      {
-       "no": "3",
-       "text": "Ethical Sourcing and Modern Slavery"
-      },
-      {
-       "no": "4",
-       "text": "The Circular Economy in Procurement"
-      }
-     ]
-    },
-    {
-     "code": "C14",
-     "title": "Digital Procurement, Analytics and AI",
-     "los": [
-      {
-       "no": "1",
-       "text": "The Digital Procurement Landscape"
-      },
-      {
-       "no": "2",
-       "text": "Procurement Analytics and Spend Intelligence"
-      },
-      {
-       "no": "3",
-       "text": "AI, RPA and Autonomous Sourcing"
-      },
-      {
-       "no": "4",
-       "text": "Leading Procurement's Digital Transformation"
-      }
-     ]
-    },
-    {
-     "code": "C15",
-     "title": "Procurement Performance, KPIs and Governance",
-     "los": [
-      {
-       "no": "1",
-       "text": "Measuring Procurement Performance"
-      },
-      {
-       "no": "2",
-       "text": "Key Performance Indicators and Savings Tracking"
-      },
-      {
-       "no": "3",
-       "text": "Procurement Governance and Compliance"
-      },
-      {
-       "no": "4",
-       "text": "Policies, Ethics and Fraud Prevention"
-      }
-     ]
-    },
-    {
-     "code": "C16",
-     "title": "The Procurement Professional and Future Trends",
-     "los": [
-      {
-       "no": "1",
-       "text": "Competencies of the Modern Procurement Professional"
-      },
-      {
-       "no": "2",
-       "text": "Stakeholder Engagement and Influence"
-      },
-      {
-       "no": "3",
-       "text": "Emerging Trends Shaping Procurement"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "provider-cipm-diploma-ar",
-   "cert": "cipm",
-   "org": "Training provider",
-   "lang": "ar",
-   "name": "دبلوم التأهيل لشهادة CIPM (محاور البرنامج)",
-   "version": "Not stated",
-   "provenance": {
-    "kind": "training-provider-outline",
-    "document": "Pasted Arabic course page",
-    "receivedFrom": "Project owner",
-    "received": "2026-12-14",
-    "note": "Arabic training-provider outline for CIPM preparation, not the awarding body's syllabus."
-   },
-   "modules": [
-    {
-     "code": "AR1",
-     "title": "مقدمة في المشتريات الاحترافية",
-     "los": [
-      {
-       "no": "1",
-       "text": "أهمية إدارة المشتريات في سلسلة الإمداد"
-      },
-      {
-       "no": "2",
-       "text": "دور مدير المشتريات في تحقيق أهداف المؤسسة"
-      }
-     ]
-    },
-    {
-     "code": "AR2",
-     "title": "تخطيط المشتريات وإدارة الموارد",
-     "los": [
-      {
-       "no": "1",
-       "text": "إعداد خطط المشتريات السنوية"
-      },
-      {
-       "no": "2",
-       "text": "إدارة طلبات الشراء ومراقبة الإنفاق"
-      }
-     ]
-    },
-    {
-     "code": "AR3",
-     "title": "استراتيجيات الشراء",
-     "los": [
-      {
-       "no": "1",
-       "text": "شراء المواد الخام والخدمات"
-      },
-      {
-       "no": "2",
-       "text": "التعاقد مع الموردين وإدارة المناقصات"
-      }
-     ]
-    },
-    {
-     "code": "AR4",
-     "title": "التفاوض الاحترافي",
-     "los": [
-      {
-       "no": "1",
-       "text": "استراتيجيات التفاوض مع الموردين"
-      },
-      {
-       "no": "2",
-       "text": "التفاوض على الأسعار وشروط الدفع"
-      }
-     ]
-    },
-    {
-     "code": "AR5",
-     "title": "إدارة الموردين",
-     "los": [
-      {
-       "no": "1",
-       "text": "تقييم الموردين واختيارهم"
-      },
-      {
-       "no": "2",
-       "text": "بناء علاقات طويلة الأمد مع الموردين"
-      }
-     ]
-    },
-    {
-     "code": "AR6",
-     "title": "إدارة المخاطر في المشتريات",
-     "los": [
-      {
-       "no": "1",
-       "text": "تحديد وتحليل مخاطر التوريد"
-      },
-      {
-       "no": "2",
-       "text": "تطوير خطط استجابة للطوارئ"
-      }
-     ]
-    },
-    {
-     "code": "AR7",
-     "title": "الامتثال والحوكمة",
-     "los": [
-      {
-       "no": "1",
-       "text": "السياسات والمعايير الدولية"
-      },
-      {
-       "no": "2",
-       "text": "ضمان الامتثال مع القوانين المحلية والدولية"
-      }
-     ]
-    },
-    {
-     "code": "AR8",
-     "title": "التكنولوجيا في المشتريات",
-     "los": [
-      {
-       "no": "1",
-       "text": "استخدام الأنظمة الرقمية في إدارة المشتريات"
-      },
-      {
-       "no": "2",
-       "text": "تحليل البيانات لتطوير الأداء"
-      }
-     ]
-    }
+   ],
+   "audience": [
+    "Supply chain professionals who want to consult or teach"
    ]
   },
   {
@@ -4748,7 +4470,7 @@
     "url": "https://www.ipscmi.org/Other_Certifications/CICCM/",
     "receivedFrom": "ipscmi.org (read by ProcXpert)",
     "received": "2026-12-15",
-    "note": "Module headings from the official page. Fees are not published unless stated."
+    "note": "Topics summarised from the official ipscmi.org course page, checked 2026-12-15. Fees are not published unless stated."
    },
    "facts": [
     "Purpose: Contract management in international commercial settings, from preparation through administration.",
@@ -4760,33 +4482,166 @@
     {
      "code": "CICCM-1",
      "title": "Contract Planning (Contract Initiation)",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Defining what is needed"
+      },
+      {
+       "no": "2",
+       "text": "Weighing costs against benefits"
+      },
+      {
+       "no": "3",
+       "text": "Choosing among sourcing options"
+      },
+      {
+       "no": "4",
+       "text": "Setting evaluation criteria"
+      },
+      {
+       "no": "5",
+       "text": "Researching the market"
+      },
+      {
+       "no": "6",
+       "text": "Issuing requests for information"
+      },
+      {
+       "no": "7",
+       "text": "Comparing government and private-sector contracting"
+      }
+     ]
     },
     {
      "code": "CICCM-2",
      "title": "Bid Phase",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Bid procedures and rules"
+      },
+      {
+       "no": "2",
+       "text": "How laws shape bidding"
+      },
+      {
+       "no": "3",
+       "text": "Identifying costs"
+      },
+      {
+       "no": "4",
+       "text": "Applying evaluation criteria"
+      },
+      {
+       "no": "5",
+       "text": "Preparing and structuring requests for proposals"
+      },
+      {
+       "no": "6",
+       "text": "Managing the RFP process"
+      },
+      {
+       "no": "7",
+       "text": "Contract pricing principles"
+      }
+     ]
     },
     {
      "code": "CICCM-3",
      "title": "Development Phase",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Commercial contract types"
+      },
+      {
+       "no": "2",
+       "text": "Contract terms and conditions (CISG drafting guide)"
+      },
+      {
+       "no": "3",
+       "text": "Partnerships, alliances, distributorships and consortia"
+      },
+      {
+       "no": "4",
+       "text": "IT procurement contracts"
+      },
+      {
+       "no": "5",
+       "text": "Performance-based contracts and service level agreements"
+      },
+      {
+       "no": "6",
+       "text": "Drafting guidelines and recommendations"
+      }
+     ]
     },
     {
      "code": "CICCM-4",
      "title": "Negotiate Phase",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Negotiation goals and objectives"
+      },
+      {
+       "no": "2",
+       "text": "Negotiation styles and strategies"
+      },
+      {
+       "no": "3",
+       "text": "Negotiation techniques"
+      },
+      {
+       "no": "4",
+       "text": "Tactics and lessons learned"
+      }
+     ]
     },
     {
      "code": "CICCM-5",
      "title": "Manage Phase",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Contract administration (four lectures)"
+      }
+     ]
     },
     {
      "code": "CICCM-6",
      "title": "Advanced Topics",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Electronic contracting"
+      },
+      {
+       "no": "2",
+       "text": "Risk management"
+      },
+      {
+       "no": "3",
+       "text": "International contracting"
+      },
+      {
+       "no": "4",
+       "text": "Outsourcing"
+      }
+     ]
     }
+   ],
+   "objectives": [
+    "Choose a contract type that suits the situation",
+    "Make sure the buyer meets its side of the agreement",
+    "Monitor the supplier's progress and compliance with the contract",
+    "Resolve problems during the contract's life while protecting the buyer",
+    "Recognise when changes are needed, negotiate fair adjustments and decide who bears added costs",
+    "Keep complete and accurate contract records"
+   ],
+   "audience": [
+    "US and international business practitioners who want stronger commercial contract management skills"
    ]
   },
   {
@@ -4801,7 +4656,7 @@
     "url": "https://www.ipscmi.org/Other_Certifications/CIPN/",
     "receivedFrom": "ipscmi.org (read by ProcXpert)",
     "received": "2026-12-15",
-    "note": "Module headings from the official page. Fees are not published unless stated."
+    "note": "Topics summarised from the official ipscmi.org course page, checked 2026-12-15. The official page lists module titles only, without sub-topics. Fees are not published unless stated."
    },
    "facts": [
     "Purpose: International business negotiation skills.",
@@ -4850,6 +4705,17 @@
      "title": "E-Negotiation",
      "los": []
     }
+   ],
+   "objectives": [
+    "Build the knowledge and skills to negotiate successfully",
+    "Gain recognition as a certified negotiator",
+    "Support career progression and promotion"
+   ],
+   "audience": [
+    "Business negotiation managers and professionals",
+    "Purchasers in global purchasing",
+    "Import-export dealers",
+    "International marketing and sales staff"
    ]
   },
   {
@@ -4864,7 +4730,7 @@
     "url": "https://www.ipscmi.org/Other_Certifications/CITLP/",
     "receivedFrom": "ipscmi.org (read by ProcXpert)",
     "received": "2026-12-15",
-    "note": "Module headings from the official page. Fees are not published unless stated."
+    "note": "Topics summarised from the official ipscmi.org course page, checked 2026-12-15. Fees are not published unless stated."
    },
    "facts": [
     "Purpose: Logistics and supply chain certification aimed at India, the Middle East, Asia Pacific and North Africa.",
@@ -4876,28 +4742,163 @@
     {
      "code": "CITLP-1",
      "title": "Logistics and Supply Chain History & Concepts",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "History of logistics"
+      },
+      {
+       "no": "2",
+       "text": "World shipping"
+      },
+      {
+       "no": "3",
+       "text": "Physical and information flows in supply chains"
+      },
+      {
+       "no": "4",
+       "text": "Past, present and future of supply chains"
+      },
+      {
+       "no": "5",
+       "text": "Importance of supply chain management"
+      },
+      {
+       "no": "6",
+       "text": "Logistics value engineering"
+      }
+     ]
     },
     {
      "code": "CITLP-2",
      "title": "International Trade",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Domestic and overseas trade and marketing environment"
+      },
+      {
+       "no": "2",
+       "text": "Entering overseas markets and development strategies"
+      },
+      {
+       "no": "3",
+       "text": "Protectionism and trade barriers"
+      },
+      {
+       "no": "4",
+       "text": "International economic institutions: GATT, WTO, UNCTAD, IMF"
+      },
+      {
+       "no": "5",
+       "text": "World Bank Group"
+      }
+     ]
     },
     {
      "code": "CITLP-3",
      "title": "Forecasting",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Service levels, fill rates and KPIs"
+      },
+      {
+       "no": "2",
+       "text": "Demand-based forecasting techniques"
+      },
+      {
+       "no": "3",
+       "text": "Analysing demand patterns"
+      },
+      {
+       "no": "4",
+       "text": "Forecast errors"
+      },
+      {
+       "no": "5",
+       "text": "Time series analysis and exponential smoothing"
+      },
+      {
+       "no": "6",
+       "text": "Seasonality"
+      },
+      {
+       "no": "7",
+       "text": "OPSI"
+      },
+      {
+       "no": "8",
+       "text": "Order quantity matrix and logic"
+      }
+     ]
     },
     {
      "code": "CITLP-4",
      "title": "Inventory Management",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Pareto analysis"
+      },
+      {
+       "no": "2",
+       "text": "Inventory provisioning"
+      },
+      {
+       "no": "3",
+       "text": "EOQ and coverage analysis"
+      },
+      {
+       "no": "4",
+       "text": "Role of stock in supply chains"
+      },
+      {
+       "no": "5",
+       "text": "Buffer stock"
+      },
+      {
+       "no": "6",
+       "text": "ABC, VED and XYZ analysis"
+      },
+      {
+       "no": "7",
+       "text": "Normal distribution and standard deviation in demand patterns"
+      }
+     ]
     },
     {
      "code": "CITLP-5",
      "title": "Purchasing, Negotiating Skills",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Defining negotiation"
+      },
+      {
+       "no": "2",
+       "text": "Approaches to negotiation"
+      },
+      {
+       "no": "3",
+       "text": "Limits of negotiation"
+      },
+      {
+       "no": "4",
+       "text": "Maslow's hierarchy of needs and motivation theory"
+      }
+     ]
     }
+   ],
+   "objectives": [
+    "Train and certify shipping and logistics professionals",
+    "Cover current industry trends and new challenges",
+    "Build skills in international trade and supply chain"
+   ],
+   "audience": [
+    "Officers and junior managers",
+    "Experienced executives without formal training",
+    "International trade and shipping professionals in India, Asia Pacific and the Middle East"
    ]
   },
   {
@@ -4912,7 +4913,7 @@
     "url": "https://www.ipscmi.org/Other_Certifications/CISM/",
     "receivedFrom": "ipscmi.org (read by ProcXpert)",
     "received": "2026-12-15",
-    "note": "Module headings from the official page. Fees are not published unless stated."
+    "note": "Topics summarised from the official ipscmi.org course page, checked 2026-12-15. The official page lists module titles only, without sub-topics. Fees are not published unless stated."
    },
    "facts": [
     "Purpose: Modern sourcing tools, supplier relationships, cost reduction and global sourcing.",
@@ -4940,6 +4941,14 @@
      "title": "Advanced Cost Management Techniques",
      "los": []
     }
+   ],
+   "objectives": [
+    "Ensure timely delivery of best-priced, best-quality materials",
+    "Find suppliers and manage win-win partnerships",
+    "Solve sourcing bottlenecks and risks",
+    "Streamline the whole business process",
+    "Reduce total supply chain costs",
+    "Engage suppliers early to foster innovation"
    ]
   },
   {
@@ -4954,7 +4963,7 @@
     "url": "https://www.ipscmi.org/Other_Certifications/CIWIM/",
     "receivedFrom": "ipscmi.org (read by ProcXpert)",
     "received": "2026-12-15",
-    "note": "Module headings from the official page. Fees are not published unless stated."
+    "note": "Topics summarised from the official ipscmi.org course page, checked 2026-12-15. Fees are not published unless stated."
    },
    "facts": [
     "Purpose: Warehouse and inventory operations, processes and strategy in a global supply chain.",
@@ -4966,28 +4975,202 @@
     {
      "code": "CIWIM-1",
      "title": "Warehouse Operational Principles",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Role of the warehouse in the modern supply chain"
+      },
+      {
+       "no": "2",
+       "text": "Reasons to hold stock and warehouse types"
+      },
+      {
+       "no": "3",
+       "text": "Factors in warehouse location and number"
+      },
+      {
+       "no": "4",
+       "text": "Warehouse design and space calculations"
+      },
+      {
+       "no": "5",
+       "text": "Receipt and dispatch areas, storage areas, aisle width"
+      },
+      {
+       "no": "6",
+       "text": "Storage equipment and warehouse operations"
+      }
+     ]
     },
     {
      "code": "CIWIM-2",
      "title": "Warehouse Technology",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Choosing and implementing warehouse management software"
+      },
+      {
+       "no": "2",
+       "text": "Software as a Service and cloud computing"
+      },
+      {
+       "no": "3",
+       "text": "Contingency planning and risk"
+      },
+      {
+       "no": "4",
+       "text": "Mechanical handling equipment and automation"
+      },
+      {
+       "no": "5",
+       "text": "Reverse logistics"
+      },
+      {
+       "no": "6",
+       "text": "Warehouse costs and activity-based costing"
+      },
+      {
+       "no": "7",
+       "text": "Warehouse outsourcing"
+      },
+      {
+       "no": "8",
+       "text": "Warehouses and the environment"
+      }
+     ]
     },
     {
      "code": "CIWIM-3",
      "title": "Inventory Management Principles",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Analysing requirements and product classification"
+      },
+      {
+       "no": "2",
+       "text": "Demand analysis and inventory planning"
+      },
+      {
+       "no": "3",
+       "text": "Product coding and ABC analysis"
+      },
+      {
+       "no": "4",
+       "text": "Replenishment methods by ABC class"
+      },
+      {
+       "no": "5",
+       "text": "Reorder point and periodic review systems"
+      },
+      {
+       "no": "6",
+       "text": "Inventory costs and service level"
+      },
+      {
+       "no": "7",
+       "text": "Lead time and demand forecasting"
+      },
+      {
+       "no": "8",
+       "text": "Measuring forecast accuracy"
+      },
+      {
+       "no": "9",
+       "text": "Setting inventory parameters"
+      },
+      {
+       "no": "10",
+       "text": "Mean absolute deviation of demand"
+      }
+     ]
     },
     {
      "code": "CIWIM-4",
      "title": "Stock Control, Verification and Reporting",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Stock record transactions"
+      },
+      {
+       "no": "2",
+       "text": "Inventory receipts and issues"
+      },
+      {
+       "no": "3",
+       "text": "Raw materials, work in progress, finished goods"
+      },
+      {
+       "no": "4",
+       "text": "Surplus and obsolete stock"
+      },
+      {
+       "no": "5",
+       "text": "Stock control objectives and stock records"
+      },
+      {
+       "no": "6",
+       "text": "Stock accuracy and stock-checking programmes"
+      },
+      {
+       "no": "7",
+       "text": "Physical counting of stock"
+      },
+      {
+       "no": "8",
+       "text": "Role of the inventory manager / stock controller"
+      },
+      {
+       "no": "9",
+       "text": "Performance reporting and key metrics"
+      }
+     ]
     },
     {
      "code": "CIWIM-5",
      "title": "Human Resource Management",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Role of the warehouse manager and supervisor"
+      },
+      {
+       "no": "2",
+       "text": "People management, recruitment, training, discipline"
+      },
+      {
+       "no": "3",
+       "text": "Resource planning"
+      },
+      {
+       "no": "4",
+       "text": "Performance management and benchmarking"
+      },
+      {
+       "no": "5",
+       "text": "Balanced scorecard"
+      },
+      {
+       "no": "6",
+       "text": "Health and safety and risk assessments"
+      }
+     ]
     }
+   ],
+   "objectives": [
+    "Understand warehouse and inventory functions in global supply chains",
+    "Create efficient warehouse operations",
+    "Apply inventory management principles",
+    "Manage stock control, verification and reporting",
+    "Manage warehouse staff and performance"
+   ],
+   "audience": [
+    "Warehouse, inventory, stores and materials managers and staff",
+    "Distribution, logistics and supply chain staff",
+    "Procurement and purchasing managers, buyers",
+    "Production and inventory planners, expeditors, freight forwarders"
    ]
   },
   {
@@ -5002,7 +5185,7 @@
     "url": "https://www.ipscmi.org/Other_Certifications/CSQM/",
     "receivedFrom": "ipscmi.org (read by ProcXpert)",
     "received": "2026-12-15",
-    "note": "Module headings from the official page. Fees are not published unless stated."
+    "note": "Topics summarised from the official ipscmi.org course page, checked 2026-12-15. Fees are not published unless stated."
    },
    "facts": [
     "Purpose: Supplier quality: selection, development, audits and relationships.",
@@ -5013,33 +5196,238 @@
     {
      "code": "CSQM-1",
      "title": "Development and conceptual change of supplier quality management",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Development of supplier quality management"
+      },
+      {
+       "no": "2",
+       "text": "Why suppliers cause problems"
+      },
+      {
+       "no": "3",
+       "text": "Pain points of suppliers and customers"
+      },
+      {
+       "no": "4",
+       "text": "Four cardinal principles of supplier quality management"
+      },
+      {
+       "no": "5",
+       "text": "Systematic education for mindset change"
+      },
+      {
+       "no": "6",
+       "text": "Fundamentals of total quality management"
+      }
+     ]
     },
     {
      "code": "CSQM-2",
      "title": "Development process of suppliers (introducing new suppliers)",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Classifying BOM suppliers"
+      },
+      {
+       "no": "2",
+       "text": "Product portfolio matrix and supplier grades"
+      },
+      {
+       "no": "3",
+       "text": "Team building for supplier development"
+      },
+      {
+       "no": "4",
+       "text": "ISO and procurement quality management"
+      },
+      {
+       "no": "5",
+       "text": "Preliminary actions and information investigation for new suppliers"
+      },
+      {
+       "no": "6",
+       "text": "Reviewing supplier self-assessments"
+      },
+      {
+       "no": "7",
+       "text": "On-site supplier audit strategy"
+      },
+      {
+       "no": "8",
+       "text": "Comprehensive supplier evaluation"
+      },
+      {
+       "no": "9",
+       "text": "Purchase and quality agreements"
+      },
+      {
+       "no": "10",
+       "text": "Rapid problem-solving and change management"
+      }
+     ]
     },
     {
      "code": "CSQM-3",
      "title": "Supplier selection management",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Hierarchical and collaborative supplier management"
+      },
+      {
+       "no": "2",
+       "text": "Early supplier strategy and evaluation"
+      },
+      {
+       "no": "3",
+       "text": "Quality planning and supplier quality strategy"
+      },
+      {
+       "no": "4",
+       "text": "Quality-agreement negotiations"
+      },
+      {
+       "no": "5",
+       "text": "Early process audit evaluation"
+      },
+      {
+       "no": "6",
+       "text": "Supplier evaluation standards and performance evaluation"
+      },
+      {
+       "no": "7",
+       "text": "Seven pitfalls in supplier selection"
+      },
+      {
+       "no": "8",
+       "text": "Four-step, sixteen-stage selection process"
+      },
+      {
+       "no": "9",
+       "text": "Supplier development case from a global top-500 firm"
+      }
+     ]
     },
     {
      "code": "CSQM-4",
      "title": "Early-stage project development and batch management",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Project planning for supply chain quality"
+      },
+      {
+       "no": "2",
+       "text": "APQP principles, benefits and stages"
+      },
+      {
+       "no": "3",
+       "text": "PPAP process, submission levels and customer notification"
+      },
+      {
+       "no": "4",
+       "text": "Incoming quality control strategy"
+      },
+      {
+       "no": "5",
+       "text": "Sampling inspection standards"
+      },
+      {
+       "no": "6",
+       "text": "Daily quality measures for suppliers"
+      },
+      {
+       "no": "7",
+       "text": "Process capability (Cp, Cpk, Pp, Ppk)"
+      },
+      {
+       "no": "8",
+       "text": "Tools for solving quality problems"
+      }
+     ]
     },
     {
      "code": "CSQM-5",
      "title": "Dynamic performance assessment and strategic partnership with suppliers",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Dynamic performance assessment roadmap"
+      },
+      {
+       "no": "2",
+       "text": "Supplier quality scorecard"
+      },
+      {
+       "no": "3",
+       "text": "Four dimensions of supplier assessment"
+      },
+      {
+       "no": "4",
+       "text": "Incentives for high-class suppliers"
+      },
+      {
+       "no": "5",
+       "text": "Why inferior suppliers persist"
+      },
+      {
+       "no": "6",
+       "text": "KPI assessment case"
+      },
+      {
+       "no": "7",
+       "text": "Cross-functional quality improvement with suppliers"
+      },
+      {
+       "no": "8",
+       "text": "Characteristics of strategic partners"
+      },
+      {
+       "no": "9",
+       "text": "US and South Korean partnership strategies compared"
+      }
+     ]
     },
     {
      "code": "CSQM-6",
      "title": "Supplier auditing and related skills",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Pre-audit planning"
+      },
+      {
+       "no": "2",
+       "text": "Using supplier audit standards"
+      },
+      {
+       "no": "3",
+       "text": "Supplier audit skills"
+      },
+      {
+       "no": "4",
+       "text": "Validating improvements and confirming effects"
+      },
+      {
+       "no": "5",
+       "text": "Technical considerations and audit tips"
+      },
+      {
+       "no": "6",
+       "text": "Becoming an excellent second-party auditor"
+      }
+     ]
     }
+   ],
+   "objectives": [
+    "Explain supplier contributions to quality, cost and output",
+    "Carry out basic supplier audits and information surveys",
+    "Monitor quality across the supply chain",
+    "Know the four steps and sixteen stages of supplier selection",
+    "Build win-win supplier relationships"
    ]
   },
   {
@@ -5054,7 +5442,7 @@
     "url": "https://www.ipscmi.org/Other_Certifications/CMPO/",
     "receivedFrom": "ipscmi.org (read by ProcXpert)",
     "received": "2026-12-15",
-    "note": "Module headings from the official page. Fees are not published unless stated."
+    "note": "Topics summarised from the official ipscmi.org course page, checked 2026-12-15. Fees are not published unless stated."
    },
    "facts": [
     "Purpose: Production and inventory planning skills.",
@@ -5065,48 +5453,262 @@
     {
      "code": "CMPO-1",
      "title": "Basics of Supply Chain Management",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Elements of the supply chain"
+      },
+      {
+       "no": "2",
+       "text": "Just-in-Time (JIT)"
+      },
+      {
+       "no": "3",
+       "text": "Total Quality Management (TQM)"
+      },
+      {
+       "no": "4",
+       "text": "Manufacturing Resources Planning (MRP II)"
+      },
+      {
+       "no": "5",
+       "text": "Demand planning"
+      },
+      {
+       "no": "6",
+       "text": "Capacity management"
+      }
+     ]
     },
     {
      "code": "CMPO-2",
      "title": "Master Planning",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Demand management"
+      },
+      {
+       "no": "2",
+       "text": "Sales and operations planning"
+      },
+      {
+       "no": "3",
+       "text": "Master scheduling"
+      },
+      {
+       "no": "4",
+       "text": "Measuring the business plan"
+      }
+     ]
     },
     {
      "code": "CMPO-3",
      "title": "Detailed Scheduling and Planning",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Inventory management techniques and practices"
+      },
+      {
+       "no": "2",
+       "text": "Mechanics of detailed material planning"
+      },
+      {
+       "no": "3",
+       "text": "Planning operations to support the priority plan"
+      },
+      {
+       "no": "4",
+       "text": "Planning procurement and external supply"
+      }
+     ]
     },
     {
      "code": "CMPO-4",
      "title": "Production Activity Control",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Prioritising and sequencing work"
+      },
+      {
+       "no": "2",
+       "text": "Executing plans and implementing controls"
+      },
+      {
+       "no": "3",
+       "text": "Authorising and reporting push and pull activities"
+      },
+      {
+       "no": "4",
+       "text": "Evaluating performance and giving feedback"
+      }
+     ]
     },
     {
      "code": "CMPO-5",
      "title": "Strategic Management of Resources",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Competitive market issues"
+      },
+      {
+       "no": "2",
+       "text": "Choices for facilities, supply chain, IT and organisation"
+      },
+      {
+       "no": "3",
+       "text": "Configuring and integrating internal processes"
+      },
+      {
+       "no": "4",
+       "text": "Evaluating and managing projects"
+      }
+     ]
     },
     {
      "code": "CMPO-6",
      "title": "Material and Capacity Requirements",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Introduction to MRP/CRP"
+      },
+      {
+       "no": "2",
+       "text": "MRP inputs and data requirements"
+      },
+      {
+       "no": "3",
+       "text": "MRP mechanics"
+      },
+      {
+       "no": "4",
+       "text": "Using MRP outputs"
+      },
+      {
+       "no": "5",
+       "text": "Capacity requirements planning (CRP): calculation and analysis"
+      },
+      {
+       "no": "6",
+       "text": "MRP/CRP measurements and environments"
+      }
+     ]
     },
     {
      "code": "CMPO-7",
      "title": "Just-In-Time (JIT) Manufacturing",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "JIT philosophy"
+      },
+      {
+       "no": "2",
+       "text": "Total quality concept"
+      },
+      {
+       "no": "3",
+       "text": "JIT on the shop floor"
+      },
+      {
+       "no": "4",
+       "text": "Improving processes through methods and technology"
+      },
+      {
+       "no": "5",
+       "text": "People involvement"
+      },
+      {
+       "no": "6",
+       "text": "Synchronising the enterprise"
+      },
+      {
+       "no": "7",
+       "text": "Supplier relationships"
+      },
+      {
+       "no": "8",
+       "text": "Implementing and sustaining JIT"
+      }
+     ]
     },
     {
      "code": "CMPO-8",
      "title": "Manufacturing Systems and Technologies",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Corporate strategies"
+      },
+      {
+       "no": "2",
+       "text": "Manufacturing strategy and choices"
+      },
+      {
+       "no": "3",
+       "text": "Production and inventory management (P&IM) choices"
+      },
+      {
+       "no": "4",
+       "text": "Configuring the P&IM system"
+      },
+      {
+       "no": "5",
+       "text": "Managing implementation"
+      },
+      {
+       "no": "6",
+       "text": "Measurements"
+      }
+     ]
     },
     {
      "code": "CMPO-9",
      "title": "Inventory Control",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Inventory management overview"
+      },
+      {
+       "no": "2",
+       "text": "Accounting and control of inventory"
+      },
+      {
+       "no": "3",
+       "text": "Inventory replenishment systems"
+      },
+      {
+       "no": "4",
+       "text": "Order quantity"
+      },
+      {
+       "no": "5",
+       "text": "Dealing with uncertainty"
+      },
+      {
+       "no": "6",
+       "text": "Environments, additional models and JIT"
+      },
+      {
+       "no": "7",
+       "text": "Distribution inventory planning and control"
+      }
+     ]
     }
+   ],
+   "objectives": [
+    "Forecast demand, control priorities and manage lead times",
+    "Manage, control and account for inventory",
+    "Integrate production and inventory through master scheduling and planning",
+    "Implement systems such as MRP, ERP, JIT and TQM"
+   ],
+   "audience": [
+    "AA degree or more than three years of business experience"
    ]
   },
   {
@@ -5121,7 +5723,7 @@
     "url": "https://www.ipscmi.org/Other_Certifications/CICCPA/",
     "receivedFrom": "ipscmi.org (read by ProcXpert)",
     "received": "2026-12-15",
-    "note": "Module headings from the official page. Fees are not published unless stated."
+    "note": "Topics summarised from the official ipscmi.org course page, checked 2026-12-15. Fees are not published unless stated."
    },
    "facts": [
     "Purpose: Cost estimating and contract pricing: should-cost, fair price, protecting buyer and seller.",
@@ -5132,7 +5734,20 @@
     {
      "code": "CICCPA-1",
      "title": "Cost Estimation: Methods, Processes, and Sources of Risk",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Estimation methods"
+      },
+      {
+       "no": "2",
+       "text": "Estimation processes"
+      },
+      {
+       "no": "3",
+       "text": "Sources of risk"
+      }
+     ]
     },
     {
      "code": "CICCPA-2",
@@ -5142,33 +5757,102 @@
     {
      "code": "CICCPA-3",
      "title": "Cost Analysis: Tools and Techniques",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Analysis tools"
+      },
+      {
+       "no": "2",
+       "text": "Analysis techniques"
+      }
+     ]
     },
     {
      "code": "CICCPA-4",
      "title": "Profit Analysis: Tools and Techniques",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Profit analysis tools"
+      },
+      {
+       "no": "2",
+       "text": "Profit analysis techniques"
+      }
+     ]
     },
     {
      "code": "CICCPA-5",
      "title": "Contract Pricing: Strategies, Methods, and Best Practices",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Pricing strategies"
+      },
+      {
+       "no": "2",
+       "text": "Pricing methods"
+      },
+      {
+       "no": "3",
+       "text": "Pricing best practices"
+      }
+     ]
     },
     {
      "code": "CICCPA-6",
      "title": "Fixed Price and Cost Reimbursement Pricing Arrangements",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Fixed-price arrangements"
+      },
+      {
+       "no": "2",
+       "text": "Cost-reimbursement arrangements"
+      }
+     ]
     },
     {
      "code": "CICCPA-7",
      "title": "Time and Materials and Labor-Hour Pricing Arrangements",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Time-and-materials arrangements"
+      },
+      {
+       "no": "2",
+       "text": "Labour-hour arrangements"
+      }
+     ]
     },
     {
      "code": "CICCPA-8",
      "title": "Price Analysis: Tools, Techniques, and Best Practices",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Price analysis tools"
+      },
+      {
+       "no": "2",
+       "text": "Price analysis techniques"
+      },
+      {
+       "no": "3",
+       "text": "Price analysis best practices"
+      }
+     ]
     }
+   ],
+   "objectives": [
+    "Work out what a product, service or solution should cost",
+    "Judge how much it is worth to the buyer",
+    "Identify an appropriate rate of return",
+    "Decide what a fair and reasonable price is",
+    "Help buyers avoid paying too much and sellers sell consistently"
    ]
   },
   {
@@ -5183,7 +5867,7 @@
     "url": "https://www.ipscmi.org/Other_Certifications/PMPPC/",
     "receivedFrom": "ipscmi.org (read by ProcXpert)",
     "received": "2026-12-15",
-    "note": "Module headings from the official page. Fees are not published unless stated."
+    "note": "Topics summarised from the official ipscmi.org course page, checked 2026-12-15. Fees are not published unless stated."
    },
    "facts": [
     "Purpose: Project management applied to procurement and contract management.",
@@ -5194,33 +5878,119 @@
     {
      "code": "PMPPC-1",
      "title": "Introduction to Project Management",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Turning management plans and client contracts into action"
+      },
+      {
+       "no": "2",
+       "text": "Aligning organisational resources with client needs"
+      },
+      {
+       "no": "3",
+       "text": "PMBOK (Project Management Institute)"
+      }
+     ]
     },
     {
      "code": "PMPPC-2",
      "title": "Project Initiation",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Ensuring all and only the required work is included"
+      },
+      {
+       "no": "2",
+       "text": "Initiating large or complex prime contracts and subcontracts"
+      }
+     ]
     },
     {
      "code": "PMPPC-3",
      "title": "Project Planning",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Advance procurement planning"
+      },
+      {
+       "no": "2",
+       "text": "Make-or-buy analysis"
+      },
+      {
+       "no": "3",
+       "text": "Duties of the procurement manager and staff"
+      },
+      {
+       "no": "4",
+       "text": "Procurement lead time for pre-award processes"
+      }
+     ]
     },
     {
      "code": "PMPPC-4",
      "title": "Project Execution",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Contract solicitation"
+      },
+      {
+       "no": "2",
+       "text": "Contract evaluation"
+      },
+      {
+       "no": "3",
+       "text": "Contract award"
+      }
+     ]
     },
     {
      "code": "PMPPC-5",
      "title": "Project Monitoring and Control",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Post-award contracting"
+      },
+      {
+       "no": "2",
+       "text": "Quality assurance"
+      },
+      {
+       "no": "3",
+       "text": "Receipt, inspection and acceptance"
+      },
+      {
+       "no": "4",
+       "text": "Changes and modifications"
+      },
+      {
+       "no": "5",
+       "text": "Payments, claims, disputes and terminations"
+      }
+     ]
     },
     {
      "code": "PMPPC-6",
      "title": "Project Closing",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Closing out contracts and projects"
+      },
+      {
+       "no": "2",
+       "text": "Confirming project needs are met before closure"
+      }
+     ]
     }
+   ],
+   "objectives": [
+    "Link project management to procurement and contracting",
+    "Use tools that bring projects in on time and on budget"
    ]
   },
   {
@@ -5235,7 +6005,7 @@
     "url": "https://www.ipscmi.org/Other_Certifications/CIPA/",
     "receivedFrom": "ipscmi.org (read by ProcXpert)",
     "received": "2026-12-15",
-    "note": "Module headings from the official page. Fees are not published unless stated."
+    "note": "Topics summarised from the official ipscmi.org course page, checked 2026-12-15. Fees are not published unless stated."
    },
    "facts": [
     "Purpose: Procurement audit theory and practice.",
@@ -5246,28 +6016,101 @@
     {
      "code": "CIPA-1",
      "title": "Introduction",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Procurement audit flowchart"
+      }
+     ]
     },
     {
      "code": "CIPA-2",
-     "title": "Procurement Audit Flowchart",
-     "los": []
+     "title": "Planning and Organizing the Audit",
+     "los": [
+      {
+       "no": "1",
+       "text": "Develop the plan and schedule"
+      },
+      {
+       "no": "2",
+       "text": "Obtain advance data and information"
+      },
+      {
+       "no": "3",
+       "text": "Refine the scope of the review"
+      },
+      {
+       "no": "4",
+       "text": "Arrange the on-site review"
+      }
+     ]
     },
     {
      "code": "CIPA-3",
-     "title": "Planning and Organizing the Audit",
-     "los": []
-    },
-    {
-     "code": "CIPA-4",
-     "title": "Conducting the Audit",
-     "los": []
-    },
-    {
-     "code": "CIPA-5",
-     "title": "Leading & Controlling the Audit Team",
-     "los": []
+     "title": "Conducting the Audit: Leading & Controlling the Audit Team",
+     "los": [
+      {
+       "no": "1",
+       "text": "Pre-review meeting"
+      },
+      {
+       "no": "2",
+       "text": "Entrance conference with the organisation"
+      },
+      {
+       "no": "3",
+       "text": "Review policies, procedures and forms"
+      },
+      {
+       "no": "4",
+       "text": "Review a random sample of purchase orders and contracts"
+      },
+      {
+       "no": "5",
+       "text": "Compile and analyse statistics"
+      },
+      {
+       "no": "6",
+       "text": "Interview procurement personnel"
+      },
+      {
+       "no": "7",
+       "text": "Final review of team input"
+      },
+      {
+       "no": "8",
+       "text": "Write preliminary observations and findings"
+      },
+      {
+       "no": "9",
+       "text": "Informal exit with procurement staff"
+      },
+      {
+       "no": "10",
+       "text": "Discuss findings with the sponsor"
+      },
+      {
+       "no": "11",
+       "text": "Formal exit conference"
+      },
+      {
+       "no": "12",
+       "text": "Write the report and recommendations"
+      },
+      {
+       "no": "13",
+       "text": "Evaluate the corrective action plan"
+      }
+     ]
     }
+   ],
+   "objectives": [
+    "Develop procurement audit plans and organise the audit team",
+    "Identify deficiencies in procurement systems",
+    "Know the criteria for world-class procurement systems",
+    "Review and analyse purchase orders and contracts, manual and electronic",
+    "Interview procurement personnel and run the exit interview",
+    "Write the final audit report"
    ]
   },
   {
@@ -5282,7 +6125,7 @@
     "url": "https://www.ipscmi.org/Other_Certifications/CICM/",
     "receivedFrom": "ipscmi.org (read by ProcXpert)",
     "received": "2026-12-15",
-    "note": "Module headings from the official page. Fees are not published unless stated."
+    "note": "Topics summarised from the official ipscmi.org course page, checked 2026-12-15. Fees are not published unless stated."
    },
    "facts": [
     "Purpose: Category management tools for procurement and sourcing.",
@@ -5293,53 +6136,310 @@
     {
      "code": "CICM-1",
      "title": "Introducing category management",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Category management explained"
+      },
+      {
+       "no": "2",
+       "text": "Why it matters today"
+      },
+      {
+       "no": "3",
+       "text": "Impact of technology"
+      },
+      {
+       "no": "4",
+       "text": "The 'cheapest price' purchasing mindset"
+      },
+      {
+       "no": "5",
+       "text": "Unlocking value from the supply chain"
+      },
+      {
+       "no": "6",
+       "text": "Segmenting spend and identifying categories"
+      },
+      {
+       "no": "7",
+       "text": "Potential benefits"
+      }
+     ]
     },
     {
      "code": "CICM-2",
      "title": "The principles of category management",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Three foundations of category management"
+      },
+      {
+       "no": "2",
+       "text": "Four pillars of category management"
+      }
+     ]
     },
     {
      "code": "CICM-3",
      "title": "The stages of category management",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "The circular five-stage process"
+      },
+      {
+       "no": "2",
+       "text": "Moving through the stages"
+      },
+      {
+       "no": "3",
+       "text": "Realising the benefits"
+      },
+      {
+       "no": "4",
+       "text": "Process duration"
+      },
+      {
+       "no": "5",
+       "text": "Preparation before starting"
+      }
+     ]
     },
     {
      "code": "CICM-4",
      "title": "Stage 1: Initiation",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Scoping the category project"
+      },
+      {
+       "no": "2",
+       "text": "Opportunity analysis"
+      },
+      {
+       "no": "3",
+       "text": "Securing an executive sponsor"
+      },
+      {
+       "no": "4",
+       "text": "Recruiting the team"
+      },
+      {
+       "no": "5",
+       "text": "Team charter"
+      },
+      {
+       "no": "6",
+       "text": "Stakeholder mapping"
+      },
+      {
+       "no": "7",
+       "text": "Communications planning"
+      },
+      {
+       "no": "8",
+       "text": "Defining business requirements"
+      },
+      {
+       "no": "9",
+       "text": "Project planning"
+      },
+      {
+       "no": "10",
+       "text": "Securing quick wins"
+      }
+     ]
     },
     {
      "code": "CICM-5",
      "title": "Stage 2: Insight",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Internal and supplier data gathering"
+      },
+      {
+       "no": "2",
+       "text": "Researching current and new markets"
+      },
+      {
+       "no": "3",
+       "text": "Supplier pricing approach"
+      },
+      {
+       "no": "4",
+       "text": "Where value is added in the supply chain"
+      },
+      {
+       "no": "5",
+       "text": "Cost versus price breakdown"
+      },
+      {
+       "no": "6",
+       "text": "External environment analysis"
+      },
+      {
+       "no": "7",
+       "text": "Market competitiveness"
+      },
+      {
+       "no": "8",
+       "text": "Sources of leverage"
+      },
+      {
+       "no": "9",
+       "text": "Supplier preferencing and portfolio analysis"
+      }
+     ]
     },
     {
      "code": "CICM-6",
      "title": "Stage 3: Innovation",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Determining the future sourcing strategy"
+      },
+      {
+       "no": "2",
+       "text": "Strategic option generation"
+      },
+      {
+       "no": "3",
+       "text": "Option evaluation and selection"
+      },
+      {
+       "no": "4",
+       "text": "Risk and contingency planning"
+      },
+      {
+       "no": "5",
+       "text": "High-level implementation planning"
+      },
+      {
+       "no": "6",
+       "text": "Strategic source plan and sign-off"
+      }
+     ]
     },
     {
      "code": "CICM-7",
      "title": "Stage 4: Implementation",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Detailed implementation and project management"
+      },
+      {
+       "no": "2",
+       "text": "Managing change"
+      },
+      {
+       "no": "3",
+       "text": "Contract planning"
+      },
+      {
+       "no": "4",
+       "text": "RFP, RFQ and tender process"
+      },
+      {
+       "no": "5",
+       "text": "E-auctions"
+      },
+      {
+       "no": "6",
+       "text": "Supplier selection"
+      },
+      {
+       "no": "7",
+       "text": "Negotiation"
+      },
+      {
+       "no": "8",
+       "text": "Finalising legalities"
+      }
+     ]
     },
     {
      "code": "CICM-8",
      "title": "Stage 5: Improvement",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Continuous improvement"
+      },
+      {
+       "no": "2",
+       "text": "Lessons learned review"
+      },
+      {
+       "no": "3",
+       "text": "Supplier relationship management"
+      },
+      {
+       "no": "4",
+       "text": "Attracting innovation and added value"
+      },
+      {
+       "no": "5",
+       "text": "Ongoing market analysis"
+      },
+      {
+       "no": "6",
+       "text": "When to restart the process"
+      }
+     ]
     },
     {
      "code": "CICM-9",
      "title": "Making category management happen",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Executive endorsement and programme governance"
+      },
+      {
+       "no": "2",
+       "text": "Programme plan"
+      },
+      {
+       "no": "3",
+       "text": "Benefits measurement and tracking"
+      },
+      {
+       "no": "4",
+       "text": "Programme reporting and communications"
+      },
+      {
+       "no": "5",
+       "text": "Capability"
+      },
+      {
+       "no": "6",
+       "text": "E-enabling category management"
+      }
+     ]
     },
     {
      "code": "CICM-10",
      "title": "What the future holds",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Future implications for purchasing"
+      }
+     ]
     }
+   ],
+   "objectives": [
+    "Assure timely delivery of best-priced, best-quality materials",
+    "Find suitable suppliers and manage relationships",
+    "Solve sourcing bottlenecks and risks",
+    "Apply advanced cost techniques to reduce waste",
+    "Engage suppliers early to foster innovation"
    ]
   },
   {
@@ -5354,7 +6454,7 @@
     "url": "https://www.ipscmi.org/Other_Certifications/CAIPSCM/",
     "receivedFrom": "ipscmi.org (read by ProcXpert)",
     "received": "2026-12-15",
-    "note": "Module headings from the official page. Fees are not published unless stated."
+    "note": "Topics summarised from the official ipscmi.org course page, checked 2026-12-15. Fees are not published unless stated."
    },
    "facts": [
     "Purpose: Applying AI in procurement, inventory, transport, forecasting and risk, with hands-on practice.",
@@ -5366,33 +6466,193 @@
     {
      "code": "CAIPSCM-1",
      "title": "Foundations of AI in Procurement and SCM",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Defining artificial intelligence"
+      },
+      {
+       "no": "2",
+       "text": "Big data, algorithms, machine learning, NLP"
+      },
+      {
+       "no": "3",
+       "text": "Deep learning"
+      },
+      {
+       "no": "4",
+       "text": "Augmentation versus automation"
+      },
+      {
+       "no": "5",
+       "text": "Business case for AI in procurement and SCM"
+      }
+     ]
     },
     {
      "code": "CAIPSCM-2",
      "title": "The Automation of Work and the Future of Jobs",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "How AI will change jobs"
+      },
+      {
+       "no": "2",
+       "text": "Jobs likely to be automated and new jobs"
+      },
+      {
+       "no": "3",
+       "text": "Change management for AI adoption"
+      },
+      {
+       "no": "4",
+       "text": "Workforce planning and organisational readiness"
+      }
+     ]
     },
     {
      "code": "CAIPSCM-3",
      "title": "The Automation of Procurement",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Impact of AI on procurement"
+      },
+      {
+       "no": "2",
+       "text": "AI in performance management"
+      },
+      {
+       "no": "3",
+       "text": "Turning AI capabilities into procurement strategy"
+      }
+     ]
     },
     {
      "code": "CAIPSCM-4",
      "title": "Procurement Analytics and Data-Driven Decision Making",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Analytics in procurement, with case studies"
+      },
+      {
+       "no": "2",
+       "text": "Gathering and mining procurement data"
+      },
+      {
+       "no": "3",
+       "text": "Descriptive, predictive and prescriptive analysis"
+      },
+      {
+       "no": "4",
+       "text": "Procurement metrics and KPIs"
+      },
+      {
+       "no": "5",
+       "text": "AI for spend classification and vendor matching"
+      },
+      {
+       "no": "6",
+       "text": "AI for supplier and market data"
+      },
+      {
+       "no": "7",
+       "text": "AI for anomaly detection"
+      },
+      {
+       "no": "8",
+       "text": "AI for supplier risk management"
+      },
+      {
+       "no": "9",
+       "text": "AI for contract administration"
+      },
+      {
+       "no": "10",
+       "text": "AI procurement software and governance"
+      },
+      {
+       "no": "11",
+       "text": "Functions that will not be automated"
+      },
+      {
+       "no": "12",
+       "text": "Future of the procurement function"
+      }
+     ]
     },
     {
      "code": "CAIPSCM-5",
      "title": "Fundamentals of AI in Logistics and SCM",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Accurate inventory management"
+      },
+      {
+       "no": "2",
+       "text": "Smart warehouse handling"
+      },
+      {
+       "no": "3",
+       "text": "Workplace safety"
+      },
+      {
+       "no": "4",
+       "text": "Lower operational and transport costs"
+      },
+      {
+       "no": "5",
+       "text": "On-time delivery"
+      }
+     ]
     },
     {
      "code": "CAIPSCM-6",
      "title": "Impact of AI on Supply Chain Management and Capstone Concepts",
-     "los": []
+     "los": [
+      {
+       "no": "1",
+       "text": "Forecasting and planning"
+      },
+      {
+       "no": "2",
+       "text": "Warehousing and robotics"
+      },
+      {
+       "no": "3",
+       "text": "Route optimisation"
+      },
+      {
+       "no": "4",
+       "text": "Automation at all levels"
+      },
+      {
+       "no": "5",
+       "text": "Required AI skills"
+      },
+      {
+       "no": "6",
+       "text": "Capstone group project: an AI-enabled SCM concept"
+      }
+     ]
     }
+   ],
+   "objectives": [
+    "Find vulnerable sources and weak points in facilities and transport",
+    "Predict disruptions with data-driven analytics",
+    "Create AI-driven recommendations for high-risk areas",
+    "Improve supplier planning and long-term plan accuracy",
+    "Lower procurement costs and improve delivery reliability",
+    "Rank potential problems with machine learning and track the network on dashboards"
+   ],
+   "audience": [
+    "Mid-to-senior procurement, supply chain and operations managers",
+    "Professionals moving into AI-enabled roles",
+    "Supplier, inventory and logistics planners",
+    "Digital transformation leaders and consultants"
    ]
   },
   {
@@ -5407,7 +6667,7 @@
     "url": "https://www.ipscmi.org/Other_Certifications/COBAF_P/",
     "receivedFrom": "ipscmi.org (read by ProcXpert)",
     "received": "2026-12-15",
-    "note": "Module headings from the official page. Fees are not published unless stated."
+    "note": "Topics summarised from the official ipscmi.org course page, checked 2026-12-15. Fees are not published unless stated."
    },
    "facts": [
     "Purpose: Accounting and finance skills for managing purchasing operations internationally.",
@@ -5418,44 +6678,374 @@
    "modules": [
     {
      "code": "COBAF-P-1",
-     "title": "Introduction and Overview; Terms & Concepts",
-     "los": []
+     "title": "Lesson 1: Introduction and Overview",
+     "los": [
+      {
+       "no": "1",
+       "text": "Purpose of businesses"
+      },
+      {
+       "no": "2",
+       "text": "Role of employees"
+      },
+      {
+       "no": "3",
+       "text": "DuPont model"
+      },
+      {
+       "no": "4",
+       "text": "Measuring ROI"
+      }
+     ]
     },
     {
      "code": "COBAF-P-2",
-     "title": "Financial Reports; Posting to Ledgers",
-     "los": []
+     "title": "Lesson 2: Terms & Concepts",
+     "los": [
+      {
+       "no": "1",
+       "text": "12 essential glossary terms"
+      },
+      {
+       "no": "2",
+       "text": "Accrual accounting and profit timing"
+      },
+      {
+       "no": "3",
+       "text": "Profit versus cash"
+      },
+      {
+       "no": "4",
+       "text": "Depreciation"
+      },
+      {
+       "no": "5",
+       "text": "Mark-up and margin"
+      }
+     ]
     },
     {
      "code": "COBAF-P-3",
-     "title": "Cash Flow; Working Capital",
-     "los": []
+     "title": "Lesson 3: Financial Reports",
+     "los": [
+      {
+       "no": "1",
+       "text": "Costs and expenses"
+      },
+      {
+       "no": "2",
+       "text": "Absorption versus direct costing"
+      },
+      {
+       "no": "3",
+       "text": "Income statement and balance sheet"
+      },
+      {
+       "no": "4",
+       "text": "Efficiency from profits"
+      },
+      {
+       "no": "5",
+       "text": "Liquidity from the cash cycle"
+      }
+     ]
     },
     {
      "code": "COBAF-P-4",
-     "title": "Measuring Supplier Financials (tools & techniques; outcomes)",
-     "los": []
+     "title": "Lesson 4: Posting to Ledgers",
+     "los": [
+      {
+       "no": "1",
+       "text": "From decisions to reports"
+      },
+      {
+       "no": "2",
+       "text": "General ledger"
+      },
+      {
+       "no": "3",
+       "text": "Double-entry debits and credits"
+      },
+      {
+       "no": "4",
+       "text": "Transferring ledgers to reports"
+      }
+     ]
     },
     {
      "code": "COBAF-P-5",
-     "title": "Balanced Scorecard; Capital Budgeting",
-     "los": []
+     "title": "Lesson 5: Cash Flow",
+     "los": [
+      {
+       "no": "1",
+       "text": "Purpose of the cash flow statement"
+      },
+      {
+       "no": "2",
+       "text": "Constructing the statement"
+      },
+      {
+       "no": "3",
+       "text": "Decisions that move cash"
+      }
+     ]
     },
     {
      "code": "COBAF-P-6",
-     "title": "Cost Estimating; Cost Reduction; Cost Volume Profit Analysis",
-     "los": []
+     "title": "Lesson 6: Working Capital",
+     "los": [
+      {
+       "no": "1",
+       "text": "Measuring and monitoring working capital"
+      },
+      {
+       "no": "2",
+       "text": "Forecasting cash flow from improvements"
+      }
+     ]
     },
     {
      "code": "COBAF-P-7",
-     "title": "Price and Cost Analysis",
-     "los": []
+     "title": "Lesson 7: Measuring Supplier Financials: tools & techniques",
+     "los": [
+      {
+       "no": "1",
+       "text": "Common-size percentages"
+      },
+      {
+       "no": "2",
+       "text": "Index numbers"
+      },
+      {
+       "no": "3",
+       "text": "Financial ratios"
+      },
+      {
+       "no": "4",
+       "text": "Adjusting for inflation"
+      }
+     ]
     },
     {
      "code": "COBAF-P-8",
-     "title": "Make or Buy; Price Index Analysis; Total Landed Cost",
-     "los": []
+     "title": "Lesson 8: Measuring Supplier Financials: outcomes",
+     "los": [
+      {
+       "no": "1",
+       "text": "Profitability / efficiency"
+      },
+      {
+       "no": "2",
+       "text": "Financial health: liquidity and solvency"
+      },
+      {
+       "no": "3",
+       "text": "Market performance"
+      }
+     ]
+    },
+    {
+     "code": "COBAF-P-9",
+     "title": "Lesson 9: Balanced Scorecard",
+     "los": [
+      {
+       "no": "1",
+       "text": "Scorecards in results-driven environments"
+      },
+      {
+       "no": "2",
+       "text": "Aligning effort with strategy"
+      },
+      {
+       "no": "3",
+       "text": "Overcoming obstacles"
+      }
+     ]
+    },
+    {
+     "code": "COBAF-P-10",
+     "title": "Lesson 10: Capital Budgeting",
+     "los": [
+      {
+       "no": "1",
+       "text": "Inputs to capital budgeting"
+      },
+      {
+       "no": "2",
+       "text": "Time value of money"
+      },
+      {
+       "no": "3",
+       "text": "NPV, IRR and payback"
+      }
+     ]
+    },
+    {
+     "code": "COBAF-P-11",
+     "title": "Lesson 11: Cost Estimating",
+     "los": [
+      {
+       "no": "1",
+       "text": "Estimating factors"
+      },
+      {
+       "no": "2",
+       "text": "Dependent and independent variables"
+      },
+      {
+       "no": "3",
+       "text": "Preparing the CER equation"
+      }
+     ]
+    },
+    {
+     "code": "COBAF-P-12",
+     "title": "Lesson 12: Cost Reduction",
+     "los": [
+      {
+       "no": "1",
+       "text": "Bottom-up accounting"
+      },
+      {
+       "no": "2",
+       "text": "Hidden costs"
+      },
+      {
+       "no": "3",
+       "text": "Managing cost increases and unexpected costs"
+      }
+     ]
+    },
+    {
+     "code": "COBAF-P-13",
+     "title": "Lesson 13: Cost Volume Profit Analysis",
+     "los": [
+      {
+       "no": "1",
+       "text": "Types of cost"
+      },
+      {
+       "no": "2",
+       "text": "Algebraic and graphic cost analysis"
+      },
+      {
+       "no": "3",
+       "text": "Fixed cost element"
+      },
+      {
+       "no": "4",
+       "text": "Developing an estimating equation"
+      }
+     ]
+    },
+    {
+     "code": "COBAF-P-14",
+     "title": "Lesson 14: Price and Cost Analysis",
+     "los": [
+      {
+       "no": "1",
+       "text": "Primary cost estimating methods"
+      },
+      {
+       "no": "2",
+       "text": "GAO 12-step cost estimating process"
+      },
+      {
+       "no": "3",
+       "text": "Sources of cost estimate risk"
+      },
+      {
+       "no": "4",
+       "text": "Contract pricing strategies"
+      },
+      {
+       "no": "5",
+       "text": "Fixed-price, cost-reimbursement and hybrid arrangements"
+      },
+      {
+       "no": "6",
+       "text": "Cost and profit analysis tools"
+      }
+     ]
+    },
+    {
+     "code": "COBAF-P-15",
+     "title": "Lesson 15: Make or Buy",
+     "los": [
+      {
+       "no": "1",
+       "text": "Insourcing versus outsourcing"
+      },
+      {
+       "no": "2",
+       "text": "Decision process and triggers"
+      },
+      {
+       "no": "3",
+       "text": "Pros and cons"
+      },
+      {
+       "no": "4",
+       "text": "Transformational outsourcing"
+      }
+     ]
+    },
+    {
+     "code": "COBAF-P-16",
+     "title": "Lesson 16: Price Index Analysis",
+     "los": [
+      {
+       "no": "1",
+       "text": "Indexes relative to a base year"
+      },
+      {
+       "no": "2",
+       "text": "Inflation between periods"
+      },
+      {
+       "no": "3",
+       "text": "Price adjustments"
+      },
+      {
+       "no": "4",
+       "text": "Using indexes in negotiations"
+      }
+     ]
+    },
+    {
+     "code": "COBAF-P-17",
+     "title": "Lesson 17: Total Landed Cost",
+     "los": [
+      {
+       "no": "1",
+       "text": "Charges to consider"
+      },
+      {
+       "no": "2",
+       "text": "Unpacking Incoterms"
+      },
+      {
+       "no": "3",
+       "text": "Calculating CIF charges"
+      },
+      {
+       "no": "4",
+       "text": "Hedging strategies"
+      },
+      {
+       "no": "5",
+       "text": "Types of tariffs"
+      }
+     ]
     }
+   ],
+   "objectives": [
+    "Manage international purchasing operations with financial competence",
+    "Analyse supplier financial health",
+    "Use cost, price and landed-cost analysis in sourcing decisions"
+   ],
+   "audience": [
+    "Current and future purchasing managers (3+ years' experience and an associate degree or higher)"
    ]
   }
  ]
