@@ -434,5 +434,187 @@
   "result": "ok",
   "http": 200,
   "items": 57
+ },
+ {
+  "source": "scdive",
+  "at": "2026-12-15T06:46:50.297Z",
+  "result": "ok",
+  "http": 200,
+  "items": 10
+ },
+ {
+  "source": "dcvelocity",
+  "at": "2026-12-15T06:46:50.297Z",
+  "result": "ok",
+  "http": 200,
+  "items": 30
+ },
+ {
+  "source": "freightwaves",
+  "at": "2026-12-15T06:46:50.297Z",
+  "result": "ok",
+  "http": 200,
+  "items": 56
+ },
+ {
+  "source": "gnews-en",
+  "at": "2026-12-15T06:46:50.297Z",
+  "result": "ok",
+  "http": 200,
+  "items": 100
+ },
+ {
+  "source": "gnews-gcc",
+  "at": "2026-12-15T06:46:50.297Z",
+  "result": "ok",
+  "http": 200,
+  "items": 62
+ },
+ {
+  "source": "gnews-ar",
+  "at": "2026-12-15T06:46:50.297Z",
+  "result": "ok",
+  "http": 200,
+  "items": 58
+ },
+ {
+  "source": "scbrain",
+  "at": "2026-12-15T06:46:50.297Z",
+  "result": "ok",
+  "http": 200,
+  "items": 100
+ },
+ {
+  "source": "sdcexec",
+  "at": "2026-12-15T06:46:50.297Z",
+  "result": "ok",
+  "http": 200,
+  "items": 10
+ },
+ {
+  "source": "scmr",
+  "at": "2026-12-15T06:46:50.297Z",
+  "result": "error",
+  "http": 200,
+  "items": 0,
+  "error": "Feed parsed but contained no items"
+ },
+ {
+  "source": "scdigest",
+  "at": "2026-12-15T06:46:50.297Z",
+  "result": "error",
+  "http": 200,
+  "items": 0,
+  "error": "Feed parsed but contained no items"
+ },
+ {
+  "source": "scdigital",
+  "at": "2026-12-15T06:46:50.297Z",
+  "result": "error",
+  "http": 403,
+  "items": 0,
+  "error": "HTTP 403"
+ },
+ {
+  "source": "loadstar",
+  "at": "2026-12-15T06:46:50.297Z",
+  "result": "ok",
+  "http": 200,
+  "items": 10
+ },
+ {
+  "source": "allthingssc",
+  "at": "2026-12-15T06:46:50.297Z",
+  "result": "ok",
+  "http": 200,
+  "items": 10
+ },
+ {
+  "source": "scworld",
+  "at": "2026-12-15T06:46:50.297Z",
+  "result": "ok",
+  "http": 200,
+  "items": 10
+ },
+ {
+  "source": "mhd",
+  "at": "2026-12-15T06:46:50.297Z",
+  "result": "error",
+  "http": 403,
+  "items": 0,
+  "error": "HTTP 403"
+ },
+ {
+  "source": "scmdojo",
+  "at": "2026-12-15T06:46:50.297Z",
+  "result": "error",
+  "http": 403,
+  "items": 0,
+  "error": "HTTP 403"
+ },
+ {
+  "source": "scdive-proc",
+  "at": "2026-12-15T06:46:50.297Z",
+  "result": "ok",
+  "http": 200,
+  "items": 20
+ },
+ {
+  "source": "gnews-proc",
+  "at": "2026-12-15T06:46:50.297Z",
+  "result": "error",
+  "http": 429,
+  "items": 0,
+  "error": "HTTP 429"
+ },
+ {
+  "source": "gnews-ai",
+  "at": "2026-12-15T06:46:50.297Z",
+  "result": "ok",
+  "http": 200,
+  "items": 100
+ },
+ {
+  "source": "gnews-log",
+  "at": "2026-12-15T06:46:50.297Z",
+  "result": "ok",
+  "http": 200,
+  "items": 100
+ },
+ {
+  "source": "gnews-risk",
+  "at": "2026-12-15T06:46:50.297Z",
+  "result": "ok",
+  "http": 200,
+  "items": 100
+ },
+ {
+  "source": "gnews-sus",
+  "at": "2026-12-15T06:46:50.297Z",
+  "result": "ok",
+  "http": 200,
+  "items": 55
+ },
+ {
+  "source": "gnews-pubs",
+  "at": "2026-12-15T06:46:50.297Z",
+  "result": "error",
+  "http": 429,
+  "items": 0,
+  "error": "HTTP 429"
+ },
+ {
+  "source": "gnews-ar-log",
+  "at": "2026-12-15T06:46:50.297Z",
+  "result": "ok",
+  "http": 200,
+  "items": 100
+ },
+ {
+  "source": "gnews-ar-tend",
+  "at": "2026-12-15T06:46:50.297Z",
+  "result": "ok",
+  "http": 200,
+  "items": 100
  }
 ]
