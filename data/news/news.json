@@ -1,5 +1,415 @@
 [
  {
+  "id": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxNTHhkQmhhVEJIRGVBZS1HM3FvWEd5MjdVbDJINjRUSGlfSlhpQWJndWNqSUx2WHVOLV9jZi1XeGk0M2FVeDg1bUtIbU5HMDRLOE4waHhJeGpNbDA0eDBnVFdHQVF3YS1zS1R1cFUyVWx0eVhZQ3VKNy03U2pJNHZJQmJiZWY1NWVtZmZ2Z21kTUdiMzlKTkFGVXE4Ykp2ZldQMEhFQmdtTERxOWJvV09KdE5Ddi1admktWnpIWG9wWlptZWRFTmgyYnFoOVZzdE1GZnJvUzl4MUphODR6aFpscmo5OVJCaDVFamN4bzdVNy1XVFVrc2dIbTRkenRUbGdQRzNKeFM3bGVkMXFYSXhfdVpWN3FEbGdEc3dvalZFdEUweXpEb0lRVmdDX2k1SVpKakFyN21rLURiX2FKZm5Mb3hMMzJBdFBRRmxfRDNOdWstQUpGbGloaHBHbFBUbHhzUjdrc1N4UFA4d0hoY0daa19sdV9yeWh2ZklEeWtXTHUxcHExV251YlppUkM0QjBUUHd2Z1JxTktLa2k3eWszcEs5U05nZExCeUN6bDJReUJEc2FDX3dKSG9YZEt0dWFIcWZIM0pUT09QVGhyejB3a0pHcVY2cnozMW1LWUtSanR0YjNEUGJwcVI1VUVJYkRUUXhBUzBxdWk3eE1oN3lv0gH6A0FVX3lxTE1HX21RMUlIbGdMUlJCaE94MG44ZmZ5RlJja0lYN0tsRXRldkN6ZEs2UGw0OHNvSDBkUXNrdk5nRHJlQWZ4T2poYzFzdnktSGlJSG5lcGZWMXFVcHRjdF9GRFFsX0FycGtCU21laUVIWl94X2hhOVNSNEpPTTJ5QzNBdWlpWU16eGNmcG85b0U2dDh6OWtCT2NRZ3FMaXNxU2RLdlVLQ09kaDdmTUtpcTJlQ3g4TlRBVFlBbTk4NVF5RURqaGZJbWpFUklPU2p5YTY0NGh0MVN3ZHhENWwtVWtjaFhxTGVqWm5wV1VVLWZVcExiQkNTRTV6aEJWUGZkTnctdEFGVFNhTFJzbjFwdlZhRXpqaXppSlNVZnNXa2lvdzZobUo0MGRjdG9BSkE2d3hfRThxY0trY1VBVmtwNE5nWTg5YTdLYjVsTmNjLUtwUVBraG5VZlJHTFBxMHM5clNKMXI3OVRWaXFEOWZ5c3JZUzlqMFJaenpFazFsbHQxMWY4UzBpSUI3RE1KMHFtR3FDVFJPSlRXclI5OTRGaWZjYk1Va3p2U3hlMVRlUkpZZTQ1R25Oc0RCNTFSRWEtalE5YmZUaWhxTTY1empaLUg2dk84Qkx1S0otQjN2NzIwMy1rTjRGT2htSzY4X3B5QnRud3NmTnBGaF9B?oc=5",
+  "title": "أشرف سنجر: دمج إفريقيا فى سلاسل الإمداد العالمية ضرورة لتحقيق العدالة الاقتصادية",
+  "link": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxNTHhkQmhhVEJIRGVBZS1HM3FvWEd5MjdVbDJINjRUSGlfSlhpQWJndWNqSUx2WHVOLV9jZi1XeGk0M2FVeDg1bUtIbU5HMDRLOE4waHhJeGpNbDA0eDBnVFdHQVF3YS1zS1R1cFUyVWx0eVhZQ3VKNy03U2pJNHZJQmJiZWY1NWVtZmZ2Z21kTUdiMzlKTkFGVXE4Ykp2ZldQMEhFQmdtTERxOWJvV09KdE5Ddi1admktWnpIWG9wWlptZWRFTmgyYnFoOVZzdE1GZnJvUzl4MUphODR6aFpscmo5OVJCaDVFamN4bzdVNy1XVFVrc2dIbTRkenRUbGdQRzNKeFM3bGVkMXFYSXhfdVpWN3FEbGdEc3dvalZFdEUweXpEb0lRVmdDX2k1SVpKakFyN21rLURiX2FKZm5Mb3hMMzJBdFBRRmxfRDNOdWstQUpGbGloaHBHbFBUbHhzUjdrc1N4UFA4d0hoY0daa19sdV9yeWh2ZklEeWtXTHUxcHExV251YlppUkM0QjBUUHd2Z1JxTktLa2k3eWszcEs5U05nZExCeUN6bDJReUJEc2FDX3dKSG9YZEt0dWFIcWZIM0pUT09QVGhyejB3a0pHcVY2cnozMW1LWUtSanR0YjNEUGJwcVI1VUVJYkRUUXhBUzBxdWk3eE1oN3lv0gH6A0FVX3lxTE1HX21RMUlIbGdMUlJCaE94MG44ZmZ5RlJja0lYN0tsRXRldkN6ZEs2UGw0OHNvSDBkUXNrdk5nRHJlQWZ4T2poYzFzdnktSGlJSG5lcGZWMXFVcHRjdF9GRFFsX0FycGtCU21laUVIWl94X2hhOVNSNEpPTTJ5QzNBdWlpWU16eGNmcG85b0U2dDh6OWtCT2NRZ3FMaXNxU2RLdlVLQ09kaDdmTUtpcTJlQ3g4TlRBVFlBbTk4NVF5RURqaGZJbWpFUklPU2p5YTY0NGh0MVN3ZHhENWwtVWtjaFhxTGVqWm5wV1VVLWZVcExiQkNTRTV6aEJWUGZkTnctdEFGVFNhTFJzbjFwdlZhRXpqaXppSlNVZnNXa2lvdzZobUo0MGRjdG9BSkE2d3hfRThxY0trY1VBVmtwNE5nWTg5YTdLYjVsTmNjLUtwUVBraG5VZlJHTFBxMHM5clNKMXI3OVRWaXFEOWZ5c3JZUzlqMFJaenpFazFsbHQxMWY4UzBpSUI3RE1KMHFtR3FDVFJPSlRXclI5OTRGaWZjYk1Va3p2U3hlMVRlUkpZZTQ1R25Oc0RCNTFSRWEtalE5YmZUaWhxTTY1empaLUg2dk84Qkx1S0otQjN2NzIwMy1rTjRGT2htSzY4X3B5QnRud3NmTnBGaF9B?oc=5",
+  "publisher": "اليوم السابع",
+  "source": "gnews-ar",
+  "lang": "ar",
+  "published": "2026-12-15T14:17:00.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSkZCMkF5TDdLUU82ckVuRkdpdXlycFo5RTNkb0dxUEIwd1V6NlJCRkhicGxrRnZHUFNCb1N5dGlYR0FHUEh1Ymt4ZDZYQ1RTbmJIMVJfM2dKdi00U0V1a01rc0xiQTdaMkNLSUxZSFcwNkoyczhuSDZ5clJWUXcwNzBZZE9KQndYdVp3aE1HZlpDVUlDWWFhTEF1M3VXNWRBS1VR?oc=5",
+  "title": "Saudi ports see record month for transit container handling",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSkZCMkF5TDdLUU82ckVuRkdpdXlycFo5RTNkb0dxUEIwd1V6NlJCRkhicGxrRnZHUFNCb1N5dGlYR0FHUEh1Ymt4ZDZYQ1RTbmJIMVJfM2dKdi00U0V1a01rc0xiQTdaMkNLSUxZSFcwNkoyczhuSDZ5clJWUXcwNzBZZE9KQndYdVp3aE1HZlpDVUlDWWFhTEF1M3VXNWRBS1VR?oc=5",
+  "publisher": "Arab News",
+  "source": "gnews-gcc",
+  "lang": "en",
+  "published": "2026-12-15T14:09:12.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYVpqWFFPTVpJbFdTalJuSFdrMTNOR1JZS19CY3E0cWlLYWxyNkZqdHRIeDdGN1dFamNhSzAzQlZacW5kVGdINUJ0TkdBenpIazhPdjJ4RG5MNENwb2VibDlMUGZtWEV4V3dNSHZSZWtGQTF3elE0WmVDQldMSVBzVUFiTldNcUZ5aEo2cjVHdFo4aWZsdThKb01ybWFRazVPUTY3YVVWenJ4NURxVHc?oc=5",
+  "title": "Procurement Software: AI Agents Drive US$30bn Market by 2036",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYVpqWFFPTVpJbFdTalJuSFdrMTNOR1JZS19CY3E0cWlLYWxyNkZqdHRIeDdGN1dFamNhSzAzQlZacW5kVGdINUJ0TkdBenpIazhPdjJ4RG5MNENwb2VibDlMUGZtWEV4V3dNSHZSZWtGQTF3elE0WmVDQldMSVBzVUFiTldNcUZ5aEo2cjVHdFo4aWZsdThKb01ybWFRazVPUTY3YVVWenJ4NURxVHc?oc=5",
+  "publisher": "Procurement Magazine",
+  "source": "gnews-en",
+  "lang": "en",
+  "published": "2026-12-15T14:08:47.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRlI2bUM2UEFGcTJELV9SbUpvVUVNOVp4b0hDYzZ0eTFYOEVOT2J5VVRUMDNMXzRLZXkwYmdnSDlIQUFtQnJHWGwzaTJuQnJldlBBNUMtdnJGazBoRkVPbVJST1JvTFJzVXlIM2hhZjA5anNjUl9RanV5dko1MEt1OVZuZDRXd3kxdGNDcGRnTTFpN25JOXNOb2Y1bXJzX0Vnd0tMZzhuMW5XeXM4RlFJRHM3TXNJdw?oc=5",
+  "title": "Brussels Airport bucks the trend with cargo volumes on the rise",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRlI2bUM2UEFGcTJELV9SbUpvVUVNOVp4b0hDYzZ0eTFYOEVOT2J5VVRUMDNMXzRLZXkwYmdnSDlIQUFtQnJHWGwzaTJuQnJldlBBNUMtdnJGazBoRkVPbVJST1JvTFJzVXlIM2hhZjA5anNjUl9RanV5dko1MEt1OVZuZDRXd3kxdGNDcGRnTTFpN25JOXNOb2Y1bXJzX0Vnd0tMZzhuMW5XeXM4RlFJRHM3TXNJdw?oc=5",
+  "publisher": "Air Cargo News",
+  "source": "gnews-log",
+  "lang": "en",
+  "published": "2026-12-15T14:02:29.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNy01RnFNNk12eC1ON1BHRFZSX19vQWZsSlAxbkJTQUFBdFZFRHNvY3F6TVFzT1pZbVVfRl96UnFwZkQzYU5NUnl4UkR2MlpKNkxNUlJvMDd1Y0NIaFlZQ3BGQjJzcVd6aVRySVFxckpocXZJS2FCZEhFeXRIOS1WTTFuTVlmYXNZZ1RjMy05NEN5bmVhSmx5dWhyal9GMTloUGxCU0pIaFdUSWZXVUVxWDYtOGNWZC1yOVJfWFVQWXJ0Z0pVRnJoOHR4YVVNbHBOX3dRWWUyU04tR3JXYXgxcTAwMmg?oc=5",
+  "title": "Gartner Says Rising Geopolitical Risks Threaten Long-Term Warehouse Robotics Investments",
+  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNy01RnFNNk12eC1ON1BHRFZSX19vQWZsSlAxbkJTQUFBdFZFRHNvY3F6TVFzT1pZbVVfRl96UnFwZkQzYU5NUnl4UkR2MlpKNkxNUlJvMDd1Y0NIaFlZQ3BGQjJzcVd6aVRySVFxckpocXZJS2FCZEhFeXRIOS1WTTFuTVlmYXNZZ1RjMy05NEN5bmVhSmx5dWhyal9GMTloUGxCU0pIaFdUSWZXVUVxWDYtOGNWZC1yOVJfWFVQWXJ0Z0pVRnJoOHR4YVVNbHBOX3dRWWUyU04tR3JXYXgxcTAwMmg?oc=5",
+  "publisher": "Gartner",
+  "source": "gnews-pubs",
+  "lang": "en",
+  "published": "2026-12-15T14:02:06.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPYWp1NnU2eTg4UGhLS2pnOU11RGtabjA5NjRxXzlBOXlwZFRsNWVQdkZ3YTlqNHpHc2g4aW9VSEw1T1hWNjhHeGNybmg3MGpFMFhzNXBqTzFQOWc5UlZuRmRDRmFNNXZiTTkwckpVOFRHbmg0eTFtWGhPRWdKejRuaHFUZnVKa1g2ZkhkR0h0UWhFcUw5SkxnQmVIMzM5OC15WTgwLXpSZjU0T2tvaFhYbWhGZjJiTG8wWU5LVll6UDJ0b3FIOVBwa21GNEN5alc0Nlo4anR5WjhzbTFNb00wN1RLWDhyRFU0M2tZQVhzZw?oc=5",
+  "title": "AI Demand, Accelerating Obsolescence and Supply Chain Pressures to Shape Component Availability in 2027",
+  "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPYWp1NnU2eTg4UGhLS2pnOU11RGtabjA5NjRxXzlBOXlwZFRsNWVQdkZ3YTlqNHpHc2g4aW9VSEw1T1hWNjhHeGNybmg3MGpFMFhzNXBqTzFQOWc5UlZuRmRDRmFNNXZiTTkwckpVOFRHbmg0eTFtWGhPRWdKejRuaHFUZnVKa1g2ZkhkR0h0UWhFcUw5SkxnQmVIMzM5OC15WTgwLXpSZjU0T2tvaFhYbWhGZjJiTG8wWU5LVll6UDJ0b3FIOVBwa21GNEN5alc0Nlo4anR5WjhzbTFNb00wN1RLWDhyRFU0M2tZQVhzZw?oc=5",
+  "publisher": "PR Newswire",
+  "source": "gnews-ai",
+  "lang": "en",
+  "published": "2026-12-15T14:02:00.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOE9KX1VZS1R1eDhoVXJnRmhpTGppSU1tUG11VVFWY3VCZUFPbG9WcHR1ajBwUEcxWFc0VHFCOUF3eFgxZ1doNG9FazVIalRURmtsT29LQWRxWERMYWVQcDcyQ29KZExSSWxmXzdEd3hLU09RVTVuM19tX3hHakNRY2Z3RlpjQWlGd3RvOVliZ2pnUm55b3ZmclRNQ0Q?oc=5",
+  "title": "Every Time You Move Sourcing, A Tariff Follows",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOE9KX1VZS1R1eDhoVXJnRmhpTGppSU1tUG11VVFWY3VCZUFPbG9WcHR1ajBwUEcxWFc0VHFCOUF3eFgxZ1doNG9FazVIalRURmtsT29LQWRxWERMYWVQcDcyQ29KZExSSWxmXzdEd3hLU09RVTVuM19tX3hHakNRY2Z3RlpjQWlGd3RvOVliZ2pnUm55b3ZmclRNQ0Q?oc=5",
+  "publisher": "Forbes",
+  "source": "gnews-en",
+  "lang": "en",
+  "published": "2026-12-15T14:00:00.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9WcmNrWUZLNXI5WHN1UHQyQTdEMDU4UU1WQnZNeHJFTlJOdDY0MkF3RzFuVWwtNThiRUk0?oc=5",
+  "title": "إعادة طرح مناقصة التدقيق الجنائي في بواخر الكهرباء العام المقبل | نداء الوطن",
+  "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9WcmNrWUZLNXI5WHN1UHQyQTdEMDU4UU1WQnZNeHJFTlJOdDY0MkF3RzFuVWwtNThiRUk0?oc=5",
+  "publisher": "Howl.Link",
+  "source": "gnews-ar-tend",
+  "lang": "ar",
+  "published": "2026-12-15T13:59:23.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVFhxTXBTd3RNV3NHVzJpUGtjQldlU0plOWhsVWRJYlRsdW5TMUVGakVFNTk1NUxzMjR0NHIzS25pSFNsMUN2OVNnUFo5YWFUZkl3aTNXLWJPMHNzdjRRYmpvU0VvUUpSRHVrbldrcmc1bUdyMFVRVkw1LTl6NW1fbndlQ3pWemRYOTAxN1JTakxzMjBJT3p5dGliR3YwcVFRMUFoT1ZQQWFmXzFrZnlYc2hzWTJaSmNhYi1iQUp2OEtTOVZXTU15b1h6S2F5LU84MlREUFQtTjF0NjBlWnFzcGcwdW5WR2NTUTdKOW1pSmhXODA?oc=5",
+  "title": "Synertrade Named Among the World's 100 Pioneering Procurement Technology Solutions in the 2027 ProcureTech100",
+  "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVFhxTXBTd3RNV3NHVzJpUGtjQldlU0plOWhsVWRJYlRsdW5TMUVGakVFNTk1NUxzMjR0NHIzS25pSFNsMUN2OVNnUFo5YWFUZkl3aTNXLWJPMHNzdjRRYmpvU0VvUUpSRHVrbldrcmc1bUdyMFVRVkw1LTl6NW1fbndlQ3pWemRYOTAxN1JTakxzMjBJT3p5dGliR3YwcVFRMUFoT1ZQQWFmXzFrZnlYc2hzWTJaSmNhYi1iQUp2OEtTOVZXTU15b1h6S2F5LU84MlREUFQtTjF0NjBlWnFzcGcwdW5WR2NTUTdKOW1pSmhXODA?oc=5",
+  "publisher": "Milwaukee Journal Sentinel",
+  "source": "gnews-proc",
+  "lang": "en",
+  "published": "2026-12-15T13:49:04.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAzbkg1SloxQVN4NFBrbzVZTjdfQ194cTU2T3RVWUx0Y05pc2gxWC1IUVh3X05FdS1NZ1ZLNkVhTFkzR1I1T0Y0YkRvT21IS2g0NlA4?oc=5",
+  "title": "إعادة مناقصة التدقيق الجنائي في بواخر الكهرباء",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAzbkg1SloxQVN4NFBrbzVZTjdfQ194cTU2T3RVWUx0Y05pc2gxWC1IUVh3X05FdS1NZ1ZLNkVhTFkzR1I1T0Y0YkRvT21IS2g0NlA4?oc=5",
+  "publisher": "شبكة تواصل الإخبارية",
+  "source": "gnews-ar-tend",
+  "lang": "ar",
+  "published": "2026-12-15T13:48:15.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rZWxrZG9CTUNGYW1Bd09NZ3Y2R0dEZWZ1M0Z1bXJhYmMxQzNzNXgyVzNHa2F1ZEFWVHVYV0JKaTgzTkkwdVpEOG1rX3lGUXlRQlFZSHhsME1BOTN4eXZ1N3FpZHZpU0hRekxYVEJ2bkVrSlpkY2dCX1I2QXNOYVU?oc=5",
+  "title": "مدينة هو تشي منه تعمل على تطوير منظومة لوجستية متكاملة.",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rZWxrZG9CTUNGYW1Bd09NZ3Y2R0dEZWZ1M0Z1bXJhYmMxQzNzNXgyVzNHa2F1ZEFWVHVYV0JKaTgzTkkwdVpEOG1rX3lGUXlRQlFZSHhsME1BOTN4eXZ1N3FpZHZpU0hRekxYVEJ2bkVrSlpkY2dCX1I2QXNOYVU?oc=5",
+  "publisher": "Vietnam.vn",
+  "source": "gnews-ar-log",
+  "lang": "ar",
+  "published": "2026-12-15T13:43:13.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMiwwRBVV95cUxPS00tYmRWZy1MOVBxTzNFVGR3M205eHVWQmhNWkJRN0hqenQ1WDlWaFRmQXpBMUxPM3BadFp1WEJpNTgzS0Z4c0RCNVo3WmVtaHpZcENJTTVZVzVkbHBUemVEenhmTFJkUWtzbEVHdzdfNFEteWZYc2NpSmE0ZWJzNHFqUkZnNDlmU09iUFo1UlVhMVhvcU0zc2ZNaEtkVFM0SExkUGhnU21HUTl3U2lqM0YwdHNsN01tUmFXMGstaDN2VU05S0ZDOVRYY1c2QkhwMktTeldpazBMOWhibVNuN3FBa3hwYVJhb1hjV3lGc1hyUkNNQXNsVmVBakxSaHVGanc3bVpWWi1pWW1xajRrckIwTjFNc0dCZFVUM2Y1TTFuZV9MZmM1eWRaWmtIZ2xhUFdLaGZtaUxDdWl5U3NfNEtqdGxwNkNURVE4V1Ywcy1FYm9NeGM0V0RYSWdOVUpmaEdKRjBmV2xMZEY3QUkzak1ub3hsV1hNLTBvZmRDRGhqSmtfX0ozaHNDbjdCQm1yZl9DbmtKX09IZ3VDcFlvZjhHWjJwXzNPTDRNUC1iVEswZjBTYVpMdVB4RVJnNE11bURmckpRSXBPYjU3OFYwQ2hYNFdPTGxmbXNSaVY3QXNrQ2lwaGJmTXBhOFdCd0M0VjVVOXk5WURPWFBVRnBnaDNMX2ozUmpma1pxdERBUXJ0cC1RSHItNi03WUM0b3kxcEhGR0lub083a1oyMklnMGsxNnRKN2JoRjlFNGRrMFlSckk?oc=5",
+  "title": "رئيس قناة السويس: القناة ركيزة أساسية لاستقرار سلاسل الإمداد العالمية",
+  "link": "https://news.google.com/rss/articles/CBMiwwRBVV95cUxPS00tYmRWZy1MOVBxTzNFVGR3M205eHVWQmhNWkJRN0hqenQ1WDlWaFRmQXpBMUxPM3BadFp1WEJpNTgzS0Z4c0RCNVo3WmVtaHpZcENJTTVZVzVkbHBUemVEenhmTFJkUWtzbEVHdzdfNFEteWZYc2NpSmE0ZWJzNHFqUkZnNDlmU09iUFo1UlVhMVhvcU0zc2ZNaEtkVFM0SExkUGhnU21HUTl3U2lqM0YwdHNsN01tUmFXMGstaDN2VU05S0ZDOVRYY1c2QkhwMktTeldpazBMOWhibVNuN3FBa3hwYVJhb1hjV3lGc1hyUkNNQXNsVmVBakxSaHVGanc3bVpWWi1pWW1xajRrckIwTjFNc0dCZFVUM2Y1TTFuZV9MZmM1eWRaWmtIZ2xhUFdLaGZtaUxDdWl5U3NfNEtqdGxwNkNURVE4V1Ywcy1FYm9NeGM0V0RYSWdOVUpmaEdKRjBmV2xMZEY3QUkzak1ub3hsV1hNLTBvZmRDRGhqSmtfX0ozaHNDbjdCQm1yZl9DbmtKX09IZ3VDcFlvZjhHWjJwXzNPTDRNUC1iVEswZjBTYVpMdVB4RVJnNE11bURmckpRSXBPYjU3OFYwQ2hYNFdPTGxmbXNSaVY3QXNrQ2lwaGJmTXBhOFdCd0M0VjVVOXk5WURPWFBVRnBnaDNMX2ozUmpma1pxdERBUXJ0cC1RSHItNi03WUM0b3kxcEhGR0lub083a1oyMklnMGsxNnRKN2JoRjlFNGRrMFlSckk?oc=5",
+  "publisher": "الهيئة الوطنية للإعلام",
+  "source": "gnews-ar",
+  "lang": "ar",
+  "published": "2026-12-15T13:41:00.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcnVNMy1fblo1d0JqMFlQNFlVRVZUenlITnhVdWF4ZE54VzhLWW5oaWlCeFJWeG5RNndHNUhJQ0hSeW1wZDEtdXduRWZtNTd2MnJ1YWlJMk54VEdiYzd4MzM4QzdaMEZ3X2tWQkpQODZtSjFBQXctYkVJSndoZk5sV1pQOA?oc=5",
+  "title": "Vietnam and India dodge 35% and 25% Trump tariffs by pledging billions for Boeing jets, U.S. chips, and defense gear",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcnVNMy1fblo1d0JqMFlQNFlVRVZUenlITnhVdWF4ZE54VzhLWW5oaWlCeFJWeG5RNndHNUhJQ0hSeW1wZDEtdXduRWZtNTd2MnJ1YWlJMk54VEdiYzd4MzM4QzdaMEZ3X2tWQkpQODZtSjFBQXctYkVJSndoZk5sV1pQOA?oc=5",
+  "publisher": "Fortune",
+  "source": "gnews-risk",
+  "lang": "en",
+  "published": "2026-12-15T13:35:00.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbTY5NEM0ODdIeG1JN284aGlQVkhLREVTOFhhUk0xODN1ZElhRXJFazFVV2pfcWtKdW1SWjktV3IyWHFNWlBlaVBfLTNKalg4eU9nMEFLNlVEOHpabDhRcThFY0RZN3lsOEx4NGUtbzJKMWtCREVEN3ppUXp3WU5ac3E1WTFpU0YzMWxyS01vQTB2ekwz?oc=5",
+  "title": "Supply Chain 2027: From AI Pilots to Planning That Decides",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbTY5NEM0ODdIeG1JN284aGlQVkhLREVTOFhhUk0xODN1ZElhRXJFazFVV2pfcWtKdW1SWjktV3IyWHFNWlBlaVBfLTNKalg4eU9nMEFLNlVEOHpabDhRcThFY0RZN3lsOEx4NGUtbzJKMWtCREVEN3ppUXp3WU5ac3E1WTFpU0YzMWxyS01vQTB2ekwz?oc=5",
+  "publisher": "Mexico Business News",
+  "source": "gnews-en",
+  "lang": "en",
+  "published": "2026-12-15T13:30:00.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLTFrc2haNG1yWkhFSzJzYzFCaVBpMmRZNU96aks4Q0ZYNmwzaHJFT1hCM1ZPd195MkI4dXZPS3c3cWQtU2d1cnBiMk1hQTkzZXJFaWFRVHpNYkViaWtSQ2FFVjVWVGNQSmFNMnhwQUNmNHBNaE90ZExkZDJOYll1b2Zzc2VzeXVlVTBIeXM5M0ptcWtkcFBKODZmdUQ5WHFONDNIMWZnQ2tJTnM1UkhsQ195X09TeGFueVE?oc=5",
+  "title": "Manhattan Associates Survey Finds Limited Supply Chain AI Use",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLTFrc2haNG1yWkhFSzJzYzFCaVBpMmRZNU96aks4Q0ZYNmwzaHJFT1hCM1ZPd195MkI4dXZPS3c3cWQtU2d1cnBiMk1hQTkzZXJFaWFRVHpNYkViaWtSQ2FFVjVWVGNQSmFNMnhwQUNmNHBNaE90ZExkZDJOYll1b2Zzc2VzeXVlVTBIeXM5M0ptcWtkcFBKODZmdUQ5WHFONDNIMWZnQ2tJTnM1UkhsQ195X09TeGFueVE?oc=5",
+  "publisher": "StockTitan",
+  "source": "gnews-ai",
+  "lang": "en",
+  "published": "2026-12-15T13:30:00.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
+  "id": "https://theloadstar.com/premier-alliance-unveils-2027-network-while-gemini-teases-changes/",
+  "title": "Premier Alliance unveils 2027 network, while Gemini teases changes",
+  "link": "https://theloadstar.com/premier-alliance-unveils-2027-network-while-gemini-teases-changes/",
+  "publisher": "The Loadstar",
+  "source": "loadstar",
+  "lang": "en",
+  "published": "2026-12-15T13:25:27.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPLVBMT2V4NXFOZWs2NkNuclFIOHpQdEVuTFc2ZDlhcDRoMzBtcjJwTS04Vk1oNkJpVkJSYnE3S0F1NFp5SVRPbmFpUWdidzB0MzFzNFkwdVQ2a3F0MTlkOXhhSkRQdDRBYk1ZeHRQLXoya0s1Z0NtQnEzWDU1ekJ5a09haDlQT0pDbUhsd0ExRjNRTE9GWjFfeHB6aldWQVl5MHF1ejVPV1hNVVB5X2VHbm1IYkFHaTg3WlUyaVJHendFTG8wNHNUVXN1eG56aXVTMjQyVzdxOTdpNkpEeklRUDlKUjQxNUdXS0RTN05sSXRsMzlaV0dBenAyOWJVZw?oc=5",
+  "title": "Quantinuum Announces Strategic Investment in Monarch Quantum to Strengthen U.S. Supply Chain for Utility-Scale Quantum Computing",
+  "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPLVBMT2V4NXFOZWs2NkNuclFIOHpQdEVuTFc2ZDlhcDRoMzBtcjJwTS04Vk1oNkJpVkJSYnE3S0F1NFp5SVRPbmFpUWdidzB0MzFzNFkwdVQ2a3F0MTlkOXhhSkRQdDRBYk1ZeHRQLXoya0s1Z0NtQnEzWDU1ekJ5a09haDlQT0pDbUhsd0ExRjNRTE9GWjFfeHB6aldWQVl5MHF1ejVPV1hNVVB5X2VHbm1IYkFHaTg3WlUyaVJHendFTG8wNHNUVXN1eG56aXVTMjQyVzdxOTdpNkpEeklRUDlKUjQxNUdXS0RTN05sSXRsMzlaV0dBenAyOWJVZw?oc=5",
+  "publisher": "Quantinuum.com",
+  "source": "gnews-en",
+  "lang": "en",
+  "published": "2026-12-15T13:08:22.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
+  "id": "https://theloadstar.com/call-for-rules-on-charges-as-australian-stevedores-rake-in-record-profits/",
+  "title": "Call for rules on charges as Australian stevedores rake in record profits",
+  "link": "https://theloadstar.com/call-for-rules-on-charges-as-australian-stevedores-rake-in-record-profits/",
+  "publisher": "The Loadstar",
+  "source": "loadstar",
+  "lang": "en",
+  "published": "2026-12-15T13:04:10.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNT1VRanFWS2RTb0NVdExlWFRKSXdJWjNNNlRuQTFMY2xtWkpJd1VDWkVmR3RfVUVIQ3FkWGNxUnczY3NxMFZCWU1hZm9iOHdLelBYaE5POGpWYlBnZTBGcXB5bVNROTlOcVdwWkNGbWpCS2lNU2ZCdmJkb0Y2bjMxMk9aa1p2M016QjRnMmlySFlMZzBtRzkwU0UxZEllajJyZmk5bEhBbW0tMnZYVVQ4MkVwWQ?oc=5",
+  "title": "GAC China boosts volumes on Beijing-Casablanca Royal Air Maroc service",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNT1VRanFWS2RTb0NVdExlWFRKSXdJWjNNNlRuQTFMY2xtWkpJd1VDWkVmR3RfVUVIQ3FkWGNxUnczY3NxMFZCWU1hZm9iOHdLelBYaE5POGpWYlBnZTBGcXB5bVNROTlOcVdwWkNGbWpCS2lNU2ZCdmJkb0Y2bjMxMk9aa1p2M016QjRnMmlySFlMZzBtRzkwU0UxZEllajJyZmk5bEhBbW0tMnZYVVQ4MkVwWQ?oc=5",
+  "publisher": "Air Cargo News",
+  "source": "gnews-log",
+  "lang": "en",
+  "published": "2026-12-15T13:02:12.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOR1FueGFZcnFyWXl1NklRNno4dDNUWU1Fdk1CeEF2MUNMUW5oV3lRejVzb2w2Uk1ONzcyVTBaWHVsU1FLWDg4N0hqWlM5QlJvNENtX3pDM0QxUU5KRGRTQTdHcy1tS2JGUWJaRjcxYnhDOVJvTk9sRGdsc3FPbHpaQVVMMWc4TWY3bkczTXltd1JXTzRvSG04TVNqOWJBU3dqS1pYaVZNQ3ZmWmNaSnZKeXpzNGN5cF80MHJ3?oc=5",
+  "title": "MEKO improves its sustainability rating with EcoVadis",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOR1FueGFZcnFyWXl1NklRNno4dDNUWU1Fdk1CeEF2MUNMUW5oV3lRejVzb2w2Uk1ONzcyVTBaWHVsU1FLWDg4N0hqWlM5QlJvNENtX3pDM0QxUU5KRGRTQTdHcy1tS2JGUWJaRjcxYnhDOVJvTk9sRGdsc3FPbHpaQVVMMWc4TWY3bkczTXltd1JXTzRvSG04TVNqOWJBU3dqS1pYaVZNQ3ZmWmNaSnZKeXpzNGN5cF80MHJ3?oc=5",
+  "publisher": "TradingView",
+  "source": "gnews-sus",
+  "lang": "en",
+  "published": "2026-12-15T13:00:00.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWlFsUndMbTlvd1RCclVBVTBTaHBxMjZrNWpCSVBKMHdTTHdvR1VUa0RFa2x6Qk5PLU51M3M1RERmZzJnblpUaGk2Wlc4Mjd4dVJkWG0waVJoaGhWM2tjaHFDQkxHZkJQNkI4T2RLX0tlX1QzZkc4cHdVcHhuUENWWGJhRnpVZUFOak43MVBKNF90d0NyaUlwY25FNW9IbFZ2dHpTcXVHcWxfQdIBrwFBVV95cUxOblI2WjlRZEF0cnVoT1BjM3k4c0VRVTdnV2JoWWV1U1dveldRVEluR2JOX2NSYkhTWnNMcEp3VVppUGFUZG9jYjhnZlhSemMxUVZlNzN5TWV0cEJYLTlSSzByZ1dBY3EwVGg3TUk5Si02T3FISWtZVTlTSUQ1SzA3OVRqaXVmVmhzUDdmT2ExNC1EZTdpZzJlZGp0dThQLXBuU3U1cVdMRlRiUm54b2Jn?oc=5",
+  "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWlFsUndMbTlvd1RCclVBVTBTaHBxMjZrNWpCSVBKMHdTTHdvR1VUa0RFa2x6Qk5PLU51M3M1RERmZzJnblpUaGk2Wlc4Mjd4dVJkWG0waVJoaGhWM2tjaHFDQkxHZkJQNkI4T2RLX0tlX1QzZkc4cHdVcHhuUENWWGJhRnpVZUFOak43MVBKNF90d0NyaUlwY25FNW9IbFZ2dHpTcXVHcWxfQdIBrwFBVV95cUxOblI2WjlRZEF0cnVoT1BjM3k4c0VRVTdnV2JoWWV1U1dveldRVEluR2JOX2NSYkhTWnNMcEp3VVppUGFUZG9jYjhnZlhSemMxUVZlNzN5TWV0cEJYLTlSSzByZ1dBY3EwVGg3TUk5Si02T3FISWtZVTlTSUQ1SzA3OVRqaXVmVmhzUDdmT2ExNC1EZTdpZzJlZGp0dThQLXBuU3U1cVdMRlRiUm54b2Jn?oc=5",
+  "publisher": "SecurityWeek",
+  "source": "gnews-en",
+  "lang": "en",
+  "published": "2026-12-15T12:54:33.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAtNkRCOHlZU1lLcWFxQU5rUzNTZnlrM2M5dk9RWU53YkZGME1zaXJkV2llVVJ0dGtqN3dESkJzdzNZTWRXdkducHpBSDhPWHc?oc=5",
+  "title": "فنادق في دبي تفتح أسواقاً جديدة أمام المنتجات الوطنية",
+  "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAtNkRCOHlZU1lLcWFxQU5rUzNTZnlrM2M5dk9RWU53YkZGME1zaXJkV2llVVJ0dGtqN3dESkJzdzNZTWRXdkducHpBSDhPWHc?oc=5",
+  "publisher": "البيان",
+  "source": "gnews-ar",
+  "lang": "ar",
+  "published": "2026-12-15T12:47:00.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMW10M3R2RGZ1dFYxNU1YWEFMbHdNZnVOY3VkMlc3b1RLcXZHNEZqUGdHVE5CRnRqRXB6SXg4MEZHeTZrZWROZWpFSzE2MDFvbnZ4Y2tqbG5kbTZWdnFQRWozNW01R0xZbzlTTGw5RUdSMnhDYXg5VjNSbTFIa25rNFNxcFFnZHBoRWhOaVg5Nk1zY1ItN3dTM3ZRMUt1MlZKR0xrYVZjMEJaM19Td3JZQUhEeWt5SWpNUHNEV0pVTmF6RjI4eV9KOXRn?oc=5",
+  "title": "Military procurement requests rise in Italy under Meloni, watchdog says",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMW10M3R2RGZ1dFYxNU1YWEFMbHdNZnVOY3VkMlc3b1RLcXZHNEZqUGdHVE5CRnRqRXB6SXg4MEZHeTZrZWROZWpFSzE2MDFvbnZ4Y2tqbG5kbTZWdnFQRWozNW01R0xZbzlTTGw5RUdSMnhDYXg5VjNSbTFIa25rNFNxcFFnZHBoRWhOaVg5Nk1zY1ItN3dTM3ZRMUt1MlZKR0xrYVZjMEJaM19Td3JZQUhEeWt5SWpNUHNEV0pVTmF6RjI4eV9KOXRn?oc=5",
+  "publisher": "Reuters",
+  "source": "gnews-en",
+  "lang": "en",
+  "published": "2026-12-15T12:46:53.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPX2xnTUJTdW1vR05IOXNTd0Y1X1NCTElVbEttX3RnbjAzZmJjVDluZ0JkajhrMXlmdzhWVlpQWjhBNFpTMExpQTBKcW5nRklHQVpHa0txSGp0WUVUbGdhU1lOaGhmb3p6dE1xa1FUcmV3Q0FPeWZ4M09MWlRna1NEZlktNl9oQU5QZ3E3dlgzcnFlb0psTGg1RjFBSVRiMW1GWk9CakxsRl9TZmk1MW5ULWFVX1Bnd1RGQlY0OUZYMlU4MmFrQkdQdFQyaUdJUHBTTWwzaUR3YjNQQmxaVmxra3dkMEJiOS1kUTlOSUpvSFZEQkJPM1ZBb3lUREVtSEk4eHNFb2hrbVU1Rnlxd1NuUGlYRkJaMWQ1NmQ5ZG9ackhtRmFLc3RLZkI5NUJ2N25MTjBfMGw4a1V2R2kzR19XQ3pGWWtBUGoyaUFhczNYUXU3WVpIeF85aU93azFhSmRfS20wTTNINFMySm5mcEhUTkE1RFB0dTg?oc=5",
+  "title": "سلطنة عُمان تتحول إلى شريان استراتيجي لتأمين التجارة العالمية وسلاسل الإمداد الإقليمية",
+  "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPX2xnTUJTdW1vR05IOXNTd0Y1X1NCTElVbEttX3RnbjAzZmJjVDluZ0JkajhrMXlmdzhWVlpQWjhBNFpTMExpQTBKcW5nRklHQVpHa0txSGp0WUVUbGdhU1lOaGhmb3p6dE1xa1FUcmV3Q0FPeWZ4M09MWlRna1NEZlktNl9oQU5QZ3E3dlgzcnFlb0psTGg1RjFBSVRiMW1GWk9CakxsRl9TZmk1MW5ULWFVX1Bnd1RGQlY0OUZYMlU4MmFrQkdQdFQyaUdJUHBTTWwzaUR3YjNQQmxaVmxra3dkMEJiOS1kUTlOSUpvSFZEQkJPM1ZBb3lUREVtSEk4eHNFb2hrbVU1Rnlxd1NuUGlYRkJaMWQ1NmQ5ZG9ackhtRmFLc3RLZkI5NUJ2N25MTjBfMGw4a1V2R2kzR19XQ3pGWWtBUGoyaUFhczNYUXU3WVpIeF85aU93azFhSmRfS20wTTNINFMySm5mcEhUTkE1RFB0dTg?oc=5",
+  "publisher": "بوابة أخبار اليوم الإلكترونية",
+  "source": "gnews-ar-log",
+  "lang": "ar",
+  "published": "2026-12-15T12:46:11.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZkxzdkNlN2dIZmFFNmZaeGV2RHh4bEdmTnhYUW5RZnkxQ2ZyZGlHczdKLWluUDNxQnBjYmxSbndMWGNnMTYyMWg2d1ZrTmhRT1VLN0g1MmQtb0E3RGlxTnJlTWNPbTlMRXk4NFRQOVRTQjFLWnlLSUFBUmxhRENFZXpCN3l1RDFUTFhHd09EWi15bm5oRWtWelF0YlctZmxtWERDZV94UE8wdGNBMjNyN2E5Z3dsc3prU3VVbU9iU1gxemMyZFlKRUhfUDY4bVVqQllCMWNyejAwU1Q2Ym96Nw?oc=5",
+  "title": "Supplier Price Increases Are Not a Formality: 8 Ways Procurement Teams Can Push Back in 2027",
+  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZkxzdkNlN2dIZmFFNmZaeGV2RHh4bEdmTnhYUW5RZnkxQ2ZyZGlHczdKLWluUDNxQnBjYmxSbndMWGNnMTYyMWg2d1ZrTmhRT1VLN0g1MmQtb0E3RGlxTnJlTWNPbTlMRXk4NFRQOVRTQjFLWnlLSUFBUmxhRENFZXpCN3l1RDFUTFhHd09EWi15bm5oRWtWelF0YlctZmxtWERDZV94UE8wdGNBMjNyN2E5Z3dsc3prU3VVbU9iU1gxemMyZFlKRUhfUDY4bVVqQllCMWNyejAwU1Q2Ym96Nw?oc=5",
+  "publisher": "finchannel",
+  "source": "gnews-proc",
+  "lang": "en",
+  "published": "2026-12-15T12:44:58.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcTBrWlY4NmRKakdNWlJvWndYcXZuMjRNVmE2X0Q2ZXdsZjJBcUlYcW03VWtSN0x5Z2RaT2lHcE9VTllpcFFKLUVpN0swQksya1JWU3FDUzJ1OW5lMU9tak5sbklkdWMyZ3JVSTU0cnVDN1AzdHJ2NllaYzlVcm51MC1VR1ZqTGVmVENwdjI0eFg?oc=5",
+  "title": "لماذا لا تزال الشركات الفيتنامية، على الرغم من كونها من كبار المصدرين، في وضع يتطلب \"شحن البضائع\"؟",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcTBrWlY4NmRKakdNWlJvWndYcXZuMjRNVmE2X0Q2ZXdsZjJBcUlYcW03VWtSN0x5Z2RaT2lHcE9VTllpcFFKLUVpN0swQksya1JWU3FDUzJ1OW5lMU9tak5sbklkdWMyZ3JVSTU0cnVDN1AzdHJ2NllaYzlVcm51MC1VR1ZqTGVmVENwdjI0eFg?oc=5",
+  "publisher": "Vietnam.vn",
+  "source": "gnews-ar-log",
+  "lang": "ar",
+  "published": "2026-12-15T12:43:13.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdVZYRzRpVVVtaElaRE80TV9aUFFnV1lCYnJ6ejliNUw3ZDdSYkdESHo3NVE1cDRveU1UcVNTU0RUUm9LeEo4NlF1SHV2a25uemNvajAybkhlV3RSaHlSc1BrdFh3ZF9Gekg2NklYVTRBUzhqdEFSeWY2N0U1OXVOVlBMMTVtVk50SkFNQ2QyUWhwODA3aHFXRTZmZkE5YmpCZmcwQ2t3?oc=5",
+  "title": "مطار لونغ ثانه: خطة طموحة ليصبح مركزاً إقليمياً للخدمات اللوجستية الجوية.",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdVZYRzRpVVVtaElaRE80TV9aUFFnV1lCYnJ6ejliNUw3ZDdSYkdESHo3NVE1cDRveU1UcVNTU0RUUm9LeEo4NlF1SHV2a25uemNvajAybkhlV3RSaHlSc1BrdFh3ZF9Gekg2NklYVTRBUzhqdEFSeWY2N0U1OXVOVlBMMTVtVk50SkFNQ2QyUWhwODA3aHFXRTZmZkE5YmpCZmcwQ2t3?oc=5",
+  "publisher": "Vietnam.vn",
+  "source": "gnews-ar-log",
+  "lang": "ar",
+  "published": "2026-12-15T12:42:41.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaVdwNE9vNXotQWl5MUpVMDRVeFZrYWFhRVJhUlhPeTgzc09vVkx2NkVyU1k1eGJvQVhYdVJtUmZvQk41UTVIYzVfaVA2V2lyYzRrc2V6ZjNVeW9Kc2xmdDZjcTBLYVJnU2xFTHpWLVo0VXV2bThvNVZlY184eVhZNFVQRWVGUHQ3RDBSXzI2UTg3TEpXYTVxZ2JOV3F0T28?oc=5",
+  "title": "Countries struggle to fill the void left by USAID’s supply chain",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaVdwNE9vNXotQWl5MUpVMDRVeFZrYWFhRVJhUlhPeTgzc09vVkx2NkVyU1k1eGJvQVhYdVJtUmZvQk41UTVIYzVfaVA2V2lyYzRrc2V6ZjNVeW9Kc2xmdDZjcTBLYVJnU2xFTHpWLVo0VXV2bThvNVZlY184eVhZNFVQRWVGUHQ3RDBSXzI2UTg3TEpXYTVxZ2JOV3F0T28?oc=5",
+  "publisher": "Devex",
+  "source": "gnews-en",
+  "lang": "en",
+  "published": "2026-12-15T12:42:31.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
+  "id": "https://theloadstar.com/one-year-with-kuehne-nagel-looking-forward-to-ai-driven-2027/",
+  "title": "One year with Kuehne + Nagel – looking forward to (AI-driven) 2027",
+  "link": "https://theloadstar.com/one-year-with-kuehne-nagel-looking-forward-to-ai-driven-2027/",
+  "publisher": "The Loadstar",
+  "source": "loadstar",
+  "lang": "en",
+  "published": "2026-12-15T12:41:25.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
+  "id": "https://theloadstar.com/indias-export-push-sees-new-trade-deals-with-canada-and-the-us/",
+  "title": "India&#8217;s export push sees new trade deals with Canada and the US",
+  "link": "https://theloadstar.com/indias-export-push-sees-new-trade-deals-with-canada-and-the-us/",
+  "publisher": "The Loadstar",
+  "source": "loadstar",
+  "lang": "en",
+  "published": "2026-12-15T12:36:32.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5jTVA0M1Z3RzFRMTV6bGp4ZmswUVFJY3c1UWFhQk5pLVhwWVVTQmljWDI4bkVSZXBPODdtLTV3cXBqNmtXVEN2QmRXajdxdDg?oc=5",
+  "title": "«دي بي ورلد» تستكشف فرصاً استثمارية ولوجستية جديدة في كندا",
+  "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5jTVA0M1Z3RzFRMTV6bGp4ZmswUVFJY3c1UWFhQk5pLVhwWVVTQmljWDI4bkVSZXBPODdtLTV3cXBqNmtXVEN2QmRXajdxdDg?oc=5",
+  "publisher": "البيان",
+  "source": "gnews-ar-log",
+  "lang": "ar",
+  "published": "2026-12-15T12:34:00.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxPV3Jkai1EdnhhYXhXanh0ZHJSS2xjRm0ySzVqajVvei1EcFpCZGJDOG94MHh5RjFnV2kzZGlRMlNBcEVzQ0I2RTZnWTgtM1A3SllhazlvSV9GeF80bzh0Q1ltZ2Vpb1p5cmo1MHhDSjFmM0I1MzE5cWhTdC1NREw4cjc1WTNKenQ5RnREZzhNeDZpbWtwTlFNVEtjUlpuU01zVVFxUmg5MWJFM0tNTjlibFBsLWRrTEI1Nm9DaERKVGZ1QVJoNGQ0S2FHeEVVeDh0TElROXlaYUhHVTBlV3ZmSlJ2YVdqclBoampUNXBqYXpjdHNNT3p6S25JeHNieVVQNjdWY0N4NFRBVkZtcFdERlYzbURQcXg2NnlfVjhDb0pxWnk5dURKdWFFMzBnT0REWEtuN3dHYlFwa21nMC1JQzZiMjg1SWY1c3dVN2R3RWdkZ1VjM1NoUEZJSWNoUDlYSEE?oc=5",
+  "title": "إعادة طرح مناقصة التدقيق الجنائي في بواخر الكهرباء العام المقبل",
+  "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxPV3Jkai1EdnhhYXhXanh0ZHJSS2xjRm0ySzVqajVvei1EcFpCZGJDOG94MHh5RjFnV2kzZGlRMlNBcEVzQ0I2RTZnWTgtM1A3SllhazlvSV9GeF80bzh0Q1ltZ2Vpb1p5cmo1MHhDSjFmM0I1MzE5cWhTdC1NREw4cjc1WTNKenQ5RnREZzhNeDZpbWtwTlFNVEtjUlpuU01zVVFxUmg5MWJFM0tNTjlibFBsLWRrTEI1Nm9DaERKVGZ1QVJoNGQ0S2FHeEVVeDh0TElROXlaYUhHVTBlV3ZmSlJ2YVdqclBoampUNXBqYXpjdHNNT3p6S25JeHNieVVQNjdWY0N4NFRBVkZtcFdERlYzbURQcXg2NnlfVjhDb0pxWnk5dURKdWFFMzBnT0REWEtuN3dHYlFwa21nMC1JQzZiMjg1SWY1c3dVN2R3RWdkZ1VjM1NoUEZJSWNoUDlYSEE?oc=5",
+  "publisher": "المركزية",
+  "source": "gnews-ar-tend",
+  "lang": "ar",
+  "published": "2026-12-15T12:32:47.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNdUNHOGhidUx4SzJDdW5sQnRtWFNUcmxZSDN2bDBHdy1HQlFIejhkb2lkTGU2enBtczRwMlpfb2FObnNrT3Rta04tM1lJSmI3bjByeExtWXV5VldDalpTeU1nUXFxaWloOTI2Nkw5R2QwNWpuVlF2UVJZWHdDYkpvajhCRk1ud0RfeFhnbkdPclJkNGpEUlJ6akdtdDZxVlM4eEhrTmRyaUNZUm83UnBQOE9fbkpLclM0ZjZfVE5ZSnlEczNydzk0VkhCZG9BTUU4NTVEMWViNUpuRjliOEUzUjZydm1BekZqZzQxLXVpU0xpcWViM3VheGx5endBVXl2TWFvUDJyY21reVl5U0I4WHJFdlNKOVFoZEpyRnZ1bG45bGtmc0h1Vmc3ZEp2Q1FlbGlxRVZkTmp5VUE1Yi0wSHE4RTJQQzdrUHF0VzRyQzhyRERmVk5nT1ljaFVpV2xsMnRLNG5xZHdMSFI2V1HSAfMCQVVfeXFMUEkxVUhSODhiNnpYWnI3aTZRR1lMa3FSdWFXMlptOWpiSUV2bmRkSVRpb1YzWDFWQm1RbENRQjYxaGNnSS1nNVh4MjEyU01MNEpMX055Wk52SDd2T3NvVFl3d0hpZFNCNkZIbU1NdXBtcUVrYkpuUU4wYXExY0FnMkdfRGJIQl9oMm1ubUN4b0RhZVp5VUtZNlVkUmExYVZBWGM0dURIV0RiYm9ZSXQySW1wdkd5UHI4QUVaQlplOE5qdGVtSDR4Rnk1M1hXdVRWTldBT0NxUDYyblh4eG01M3FRSFNyYzk5cXdjTEdObnl5cHhXamE0eEVXM3hpdU1FNWc4U28wVE4zZGxzZ1IxNlBhSE1pTXM3TEltTnp0aWtSUFZSaHB1M01QaEVCeVVTR2l4bVVDVzZmZExJMERmSU5kVjFfVFIzV2dCamJrSXI3aGF5dnotc1UxaDRNTXNvcFVGSWtfMC1CNzRPRDRZcXczSVE?oc=5",
+  "title": "الأردن يشتري 60 ألف طن قمح في مناقصة دولية",
+  "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNdUNHOGhidUx4SzJDdW5sQnRtWFNUcmxZSDN2bDBHdy1HQlFIejhkb2lkTGU2enBtczRwMlpfb2FObnNrT3Rta04tM1lJSmI3bjByeExtWXV5VldDalpTeU1nUXFxaWloOTI2Nkw5R2QwNWpuVlF2UVJZWHdDYkpvajhCRk1ud0RfeFhnbkdPclJkNGpEUlJ6akdtdDZxVlM4eEhrTmRyaUNZUm83UnBQOE9fbkpLclM0ZjZfVE5ZSnlEczNydzk0VkhCZG9BTUU4NTVEMWViNUpuRjliOEUzUjZydm1BekZqZzQxLXVpU0xpcWViM3VheGx5endBVXl2TWFvUDJyY21reVl5U0I4WHJFdlNKOVFoZEpyRnZ1bG45bGtmc0h1Vmc3ZEp2Q1FlbGlxRVZkTmp5VUE1Yi0wSHE4RTJQQzdrUHF0VzRyQzhyRERmVk5nT1ljaFVpV2xsMnRLNG5xZHdMSFI2V1HSAfMCQVVfeXFMUEkxVUhSODhiNnpYWnI3aTZRR1lMa3FSdWFXMlptOWpiSUV2bmRkSVRpb1YzWDFWQm1RbENRQjYxaGNnSS1nNVh4MjEyU01MNEpMX055Wk52SDd2T3NvVFl3d0hpZFNCNkZIbU1NdXBtcUVrYkpuUU4wYXExY0FnMkdfRGJIQl9oMm1ubUN4b0RhZVp5VUtZNlVkUmExYVZBWGM0dURIV0RiYm9ZSXQySW1wdkd5UHI4QUVaQlplOE5qdGVtSDR4Rnk1M1hXdVRWTldBT0NxUDYyblh4eG01M3FRSFNyYzk5cXdjTEdObnl5cHhXamE0eEVXM3hpdU1FNWc4U28wVE4zZGxzZ1IxNlBhSE1pTXM3TEltTnp0aWtSUFZSaHB1M01QaEVCeVVTR2l4bVVDVzZmZExJMERmSU5kVjFfVFIzV2dCamJrSXI3aGF5dnotc1UxaDRNTXNvcFVGSWtfMC1CNzRPRDRZcXczSVE?oc=5",
+  "publisher": "العربية",
+  "source": "gnews-ar-tend",
+  "lang": "ar",
+  "published": "2026-12-15T12:31:00.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbzFHX0pHUXp0N3k1X1lkd3FmZHJiYkp6QkRMUmhMRFZBQ19DLXpCQng5b3p3V1Q0cEJSYzdXRWd1QlVjLUlHeTRoMWpKdjZMTEM0TUhyaGdKMzZKeEpMRWhIaWgxeml1UzBLUHVpMnhuYWVsTFk0TDBVcHE4ZHMzMTlZWlY5ZHdWOURKbFl3?oc=5",
+  "title": "News Bottlenecks fuel surge in freight rates across ex-Asia lanes",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbzFHX0pHUXp0N3k1X1lkd3FmZHJiYkp6QkRMUmhMRFZBQ19DLXpCQng5b3p3V1Q0cEJSYzdXRWd1QlVjLUlHeTRoMWpKdjZMTEM0TUhyaGdKMzZKeEpMRWhIaWgxeml1UzBLUHVpMnhuYWVsTFk0TDBVcHE4ZHMzMTlZWlY5ZHdWOURKbFl3?oc=5",
+  "publisher": "The Loadstar",
+  "source": "gnews-log",
+  "lang": "en",
+  "published": "2026-12-15T12:28:40.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSkFfbjFVTGZ5ZmlTU3NrQVJqc3VhQm1WeUtaN1RYVkt0LTR3SHNNNVJGd0p4SUxCUnNyXzlCX01aWGd1a1o0cHd5ak1jcTRNM1ROdjkzMjJKd3VDUkZ4NGM0WXVtVkRWaUM3WFZHNklfYktPSzh1MEJtZkNLc1pvZFVvUTA1NHIwejVPRnFUamFSRkVsOEpfb0w4eExmQkIzSk9nclNfV1lJQQ?oc=5",
+  "title": "GEP Index: Total Cost of Ownership in Strategic Sourcing",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSkFfbjFVTGZ5ZmlTU3NrQVJqc3VhQm1WeUtaN1RYVkt0LTR3SHNNNVJGd0p4SUxCUnNyXzlCX01aWGd1a1o0cHd5ak1jcTRNM1ROdjkzMjJKd3VDUkZ4NGM0WXVtVkRWaUM3WFZHNklfYktPSzh1MEJtZkNLc1pvZFVvUTA1NHIwejVPRnFUamFSRkVsOEpfb0w4eExmQkIzSk9nclNfV1lJQQ?oc=5",
+  "publisher": "Procurement Magazine",
+  "source": "gnews-en",
+  "lang": "en",
+  "published": "2026-12-15T12:26:08.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
+  "id": "https://theloadstar.com/bottlenecks-fuel-surge-in-freight-rates-across-ex-asia-lanes/",
+  "title": "Bottlenecks fuel surge in freight rates across ex-Asia lanes",
+  "link": "https://theloadstar.com/bottlenecks-fuel-surge-in-freight-rates-across-ex-asia-lanes/",
+  "publisher": "The Loadstar",
+  "source": "loadstar",
+  "lang": "en",
+  "published": "2026-12-15T12:25:14.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54X1lEQ0h2bFRrT3cwT2dJVnFINWRtaW9WWmtkbF9jWHhIM1Q3RldORFdLd09USEMyeml4OE9GOVl0YzVBQWhMTjI0REJFd2tFZVhNTHpfNFBYY0VFVVZmVXVKTG80d0t1VXppaXM1cjdNT0liV2lRN0V0bmVKOTQ?oc=5",
+  "title": "متعاملون: الأردن يشتري نحو 60 ألف طن من القمح في مناقصة",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54X1lEQ0h2bFRrT3cwT2dJVnFINWRtaW9WWmtkbF9jWHhIM1Q3RldORFdLd09USEMyeml4OE9GOVl0YzVBQWhMTjI0REJFd2tFZVhNTHpfNFBYY0VFVVZmVXVKTG80d0t1VXppaXM1cjdNT0liV2lRN0V0bmVKOTQ?oc=5",
+  "publisher": "Reuters",
+  "source": "gnews-ar-tend",
+  "lang": "ar",
+  "published": "2026-12-15T12:18:18.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5SYkNpTlJ4Z2FzZnluWEw1RXFud1JUenhXcjhuYmx5VFU5ZHBXVlVhLXJfUlpvNXREWExR?oc=5",
+  "title": "وزارة الطاقة: إعادة طرح مناقصة التدقيق الجنائي في بواخر الكهرباء العام المقبل | AlMada - أخبار لبنان والعالم",
+  "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5SYkNpTlJ4Z2FzZnluWEw1RXFud1JUenhXcjhuYmx5VFU5ZHBXVlVhLXJfUlpvNXREWExR?oc=5",
+  "publisher": "Howl.Link",
+  "source": "gnews-ar-tend",
+  "lang": "ar",
+  "published": "2026-12-15T12:17:51.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTlZsT2hqX2lTU0V3RkxhS0hrZVJlTTJmOXFkbVQya0FSSG5SODBxWVEtWDVWaW16dHE0RVh3NUpubmNHTnpXaTZhTk5mdE5EN1lxWXU4a3RXamVYZExZSldud1lVT2M3RHpPcFc1cFNrTmVQb2o1aElnU2J5Q0k1WlNlRjE1cU5YWDlWQmlLc1E4alJsQWdheVBKdGJmMUUxSndR?oc=5",
+  "title": "تستغل دونغ ناي الفرصة لتصبح مركزاً إقليمياً للخدمات اللوجستية الجوية في الجنوب.",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTlZsT2hqX2lTU0V3RkxhS0hrZVJlTTJmOXFkbVQya0FSSG5SODBxWVEtWDVWaW16dHE0RVh3NUpubmNHTnpXaTZhTk5mdE5EN1lxWXU4a3RXamVYZExZSldud1lVT2M3RHpPcFc1cFNrTmVQb2o1aElnU2J5Q0k1WlNlRjE1cU5YWDlWQmlLc1E4alJsQWdheVBKdGJmMUUxSndR?oc=5",
+  "publisher": "Vietnam.vn",
+  "source": "gnews-ar-log",
+  "lang": "ar",
+  "published": "2026-12-15T12:16:43.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQmU2N2p0MG5RUG4tTUs3QlpoQ3lMODBqY2gwS1JWVFFURHQzTDJDdG1BbVRYMTg2eWVZcHNoeXlMbTdUS3VqWjNzUUdwU0lVbGFDV1pYd0EzNE42YUltWkMtTTBJdjJzY1AwU2VIMTVWUldSbVM2cXRyc2VvNmVuU2w1cE1INGZaUmk4ajBXVTE2Z05Qc3c?oc=5",
+  "title": "How UK EV Tariffs Will Impact Geely Stock Investors",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQmU2N2p0MG5RUG4tTUs3QlpoQ3lMODBqY2gwS1JWVFFURHQzTDJDdG1BbVRYMTg2eWVZcHNoeXlMbTdUS3VqWjNzUUdwU0lVbGFDV1pYd0EzNE42YUltWkMtTTBJdjJzY1AwU2VIMTVWUldSbVM2cXRyc2VvNmVuU2w1cE1INGZaUmk4ajBXVTE2Z05Qc3c?oc=5",
+  "publisher": "Yahoo Finance",
+  "source": "gnews-risk",
+  "lang": "en",
+  "published": "2026-12-15T12:13:05.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSE5DNVdyNmFCYmFXTzZ2OGktaVVzTmFwRGpZWXVpQi1QWWhEbjFQX3loelZDN0dZQTBJR2RNZldyNldieFZKY0F0UlJnU2pUSE82RnR0Q3dlem1SVmpzOWxaT1RkeDZtMzVMOWFST1VJenhQMUJUaDdHRS0yOFFwd0F1eXJtZWtIOHU3YWgwN1FjSFBhbHQtQ2JoUmN5ams2VUxqTlJCdG9KSTVWdFRFaEQ1RHkwS1oxUHZxTnBBQ0d6dGJFdXRuRE0ySGJuSHYxN3prcGFKMEpZSmJlUkRWVw?oc=5",
+  "title": "حضر نائب الوزير دانغ هونغ دوك وأشرف على تنفيذ خطة عمل عام 2027 لإدارة اللوجستيات وإدارة الإنشاءات وإدارة الثكنات.",
+  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSE5DNVdyNmFCYmFXTzZ2OGktaVVzTmFwRGpZWXVpQi1QWWhEbjFQX3loelZDN0dZQTBJR2RNZldyNldieFZKY0F0UlJnU2pUSE82RnR0Q3dlem1SVmpzOWxaT1RkeDZtMzVMOWFST1VJenhQMUJUaDdHRS0yOFFwd0F1eXJtZWtIOHU3YWgwN1FjSFBhbHQtQ2JoUmN5ams2VUxqTlJCdG9KSTVWdFRFaEQ1RHkwS1oxUHZxTnBBQ0d6dGJFdXRuRE0ySGJuSHYxN3prcGFKMEpZSmJlUkRWVw?oc=5",
+  "publisher": "Vietnam.vn",
+  "source": "gnews-ar-log",
+  "lang": "ar",
+  "published": "2026-12-15T12:08:39.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
   "id": "https://theloadstar.com/exclusive-the-ceva-logistics-reorg-heres-the-latest-update/",
   "title": "EXCLUSIVE: The Ceva Logistics reorg – here&#8217;s the latest update",
   "link": "https://theloadstar.com/exclusive-the-ceva-logistics-reorg-heres-the-latest-update/",
@@ -18,6 +428,16 @@
   "lang": "en",
   "published": "2026-12-15T12:02:00.000Z",
   "firstSeen": "2026-12-15T12:07:02.113Z"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPU1JIY2xQZkVPdmZ1U0RrWFo4YS1QaXpXQzEzc2RscEdibjFpT2c1bVpsREtKLS1qUTE0clkyR0ZfZVNRTFNTMDA0MThKUzZpU2xHeTRXdjNoUVVFRWJqUWY4VUVsQUZoUVlhUE0yRVFlQnFlTkgzV3VaaXJpdVN1TVJ4bDh4UmdtejFqYnM2NUZKVVNnVWx0RVNn?oc=5",
+  "title": "تُجري الخطوط الجوية الفيتنامية وشركة فيديكس أبحاثاً حول تطوير الخدمات اللوجستية الجوية.",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPU1JIY2xQZkVPdmZ1U0RrWFo4YS1QaXpXQzEzc2RscEdibjFpT2c1bVpsREtKLS1qUTE0clkyR0ZfZVNRTFNTMDA0MThKUzZpU2xHeTRXdjNoUVVFRWJqUWY4VUVsQUZoUVlhUE0yRVFlQnFlTkgzV3VaaXJpdVN1TVJ4bDh4UmdtejFqYnM2NUZKVVNnVWx0RVNn?oc=5",
+  "publisher": "Vietnam.vn",
+  "source": "gnews-ar-log",
+  "lang": "ar",
+  "published": "2026-12-15T12:01:27.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
  },
  {
   "id": "https://scw-mag.com/news/how-automation-helps-in-warehouse-settings/",
@@ -40,6 +460,16 @@
   "firstSeen": "2026-12-15T12:07:02.113Z"
  },
  {
+  "id": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9YV1BwWGdqQ1lmZGlEV1dUSFk2a3ZQWnJaNDdNWVdtUURSUkpPU01aaFl4c29jSXZEMXp6XzhnRXFOWUlNQndSYg?oc=5",
+  "title": "اختـ.ـراق إلكتروني يربك سلاسل الإمداد الغذائي بأستراليا",
+  "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9YV1BwWGdqQ1lmZGlEV1dUSFk2a3ZQWnJaNDdNWVdtUURSUkpPU01aaFl4c29jSXZEMXp6XzhnRXFOWUlNQndSYg?oc=5",
+  "publisher": "العالم 24",
+  "source": "gnews-ar",
+  "lang": "ar",
+  "published": "2026-12-15T11:54:14.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
   "id": "https://theloadstar.com/contracts-2027-shippers-need-to-weigh-the-price-of-unreliable-shipping/",
   "title": "Contracts 2027: shippers need to weigh the price of unreliable shipping",
   "link": "https://theloadstar.com/contracts-2027-shippers-need-to-weigh-the-price-of-unreliable-shipping/",
@@ -48,6 +478,26 @@
   "lang": "en",
   "published": "2026-12-15T11:53:53.000Z",
   "firstSeen": "2026-12-15T12:07:02.113Z"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9JT2dVTS1zYkd2VFBLV0xXVTlYaEh4OFZSQUdWLXh0bG9sdUxPSG5iVjNMVGZTZTMwcFlLRldEUzgyQ0E0QURfUA?oc=5",
+  "title": "اعلان هام – القنصلية العامة لجمهورية العراق في دبي",
+  "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9JT2dVTS1zYkd2VFBLV0xXVTlYaEh4OFZSQUdWLXh0bG9sdUxPSG5iVjNMVGZTZTMwcFlLRldEUzgyQ0E0QURfUA?oc=5",
+  "publisher": "وزارة الخارجية العراقية",
+  "source": "gnews-ar-tend",
+  "lang": "ar",
+  "published": "2026-12-15T11:44:07.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCNWJMVzhSQ1h1c2VIOXV5ZVJaWHRGN0d5dEhqSFVTR0YzMTRBOFBvSzhVT0tHRlNyVk1Bb2dQbDRhUHBLazlsdFVFUQ?oc=5",
+  "title": "ديسمبر 2026 – القنصلية العامة لجمهورية العراق في دبي",
+  "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCNWJMVzhSQ1h1c2VIOXV5ZVJaWHRGN0d5dEhqSFVTR0YzMTRBOFBvSzhVT0tHRlNyVk1Bb2dQbDRhUHBLazlsdFVFUQ?oc=5",
+  "publisher": "وزارة الخارجية العراقية",
+  "source": "gnews-ar-tend",
+  "lang": "ar",
+  "published": "2026-12-15T11:44:07.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
  },
  {
   "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YODJycnJNNkVLWHhHX3huQWxpVFBHcV9MVnI4bDA1bmZlTHBVeXNfSk41UlZXOFVQUVpJRHdGNGpNSVI4YWhlSXl3YVpTeGpHaUJ6SFJJWVdIeHZRZmtSMVh6OTlPY3RKRG1jT3ZvSkxRdWtUODhNV2M1SEVhUms?oc=5",
@@ -78,6 +528,16 @@
   "lang": "en",
   "published": "2026-12-15T11:16:53.000Z",
   "firstSeen": "2026-12-15T12:07:02.113Z"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBNdHZQSE5YSnd4bjhjMEFzOUIzZW1OM0Uwd2VvTm0tWkluN3dPN05DZkFQMy1US2JVcXRReTgwc0JwUTYtbHhQMHVLOVZJcW9kaVpoUkJ4cw?oc=5",
+  "title": "Taiwan military opens US$972 million tender for 5 drone types",
+  "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBNdHZQSE5YSnd4bjhjMEFzOUIzZW1OM0Uwd2VvTm0tWkluN3dPN05DZkFQMy1US2JVcXRReTgwc0JwUTYtbHhQMHVLOVZJcW9kaVpoUkJ4cw?oc=5",
+  "publisher": "Focus Taiwan",
+  "source": "gnews-proc",
+  "lang": "en",
+  "published": "2026-12-15T11:16:00.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
  },
  {
   "id": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1xcFR4WDhqM190T1dKMVBwVkc1X2tFTWRTZENPM2VTUlMzdXRwV0dZakdJRjJrOHFSNV91NHE1b0ZMSlpf?oc=5",
@@ -170,6 +630,26 @@
   "firstSeen": "2026-12-15T12:07:02.113Z"
  },
  {
+  "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWkJfYW42d2ZjcUtWaWlvME55SHo2NllETTc2WnNxRXh0TjFEb0ctX190eWxfXzRBdmpaS3FPTll0WmVwYXBxUDc4M1ItcW14TlFaSWgtOW02a2s3VWV3dHFHeG5PQk1VUTVjM1ZyLWVWREtNX3NSMUpKYmc3LTcwcFhyNHptSGxHZUJQZ3l6ZTZUdw?oc=5",
+  "title": "U.S. and Vietnam Sign Trade Deal After Vietnam Approves New Trump Tower",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWkJfYW42d2ZjcUtWaWlvME55SHo2NllETTc2WnNxRXh0TjFEb0ctX190eWxfXzRBdmpaS3FPTll0WmVwYXBxUDc4M1ItcW14TlFaSWgtOW02a2s3VWV3dHFHeG5PQk1VUTVjM1ZyLWVWREtNX3NSMUpKYmc3LTcwcFhyNHptSGxHZUJQZ3l6ZTZUdw?oc=5",
+  "publisher": "Time Magazine",
+  "source": "gnews-risk",
+  "lang": "en",
+  "published": "2026-12-15T10:30:00.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZldJakdlZFRyOWpRMWotUG5hbFVWV2ktNmtyZWxHYnRnak9LeXJwTXk1akVnR1Bnc3BnYUIxS2dhQnVHZW96a3B1SmdXQjFMQ3RCZlpWLXp4alNjUFpFWHJUTG5VOEc1Tmluck1pNXlOYUQ2OEJzTm9HSnVISnN3cjlNVTRGaWpQRFlPVHhBMmkycVNRVEpWSzJGWHhsMGRVLXVRNVVETWpfY001YUxmZ2VyTzRtaGk0?oc=5",
+  "title": "India and the U.S. ink an interim trade deal in a bid to repair ties strained by Trump’s tariffs",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZldJakdlZFRyOWpRMWotUG5hbFVWV2ktNmtyZWxHYnRnak9LeXJwTXk1akVnR1Bnc3BnYUIxS2dhQnVHZW96a3B1SmdXQjFMQ3RCZlpWLXp4alNjUFpFWHJUTG5VOEc1Tmluck1pNXlOYUQ2OEJzTm9HSnVISnN3cjlNVTRGaWpQRFlPVHhBMmkycVNRVEpWSzJGWHhsMGRVLXVRNVVETWpfY001YUxmZ2VyTzRtaGk0?oc=5",
+  "publisher": "NBC News",
+  "source": "gnews-risk",
+  "lang": "en",
+  "published": "2026-12-15T10:18:20.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
   "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSEFPYUdUenZ3dTJaaXdDdlRIOEhVRVBIQjVVdGVjcVRHa2JrdDJpVXFWWnZVbk5VYnc3aDRnRWl5VVB1bUI2YkpweXYwTUEzTFFCYUhldmpiamd1ZmNURUhLbUtfSHV6V19URUo5SnIyVWlEQkRtMS1vTDluSnBJOS1nN25XcFpDMzJ5X2NpelE5UVdEa09fOEJobw?oc=5",
   "title": "Tariff Refunds to Consumers: What Congress Needs to Investigate",
   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSEFPYUdUenZ3dTJaaXdDdlRIOEhVRVBIQjVVdGVjcVRHa2JrdDJpVXFWWnZVbk5VYnc3aDRnRWl5VVB1bUI2YkpweXYwTUEzTFFCYUhldmpiamd1ZmNURUhLbUtfSHV6V19URUo5SnIyVWlEQkRtMS1vTDluSnBJOS1nN25XcFpDMzJ5X2NpelE5UVdEa09fOEJobw?oc=5",
@@ -260,6 +740,16 @@
   "firstSeen": "2026-12-15T12:07:02.113Z"
  },
  {
+  "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU0VTS2V2M3dYZklUQjN3OW91OWFldVRvbmJTWHBfZE1RQndoQjh5d3oyTTRSZkYzbWlSeE8tTjF2Y1gyU3F6cmFmbnpxRXpLeU9FNU1CMnFxVjBIM25Bb2x5d1JOUklHd1RRekNFY2tCTmV3QzFxZFJhdWxnUkEzN0U1eXBDdkJOTkEzOVZEOUlCRWc?oc=5",
+  "title": "منتدى APSN: تبادل الخبرات، وتعزيز تطوير الموانئ",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU0VTS2V2M3dYZklUQjN3OW91OWFldVRvbmJTWHBfZE1RQndoQjh5d3oyTTRSZkYzbWlSeE8tTjF2Y1gyU3F6cmFmbnpxRXpLeU9FNU1CMnFxVjBIM25Bb2x5d1JOUklHd1RRekNFY2tCTmV3QzFxZFJhdWxnUkEzN0U1eXBDdkJOTkEzOVZEOUlCRWc?oc=5",
+  "publisher": "Vietnam.vn",
+  "source": "gnews-ar-log",
+  "lang": "ar",
+  "published": "2026-12-15T09:56:00.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
   "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMzFJRjhhTWppc0FJZDd0a1RZejlTM0QyOXdwY21CZF9GdENMUlVqaTVuX2dqdnFyc0lrQWFZUWdNS0JwTG9YbDRoMVBzNzFkaWszRkJOMWhTWXZKT213VG9MNFFZWmdXUmRCTlhNVHFBMmxkM1lDVHY2U0N4M21KWnFucy1HNmJuelA5ZThpRUliSlowckNtMVlPeTdFWjRMbzdn?oc=5",
   "title": "Guy Temple: from bp pulse to National Grid Procurement",
   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMzFJRjhhTWppc0FJZDd0a1RZejlTM0QyOXdwY21CZF9GdENMUlVqaTVuX2dqdnFyc0lrQWFZUWdNS0JwTG9YbDRoMVBzNzFkaWszRkJOMWhTWXZKT213VG9MNFFZWmdXUmRCTlhNVHFBMmxkM1lDVHY2U0N4M21KWnFucy1HNmJuelA5ZThpRUliSlowckNtMVlPeTdFWjRMbzdn?oc=5",
@@ -268,6 +758,16 @@
   "lang": "en",
   "published": "2026-12-15T09:48:51.000Z",
   "firstSeen": "2026-12-15T12:07:02.113Z"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxNN19wMTV0YkdPMjlmTWJiVEZfcTNvOEJTblFjMHVkb1QtTHRWdkszNmsyNEJmaVhRMFN1M2tjTVRlRE8zRzlTV19TeGVLRDhOTTRicFRteDRlRm5QQzEwWFRXNmptUW1KYzNoRFR0c3ZqNkhqSlZ0SlJHMVpGR3hfeUZQWXFMekRiYnhkNlU2VlVNWDNhRmE0MEZMQV9yaERlY0I0X2ZReVpad2N6V0o3VTJjTXZhWGxNT3FTZVNvbTRQYWo1cXVRNlhPNTlBMk9XMWR1aWdWeWxyYVctRkt2MDZ2QjEzN01MNUNmMDF1Y3l6YkxITlVXazVxamg1NWJfSV9pWVdJRU9MdkJ0MmJrdkxNWE5rdzlMV2gtaXNxYlJyM1NlTEFnY1gzZjViMUMzMVJ0TUxjalR2QTdwTmRvaUFEZHZDdDZfYnBKMk84MDhpZ0ktODFKellfQnFacTFvZXFWaTYzVXpLcDJwLURBLVFWMndaMkJJVnZSX2FmZVlWMlBxZG1KVnQxbVdEMC00NTdnZExLR3pMNVpqZlB2WWt0TUZPLVVva2dLODh1aHNxdTl3TUQ5R2pCWEJOMGdIMTVZdC1mamtOakFJMlA2N0ZhSWpSWE53bjlCa0p5V1pjQUtOV3lGeU5aWUZSQlllZVhMVEdnNlFuY21ZcVNQOGM5anc2cWVyYjQ1bDlHUDhRMnlNRkxubmFjMWVHMjBna0VzdTE3YTBOWGNPM3RlQklyaThKamRoRXZaUVVQV2Y3OHJ0bWdSLU1WMjRKR3Fw?oc=5",
+  "title": "\"سال\" توقع مذكرة لتعزيز التكامل اللوجستي ودعم نمو قطاع الفعاليات في المملكة",
+  "link": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxNN19wMTV0YkdPMjlmTWJiVEZfcTNvOEJTblFjMHVkb1QtTHRWdkszNmsyNEJmaVhRMFN1M2tjTVRlRE8zRzlTV19TeGVLRDhOTTRicFRteDRlRm5QQzEwWFRXNmptUW1KYzNoRFR0c3ZqNkhqSlZ0SlJHMVpGR3hfeUZQWXFMekRiYnhkNlU2VlVNWDNhRmE0MEZMQV9yaERlY0I0X2ZReVpad2N6V0o3VTJjTXZhWGxNT3FTZVNvbTRQYWo1cXVRNlhPNTlBMk9XMWR1aWdWeWxyYVctRkt2MDZ2QjEzN01MNUNmMDF1Y3l6YkxITlVXazVxamg1NWJfSV9pWVdJRU9MdkJ0MmJrdkxNWE5rdzlMV2gtaXNxYlJyM1NlTEFnY1gzZjViMUMzMVJ0TUxjalR2QTdwTmRvaUFEZHZDdDZfYnBKMk84MDhpZ0ktODFKellfQnFacTFvZXFWaTYzVXpLcDJwLURBLVFWMndaMkJJVnZSX2FmZVlWMlBxZG1KVnQxbVdEMC00NTdnZExLR3pMNVpqZlB2WWt0TUZPLVVva2dLODh1aHNxdTl3TUQ5R2pCWEJOMGdIMTVZdC1mamtOakFJMlA2N0ZhSWpSWE53bjlCa0p5V1pjQUtOV3lGeU5aWUZSQlllZVhMVEdnNlFuY21ZcVNQOGM5anc2cWVyYjQ1bDlHUDhRMnlNRkxubmFjMWVHMjBna0VzdTE3YTBOWGNPM3RlQklyaThKamRoRXZaUVVQV2Y3OHJ0bWdSLU1WMjRKR3Fw?oc=5",
+  "publisher": "مباشر",
+  "source": "gnews-ar-log",
+  "lang": "ar",
+  "published": "2026-12-15T09:36:11.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
  },
  {
   "id": "https://news.google.com/rss/articles/CBMi4gRBVV95cUxPWHZibXVibGFQV1puakZBRnJub3ZQb0h0M0htRzhBWUdycnlpOUtwUkFQRGZnQnJVcnFGTXl5MlQ0U0pGY3M0MjZKX0RHWldicWNQQ3hIZmoyZ3pBT2M3OTlYdkJVSEhmWGhuT2dQcWdXd3MwUkt2X3I4YXdvc3M1VFA3MHZaNzdBVk5CY04tWFNqLUdkYVNaQWlHYXRIM1Z3aVRFMEVha1libWlsNFdKSEFJcjA4WXlVMzdsRC05b292dFlFVmpsbkpUV24tZ0hIekhINUY4WnAwRVRBeGJYOWJGZ1NrOGJuc2hYR282M211LVNMN3IzQ3pCbXA2enlJWVJWeDBBNXg1bEc3dDNRRzFIbk55bGxPU0o0UndHQVlfLTNRMFd5MnFvYkxIeFA0SkJnTzd4UlVtcFJtX3QwMHFsYjI0M3p3MjVueGtBZFczWUZPSEFoT0laSnY0Q0xWRHh1Y0tfdFRtdmRJRnVSckEzNE0zLW02ZHYtU0JRSGFDaXlQdF9CSlB0eGJjcW82ZzBwTjE5Ty1qbWdvMERrWUEwS1BUd25SSFk5N2FEYzdORWhxVEMwVnVWazNMeDBIM0pkeFVyM1RqVXFoNVRuUERlVDVoQ2g3QV91NWQ0djIyQjNETTZwX0k2LTBNdy11cDEyWjhhUnRLaGFyQ1lackwxYVVJcW9OTng1eVFQZUJ2R2F6eXNLWlliYWZ1R2NrTHFvbE5XNEFXaTFoN0dzSTZtMmUyanh3ZXVIRklvYXpQVHJZWm5IN09tWTI2WDNiU3hzd0V2NUFvRFVJNnFVbHlR?oc=5",
@@ -320,6 +820,16 @@
   "firstSeen": "2026-12-15T12:07:02.113Z"
  },
  {
+  "id": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxOOEE4YktKZlBaWXBoWFFBdDhJNENhOW11NmRGejJjQTI1eFVWOF9nQndiTTdTVVA1aEdBYXlJYzg5WTZ4dDhfbDVpcXRzMURXdTl1cHNSbkJGbTBLekVJX3NJM2s2Q3ZpeVduLVZ1Ykg0RTVBenpVak50TmJNSUN3UE81RThvZ2p5blZOR3ZqXzBhS1I3MFBFdjhHRFVac1BGVUFILXY2LXNnTk9acHJ6Rl9aZnlXOFlSZjNJcnZDN19UM2dhYlpqMXNGMFBPaDBwYjZFVG1EaHV4Q0U3Tk9NYmQtUGJDYjJDM3FOblNKdWpGLWlQenByRXpXWTZReUFBZktPVmRpbEZRUEtPR1A0LTV4NjFMaWowa1FTTWF0OE9lVEhfbVZydGRZNjFfaURBbnVHM3NvQS1YWGE1TjlzdDVzUExYMGpRaElkUU1GR3lCbFp0SENVOTFIcE16MTNwQzV5dkRSRmZIYzk3cUhzM0FPMC00S2R1Rk9MVXEtcGhaUHNtVXd0cXJrUjRjcWZKaExnOGJtaWF3OTFNNEFBcEVtbHE3ajc2VmlDdERXYVRxN2RrWERmSlBXUGNXbnFFRHcw?oc=5",
+  "title": "مصر تعزز تعاونها مع \"سيمنس موبيليتي\" لتطوير اللوجستيات",
+  "link": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxOOEE4YktKZlBaWXBoWFFBdDhJNENhOW11NmRGejJjQTI1eFVWOF9nQndiTTdTVVA1aEdBYXlJYzg5WTZ4dDhfbDVpcXRzMURXdTl1cHNSbkJGbTBLekVJX3NJM2s2Q3ZpeVduLVZ1Ykg0RTVBenpVak50TmJNSUN3UE81RThvZ2p5blZOR3ZqXzBhS1I3MFBFdjhHRFVac1BGVUFILXY2LXNnTk9acHJ6Rl9aZnlXOFlSZjNJcnZDN19UM2dhYlpqMXNGMFBPaDBwYjZFVG1EaHV4Q0U3Tk9NYmQtUGJDYjJDM3FOblNKdWpGLWlQenByRXpXWTZReUFBZktPVmRpbEZRUEtPR1A0LTV4NjFMaWowa1FTTWF0OE9lVEhfbVZydGRZNjFfaURBbnVHM3NvQS1YWGE1TjlzdDVzUExYMGpRaElkUU1GR3lCbFp0SENVOTFIcE16MTNwQzV5dkRSRmZIYzk3cUhzM0FPMC00S2R1Rk9MVXEtcGhaUHNtVXd0cXJrUjRjcWZKaExnOGJtaWF3OTFNNEFBcEVtbHE3ajc2VmlDdERXYVRxN2RrWERmSlBXUGNXbnFFRHcw?oc=5",
+  "publisher": "مباشر",
+  "source": "gnews-ar-log",
+  "lang": "ar",
+  "published": "2026-12-15T09:16:23.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
   "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUmRJWTA3TlJ0ejlaaXhsODNKclBLWDZ0TWJ0VUIzcDRsMnlxUkxpWFNJdjllRERFNW1DQUNiWkM0aENzMFNJSDlvSHExM1NkMTNnNHVHWUhPTkJMdlNPRnE3SEZQd3I3MWhyYVBOdkNwS1JaU1NnLWZOUXFWNlFUelh4cVdXRFd3aDNWUGt0blRuRmhlVFUtSHV3T1d0QkE?oc=5",
   "title": "Executive Partner, Sourcing, Procurement & Vendor Management in Remote, Texas, United States of America",
   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUmRJWTA3TlJ0ejlaaXhsODNKclBLWDZ0TWJ0VUIzcDRsMnlxUkxpWFNJdjllRERFNW1DQUNiWkM0aENzMFNJSDlvSHExM1NkMTNnNHVHWUhPTkJMdlNPRnE3SEZQd3I3MWhyYVBOdkNwS1JaU1NnLWZOUXFWNlFUelh4cVdXRFd3aDNWUGt0blRuRmhlVFUtSHV3T1d0QkE?oc=5",
@@ -358,6 +868,16 @@
   "lang": "en",
   "published": "2026-12-15T08:41:11.000Z",
   "firstSeen": "2026-12-15T12:07:02.113Z"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX0JqZDlHLTd0MGtleW8wXzhUbFRMMDNrZ2FaNlhCU3NoQjc3bU1hdUk3aUlZNnlvVWxmaHg4YmlZdHRfY3lRN0QzbXNSVzdfZGdoV1JFRzZEQ2F1SGpyd1FDVEZ4QXFqNS03Wk1WUC1fdlozR2xEU2Jhc29HeVdRMV9yUTFyN0I0bnfSAY8BQVVfeXFMT25qTnNzS0Y0ZkNOUkV1M0RfLWh4YndMMXBYQmVLZEhMRU5hM1hjWjl5VUpHYVdNS3JnYjFweDNPQnpieE05REtGeGRSU2xXeTZmdFFFYk1UbTZmOE9HcEpvTVN6T0FGUmhmN1M1S0tYd0V6TlZjX1RNQWRoZXBNR1A2c1p3MVUxNnMyWDFGRHc?oc=5",
+  "title": "Cargo iQ launches Smart Data platform",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX0JqZDlHLTd0MGtleW8wXzhUbFRMMDNrZ2FaNlhCU3NoQjc3bU1hdUk3aUlZNnlvVWxmaHg4YmlZdHRfY3lRN0QzbXNSVzdfZGdoV1JFRzZEQ2F1SGpyd1FDVEZ4QXFqNS03Wk1WUC1fdlozR2xEU2Jhc29HeVdRMV9yUTFyN0I0bnfSAY8BQVVfeXFMT25qTnNzS0Y0ZkNOUkV1M0RfLWh4YndMMXBYQmVLZEhMRU5hM1hjWjl5VUpHYVdNS3JnYjFweDNPQnpieE05REtGeGRSU2xXeTZmdFFFYk1UbTZmOE9HcEpvTVN6T0FGUmhmN1M1S0tYd0V6TlZjX1RNQWRoZXBNR1A2c1p3MVUxNnMyWDFGRHc?oc=5",
+  "publisher": "The STAT Trade Times",
+  "source": "gnews-log",
+  "lang": "en",
+  "published": "2026-12-15T08:37:58.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
  },
  {
   "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUUc5NkVRZGNBeWlQWnMwaW8tRmhiZGlkd01NTEluUWFGX3JLN3VocnRKQVNZLXcxN2ZnWHJtaEhVLXA5YVdqYURJUVRTQUZPZVlWNWl3aE9jNlRDUkp1UmVsSFQ4d3N3WDhwaFByakZmNFJvVEpRYkwtYS0zV2ZsWUdzNTlSczlxM0haQmtjNVhJOVFkVE9z?oc=5",
@@ -610,6 +1130,16 @@
   "firstSeen": "2026-12-15T08:44:57.936Z"
  },
  {
+  "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNmtIRTZvaFZSd0NnRDFtVVREQk1remtobkEtbjZJd0tJSndFUWFKWlV2eWNENFZ2U2s2WjhTOUE3S3dfX1JPbGVPcXpEMDR1NlRZUnlEdXNPRDFMWnVRaXVrX3BBSHViSjQyT1p4NGViUjhzQU0tdThvM1lTZU1fczRIc0tvcEFWanRaZS1maHVoWjZ3WF8zYzZuanU2T3BzMV9YS2VkblY?oc=5",
+  "title": "Microsoft Ties Agentic Offensive Framework to DEUTZ SerDia Supply-Chain Attack on 1,000+ Devices",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNmtIRTZvaFZSd0NnRDFtVVREQk1remtobkEtbjZJd0tJSndFUWFKWlV2eWNENFZ2U2s2WjhTOUE3S3dfX1JPbGVPcXpEMDR1NlRZUnlEdXNPRDFMWnVRaXVrX3BBSHViSjQyT1p4NGViUjhzQU0tdThvM1lTZU1fczRIc0tvcEFWanRaZS1maHVoWjZ3WF8zYzZuanU2T3BzMV9YS2VkblY?oc=5",
+  "publisher": "AI Weekly",
+  "source": "gnews-ai",
+  "lang": "en",
+  "published": "2026-12-15T06:34:44.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
+ },
+ {
   "id": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5RNWVVdGNEWGtabXU2UDhLWU1DUkRxdzJ6UEowaHRWVnV0SWotZUZkUmtONkhxVkJlMFdxeTBRZXFra2RYTDF1RnBlbm5KUVBwT1NIXw?oc=5",
   "title": "اقتصاد - ارتفاع أسعار القمح في امريكا بعد مناقصة سعودية",
   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5RNWVVdGNEWGtabXU2UDhLWU1DUkRxdzJ6UEowaHRWVnV0SWotZUZkUmtONkhxVkJlMFdxeTBRZXFra2RYTDF1RnBlbm5KUVBwT1NIXw?oc=5",
@@ -818,6 +1348,16 @@
   "lang": "ar",
   "published": "2026-12-15T03:18:44.000Z",
   "firstSeen": "2026-12-15T06:46:50.297Z"
+ },
+ {
+  "id": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTWRHNVpmanB0QUhjeGFXLTJpSkYyVE12alkyNzE1cDh1OTNpU3JNYlRxcW9GSGQ5dGItQUVWR0NTTjMzXzhrRDMwU28zcFVmREctZlhHdWlSWUFhNjZkei1sOElDSFNXbmxrMDFLUjBydkVQa25vQ3RkRXZ5Mkgyb2RlbWozR1g4WVNfcVVqWjVpTURwYjBMWk9lamhucHJDRmloRHJoaW9kMEhQV1RQWE5oQk93OVNQX29GczFSdm1OckJVVzVsekpDeTBzRWt6eklYODRWUl92UTJ0UUHSAdwBQVVfeXFMTTBRbC1JWnVEQVNvNFA0VzR5QjBJV0VlTUxvd1ExTmFNVmIxeDZ5QnRFYy1vRXBBRHdON0w4UlJwdnBoLWFHRG5LQ0pUdGpIMEt6cmtUbi1RTTBTQzlRcXBtNkdQQm41elFrUEpJZ21NRUFFdVp4RzZFS2dPQTFxWGxENkVQdmdxMGdxZ0gzZU45ejVBYlJlRkdDejR2WjJ5X3d3dUJ6ZXBFTjNVMWkyZU1GSElWY1NfQ0paZ21KcnFLcEx3ZlJXeXJsRTRmU24zLWlJdWtPX29XRXhmZQ?oc=5",
+  "title": "Vietnam will eliminate almost all tariffs on U.S. goods and purchase Boeing aircraft under a new deal with the United States",
+  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTWRHNVpmanB0QUhjeGFXLTJpSkYyVE12alkyNzE1cDh1OTNpU3JNYlRxcW9GSGQ5dGItQUVWR0NTTjMzXzhrRDMwU28zcFVmREctZlhHdWlSWUFhNjZkei1sOElDSFNXbmxrMDFLUjBydkVQa25vQ3RkRXZ5Mkgyb2RlbWozR1g4WVNfcVVqWjVpTURwYjBMWk9lamhucHJDRmloRHJoaW9kMEhQV1RQWE5oQk93OVNQX29GczFSdm1OckJVVzVsekpDeTBzRWt6eklYODRWUl92UTJ0UUHSAdwBQVVfeXFMTTBRbC1JWnVEQVNvNFA0VzR5QjBJV0VlTUxvd1ExTmFNVmIxeDZ5QnRFYy1vRXBBRHdON0w4UlJwdnBoLWFHRG5LQ0pUdGpIMEt6cmtUbi1RTTBTQzlRcXBtNkdQQm41elFrUEpJZ21NRUFFdVp4RzZFS2dPQTFxWGxENkVQdmdxMGdxZ0gzZU45ejVBYlJlRkdDejR2WjJ5X3d3dUJ6ZXBFTjNVMWkyZU1GSElWY1NfQ0paZ21KcnFLcEx3ZlJXeXJsRTRmU24zLWlJdWtPX29XRXhmZQ?oc=5",
+  "publisher": "Українські Національні Новини (УНН)",
+  "source": "gnews-risk",
+  "lang": "en",
+  "published": "2026-12-15T03:16:24.000Z",
+  "firstSeen": "2026-12-15T14:32:14.700Z"
  },
  {
   "id": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNa180aW1nZDhzT3l1Vmd0ZzNkbFdPeFpaM3A5OTVkb1ZNVTEyQ0hjbkNFLTNFLUZCdWlFQlBMNXlONF9UdHByZjFVdThiWHlvQWhRSnc5ZzVsNU03T0NJbGF0dEV2aklaUFIxQUpnM1RaTEphX3F0TFRCZVYyRExhTHFJT2hxa1FsWUZUZEhyUGI0UjlWWk1neWlwVkRWVEY1eHp3dWI4Q3dmUkhJd1ZGREhxWjZUNWE5N1B1OHdROWVVYTROVXZJNlB3RlZRZmxQOVNIa0JCTWg4X0dsb212UGV2UGdPTDJV?oc=5",
@@ -2457,546 +2997,6 @@
   "source": "gnews-sus",
   "lang": "en",
   "published": "2026-12-14T15:11:28.000Z",
-  "firstSeen": "2026-12-15T06:46:50.297Z"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQM19wQUlfeXhoVVloVE9yUldmMGdtWVdHSDZFMkNJUXdpV091TjFGYkw1Y1BlZTItcm5RREwwSS15bmtTVkRGZDBQZ0VVUTdIZV81RmxIQzU1Ukxrb2tWeWxfMndLMnR4S0dueG9vcndCZTdIeXRobm9QQ1ViRFcxSEhCY2V1QQ?oc=5",
-  "title": "China, Egypt explore new opportunities for industrial, supply chain cooperation",
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQM19wQUlfeXhoVVloVE9yUldmMGdtWVdHSDZFMkNJUXdpV091TjFGYkw1Y1BlZTItcm5RREwwSS15bmtTVkRGZDBQZ0VVUTdIZV81RmxIQzU1Ukxrb2tWeWxfMndLMnR4S0dueG9vcndCZTdIeXRobm9QQ1ViRFcxSEhCY2V1QQ?oc=5",
-  "publisher": "Xinhua",
-  "source": "gnews-gcc",
-  "lang": "en",
-  "published": "2026-12-14T15:11:00.000Z",
-  "firstSeen": "2026-12-15T02:20:03.800Z"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUF9nMm9EeGhic2swcXlqYVhQdGRaTDc3U29yUkd2NnJQT0liWFpGUlMzS0syTzI3dUtITEJib0padGVPZ0V2c2l5VkV3U3FDZ0FTUWRjX0FhcXJ3WjUzOWk4RTFjeHFid1I5akQ1ZEVMeWpaek5idC1EZF93R09HdXRMQXB4VXMtbnZtcnU4WUlrZk9pS3BxZw?oc=5",
-  "title": "KERING Indirect Procurement Controller",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUF9nMm9EeGhic2swcXlqYVhQdGRaTDc3U29yUkd2NnJQT0liWFpGUlMzS0syTzI3dUtITEJib0padGVPZ0V2c2l5VkV3U3FDZ0FTUWRjX0FhcXJ3WjUzOWk4RTFjeHFid1I5akQ1ZEVMeWpaek5idC1EZF93R09HdXRMQXB4VXMtbnZtcnU4WUlrZk9pS3BxZw?oc=5",
-  "publisher": "Kering",
-  "source": "gnews-proc",
-  "lang": "en",
-  "published": "2026-12-14T15:06:50.000Z",
-  "firstSeen": "2026-12-15T06:50:00.997Z"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUGFBOUU1VHlKM1p0ZFlTOWp6T2JzbVN2dk94cEV5Y0tENDVHZEdUbFJRRXFzcUZRd2RBMFdXa0RyRk03RGhMNkVaeEpNZGxBQWFGNlRsS3VpNng2ZnAyYVhoT0tJUjB2UExWVGdNU202b0tiWThldzZSTy1KQnVhWnppem9hZVRuTWtRT0NWTUQzYUZJWTRMRy04X1lDSXljbEY1amlqVkJFc1ZfT0p6Ukp3?oc=5",
-  "title": "Vietnam’s Leader Courts Trump to Try to Head Off Steep Tariffs",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUGFBOUU1VHlKM1p0ZFlTOWp6T2JzbVN2dk94cEV5Y0tENDVHZEdUbFJRRXFzcUZRd2RBMFdXa0RyRk03RGhMNkVaeEpNZGxBQWFGNlRsS3VpNng2ZnAyYVhoT0tJUjB2UExWVGdNU202b0tiWThldzZSTy1KQnVhWnppem9hZVRuTWtRT0NWTUQzYUZJWTRMRy04X1lDSXljbEY1amlqVkJFc1ZfT0p6Ukp3?oc=5",
-  "publisher": "The New York Times",
-  "source": "gnews-risk",
-  "lang": "en",
-  "published": "2026-12-14T15:06:47.000Z",
-  "firstSeen": "2026-12-15T06:46:50.297Z"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ydHpadFhSMDRiOWlhMnF6bHJqZW1pWGQydDhJbHRpa0xIUWpaZE9CbGdUODNPLUhKaWEyRnpyRFMySF84cjdwV3JoMEhSb1Fmc1RoNnA0VDNaYVYteXExMXJuUXJVX1hsbnQ5c1BCMEFBS2ItY1VYSXdGQV9yb0k?oc=5",
-  "title": "DEWA sets lowest solar-plus-storage LCOE in latest tender for Al Maktoum Solar Park",
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ydHpadFhSMDRiOWlhMnF6bHJqZW1pWGQydDhJbHRpa0xIUWpaZE9CbGdUODNPLUhKaWEyRnpyRFMySF84cjdwV3JoMEhSb1Fmc1RoNnA0VDNaYVYteXExMXJuUXJVX1hsbnQ5c1BCMEFBS2ItY1VYSXdGQV9yb0k?oc=5",
-  "publisher": "PV Tech",
-  "source": "gnews-proc",
-  "lang": "en",
-  "published": "2026-12-14T15:05:36.000Z",
-  "firstSeen": "2026-12-15T06:50:00.997Z"
- },
- {
-  "id": "https://www.dcvelocity.com/logistics/inventory/inventory-tops-supply-chain-concerns-in-2026-earnings-calls",
-  "title": "Inventory tops supply chain concerns in 2026 earnings calls",
-  "link": "https://www.dcvelocity.com/logistics/inventory/inventory-tops-supply-chain-concerns-in-2026-earnings-calls",
-  "publisher": "DC Velocity",
-  "source": "dcvelocity",
-  "lang": "en",
-  "published": "2026-12-14T15:04:03.000Z",
-  "firstSeen": "2026-12-14T16:19:13.138Z"
- },
- {
-  "id": "https://www.supplychaindive.com/news/manufacturers-q4-outlook-improves-but-cost-pressures-remain/876803/",
-  "title": "Manufacturers’ Q4 outlook improves, but cost pressures remain",
-  "link": "https://www.supplychaindive.com/news/manufacturers-q4-outlook-improves-but-cost-pressures-remain/876803/",
-  "publisher": "Supply Chain Dive",
-  "source": "scdive",
-  "lang": "en",
-  "published": "2026-12-14T15:03:00.000Z",
-  "firstSeen": "2026-12-14T16:19:13.138Z"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOS1V0eFBvajJLOFl5aDVBQl83Nk5ySV81cGdwWU02c3VJc2I4NEU4WEJzdzlVVUtZdWZudzBleVhYbG12QS16MHYxc0JSUGJlVnhTQWtjemlPTjV5UldOcU1qaDVwMXI1WEVGM0RyWTBoNEpQeFJEOEZWb0ZvV1I0VXBsVWh5SVlHbTl1Y2xUekxFX09NbGlMdDI2S2hyX2FSNGFTRUxjenBTLXZTbF9VZTRON1VoekxsTmJFRm42RWJkdTQ0bmY5a3BNcUFRTG9scGU4UnVmNVJTZjhBVmd2emxaX0k4bjNSTHRvMVVmSFU1ZU9lcHRyMW1xU3Q?oc=5",
-  "title": "BARK Commences Modified Dutch Auction Tender Offer To Purchase Up To $5 Million Of Its Common Stock",
-  "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOS1V0eFBvajJLOFl5aDVBQl83Nk5ySV81cGdwWU02c3VJc2I4NEU4WEJzdzlVVUtZdWZudzBleVhYbG12QS16MHYxc0JSUGJlVnhTQWtjemlPTjV5UldOcU1qaDVwMXI1WEVGM0RyWTBoNEpQeFJEOEZWb0ZvV1I0VXBsVWh5SVlHbTl1Y2xUekxFX09NbGlMdDI2S2hyX2FSNGFTRUxjenBTLXZTbF9VZTRON1VoekxsTmJFRm42RWJkdTQ0bmY5a3BNcUFRTG9scGU4UnVmNVJTZjhBVmd2emxaX0k4bjNSTHRvMVVmSFU1ZU9lcHRyMW1xU3Q?oc=5",
-  "publisher": "TradingView",
-  "source": "gnews-proc",
-  "lang": "en",
-  "published": "2026-12-14T14:58:41.000Z",
-  "firstSeen": "2026-12-15T06:50:00.997Z"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYVczaU1iT1dzbTVmVjlTLWhyZWJfRGhQUVBmTllyMDJ1RXVfWkRERE5remRCWS1ETG9yVWppRVc0WndwWUg5eTMwX2MyS3RJZ3YwNm1pM0Q0eVluU1Q2dmhuTldkUG9CSWhzS3V5SnY4dGdYSlhfN1doRG9ibmU3YXU2VkQydEFnTVROQUE5dVhZTU5oZEpEeFlETE41eUVjblJrWg?oc=5",
-  "title": "Snam defies call to slash Italy’s 2040 gas outlook",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYVczaU1iT1dzbTVmVjlTLWhyZWJfRGhQUVBmTllyMDJ1RXVfWkRERE5remRCWS1ETG9yVWppRVc0WndwWUg5eTMwX2MyS3RJZ3YwNm1pM0Q0eVluU1Q2dmhuTldkUG9CSWhzS3V5SnY4dGdYSlhfN1doRG9ibmU3YXU2VkQydEFnTVROQUE5dVhZTU5oZEpEeFlETE41eUVjblJrWg?oc=5",
-  "publisher": "montelnews",
-  "source": "gnews-sus",
-  "lang": "en",
-  "published": "2026-12-14T14:58:16.000Z",
-  "firstSeen": "2026-12-15T06:46:50.297Z"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNGR2bkh6RnFLOWJQTG5IOU1TM3BXTGw0Mnp4VjdZTExOMjBYWDhiLXdwdHAxQmdpaWZ6bEc0U1ptLUQxU1RlWTZjYnNTMjVjLTFLMFZwOE15cmo0SWZfcldXTjZWTk01a2dNdWNfRTMtckxzZGJyZEV6eHBtZXdVUU9LaGt5VFdKQk9zczlNOS1iaW1rZE5QNDBGdE9COGtEUTlsel9ndF9sN0Y1?oc=5",
-  "title": "How TK Elevator Transformed Operations With BearingPoint",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNGR2bkh6RnFLOWJQTG5IOU1TM3BXTGw0Mnp4VjdZTExOMjBYWDhiLXdwdHAxQmdpaWZ6bEc0U1ptLUQxU1RlWTZjYnNTMjVjLTFLMFZwOE15cmo0SWZfcldXTjZWTk01a2dNdWNfRTMtckxzZGJyZEV6eHBtZXdVUU9LaGt5VFdKQk9zczlNOS1iaW1rZE5QNDBGdE9COGtEUTlsel9ndF9sN0Y1?oc=5",
-  "publisher": "Supply Chain Digital",
-  "source": "gnews-en",
-  "lang": "en",
-  "published": "2026-12-14T14:57:58.000Z",
-  "firstSeen": "2026-12-14T16:19:13.138Z"
- },
- {
-  "id": "https://www.freightwaves.com/news/airline-cargo-agent-agi-to-pay-1-8m-for-wage-theft-osha-violations",
-  "title": "Airline cargo agent AGI to pay $1.8M for wage theft, OSHA violations",
-  "link": "https://www.freightwaves.com/news/airline-cargo-agent-agi-to-pay-1-8m-for-wage-theft-osha-violations",
-  "publisher": "FreightWaves",
-  "source": "freightwaves",
-  "lang": "en",
-  "published": "2026-12-14T14:54:50.000Z",
-  "firstSeen": "2026-12-14T16:19:13.138Z"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5lOVNkRG52Nzk1TmhxQjVEZC0tZWJvWW1vY2JMdDR6bzFJeTh5amkxLVYtZ0dURi1JTERPcF92VWg5RmRMM0FBeVZkMkVaUQ?oc=5",
-  "title": "إطلاق الدورة الثانية من «جايفكس العقبة 2026» بمشاركة دولية لتعزيز قطاع الشحن والخدمات اللوجستية",
-  "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5lOVNkRG52Nzk1TmhxQjVEZC0tZWJvWW1vY2JMdDR6bzFJeTh5amkxLVYtZ0dURi1JTERPcF92VWg5RmRMM0FBeVZkMkVaUQ?oc=5",
-  "publisher": "جهينة نيوز",
-  "source": "gnews-ar-log",
-  "lang": "ar",
-  "published": "2026-12-14T14:52:57.000Z",
-  "firstSeen": "2026-12-15T06:46:50.297Z"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNzdrNGVNMlBBY0tfSnh2RUE1M3JSc1pGeTBhWEpJNHQ3elV6U1VOQ1FBZnFtVmNjWW5BYWQ2eG10Ym1VeTA0Q3djMnBuRXQ5QUJ4aFhZV21XV2J5emxpSGwxZ1B6M1hhV0xjVG1MUU54bXFzNHhFQjNob3dzX25rWGl4b3ExYkJ2WGxFbzNSd3M2WUZuZFlDYWdiSWRUUUZ4SlRmYlFEZHBUbWtSVF80MlFn?oc=5",
-  "title": "مطار لونغ ثانه على وشك التشغيل: يجب ربط البنية التحتية، ويجب أن تكون الخدمات اللوجستية جاهزة.",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNzdrNGVNMlBBY0tfSnh2RUE1M3JSc1pGeTBhWEpJNHQ3elV6U1VOQ1FBZnFtVmNjWW5BYWQ2eG10Ym1VeTA0Q3djMnBuRXQ5QUJ4aFhZV21XV2J5emxpSGwxZ1B6M1hhV0xjVG1MUU54bXFzNHhFQjNob3dzX25rWGl4b3ExYkJ2WGxFbzNSd3M2WUZuZFlDYWdiSWRUUUZ4SlRmYlFEZHBUbWtSVF80MlFn?oc=5",
-  "publisher": "Vietnam.vn",
-  "source": "gnews-ar-log",
-  "lang": "ar",
-  "published": "2026-12-14T14:50:48.000Z",
-  "firstSeen": "2026-12-15T06:46:50.297Z"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOak43QmZIR05KQThSQmNybnpKSl9LWjdmbE1iOGFiUzh4dE4yRk0zNnlJZXZEWG1nYVhnaXN2eVFYcENXRHBuTHB0N3J1YkhsdHY5TG9ob2k4dHhpNEt0QnZFcVFNWnAwRmkzdWlEVDMwZHVESC1PT1JnTUdoOFNIWGJiQ1dTLWJXMHVycVRqbldBejlYcG94Sm9WbWFYYVBoTmROeGZuWQ?oc=5",
-  "title": "Munich Issues Tender for 2,650 EV Charging Stations",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOak43QmZIR05KQThSQmNybnpKSl9LWjdmbE1iOGFiUzh4dE4yRk0zNnlJZXZEWG1nYVhnaXN2eVFYcENXRHBuTHB0N3J1YkhsdHY5TG9ob2k4dHhpNEt0QnZFcVFNWnAwRmkzdWlEVDMwZHVESC1PT1JnTUdoOFNIWGJiQ1dTLWJXMHVycVRqbldBejlYcG94Sm9WbWFYYVBoTmROeGZuWQ?oc=5",
-  "publisher": "Fuel Cells Works",
-  "source": "gnews-proc",
-  "lang": "en",
-  "published": "2026-12-14T14:47:00.000Z",
-  "firstSeen": "2026-12-15T06:50:00.997Z"
- },
- {
-  "id": "https://www.freightwaves.com/news/us-shut-out-of-panama-canals-2-6b-terminals-plan",
-  "title": "US shut out of Panama Canal&#8217;s $2.6B container terminals plan",
-  "link": "https://www.freightwaves.com/news/us-shut-out-of-panama-canals-2-6b-terminals-plan",
-  "publisher": "FreightWaves",
-  "source": "freightwaves",
-  "lang": "en",
-  "published": "2026-12-14T14:43:23.000Z",
-  "firstSeen": "2026-12-14T16:19:13.138Z"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTXBITTJSV2xfSEl6RWNmWmVNTlp3WmV2X25FSVhJLVA5YWUzd29hZVBCWXlaUG5iX09JVk9YR0MzWVBydlo5ckdGVzBZTW9NU0JNWW1FTHVzWWpycWwwNDRGb3V1X1djM0xFNGhyQzZYM1Yzc2JxNlBHUkhlbnFjOWswcGNGbEk?oc=5",
-  "title": "Procurement leaders warned of overlapping 2027 shocks",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTXBITTJSV2xfSEl6RWNmWmVNTlp3WmV2X25FSVhJLVA5YWUzd29hZVBCWXlaUG5iX09JVk9YR0MzWVBydlo5ckdGVzBZTW9NU0JNWW1FTHVzWWpycWwwNDRGb3V1X1djM0xFNGhyQzZYM1Yzc2JxNlBHUkhlbnFjOWswcGNGbEk?oc=5",
-  "publisher": "CFOtech Asia",
-  "source": "gnews-proc",
-  "lang": "en",
-  "published": "2026-12-14T14:43:00.000Z",
-  "firstSeen": "2026-12-15T08:44:57.936Z"
- },
- {
-  "id": "https://www.allthingssupplychain.com/how-to-diagnose-data-exceptions-on-commercial-invoices/",
-  "title": "How to diagnose data exceptions on commercial invoices",
-  "link": "https://www.allthingssupplychain.com/how-to-diagnose-data-exceptions-on-commercial-invoices/",
-  "publisher": "All Things Supply Chain",
-  "source": "allthingssc",
-  "lang": "en",
-  "published": "2026-12-14T14:32:50.000Z",
-  "firstSeen": "2026-12-15T06:46:50.297Z"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMivwRBVV95cUxNUTBMS2d3NndzLUJkM1pzNWdIdExhczJyZm1uQWhUaXNpQ042X19mVzBLZDdUaFZjLXc0Q3dDa19Yb09YTUY0Snc1VU5iQ1Q5VE9abjgwOGc3czZQeEhyVjI3dzZaWlJrR210bG1pcTE2SGd6cUZHZnJkQjhhaWQ5UUNJSHVIb2UzalNIUndlU2tCSDUtZHcxdmtGQ19ocE5BZm52aVVVa2ppb2VMYkc3eHQwbDVlOEhDaWE5NGZvUW9ES0pIZm9WMm9mMFB5eGtPTzlBSmtKazlabjQ2aUNQTFptLVlfcE1NNDdlRWt1aVU3a2pwZ2dONGdILWVvUkVpQTFQdVNqTll3WDZpVzl3djdrZnFCdFNLWXdKMWoxTmFidmRTTWZKeE5YMTh6QlJBanFlaWNKcEdodWdaWXNOMUpISlJySDhBLXhsUEgyc2xDVUZVVXIybkdOM21lc0hldVhjTWRPYUU1aWtFazZzVktweXlMX0pJR2dPTm9Iek1EeHpQNDJuVnc2c09ScEE1b0k3Q09RQlFmWlZaS19VaVU0bGZ2Y1pidFNuWmQ3Q2ItYkoyTFJ2ZkM4OHNWYlhHQXNhY2JFSTU4cDdhZEFlTW01aXRIOF9jQlpOdTg3QUstTmVUY3cwZ19CR2M0cDFERWl1ZUl5dEVzLWliRnUxTWpPNlZ5M1duR0xsWGRRU1pfTERFVVlURFd4eVJpVkpsSjUzN2xPQ3BkbTlqTzdVRjhweThwTGU3WF9HYlR2dw?oc=5",
-  "title": "أيمن العشري: المنتدى الاقتصادي المصري الصيني خطوة مهمة لتعزيز الشراكة",
-  "link": "https://news.google.com/rss/articles/CBMivwRBVV95cUxNUTBMS2d3NndzLUJkM1pzNWdIdExhczJyZm1uQWhUaXNpQ042X19mVzBLZDdUaFZjLXc0Q3dDa19Yb09YTUY0Snc1VU5iQ1Q5VE9abjgwOGc3czZQeEhyVjI3dzZaWlJrR210bG1pcTE2SGd6cUZHZnJkQjhhaWQ5UUNJSHVIb2UzalNIUndlU2tCSDUtZHcxdmtGQ19ocE5BZm52aVVVa2ppb2VMYkc3eHQwbDVlOEhDaWE5NGZvUW9ES0pIZm9WMm9mMFB5eGtPTzlBSmtKazlabjQ2aUNQTFptLVlfcE1NNDdlRWt1aVU3a2pwZ2dONGdILWVvUkVpQTFQdVNqTll3WDZpVzl3djdrZnFCdFNLWXdKMWoxTmFidmRTTWZKeE5YMTh6QlJBanFlaWNKcEdodWdaWXNOMUpISlJySDhBLXhsUEgyc2xDVUZVVXIybkdOM21lc0hldVhjTWRPYUU1aWtFazZzVktweXlMX0pJR2dPTm9Iek1EeHpQNDJuVnc2c09ScEE1b0k3Q09RQlFmWlZaS19VaVU0bGZ2Y1pidFNuWmQ3Q2ItYkoyTFJ2ZkM4OHNWYlhHQXNhY2JFSTU4cDdhZEFlTW01aXRIOF9jQlpOdTg3QUstTmVUY3cwZ19CR2M0cDFERWl1ZUl5dEVzLWliRnUxTWpPNlZ5M1duR0xsWGRRU1pfTERFVVlURFd4eVJpVkpsSjUzN2xPQ3BkbTlqTzdVRjhweThwTGU3WF9HYlR2dw?oc=5",
-  "publisher": "اليوم السابع",
-  "source": "gnews-ar",
-  "lang": "ar",
-  "published": "2026-12-14T14:29:46.000Z",
-  "firstSeen": "2026-12-14T16:19:13.138Z"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1oV2dRVE5EejlGcEEtZm5SLXpwZ1lNb3dvY09wOVRHNm1iUnB3bU5fQnh0OWd1TV9PVDdld1dLcnMzcEZUQUlBV0I0bEVRLXE4YTNnZDU2T1ZqaWZncWVDeDhIZmItSE9FdHBjSHcwTWczUVpV?oc=5",
-  "title": "Smart data platform unveiled by Cargo iQ",
-  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1oV2dRVE5EejlGcEEtZm5SLXpwZ1lNb3dvY09wOVRHNm1iUnB3bU5fQnh0OWd1TV9PVDdld1dLcnMzcEZUQUlBV0I0bEVRLXE4YTNnZDU2T1ZqaWZncWVDeDhIZmItSE9FdHBjSHcwTWczUVpV?oc=5",
-  "publisher": "Air Cargo Week",
-  "source": "gnews-log",
-  "lang": "en",
-  "published": "2026-12-14T14:28:11.000Z",
-  "firstSeen": "2026-12-15T06:46:50.297Z"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbTJndVJJeXRPRk81Ykt2b3NnbWxXN3FDSHF6VmxsRkhENWRwOUxKaV9udUN1RTk4SmJvYWNISHNfU0NRWUF2R0xGZC1NWmVwVmduWDJBY3dDSWc4MHdadFJqUDl5Znh2QXBEQjhUT3AyWVVMM3VRRF9zRk9uMkpaWlRoUjA2T20xSnBtWXU4VWF2aGlvcktmeVlmYlJzd2lKaExhTWNB?oc=5",
-  "title": "Transformer Procurement Shapes Mexico's Industrial Power",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbTJndVJJeXRPRk81Ykt2b3NnbWxXN3FDSHF6VmxsRkhENWRwOUxKaV9udUN1RTk4SmJvYWNISHNfU0NRWUF2R0xGZC1NWmVwVmduWDJBY3dDSWc4MHdadFJqUDl5Znh2QXBEQjhUT3AyWVVMM3VRRF9zRk9uMkpaWlRoUjA2T20xSnBtWXU4VWF2aGlvcktmeVlmYlJzd2lKaExhTWNB?oc=5",
-  "publisher": "Mexico Business News",
-  "source": "gnews-proc",
-  "lang": "en",
-  "published": "2026-12-14T14:27:35.000Z",
-  "firstSeen": "2026-12-15T06:50:00.997Z"
- },
- {
-  "id": "https://www.supplychainbrain.com/industries/automotive/article/16581316/china-summons-gm-other-us-automakers-over-connectedvehicle-security-bill",
-  "title": "China Summons GM, Other U.S. Automakers over Connected-Vehicle Security Bill",
-  "link": "https://www.supplychainbrain.com/industries/automotive/article/16581316/china-summons-gm-other-us-automakers-over-connectedvehicle-security-bill",
-  "publisher": "SupplyChainBrain",
-  "source": "scbrain",
-  "lang": "en",
-  "published": "2026-12-14T14:25:51.000Z",
-  "firstSeen": "2026-12-15T06:46:50.297Z"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZWlSWnEzREltRGppajVxSnlLa0l1bjczWWJ2SXRaaHp2NGpqV3RRTkZyNC1wUG1BTnV6VDAyTDZNaTk4Ym5XQVZPNFUyb2ZPOEpaLVBQa1pzem54Y2JoZTdFNEhNS210MFR6dGFBS01zVklSclFKQTZPWWZTMW9pNWQtV0o0Wk1DZXVISVVZY3lzQmQ3TU5v?oc=5",
-  "title": "Supply Chain Disruptions",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZWlSWnEzREltRGppajVxSnlLa0l1bjczWWJ2SXRaaHp2NGpqV3RRTkZyNC1wUG1BTnV6VDAyTDZNaTk4Ym5XQVZPNFUyb2ZPOEpaLVBQa1pzem54Y2JoZTdFNEhNS210MFR6dGFBS01zVklSclFKQTZPWWZTMW9pNWQtV0o0Wk1DZXVISVVZY3lzQmQ3TU5v?oc=5",
-  "publisher": "Electronics Weekly",
-  "source": "gnews-en",
-  "lang": "en",
-  "published": "2026-12-14T14:25:35.000Z",
-  "firstSeen": "2026-12-14T21:43:04.453Z"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNY28tTXJscDIxc2pKNVRTeHowamJNTGE2bDh3SXlSQldCQ0hmS1U3bGdETUVoZ25uQ2ZGYUxlTXduMXhuSmhsbFMtSUVKTm5DS2J0U1BpWVJqODQweWtSYXNMVE1OaXZwWkZNUS1hUC1KbW9zMnp2dmNoaHlrTzBxNVFB?oc=5",
-  "title": "Volume growth fades despite tonnage edging upwards",
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNY28tTXJscDIxc2pKNVRTeHowamJNTGE2bDh3SXlSQldCQ0hmS1U3bGdETUVoZ25uQ2ZGYUxlTXduMXhuSmhsbFMtSUVKTm5DS2J0U1BpWVJqODQweWtSYXNMVE1OaXZwWkZNUS1hUC1KbW9zMnp2dmNoaHlrTzBxNVFB?oc=5",
-  "publisher": "Air Cargo Week",
-  "source": "gnews-log",
-  "lang": "en",
-  "published": "2026-12-14T14:13:57.000Z",
-  "firstSeen": "2026-12-15T06:46:50.297Z"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUUhkMDBOb3VGZkhYZFZUOTdvN3JidS1FOEFBVEQzUlFqa1MxcWNoakQ1ZXpQTEl5YzREQ2F6aVNLT3h5MjhCdWtsZlEzUW9NaHNkOGxyQ0ZOMkl5dUkwcGtnV2hnRWFGWTlOT1M1dGFuZk1INklkXzRwZGQ2c0VmRlV0YjdOWlRoMEhNMVBKMA?oc=5",
-  "title": "Your AI assistant has a supply chain you haven’t audited",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUUhkMDBOb3VGZkhYZFZUOTdvN3JidS1FOEFBVEQzUlFqa1MxcWNoakQ1ZXpQTEl5YzREQ2F6aVNLT3h5MjhCdWtsZlEzUW9NaHNkOGxyQ0ZOMkl5dUkwcGtnV2hnRWFGWTlOT1M1dGFuZk1INklkXzRwZGQ2c0VmRlV0YjdOWlRoMEhNMVBKMA?oc=5",
-  "publisher": "Spiceworks",
-  "source": "gnews-en",
-  "lang": "en",
-  "published": "2026-12-14T14:11:44.000Z",
-  "firstSeen": "2026-12-14T16:19:13.138Z"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9LWm1NTUs3VUxqUm90a1J3R05aLXAzQWd6di1MUU5WRlpEVXJLRFZKYzhqSGdSbFFIT1ZkUGRPT2ZzQTVib0dGSXhzM3dhNnlHOU1EdmFpaGtKY3JNUnNneHJIQUQySVJELTJTQmdB?oc=5",
-  "title": "Why DuPont is creating carbon footprints for every product",
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9LWm1NTUs3VUxqUm90a1J3R05aLXAzQWd6di1MUU5WRlpEVXJLRFZKYzhqSGdSbFFIT1ZkUGRPT2ZzQTVib0dGSXhzM3dhNnlHOU1EdmFpaGtKY3JNUnNneHJIQUQySVJELTJTQmdB?oc=5",
-  "publisher": "Trellis Group",
-  "source": "gnews-sus",
-  "lang": "en",
-  "published": "2026-12-14T14:07:40.000Z",
-  "firstSeen": "2026-12-15T06:46:50.297Z"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUVgtQ1F0Y2ZucFF2NWNoZlVUMWlZQUJ4a3JwckE1Q0ZjMTRjYmIyc0l2X0ZuX3pLYUNjZkhQZllxM0VyQ2NLaGdEV0xFazlCRGhFQkhHRzlpRjR2RmVPNldJNW5FeVBXeExycXYwRGhxOTlneTV1aHQyZkU4aXFFTnpxVlpNbG5QMnhaanNVNi04SjBWcFNkRF85UWtuR0RwSm5MVmF5NDc?oc=5",
-  "title": "Naxicap Weighs Sale of French Air Cargo Firm ECS Group",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUVgtQ1F0Y2ZucFF2NWNoZlVUMWlZQUJ4a3JwckE1Q0ZjMTRjYmIyc0l2X0ZuX3pLYUNjZkhQZllxM0VyQ2NLaGdEV0xFazlCRGhFQkhHRzlpRjR2RmVPNldJNW5FeVBXeExycXYwRGhxOTlneTV1aHQyZkU4aXFFTnpxVlpNbG5QMnhaanNVNi04SjBWcFNkRF85UWtuR0RwSm5MVmF5NDc?oc=5",
-  "publisher": "Bloomberg",
-  "source": "gnews-log",
-  "lang": "en",
-  "published": "2026-12-14T14:05:28.000Z",
-  "firstSeen": "2026-12-15T06:46:50.297Z"
- },
- {
-  "id": "https://www.freightwaves.com/news/why-logistics-ai-keeps-underdelivering-and-how-to-fix-it",
-  "title": "Why Logistics AI Keeps Underdelivering – and How to Fix It",
-  "link": "https://www.freightwaves.com/news/why-logistics-ai-keeps-underdelivering-and-how-to-fix-it",
-  "publisher": "FreightWaves",
-  "source": "freightwaves",
-  "lang": "en",
-  "published": "2026-12-14T14:00:00.000Z",
-  "firstSeen": "2026-12-14T16:19:13.138Z"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMHNkZnZaQWhLd2prMmZIZTNuaHFtbGZtRFRXM3Q3Vndzc3czTW9pUEFpRzV2OEJzR0Z0cHZpX295Q18xeU1XcURqR3Fyb1pRcU5uNC10dmFLSHV2X2k2dzJEVEZ2dWtQQW5zYVY1X1loM19rSnFhVTZmS1NEb0VhV3JOb3FUUC1QMFYxcGlJbWM5U2Q1YVE?oc=5",
-  "title": "Icertis: Why Procurement Value Is Proved After the Signature",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMHNkZnZaQWhLd2prMmZIZTNuaHFtbGZtRFRXM3Q3Vndzc3czTW9pUEFpRzV2OEJzR0Z0cHZpX295Q18xeU1XcURqR3Fyb1pRcU5uNC10dmFLSHV2X2k2dzJEVEZ2dWtQQW5zYVY1X1loM19rSnFhVTZmS1NEb0VhV3JOb3FUUC1QMFYxcGlJbWM5U2Q1YVE?oc=5",
-  "publisher": "Procurement Magazine",
-  "source": "gnews-en",
-  "lang": "en",
-  "published": "2026-12-14T14:00:00.000Z",
-  "firstSeen": "2026-12-14T16:19:13.138Z"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxPREdOTzZyZFBwT3hDejRPUUVCOVhxRlNmUjRuTU1LMEdSVnRjTUlMQzlUNDBrNGdQLUJ3UVE3SzZPQ0dCZHV3dEJEYmpHazAyMkFBcW9xNnpDTDE4bDB0TFlOZUQtbnpndkxDUmZFVmV5eVJfeHgtNmFtdGE2RUl0ckY3RlRyWmMtTzh0a01jbDhFMng1bWdRUEpKVEhOQ0FjaEp5YXk4TGR1Z1B0dFk3a0lDNVA3NjBYajBocV9NNEgwS24waEhyaG1XX0NRblNBc0tjX1pLN0lIWXl5bXcwTFNSUWQzaGJYSVB6TmcyM2h3X2pHc2lULXJ6NEIzOVAyWi1VMU5fNnFBdERyUk1PU2ZDc2o1a011eDd6MnFuM1lyZ1ZKTHBQa2c5ZGVlUVFZUWVPQkRJWFVFYnlOVGdKTVdSTVQ0d0dSaFY0a0tTM3kxNjFrU3lmaTlCTjlGZ0k1Y1VUd1BqbTFEc254N0FTejcwTTRNQk1TQW1XcUhDRWJQRnFnZG1ONW9HWDBTWm5OdHA5NnB3b2NIVERkMF9OWlVjNnZ2WkRGcDFaMDdNUlZfdTBJa0VnT1hBN2hhaS0zS1lrdy0yZmMyT0NlY05Dald0VFlURFZIeXfSAdQDQVVfeXFMTnlpU3ZFVGZQSVlDb1U4bzlrMDlRLUJzazVxTWFnUVA0V2RFR2c2eXVfRkVUMXA0dGNCQS1kQ2I1Z00zQTNDLWNRbzZDLU81aWlKY1BHU3p5NHJZUC1LNWZCdThneXNTakZ1Y1o1ZmlCbkNwbUJJWWlSaEJVdThuMVFhUnNhR3VKbnF6TXhNdjN2OWJ6MGVwZTF5OE5PUlFrSjRHUFJKdFBZcEtfbmlDYjV0YWNKRzc3dndjdEZJWEsyaldhUnFyMkJ6SVVoZ3FMLWdHU0pMOXlmY0g2UG1qVjFXeU9aUElONXlLTjkteVhLQi13eDZUMGZ0RGJfa2hDWTcxa3V1ZmdfcndSVGlCTVRIOUtnQVZYcG1WbnBKLS1FTDlkQ2hERXRHelJ4OE9IcDNDd3ViX3hmckZkTENMdlQ5MnpQR05fczZzOV9aMG5oRXVJVEF1NE5DRWJNS2c3UklWUHNaU19MbWxRak81bUZ2dTZncnA1RTdzLUplN0dFakU4OHNjdFpva0cwNDhmRXlNdks2TVdzSEM3MEhrb0YyUXN4NEFOTC1JLTBvdDVackFhSGpqNlN6azZFSHdFQkQyMkl4d1d3Z1Ficmo5NzBrZ2Qw?oc=5",
-  "title": "بمشاركة أكثر من 90 شركة.. اتحاد الغرف التجارية ينظم المنتدى الاقتصادي المصري الصيني",
-  "link": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxPREdOTzZyZFBwT3hDejRPUUVCOVhxRlNmUjRuTU1LMEdSVnRjTUlMQzlUNDBrNGdQLUJ3UVE3SzZPQ0dCZHV3dEJEYmpHazAyMkFBcW9xNnpDTDE4bDB0TFlOZUQtbnpndkxDUmZFVmV5eVJfeHgtNmFtdGE2RUl0ckY3RlRyWmMtTzh0a01jbDhFMng1bWdRUEpKVEhOQ0FjaEp5YXk4TGR1Z1B0dFk3a0lDNVA3NjBYajBocV9NNEgwS24waEhyaG1XX0NRblNBc0tjX1pLN0lIWXl5bXcwTFNSUWQzaGJYSVB6TmcyM2h3X2pHc2lULXJ6NEIzOVAyWi1VMU5fNnFBdERyUk1PU2ZDc2o1a011eDd6MnFuM1lyZ1ZKTHBQa2c5ZGVlUVFZUWVPQkRJWFVFYnlOVGdKTVdSTVQ0d0dSaFY0a0tTM3kxNjFrU3lmaTlCTjlGZ0k1Y1VUd1BqbTFEc254N0FTejcwTTRNQk1TQW1XcUhDRWJQRnFnZG1ONW9HWDBTWm5OdHA5NnB3b2NIVERkMF9OWlVjNnZ2WkRGcDFaMDdNUlZfdTBJa0VnT1hBN2hhaS0zS1lrdy0yZmMyT0NlY05Dald0VFlURFZIeXfSAdQDQVVfeXFMTnlpU3ZFVGZQSVlDb1U4bzlrMDlRLUJzazVxTWFnUVA0V2RFR2c2eXVfRkVUMXA0dGNCQS1kQ2I1Z00zQTNDLWNRbzZDLU81aWlKY1BHU3p5NHJZUC1LNWZCdThneXNTakZ1Y1o1ZmlCbkNwbUJJWWlSaEJVdThuMVFhUnNhR3VKbnF6TXhNdjN2OWJ6MGVwZTF5OE5PUlFrSjRHUFJKdFBZcEtfbmlDYjV0YWNKRzc3dndjdEZJWEsyaldhUnFyMkJ6SVVoZ3FMLWdHU0pMOXlmY0g2UG1qVjFXeU9aUElONXlLTjkteVhLQi13eDZUMGZ0RGJfa2hDWTcxa3V1ZmdfcndSVGlCTVRIOUtnQVZYcG1WbnBKLS1FTDlkQ2hERXRHelJ4OE9IcDNDd3ViX3hmckZkTENMdlQ5MnpQR05fczZzOV9aMG5oRXVJVEF1NE5DRWJNS2c3UklWUHNaU19MbWxRak81bUZ2dTZncnA1RTdzLUplN0dFakU4OHNjdFpva0cwNDhmRXlNdks2TVdzSEM3MEhrb0YyUXN4NEFOTC1JLTBvdDVackFhSGpqNlN6azZFSHdFQkQyMkl4d1d3Z1Ficmo5NzBrZ2Qw?oc=5",
-  "publisher": "اليوم السابع",
-  "source": "gnews-ar",
-  "lang": "ar",
-  "published": "2026-12-14T14:00:00.000Z",
-  "firstSeen": "2026-12-14T16:19:13.138Z"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1XQkhQZXZkU0l2ZDhSQmdWZEtNSnVlcGtfQ25DYVRiZ2FSTURhLXdMcURhaU5iUW56MUNn?oc=5",
-  "title": "شراكة استراتيجية بين uwallet”\" و\"بلينك إكسبرس\" لتعزيز حلول الدفع الرقمي في قطاع الخدمات اللوجستية",
-  "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1XQkhQZXZkU0l2ZDhSQmdWZEtNSnVlcGtfQ25DYVRiZ2FSTURhLXdMcURhaU5iUW56MUNn?oc=5",
-  "publisher": "Howl.Link",
-  "source": "gnews-ar-log",
-  "lang": "ar",
-  "published": "2026-12-14T13:54:01.000Z",
-  "firstSeen": "2026-12-15T06:46:50.297Z"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUzhqWjEtS3BlbEtYYXpSZERxLWRnaVY0LU9xc193MjV5RzNlYVlpME81SlJQR3J5ZzNZRV9PWWJWdXphWG5Mb1FLdFU3aXNCUHVXMWJ2c1BCcjI0SzNkRjJkNC1FdkxBZ3NuR2tCUDFSMGlSd0VtdnJPRjJnbHdOV3NxOXQwbU91ajZqa19DcjRyMjEtMC10NEZ0SC1STnVjU1A0RU1zRTZ3Sk0?oc=5",
-  "title": "Turn Insight Into Action with Supply Chain Insight",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUzhqWjEtS3BlbEtYYXpSZERxLWRnaVY0LU9xc193MjV5RzNlYVlpME81SlJQR3J5ZzNZRV9PWWJWdXphWG5Mb1FLdFU3aXNCUHVXMWJ2c1BCcjI0SzNkRjJkNC1FdkxBZ3NuR2tCUDFSMGlSd0VtdnJPRjJnbHdOV3NxOXQwbU91ajZqa19DcjRyMjEtMC10NEZ0SC1STnVjU1A0RU1zRTZ3Sk0?oc=5",
-  "publisher": "IndustryWeek",
-  "source": "gnews-en",
-  "lang": "en",
-  "published": "2026-12-14T13:52:01.000Z",
-  "firstSeen": "2026-12-14T16:19:13.138Z"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMi4AdBVV95cUxPelJLTEdLNDNXR2hkS29Scnp2aVA0TjZSRTVuOWtLMmZwcWR5VlR1dzc2OGtZWG83M3FLZHFSM09xa1FDcGxzU3Y0dkxoRjd1Mm9LQTRiS2VJN2NMTmhEYTg1OG5SMVpRbVp4WUFVYldWQ3hPZVRCY2FMa1diVHM0Sk11bV9kVlRpMFZGSnIyQTZCRUZfSHN3bEpHV2hHeEotT0NMblIxMXFUcjhsRUZNOWFHanQ3ajkySUlXZ3BzMjdiOGxkZy1Vb2F4YklOQUl1UFhlczZ1enlfWGVGUTlDU01QVDRKNUw1NkREU0FWdnhtUUZzYlp4SEp1YVhnSzVoTnFQbDN3aDlZTHlDSTM5MW03NWp5cFFfTnlVczk2WGxHV1ZTVHU2aGZaMDdURDhGTmpnMU1JM1NvVjF3d1RsYnU5NHUyLV9VRXpFTldzUVNPZU5QVC14ZVNZTkJWWnZHRzJURkRBeHlYQWN0VzEwbTNKQ0pFSTlkSnhqQmU0TklvaVV3aXJfcXQ3VGJ6WGktN3Rjcnc4ODVGVE9sVnhDMm8zdUJjMllteFc3NlVMNmZPUzJpZU1QSWJNR2pOV3AzOW5IdWJQaUg1QkM5d1N2R0VFb2FoVWRRNXRUenQ3ZHpORnZzTWRacVdXVE14eUFDZmoxczVPRDZWWDlNV1pvc2lvUVZHMnJ5S3RyUGRPMUhFd1U1UUJ6MEh3bkV6N0dGNk9ZOEUwQVFLaWt3R3RTTld1NVNHRTVBWmtRZG0wLWlLVmFCM2szSnpreUs4UVE1bFpvNUZDVG1yVVhDSWt4US1hRUxjOHNqN2F5SzZpU0gzOXhYckpEanZVTEZFOGVPSldxcGtKRWp2el91SnZ1ZkplMk1VYVBUVjR0XzNMbGo4TkxsYndqajJFbVI3MGd2Z3d3Z3BXVTJjN3NtVjFtcDV0aXAyN3hTTEZ3ZWUwamZ5UTZmRmxDQm9XSXU2Sm9xYlozVHp1VGwzcVN6SXNtemt3RG1aRVc2clNJckZfWE9IdUZEVjYwUEh5NWtNN1lOM3NIUk1ONHRsRENJdEhzbFI3dGNhNGtHdElHSXhlNlFUcEdrX2xRQWJudk05NUVsQW4xRlpNejA3LWlMTkNad2xNQjhVNm40M3ZIWFkyUEQydC1lRGFRWTl2XzBBTS1vMWJ1ZV9JTE9qVUxHNTVmV3V2ZTJoOXg1cmhldi1YT2daSjBmVXZDZEVxUUJac3BDSDF6cXF2M3ZDSnRiTHNOUkg1OVNoV3h2SGhFUkVvcE4tZ081R0lmUXdLelZVUjd2ejFueEdSdllPdDhMcHhZMA?oc=5",
-  "title": "النقابة اللوجستية والأكاديمية الدولية للتجارة الإلكترونية (الذراع التدريبي للبريد الأردني) تؤسسان لشراكة استراتيجية لتطوير الكفا - خبرني",
-  "link": "https://news.google.com/rss/articles/CBMi4AdBVV95cUxPelJLTEdLNDNXR2hkS29Scnp2aVA0TjZSRTVuOWtLMmZwcWR5VlR1dzc2OGtZWG83M3FLZHFSM09xa1FDcGxzU3Y0dkxoRjd1Mm9LQTRiS2VJN2NMTmhEYTg1OG5SMVpRbVp4WUFVYldWQ3hPZVRCY2FMa1diVHM0Sk11bV9kVlRpMFZGSnIyQTZCRUZfSHN3bEpHV2hHeEotT0NMblIxMXFUcjhsRUZNOWFHanQ3ajkySUlXZ3BzMjdiOGxkZy1Vb2F4YklOQUl1UFhlczZ1enlfWGVGUTlDU01QVDRKNUw1NkREU0FWdnhtUUZzYlp4SEp1YVhnSzVoTnFQbDN3aDlZTHlDSTM5MW03NWp5cFFfTnlVczk2WGxHV1ZTVHU2aGZaMDdURDhGTmpnMU1JM1NvVjF3d1RsYnU5NHUyLV9VRXpFTldzUVNPZU5QVC14ZVNZTkJWWnZHRzJURkRBeHlYQWN0VzEwbTNKQ0pFSTlkSnhqQmU0TklvaVV3aXJfcXQ3VGJ6WGktN3Rjcnc4ODVGVE9sVnhDMm8zdUJjMllteFc3NlVMNmZPUzJpZU1QSWJNR2pOV3AzOW5IdWJQaUg1QkM5d1N2R0VFb2FoVWRRNXRUenQ3ZHpORnZzTWRacVdXVE14eUFDZmoxczVPRDZWWDlNV1pvc2lvUVZHMnJ5S3RyUGRPMUhFd1U1UUJ6MEh3bkV6N0dGNk9ZOEUwQVFLaWt3R3RTTld1NVNHRTVBWmtRZG0wLWlLVmFCM2szSnpreUs4UVE1bFpvNUZDVG1yVVhDSWt4US1hRUxjOHNqN2F5SzZpU0gzOXhYckpEanZVTEZFOGVPSldxcGtKRWp2el91SnZ1ZkplMk1VYVBUVjR0XzNMbGo4TkxsYndqajJFbVI3MGd2Z3d3Z3BXVTJjN3NtVjFtcDV0aXAyN3hTTEZ3ZWUwamZ5UTZmRmxDQm9XSXU2Sm9xYlozVHp1VGwzcVN6SXNtemt3RG1aRVc2clNJckZfWE9IdUZEVjYwUEh5NWtNN1lOM3NIUk1ONHRsRENJdEhzbFI3dGNhNGtHdElHSXhlNlFUcEdrX2xRQWJudk05NUVsQW4xRlpNejA3LWlMTkNad2xNQjhVNm40M3ZIWFkyUEQydC1lRGFRWTl2XzBBTS1vMWJ1ZV9JTE9qVUxHNTVmV3V2ZTJoOXg1cmhldi1YT2daSjBmVXZDZEVxUUJac3BDSDF6cXF2M3ZDSnRiTHNOUkg1OVNoV3h2SGhFUkVvcE4tZ081R0lmUXdLelZVUjd2ejFueEdSdllPdDhMcHhZMA?oc=5",
-  "publisher": "ننقل لك أخبار الأردن والعالم بموثوقية وتميّز",
-  "source": "gnews-ar-log",
-  "lang": "ar",
-  "published": "2026-12-14T13:47:43.000Z",
-  "firstSeen": "2026-12-15T06:46:50.297Z"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOX1FVeHlDSndid05XYS1pTkJEZWFXdi1nUWdTZXpUYWxhMF9yNkF6V0ZOdDVCdk1vSGxDMnhoTzh0YUx6QWtsb08zWFZqS3MxTXM4bGo2YS1XaVo0eUxuVDdjNzZzZ25ESEFVZU9NSExGSjRTRzJZdENNc09rRHpnR1FsZ3RPRDlSZ2lRZHctWXRWdHE5NkM5VG1VOGI5V2Y1Tlh0LVpXVHpoc01TUHJxRjc1ejQ5VWc0Qi1ZMUFQc2lDMlRTMHJ5bER5LU5qeXBuNlNmVnpyNmNuZ1diMURVeF84MUM0ejgyQUtwVHZiQWEyRVE1VWRqMlVpem5MWWlkQkl1amJxYjNqWWZRRkxxWU9vZ2c?oc=5",
-  "title": "ELVIO Builds Personal Wellness and Lifestyle Platform on AI and Global Supply Chain, With Korea as Asia Hub",
-  "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOX1FVeHlDSndid05XYS1pTkJEZWFXdi1nUWdTZXpUYWxhMF9yNkF6V0ZOdDVCdk1vSGxDMnhoTzh0YUx6QWtsb08zWFZqS3MxTXM4bGo2YS1XaVo0eUxuVDdjNzZzZ25ESEFVZU9NSExGSjRTRzJZdENNc09rRHpnR1FsZ3RPRDlSZ2lRZHctWXRWdHE5NkM5VG1VOGI5V2Y1Tlh0LVpXVHpoc01TUHJxRjc1ejQ5VWc0Qi1ZMUFQc2lDMlRTMHJ5bER5LU5qeXBuNlNmVnpyNmNuZ1diMURVeF84MUM0ejgyQUtwVHZiQWEyRVE1VWRqMlVpem5MWWlkQkl1amJxYjNqWWZRRkxxWU9vZ2c?oc=5",
-  "publisher": "Business Insider",
-  "source": "gnews-ai",
-  "lang": "en",
-  "published": "2026-12-14T13:47:00.000Z",
-  "firstSeen": "2026-12-15T06:46:50.297Z"
- },
- {
-  "id": "https://www.freightwaves.com/news/lawmakers-move-to-end-postal-service-prohibition-on-shipping-alcohol",
-  "title": "Lawmakers move to end Postal Service prohibition on shipping alcohol",
-  "link": "https://www.freightwaves.com/news/lawmakers-move-to-end-postal-service-prohibition-on-shipping-alcohol",
-  "publisher": "FreightWaves",
-  "source": "freightwaves",
-  "lang": "en",
-  "published": "2026-12-14T13:45:09.000Z",
-  "firstSeen": "2026-12-14T16:19:13.138Z"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMilwJBVV95cUxON09QY3Z3VDVBR0xkZ1VFeEhsNmpISmsyWEdwMjdRZkRvZHVxUHpQczY1OFRmQnU1NWhmaXhYOGwxSmVTTDVwX0VUdXNYQkpBTGQ3em56T3g3NjAzZm9nTkNuRHhGTHBrSGs3TXRMcGVGOTVEdW9fS3g2Ql8xczk3TWpscnNYNkp1cDU5RVFOWXQycVRPQzVWWHl0ZWlhVk1HRXhWRVUydXYtNXNadm9YZzZzcUtla3hvemNheWowekUtTmo0S3h3TW1UenJqUEVKTnpBcmdDamRMQXdUZEFCa3ViLVJmdHdwWUluNHRDbU40UVA5dVA5VzlkbVh5Mkpta2hUUHFQeUNXdGJEYUlfaFgybjBNYkE?oc=5",
-  "title": "50 ألف طن اسمية.. ماذا تعني مناقصة القمح الجزائرية؟",
-  "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxON09QY3Z3VDVBR0xkZ1VFeEhsNmpISmsyWEdwMjdRZkRvZHVxUHpQczY1OFRmQnU1NWhmaXhYOGwxSmVTTDVwX0VUdXNYQkpBTGQ3em56T3g3NjAzZm9nTkNuRHhGTHBrSGs3TXRMcGVGOTVEdW9fS3g2Ql8xczk3TWpscnNYNkp1cDU5RVFOWXQycVRPQzVWWHl0ZWlhVk1HRXhWRVUydXYtNXNadm9YZzZzcUtla3hvemNheWowekUtTmo0S3h3TW1UenJqUEVKTnpBcmdDamRMQXdUZEFCa3ViLVJmdHdwWUluNHRDbU40UVA5dVA5VzlkbVh5Mkpta2hUUHFQeUNXdGJEYUlfaFgybjBNYkE?oc=5",
-  "publisher": "تادامسا نيوز",
-  "source": "gnews-ar-tend",
-  "lang": "ar",
-  "published": "2026-12-14T13:42:00.000Z",
-  "firstSeen": "2026-12-15T06:46:50.297Z"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdE1sSkprbWQyNExRTnRtb1VQZDFuQVoweTIxLWh0SnM3clBKdVcydm1MMzNiSTE0WHVqWkJWTksxcXlielZYdHJoZlo0bkdleXJBWE1hZmF2RUxGTE1EVWtxakhaWXRqVHA5bDQyZkxCdnpXMUhQMVdkcEIwNEJLd1NhaVR2QVgtVnFSaDRaZ1ZLM3lIZVhnTjM5Qi1hTWpFczJYanFHNG9VRWlDa2NBOTBLZw?oc=5",
-  "title": "European road freight rates hit record highs as diesel costs rise 27%",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdE1sSkprbWQyNExRTnRtb1VQZDFuQVoweTIxLWh0SnM3clBKdVcydm1MMzNiSTE0WHVqWkJWTksxcXlielZYdHJoZlo0bkdleXJBWE1hZmF2RUxGTE1EVWtxakhaWXRqVHA5bDQyZkxCdnpXMUhQMVdkcEIwNEJLd1NhaVR2QVgtVnFSaDRaZ1ZLM3lIZVhnTjM5Qi1hTWpFczJYanFHNG9VRWlDa2NBOTBLZw?oc=5",
-  "publisher": "FloralDaily",
-  "source": "gnews-log",
-  "lang": "en",
-  "published": "2026-12-14T13:40:40.000Z",
-  "firstSeen": "2026-12-15T12:07:02.113Z"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLWR2TFZjckNhMnNmanlpMFhyQ3VKdlNub2d5eFQ0eU9tSVRtalo3c0E4YXQ1cjlPdFdsSktpakFQYWRCM29DYVQzZkJucEkwMHl6Wjh6Q3Y4VWcwdzJXOThmUkUzRC1XS3hvaGgweFJEb005aWp3Sjdlam1hUXk0MDlSNlRCLXoxWmUzR1gxeDE4Nm83Vy1PQk9tRFBuLUxIX3pYc1A3alV4dkV5cHZFck5RUTNkNFhw?oc=5",
-  "title": "Atlassian 2026 Report Weighs AI Growth, Net Zero & Inclusion",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLWR2TFZjckNhMnNmanlpMFhyQ3VKdlNub2d5eFQ0eU9tSVRtalo3c0E4YXQ1cjlPdFdsSktpakFQYWRCM29DYVQzZkJucEkwMHl6Wjh6Q3Y4VWcwdzJXOThmUkUzRC1XS3hvaGgweFJEb005aWp3Sjdlam1hUXk0MDlSNlRCLXoxWmUzR1gxeDE4Nm83Vy1PQk9tRFBuLUxIX3pYc1A3alV4dkV5cHZFck5RUTNkNFhw?oc=5",
-  "publisher": "Sustainability Magazine",
-  "source": "gnews-sus",
-  "lang": "en",
-  "published": "2026-12-14T13:36:57.000Z",
-  "firstSeen": "2026-12-15T06:46:50.297Z"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQNkxPU2VuZDNWU19BOHJ0STV1UlJiQ1QtRHp5THRNaUpyb00wWWVFLTViS0w4T1hyM1U2NVZKZkJFc2J5cGlGeHV0QjMtMkNxRDlxUDN1cTg4SGFQWVAyaG1IcExLTmZ2aThFNEpnMDBnLUhpOG52MDFSNDdaRmJKc1NYWnR6cVJfZzhOdWFXOS04Z2VBR2RPS01zMF9ZUE5iUkJUTjR4dndWWExGUEhMVGRpZGNNMkFJX0hXT3A3SlhKRGdMeGlKTWNodXNjdVdXcjMtUDZEN19nRllNend6cUlMVHJJRFVaQ3h4b0NTQlpTZXlMMDMtQzNlMmdZeEpWTTdpOXdnbUNuR0dORW0tYkFpZ0xWSmppV3AtVEVkTk40UDlHNEY5UlJpQm5aOERIcFVGZWpYWVR6ZVh6dko5bW93YWhhSFdZSDVPNEFZN1g4QQ?oc=5",
-  "title": "الجزائر تجدد مناقصات القمح وتوسع خيارات التوريد",
-  "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQNkxPU2VuZDNWU19BOHJ0STV1UlJiQ1QtRHp5THRNaUpyb00wWWVFLTViS0w4T1hyM1U2NVZKZkJFc2J5cGlGeHV0QjMtMkNxRDlxUDN1cTg4SGFQWVAyaG1IcExLTmZ2aThFNEpnMDBnLUhpOG52MDFSNDdaRmJKc1NYWnR6cVJfZzhOdWFXOS04Z2VBR2RPS01zMF9ZUE5iUkJUTjR4dndWWExGUEhMVGRpZGNNMkFJX0hXT3A3SlhKRGdMeGlKTWNodXNjdVdXcjMtUDZEN19nRllNend6cUlMVHJJRFVaQ3h4b0NTQlpTZXlMMDMtQzNlMmdZeEpWTTdpOXdnbUNuR0dORW0tYkFpZ0xWSmppV3AtVEVkTk40UDlHNEY5UlJpQm5aOERIcFVGZWpYWVR6ZVh6dko5bW93YWhhSFdZSDVPNEFZN1g4QQ?oc=5",
-  "publisher": "الجزائر الجديدة",
-  "source": "gnews-ar-tend",
-  "lang": "ar",
-  "published": "2026-12-14T13:35:44.000Z",
-  "firstSeen": "2026-12-15T06:46:50.297Z"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYndSZEtEUDh3YWtkckJzX0stRy04cGZRRnN1SFA1c0hLYjRjNUhYeEFkZU1vMW5sam5RUVQ3YkZXaEJMWVVxalB5X2hteHVWc1RGTkJ2dGozLWUyMmc4dlUzQmN4dkxfbUg2SWk2MDFiaEc5OG14VGNfbWxqUndCaUdkc3hCNjdjZldqSGVzMjVmODNCbHpvSnFHOE4wc1V6a2FtQUZjdWdIRWpCUmFwOVNSUHpzNE1PZUFOV0UxQmk5dnU3dURtMGF4QkZpWFhNREE?oc=5",
-  "title": "BARK Launches $5 Million Dutch Auction Tender Offer at $9.50–$10.50 per Share",
-  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYndSZEtEUDh3YWtkckJzX0stRy04cGZRRnN1SFA1c0hLYjRjNUhYeEFkZU1vMW5sam5RUVQ3YkZXaEJMWVVxalB5X2hteHVWc1RGTkJ2dGozLWUyMmc4dlUzQmN4dkxfbUg2SWk2MDFiaEc5OG14VGNfbWxqUndCaUdkc3hCNjdjZldqSGVzMjVmODNCbHpvSnFHOE4wc1V6a2FtQUZjdWdIRWpCUmFwOVNSUHpzNE1PZUFOV0UxQmk5dnU3dURtMGF4QkZpWFhNREE?oc=5",
-  "publisher": "TradingView",
-  "source": "gnews-proc",
-  "lang": "en",
-  "published": "2026-12-14T13:33:00.000Z",
-  "firstSeen": "2026-12-15T06:50:00.997Z"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQdWdIbi1uVzRRNjdoTWg1dUZfb04yQkhncy1RYk1mYWF1TGQ1OEFhM2l0dDdTRTQtUEhJUkhncXhWSUhCQ1lvMVducmdpMVRUY2FZZUh5cGNUS0NUdjRJd1lQeS03R1Q2ZHdTc0l2RTRkWDZUVWUxYkRoUmFfSGZYWnNLem1YemFvOG5SRGtka1BudjhXUVRBWXducmdzYTh3M3NQYzZzSzk0RWt2OXo1ZThzN0VMdGZld1dhVTVTQnhsZXJ2MWJJWE13R0JsOHZfOHZGajI5ZEhuT3hNR0JkUGtYclIzMFdRR3lpbEM4TGstN0hMVFZ6TW9sU1gtcUZna2FvdjdHMHVVR1RiS0puVTB5VHBuelJDdFNEWkVzQ09sRllReE5CZjF5dS1LbE5XZHo1eENKSTgtNkp3a2RKMHVoTDNHMlBWcElsa1hpYi15eVNiZ21YeXZNd2F2NS1oRUMzVjkzX3huaW93bzJ3NzNsOFEtTVl4Um9QUml3?oc=5",
-  "title": "وزير الخارجية السعودي: المملكة تعمل على تأمين سلاسل الإمداد وحرية الملاحة الدولية",
-  "link": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQdWdIbi1uVzRRNjdoTWg1dUZfb04yQkhncy1RYk1mYWF1TGQ1OEFhM2l0dDdTRTQtUEhJUkhncXhWSUhCQ1lvMVducmdpMVRUY2FZZUh5cGNUS0NUdjRJd1lQeS03R1Q2ZHdTc0l2RTRkWDZUVWUxYkRoUmFfSGZYWnNLem1YemFvOG5SRGtka1BudjhXUVRBWXducmdzYTh3M3NQYzZzSzk0RWt2OXo1ZThzN0VMdGZld1dhVTVTQnhsZXJ2MWJJWE13R0JsOHZfOHZGajI5ZEhuT3hNR0JkUGtYclIzMFdRR3lpbEM4TGstN0hMVFZ6TW9sU1gtcUZna2FvdjdHMHVVR1RiS0puVTB5VHBuelJDdFNEWkVzQ09sRllReE5CZjF5dS1LbE5XZHo1eENKSTgtNkp3a2RKMHVoTDNHMlBWcElsa1hpYi15eVNiZ21YeXZNd2F2NS1oRUMzVjkzX3huaW93bzJ3NzNsOFEtTVl4Um9QUml3?oc=5",
-  "publisher": "بوابة أخبار اليوم الإلكترونية",
-  "source": "gnews-ar",
-  "lang": "ar",
-  "published": "2026-12-14T13:28:37.000Z",
-  "firstSeen": "2026-12-14T16:19:13.138Z"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLUFJQjQ1UmM4SjdvczU4VWVDaHRmNWVRUHBXa3RzTkRSWUhjN0p5WDdkdzA5aHltWllYQVdIREJ3c1lhX20zeHFkcF96enRPRFh5cDhlVFN0TEplVmwxSXZxNVN0NXdLNVRyQ0g3d3dmREcwT1pjeERaREJnTUFBaE81RVF0OWxmRTRzUWwwblVvSm5fUkhXT24td3hTUVI4WlU1UA?oc=5",
-  "title": "U.S. stock index futures edge higher; AI supply chain earnings take center stage | Tonight's Highlights",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLUFJQjQ1UmM4SjdvczU4VWVDaHRmNWVRUHBXa3RzTkRSWUhjN0p5WDdkdzA5aHltWllYQVdIREJ3c1lhX20zeHFkcF96enRPRFh5cDhlVFN0TEplVmwxSXZxNVN0NXdLNVRyQ0g3d3dmREcwT1pjeERaREJnTUFBaE81RVF0OWxmRTRzUWwwblVvSm5fUkhXT24td3hTUVI4WlU1UA?oc=5",
-  "publisher": "富途牛牛",
-  "source": "gnews-ai",
-  "lang": "en",
-  "published": "2026-12-14T13:23:28.000Z",
-  "firstSeen": "2026-12-15T06:46:50.297Z"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeTYwYTJ4TFlwRmlraHFMSWVJbVBZNHNGZ2RCb0h6WjA0UGEyLTVDb3BDWVpUeGpMT29DWE9CeDNCNDhRTmxRdGx3OEhPOWJXLWJlS1lsSWU4UzhDMWRmbE5UY0JUR0FseFlqUFktY3lZUlJLZ2dEVWRSSHEtOHlpWjJ5alU3NHFLdm8zd091bVl5S041R2MzOTBIbjhMS0ZxTk9QZVUzZFRqRDlEYy1QSmtlcnlwZw?oc=5",
-  "title": "India's iPhone supply chain worker poaching is causing problems for Apple",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeTYwYTJ4TFlwRmlraHFMSWVJbVBZNHNGZ2RCb0h6WjA0UGEyLTVDb3BDWVpUeGpMT29DWE9CeDNCNDhRTmxRdGx3OEhPOWJXLWJlS1lsSWU4UzhDMWRmbE5UY0JUR0FseFlqUFktY3lZUlJLZ2dEVWRSSHEtOHlpWjJ5alU3NHFLdm8zd091bVl5S041R2MzOTBIbjhMS0ZxTk9QZVUzZFRqRDlEYy1QSmtlcnlwZw?oc=5",
-  "publisher": "AppleInsider",
-  "source": "gnews-en",
-  "lang": "en",
-  "published": "2026-12-14T13:15:00.000Z",
-  "firstSeen": "2026-12-14T16:19:13.138Z"
- },
- {
-  "id": "https://theloadstar.com/box-capacity-injection-next-year-will-likely-lead-to-more-blanked-sailings/",
-  "title": "Box capacity injection next year will likely lead to more blanked sailings",
-  "link": "https://theloadstar.com/box-capacity-injection-next-year-will-likely-lead-to-more-blanked-sailings/",
-  "publisher": "The Loadstar",
-  "source": "loadstar",
-  "lang": "en",
-  "published": "2026-12-14T13:14:48.000Z",
-  "firstSeen": "2026-12-15T06:46:50.297Z"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaUZTTEZKbUxubDdmM19zUEo4Q2I3RmZjRFdydC1fa0YzOUlNMXNCLWVibEJYejBKS2lSTHhSY0preWE5OTNxX21LbEM4dExIekRxUkhvZXRRYVhlYmQ1WFNoZ19iRmJvb3pxVmJUV2ZfcVhzb1ZhbWV5X2h6ZnR6Wk1xSXV3R0hqU1J3UmlXNV9nYnlZNEJoQjZkWWd0bHFqSG9BemJVTDV6YlE2M3AwUWRzaWFBamRnY1dtRHZn?oc=5",
-  "title": "NARUC report focuses on state utility regulators’ actions on large load tariffs",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaUZTTEZKbUxubDdmM19zUEo4Q2I3RmZjRFdydC1fa0YzOUlNMXNCLWVibEJYejBKS2lSTHhSY0preWE5OTNxX21LbEM4dExIekRxUkhvZXRRYVhlYmQ1WFNoZ19iRmJvb3pxVmJUV2ZfcVhzb1ZhbWV5X2h6ZnR6Wk1xSXV3R0hqU1J3UmlXNV9nYnlZNEJoQjZkWWd0bHFqSG9BemJVTDV6YlE2M3AwUWRzaWFBamRnY1dtRHZn?oc=5",
-  "publisher": "Daily Energy Insider",
-  "source": "gnews-risk",
-  "lang": "en",
-  "published": "2026-12-14T13:11:15.000Z",
-  "firstSeen": "2026-12-15T06:46:50.297Z"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIUXFvRmpTc2R3RUdES05STkUzdzk1c1ZWdG9xeS1VTXFaWThvUlJWcEpwSXc1aWh0RHIzVUljU1BQT2gxRk5XaUdyY2lraUFqTkZJSVVNcXAxT3BB?oc=5",
-  "title": "عودة خطوط «ميرسك» الملاحية بالكامل إلى قناة السويس في الربع الأول من 2027",
-  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIUXFvRmpTc2R3RUdES05STkUzdzk1c1ZWdG9xeS1VTXFaWThvUlJWcEpwSXc1aWh0RHIzVUljU1BQT2gxRk5XaUdyY2lraUFqTkZJSVVNcXAxT3BB?oc=5",
-  "publisher": "الوطن",
-  "source": "gnews-ar",
-  "lang": "ar",
-  "published": "2026-12-14T13:07:16.000Z",
-  "firstSeen": "2026-12-14T21:43:04.453Z"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQcmJaZjRNek9vOTMxYUpvRjIwRE8tSnNuM25lRk5yWE1oTnpIMmZDaXozUTZndFVsR3ZkUEZpX2pQZXRKSGM4ZnVUSkZtbTdxUktwbUpwZ25XNFpNNlg4UDJwYm9IVHg4Yy1qM18zUTM5TmtxQjVCQXlIT0UzTFZEYUhBQlN2RmYwQjRBTC1hR2NjQjhoUnpLYVgwMjZYT1dLSlhmRUxSMzJuRlFSNlp5WHZINmswRW9PV1kxQnFsMHQ3cFBvQVRqLXpSb1RNWXZ5UDlIX0o1dU01OUtXbDI4bmNQSjNlTGRpTmptWTZheFBTNVMzNExTMXpVakNqeEtwSHA3SWxPeDAtUWwtOEZYTFVVZEVXQmw5OU0wZ2pDNG5VZw?oc=5",
-  "title": "Vedanta’s Global Copper Expansion: 300,000 TPA Zambia Production Target and Integrated Copper Complex at Ras Al Khair, Saudi Arabia to Strengthen India’s Copper Supply Chain",
-  "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQcmJaZjRNek9vOTMxYUpvRjIwRE8tSnNuM25lRk5yWE1oTnpIMmZDaXozUTZndFVsR3ZkUEZpX2pQZXRKSGM4ZnVUSkZtbTdxUktwbUpwZ25XNFpNNlg4UDJwYm9IVHg4Yy1qM18zUTM5TmtxQjVCQXlIT0UzTFZEYUhBQlN2RmYwQjRBTC1hR2NjQjhoUnpLYVgwMjZYT1dLSlhmRUxSMzJuRlFSNlp5WHZINmswRW9PV1kxQnFsMHQ3cFBvQVRqLXpSb1RNWXZ5UDlIX0o1dU01OUtXbDI4bmNQSjNlTGRpTmptWTZheFBTNVMzNExTMXpVakNqeEtwSHA3SWxPeDAtUWwtOEZYTFVVZEVXQmw5OU0wZ2pDNG5VZw?oc=5",
-  "publisher": "Newspatrolling.com",
-  "source": "gnews-gcc",
-  "lang": "en",
-  "published": "2026-12-14T13:06:54.000Z",
-  "firstSeen": "2026-12-14T19:58:01.307Z"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTjA1TUZlclZpcEtjUzhLSHc4RlhFUVNvWVRCQTcyU0JXcnR1Y3g0aFZCOGc4dkFuZzBLMTRDWlRGOUtVdHkwSjloRXc0eDM1NElZWXBZd1VHYy1rMEFSTVFYT0sxd1NudEtSVG0tbGFhVVZHNzJrZ0hFVU1UWVhGY2EzejZjTW5WejFHam03TzA1VzNQbW15MmsycjdXUzVxdk01eVY2ZEtSZw?oc=5",
-  "title": "AGR and OrderWise open AI's black box for Sam Turner & Sons",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTjA1TUZlclZpcEtjUzhLSHc4RlhFUVNvWVRCQTcyU0JXcnR1Y3g0aFZCOGc4dkFuZzBLMTRDWlRGOUtVdHkwSjloRXc0eDM1NElZWXBZd1VHYy1rMEFSTVFYT0sxd1NudEtSVG0tbGFhVVZHNzJrZ0hFVU1UWVhGY2EzejZjTW5WejFHam03TzA1VzNQbW15MmsycjdXUzVxdk01eVY2ZEtSZw?oc=5",
-  "publisher": "Supply Chain Digital",
-  "source": "gnews-ai",
-  "lang": "en",
-  "published": "2026-12-14T13:01:15.000Z",
-  "firstSeen": "2026-12-15T06:46:50.297Z"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZC1wZll4aGVaOUtGRkdHQ3R0aEFTZENZVWUwTGladDBxaXRnRmdzZmtLM3ZueWc1SUs2WTl0c0FqM2pzcTZkaG8tb0ExdV9LLVVPZmtTWkJ0Z2RYTm5vcWFWQXMtb05rSVQ2c1BzQ0RYdEZRa1prMzJIR3pwVmRUYk55MTdDeVRmZHl0VUJCSTNoZExxc3gxcmZlMldCRWZFU1B0Sjg4OA?oc=5",
-  "title": "AGR: 82% of planners won't trust AI forecasts unexplained",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZC1wZll4aGVaOUtGRkdHQ3R0aEFTZENZVWUwTGladDBxaXRnRmdzZmtLM3ZueWc1SUs2WTl0c0FqM2pzcTZkaG8tb0ExdV9LLVVPZmtTWkJ0Z2RYTm5vcWFWQXMtb05rSVQ2c1BzQ0RYdEZRa1prMzJIR3pwVmRUYk55MTdDeVRmZHl0VUJCSTNoZExxc3gxcmZlMldCRWZFU1B0Sjg4OA?oc=5",
-  "publisher": "Supply Chain Digital",
-  "source": "gnews-ai",
-  "lang": "en",
-  "published": "2026-12-14T13:01:15.000Z",
-  "firstSeen": "2026-12-15T12:07:02.113Z"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR0tvWk5UVXFma3owTjQ1RDh6eTlnZlkyQ3NRMHY3WFo1LUVZZEszYlJpT1Q0NWRSY0hPWmhsdTFfQVljNXFnVHpiN1FtQ1Eyak1XUjN3Q010cEI1QU9RMG50eUdCR2xXQnNoa01kU0RzX1R5Wklidk9QQXVXMndhYVRCczlFNVNyekNQaGRfRGhVZGtQSWs1a1NtRVhvcUJ5WklyOEc4b0g0bk9TUjJUeUw5cjI4UWd1?oc=5",
-  "title": "From Wealth Taxes to Tariffs, We’re Doomed to Repeat Bad Policy",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR0tvWk5UVXFma3owTjQ1RDh6eTlnZlkyQ3NRMHY3WFo1LUVZZEszYlJpT1Q0NWRSY0hPWmhsdTFfQVljNXFnVHpiN1FtQ1Eyak1XUjN3Q010cEI1QU9RMG50eUdCR2xXQnNoa01kU0RzX1R5Wklidk9QQXVXMndhYVRCczlFNVNyekNQaGRfRGhVZGtQSWs1a1NtRVhvcUJ5WklyOEc4b0g0bk9TUjJUeUw5cjI4UWd1?oc=5",
-  "publisher": "Bloomberg",
-  "source": "gnews-risk",
-  "lang": "en",
-  "published": "2026-12-14T13:00:21.000Z",
-  "firstSeen": "2026-12-15T06:46:50.297Z"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdGhWdkVBQ3BGSERCUUo5dTVGMzh0X2NCQ2Ztb1d0aVR4ZDFZTzNtNUJ6YkVoTE93bWU4bkFuNmJYMUZvOXBlbE51cjNmcF9GdXlvNkktalIzbXN1WkZaalhXcTl0U1FRNFlTYVpyNXNYc3pIVFJJZUJjUi1keXQ4c2tVQTFaQzA2MTZJZUtKLVZaUHdwVDctSWsxdnVTZWszS3dLQzBhaGlyZU1EbFpjMVN1WWFqblM2RUhkVw?oc=5",
-  "title": "BARK, Inc. (BARK) Commences Tender Offer for Up to $5M of Stock",
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdGhWdkVBQ3BGSERCUUo5dTVGMzh0X2NCQ2Ztb1d0aVR4ZDFZTzNtNUJ6YkVoTE93bWU4bkFuNmJYMUZvOXBlbE51cjNmcF9GdXlvNkktalIzbXN1WkZaalhXcTl0U1FRNFlTYVpyNXNYc3pIVFJJZUJjUi1keXQ4c2tVQTFaQzA2MTZJZUtKLVZaUHdwVDctSWsxdnVTZWszS3dLQzBhaGlyZU1EbFpjMVN1WWFqblM2RUhkVw?oc=5",
-  "publisher": "TradingView",
-  "source": "gnews-proc",
-  "lang": "en",
-  "published": "2026-12-14T13:00:00.000Z",
-  "firstSeen": "2026-12-15T06:50:00.997Z"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbW9PaU9JeE9FTGtwUV9PMWZQaXBfQXFqbWNsTlpIQ3NCYVhPaHcwNXJCZHFIVGhzMWl6cmZURkFGZDNHcXUxNENjay1KQ0ZucXk3M1pVTElaMElFSWRjZEF5TDZKbzBCS3ZTWjFXSlBYc3k2VUpISmVhTFpma1BtZ0NOVWpHdVdLUzdsY3lucEF2VFZ6QTlRVl9LQ0ZOSldoNXkxODdpVXJwYnQtamx4cjMtaHNiQQ?oc=5",
-  "title": "EU Targets Inverters & Magnets in Supply Chain Risk Push",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbW9PaU9JeE9FTGtwUV9PMWZQaXBfQXFqbWNsTlpIQ3NCYVhPaHcwNXJCZHFIVGhzMWl6cmZURkFGZDNHcXUxNENjay1KQ0ZucXk3M1pVTElaMElFSWRjZEF5TDZKbzBCS3ZTWjFXSlBYc3k2VUpISmVhTFpma1BtZ0NOVWpHdVdLUzdsY3lucEF2VFZ6QTlRVl9LQ0ZOSldoNXkxODdpVXJwYnQtamx4cjMtaHNiQQ?oc=5",
-  "publisher": "Supply Chain Digital",
-  "source": "gnews-en",
-  "lang": "en",
-  "published": "2026-12-14T12:57:51.000Z",
-  "firstSeen": "2026-12-14T16:19:13.138Z"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYi1QMkZDS21IU3d6WmItVkhuTVo3UFFBa0dFVGYzQ2xoMUFyMlJaaXNidnZmMW9YNWRYY0QxNXh3dmRlMUpRems3aWljY0J3THVOeTFFaXZPRVRTX1VSbjdaZWhFdVRSajRUY3VEOFgtd0FrdjFqNzU5QUdKXy10bk82MHBuOFpBV0c0Y2JXOTE?oc=5",
-  "title": "EU awards cross-border tender deals to 500MW solar PV capacity",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYi1QMkZDS21IU3d6WmItVkhuTVo3UFFBa0dFVGYzQ2xoMUFyMlJaaXNidnZmMW9YNWRYY0QxNXh3dmRlMUpRems3aWljY0J3THVOeTFFaXZPRVRTX1VSbjdaZWhFdVRSajRUY3VEOFgtd0FrdjFqNzU5QUdKXy10bk82MHBuOFpBV0c0Y2JXOTE?oc=5",
-  "publisher": "PV Tech",
-  "source": "gnews-proc",
-  "lang": "en",
-  "published": "2026-12-14T12:45:50.000Z",
-  "firstSeen": "2026-12-15T06:50:00.997Z"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOc1lQTW5VVElub004eUlkR0JkbWlIckkwMUxlU3RGUTJnNFlEMTlucEIwY1p6elpJZ082MjFmeS00dTkwMC1pR2dZeHBZajZwaWt6Y0UtcmdhZk4tcU0wak00Um5BZmt2NUl3cktPandYQUxEZ180T2R3bFVBWGlzbXJYTTNGZW1GeEFFT0FTZDBFb09Cb2ZxRHF1eW9SNXZlU1M0cnY5NldFR1pBc2pPU0pKdGUwdFRUQm9reE5hVlJuQjZVOVVsbi1zZ0tDdkFNMXBvMlA5T1hySWpIUTVWcklSWjQ3a3gzOHNpcW84MElrOVBHUVZvSGl4ZjQ5S1RTVTZFVGw1TXFoZ3Rjb2R5ZG5VWFdqS2JYR2M3dVRtWGRuMUUxV3lLdWFpWTUxWEIySzVxM29vRHBGUEctblVOa3hqbFhyQQ?oc=5",
-  "title": "قمة قادة مجموعة العشرين تبحث التحديات الجيوسياسية وأمن سلاسل الإمداد - Fana News -",
-  "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOc1lQTW5VVElub004eUlkR0JkbWlIckkwMUxlU3RGUTJnNFlEMTlucEIwY1p6elpJZ082MjFmeS00dTkwMC1pR2dZeHBZajZwaWt6Y0UtcmdhZk4tcU0wak00Um5BZmt2NUl3cktPandYQUxEZ180T2R3bFVBWGlzbXJYTTNGZW1GeEFFT0FTZDBFb09Cb2ZxRHF1eW9SNXZlU1M0cnY5NldFR1pBc2pPU0pKdGUwdFRUQm9reE5hVlJuQjZVOVVsbi1zZ0tDdkFNMXBvMlA5T1hySWpIUTVWcklSWjQ3a3gzOHNpcW84MElrOVBHUVZvSGl4ZjQ5S1RTVTZFVGw1TXFoZ3Rjb2R5ZG5VWFdqS2JYR2M3dVRtWGRuMUUxV3lLdWFpWTUxWEIySzVxM29vRHBGUEctblVOa3hqbFhyQQ?oc=5",
-  "publisher": "أخبار Google: المشتريات وسلاسل الإمداد",
-  "source": "gnews-ar",
-  "lang": "ar",
-  "published": "2026-12-14T12:39:16.000Z",
-  "firstSeen": "2026-12-14T12:53:02.488Z"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5CMUdISGpoQl9rRFRTZ0R1WVBBdWxucUwtN09FNS1kWXpXUnRUVFoxdlViRmFRR1lUZjZF?oc=5",
-  "title": "Engtek scores $27 million ADB investment, eyes bigger role in global AI supply chain",
-  "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5CMUdISGpoQl9rRFRTZ0R1WVBBdWxucUwtN09FNS1kWXpXUnRUVFoxdlViRmFRR1lUZjZF?oc=5",
-  "publisher": "Howl.Link",
-  "source": "gnews-ai",
-  "lang": "en",
-  "published": "2026-12-14T12:37:22.000Z",
-  "firstSeen": "2026-12-15T06:50:00.997Z"
- },
- {
-  "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMVgyMEQwRzYtUnpQam9UdnlfQ20waG9OcXJJQ2w0U0FyejRKNmZGU3VDM0RXSDYwQmZLZ3F1ZTItbU9rZUs3LWRiMzNzQ2hhNHpNWXFNbFlpRDhIZmlNa2xHNWw0WGZJdHBub2NaejhRMzBGZWp0dlhvdFVMclNXRVZUUUhSeDR0RXdieXp3?oc=5",
-  "title": "قوات الدفاع الأوكرانية تضرب معبراً روسياً قرب سيفيرسك وعدداً من المنشآت اللوجستية",
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMVgyMEQwRzYtUnpQam9UdnlfQ20waG9OcXJJQ2w0U0FyejRKNmZGU3VDM0RXSDYwQmZLZ3F1ZTItbU9rZUs3LWRiMzNzQ2hhNHpNWXFNbFlpRDhIZmlNa2xHNWw0WGZJdHBub2NaejhRMzBGZWp0dlhvdFVMclNXRVZUUUhSeDR0RXdieXp3?oc=5",
-  "publisher": "أوكرانيا بالعربية",
-  "source": "gnews-ar-log",
-  "lang": "ar",
-  "published": "2026-12-14T12:35:00.000Z",
   "firstSeen": "2026-12-15T06:46:50.297Z"
  }
 ]
