@@ -24,10 +24,13 @@ export async function collect(cfg, env = process.env, fetchImpl = fetch, now = n
 
   if (cfg.jooble?.enabled) await run('jooble', async () => {
     // Each location may name its Jooble country site (e.g. sa.jooble.org); the global jooble.org indexes few Gulf jobs.
-    const key = need(cfg.jooble.keyEnv), all = [], errs = [], per = {};
+    // A Jooble key works only on the site it was issued for, so a country site needs its own key (l.keyEnv); without it that site is skipped.
+    const main = need(cfg.jooble.keyEnv), all = [], errs = [], per = {};
     let calls = 0;
     for (const l of cfg.jooble.locations) {
       const host = typeof l === 'string' ? 'jooble.org' : l.host || 'jooble.org', loc = typeof l === 'string' ? l : l.location || '';
+      const key = typeof l === 'string' || !l.keyEnv ? main : env[l.keyEnv];
+      if (!key) continue;
       for (const kw of cfg.keywords) {
         calls++;
         try {

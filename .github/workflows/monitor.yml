@@ -16,14 +16,16 @@ jobs:
         with: { node-version: 22 }
       - run: node --test tests/*.test.mjs
       - run: node monitor/monitor.mjs
-      - name: Where is the Jooble key (prints yes or no only, never the key)
-        env:
-          IN_SECRETS: ${{ secrets.JOOBLE_API_KEY != '' }}
-          IN_VARIABLES: ${{ vars.JOOBLE_API_KEY != '' }}
-        run: |
-          echo "secret-set=$IN_SECRETS variable-set=$IN_VARIABLES"
       - run: node monitor/jobs.mjs
-        env: { JOOBLE_API_KEY: '${{ secrets.JOOBLE_API_KEY }}' }
+        env:
+          JOOBLE_API_KEY: ${{ secrets.JOOBLE_API_KEY }}
+          JOOBLE_API_KEY_SA: ${{ secrets.JOOBLE_API_KEY_SA }}
+          JOOBLE_API_KEY_AE: ${{ secrets.JOOBLE_API_KEY_AE }}
+          JOOBLE_API_KEY_EG: ${{ secrets.JOOBLE_API_KEY_EG }}
+          JOOBLE_API_KEY_QA: ${{ secrets.JOOBLE_API_KEY_QA }}
+          JOOBLE_API_KEY_KW: ${{ secrets.JOOBLE_API_KEY_KW }}
+          JOOBLE_API_KEY_OM: ${{ secrets.JOOBLE_API_KEY_OM }}
+          JOOBLE_API_KEY_BH: ${{ secrets.JOOBLE_API_KEY_BH }}
       - name: Commit data
         run: |
           git config user.name "source-monitor"
