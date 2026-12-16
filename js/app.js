@@ -467,7 +467,7 @@ V.prices = () => {
   <section><h2>${esc(t('px_fx'))}</h2><p class="meta">${esc(t('px_fx_note'))}</p>${fx}</section>
   <section><h2>${esc(t('px_precious'))}</h2><p class="meta">${esc(t('px_precious_note'))}</p>${precious}</section>
   <section><h2>${esc(t('px_energy'))}</h2><p class="meta">${esc(t('px_energy_note'))}</p>${energy}</section>
-  <section><h2>${esc(t('px_monthly'))}</h2><p class="meta">${esc(t('px_monthly_note'))}</p>${monthly}</section>
+  ${S.monthly?.enabled === false ? '' : `<section><h2>${esc(t('px_monthly'))}</h2><p class="meta">${esc(t('px_monthly_note'))}</p>${monthly}</section>`}
   <section>${lme}</section><p class="meta">${esc(t('px_disclaimer'))}</p>`;
 };
 

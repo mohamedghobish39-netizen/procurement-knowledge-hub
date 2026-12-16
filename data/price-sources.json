@@ -176,6 +176,8 @@
   ]
  },
  "monthly": {
+  "enabled": false,
+  "disabledNote": "Owner decided 2026-12-16: show only items with a daily source. World Bank monthly averages are parked; set enabled to true to bring them back.",
   "name": {
    "en": "World Bank Commodity Price Data (The Pink Sheet)",
    "ar": "بيانات أسعار السلع من البنك الدولي (Pink Sheet)"

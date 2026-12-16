@@ -26,7 +26,7 @@ ok('home lists real case studies and header uses the logo', (await p.$$('main a[
 await p.screenshot({ path: shots + '01-home-en-desktop.png', fullPage: false });
 
 await go('prices');
-ok('prices page shows FX, energy and monthly tables, each with a source line', (await p.$$('table.px')).length >= 7 && (await p.$$('.px-src a')).length === 4 && (await p.textContent('main')).includes('Palladium') && (await p.textContent('main')).includes('Central Bank of Egypt'));
+ok('prices page shows only daily tables (FX, precious metals, energy), each with a source line', (await p.$$('table.px')).length === 3 && (await p.$$('.px-src a')).length === 3 && !(await p.textContent('main')).includes('monthly averages') && (await p.textContent('main')).includes('Palladium') && (await p.textContent('main')).includes('Central Bank of Egypt'));
 await p.click('button[data-pxfx="sar"]'); await p.waitForTimeout(100);
 ok('prices: switching the currency group shows SAMA rates', (await p.textContent('main')).includes('Saudi Central Bank') && (await p.textContent('table.px')).includes('3.750'));
 await p.screenshot({ path: shots + '18-prices.png', fullPage: true });

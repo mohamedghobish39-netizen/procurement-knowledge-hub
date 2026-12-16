@@ -360,9 +360,9 @@ Object.assign(T.ar, { j_market: 'لمحة عن السوق', j_browse: 'تصفح 
   jl_entry: 'مبتدئ / تدريب', jl_mid: 'أخصائي / موظف', jl_senior: 'أول / مشرف', jl_manager: 'مدير / قائد فريق', jl_exec: 'مدير عام فأعلى' });
 // ---------- prices ----------
 Object.assign(T.en, { nav_prices: 'Prices', px_precious: 'Gold, silver, platinum and palladium: daily prices', px_precious_note: 'Official daily prices in US dollars per troy ounce, published every working day by a central bank.',
-  px_title: 'Prices: currencies, metals, energy and commodities',
+  px_title: 'Prices: currencies, precious metals and energy',
   px_lead: 'Reference prices from official, free public sources. Every figure shows its source and the date it refers to. We check the sources every three hours and show a price only as new as the source has published it.',
-  px_notlive: 'These are not live trading prices. Exchange rates and gold, silver, platinum and palladium are published once each working day, oil and gas spot prices about a week late, and base metals and grains as monthly averages. Use them for budgeting, benchmarking and price-adjustment discussions, and confirm with the source or your supplier before you sign a contract.',
+  px_notlive: 'These are not live trading prices. Exchange rates and gold, silver, platinum and palladium are published once each working day, and oil and gas spot prices about a week late. Use them for budgeting, benchmarking and price-adjustment discussions, and confirm with the source or your supplier before you sign a contract.',
   px_fx: 'Exchange rates', px_fx_note: 'Official central-bank rates, one per working day.', px_energy: 'Oil and gas: daily spot prices', px_energy_note: 'Daily spot prices published by the EIA, usually about a week after the trading day.',
   px_monthly: 'Base metals, grains and other commodities: monthly averages', px_monthly_note: 'These are averages for the last full month, not today’s prices. The World Bank publishes them early in the following month. We have not yet found a free source that may republish daily prices for these items.',
   px_g_metals: 'Base metals and iron ore', px_g_precious: 'Precious metals', px_g_energy: 'Energy', px_g_agri: 'Food and grains', px_g_inputs: 'Fertilisers and raw materials',
@@ -373,9 +373,9 @@ Object.assign(T.en, { nav_prices: 'Prices', px_precious: 'Gold, silver, platinum
   px_disclaimer: 'For information only. Not investment, trading or contract advice. Prices belong to their publishers.',
   cur_USD: 'US dollar', cur_EUR: 'Euro', cur_GBP: 'Pound sterling', cur_SAR: 'Saudi riyal', cur_AED: 'UAE dirham', cur_EGP: 'Egyptian pound', cur_KWD: 'Kuwaiti dinar', cur_CNY: 'Chinese yuan', cur_JPY: 'Japanese yen', cur_INR: 'Indian rupee', cur_TRY: 'Turkish lira', cur_CHF: 'Swiss franc' });
 Object.assign(T.ar, { nav_prices: 'الأسعار', px_precious: 'الذهب والفضة والبلاتين والبلاديوم: أسعار يومية', px_precious_note: 'أسعار رسمية يومية بالدولار الأمريكي للأوقية، ينشرها بنك مركزي كل يوم عمل.',
-  px_title: 'الأسعار: العملات والمعادن والطاقة والسلع',
+  px_title: 'الأسعار: العملات والمعادن النفيسة والطاقة',
   px_lead: 'أسعار مرجعية من مصادر رسمية عامة ومجانية. كل رقم يظهر معه مصدره والتاريخ الذي يخصه. نراجع المصادر كل ثلاث ساعات، ولا نعرض أي سعر أحدث مما نشره المصدر فعلًا.',
-  px_notlive: 'هذه ليست أسعار تداول لحظية. أسعار الصرف والذهب والفضة والبلاتين والبلاديوم تُنشر مرة كل يوم عمل، وأسعار البترول والغاز الفورية تُنشر متأخرة نحو أسبوع، والمعادن الأساسية والحبوب متوسطات شهرية. استخدمها في الموازنات والمقارنات ومناقشات تعديل الأسعار، وتأكد من المصدر أو من المورد قبل توقيع أي عقد.',
+  px_notlive: 'هذه ليست أسعار تداول لحظية. أسعار الصرف والذهب والفضة والبلاتين والبلاديوم تُنشر مرة كل يوم عمل، وأسعار البترول والغاز الفورية تُنشر متأخرة نحو أسبوع. استخدمها في الموازنات والمقارنات ومناقشات تعديل الأسعار، وتأكد من المصدر أو من المورد قبل توقيع أي عقد.',
   px_fx: 'أسعار الصرف', px_fx_note: 'أسعار رسمية من البنوك المركزية، سعر واحد لكل يوم عمل.', px_energy: 'البترول والغاز: أسعار فورية يومية', px_energy_note: 'أسعار فورية يومية تنشرها إدارة معلومات الطاقة الأمريكية، عادة بعد يوم التداول بنحو أسبوع.',
   px_monthly: 'المعادن الأساسية والحبوب والسلع الأخرى: متوسطات شهرية', px_monthly_note: 'هذه متوسطات آخر شهر كامل وليست أسعار اليوم، ينشرها البنك الدولي في بداية الشهر التالي. لم نجد بعد مصدرًا مجانيًا يسمح بإعادة نشر الأسعار اليومية لهذه السلع.',
   px_g_metals: 'المعادن الأساسية وخام الحديد', px_g_precious: 'المعادن النفيسة', px_g_energy: 'الطاقة', px_g_agri: 'الغذاء والحبوب', px_g_inputs: 'الأسمدة والمواد الخام',
