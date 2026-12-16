@@ -10,7 +10,10 @@ import { parseFeed } from '../js/core.js';
 const UA = 'KnowledgeHubNews/0.1 (+headlines only; links back to publisher)';
 const MAX_RUNS = 400;
 
-const clean = s => String(s || '').replace(/<[^>]*>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 300);
+// Some feeds double-encode entities (e.g. &amp;#8217;), so titles arrive as "isn&#8217;t": decode what is left.
+const NAMED = { amp: '&', quot: '"', apos: "'", lt: '<', gt: '>', nbsp: ' ', hellip: '…', rsquo: '’', lsquo: '‘', rdquo: '”', ldquo: '“', ndash: '–', mdash: '—' };
+export const decodeEntities = s => String(s || '').replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (m, e) => e[0] === '#' ? String.fromCodePoint(parseInt(e[1].toLowerCase() === 'x' ? e.slice(2) : e.slice(1), e[1].toLowerCase() === 'x' ? 16 : 10)) : NAMED[e.toLowerCase()] ?? m);
+const clean = s => decodeEntities(String(s || '').replace(/<[^>]*>/g, ' ')).replace(/\s+/g, ' ').trim().slice(0, 300);
 export const normTitle = s => clean(s).toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 
 export function canonicalLink(u) {

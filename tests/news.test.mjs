@@ -57,3 +57,7 @@ test('disabled sources are skipped', async () => {
   let called = 0; const r = await collect({ sources: [{ id: 'x', enabled: false, feed: 'u' }] }, [], async () => { called++; }, new Date(NOW));
   assert.equal(called, 0); assert.equal(r.runs.length, 0);
 });
+import { decodeEntities } from '../monitor/news.mjs';
+test('news: leftover HTML entities in feed titles are decoded', () => {
+  assert.equal(decodeEntities('Driegert&#8217;s M&#038;A radar&#8230; &amp; &#x2019; &bogus;'), 'Driegert’s M&A radar… & ’ &bogus;');
+});
