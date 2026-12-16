@@ -1,55 +1,407 @@
 {
  "note": "Which prices the collector (monitor/prices.py) fetches. Only official, free sources that allow display with attribution. Each group keeps its own source, data date and fetch time; the page never shows a price without them.",
  "fx": [
-  { "id": "egp", "provider": "CBE", "name": { "en": "Central Bank of Egypt", "ar": "البنك المركزي المصري" }, "site": "https://www.cbe.org.eg/en/economic-research/statistics/cbe-exchange-rates", "local": "EGP", "quotes": ["USD", "EUR", "GBP", "SAR", "AED", "KWD", "CNY"], "rateType": { "en": "official rate", "ar": "السعر الرسمي" } },
-  { "id": "sar", "provider": "SAMA", "name": { "en": "Saudi Central Bank (SAMA)", "ar": "البنك المركزي السعودي (ساما)" }, "site": "https://www.sama.gov.sa/en-US/Currency/FinExc/Pages/Currency.aspx", "local": "SAR", "quotes": ["USD", "EUR", "GBP", "AED", "EGP", "CNY"], "rateType": { "en": "indicative rate", "ar": "سعر استرشادي" } },
-  { "id": "aed", "provider": "CBUAE", "name": { "en": "Central Bank of the UAE", "ar": "مصرف الإمارات العربية المتحدة المركزي" }, "site": "https://centralbank.ae/en/forex-eibor/exchange-rates/", "local": "AED", "quotes": ["USD", "EUR", "GBP", "SAR", "EGP", "CNY"], "rateType": { "en": "reference rate", "ar": "سعر مرجعي" } },
-  { "id": "usd", "provider": "ECB", "name": { "en": "European Central Bank", "ar": "البنك المركزي الأوروبي" }, "site": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html", "base": "USD", "quotes": ["EUR", "GBP", "JPY", "CNY", "INR", "TRY", "CHF"], "rateType": { "en": "reference rate", "ar": "سعر مرجعي" } }
+  {
+   "id": "egp",
+   "provider": "CBE",
+   "name": {
+    "en": "Central Bank of Egypt",
+    "ar": "البنك المركزي المصري"
+   },
+   "site": "https://www.cbe.org.eg/en/economic-research/statistics/cbe-exchange-rates",
+   "local": "EGP",
+   "quotes": [
+    "USD",
+    "EUR",
+    "GBP",
+    "SAR",
+    "AED",
+    "KWD",
+    "CNY"
+   ],
+   "rateType": {
+    "en": "official rate",
+    "ar": "السعر الرسمي"
+   }
+  },
+  {
+   "id": "sar",
+   "provider": "SAMA",
+   "name": {
+    "en": "Saudi Central Bank (SAMA)",
+    "ar": "البنك المركزي السعودي (ساما)"
+   },
+   "site": "https://www.sama.gov.sa/en-US/Currency/FinExc/Pages/Currency.aspx",
+   "local": "SAR",
+   "quotes": [
+    "USD",
+    "EUR",
+    "GBP",
+    "AED",
+    "EGP",
+    "CNY"
+   ],
+   "rateType": {
+    "en": "indicative rate",
+    "ar": "سعر استرشادي"
+   }
+  },
+  {
+   "id": "aed",
+   "provider": "CBUAE",
+   "name": {
+    "en": "Central Bank of the UAE",
+    "ar": "مصرف الإمارات العربية المتحدة المركزي"
+   },
+   "site": "https://centralbank.ae/en/forex-eibor/exchange-rates/",
+   "local": "AED",
+   "quotes": [
+    "USD",
+    "EUR",
+    "GBP",
+    "SAR",
+    "EGP",
+    "CNY"
+   ],
+   "rateType": {
+    "en": "reference rate",
+    "ar": "سعر مرجعي"
+   }
+  },
+  {
+   "id": "usd",
+   "provider": "ECB",
+   "name": {
+    "en": "European Central Bank",
+    "ar": "البنك المركزي الأوروبي"
+   },
+   "site": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+   "base": "USD",
+   "quotes": [
+    "EUR",
+    "GBP",
+    "JPY",
+    "CNY",
+    "INR",
+    "TRY",
+    "CHF"
+   ],
+   "rateType": {
+    "en": "reference rate",
+    "ar": "سعر مرجعي"
+   }
+  }
  ],
+ "precious": {
+  "provider": "CBAR",
+  "name": {
+   "en": "Central Bank of the Republic of Azerbaijan",
+   "ar": "البنك المركزي لجمهورية أذربيجان"
+  },
+  "site": "https://www.cbar.az/currency/rates",
+  "rateType": {
+   "en": "official daily price",
+   "ar": "السعر الرسمي اليومي"
+  },
+  "series": [
+   {
+    "id": "gold",
+    "code": "XAU",
+    "label": {
+     "en": "Gold",
+     "ar": "الذهب"
+    }
+   },
+   {
+    "id": "silver",
+    "code": "XAG",
+    "label": {
+     "en": "Silver",
+     "ar": "الفضة"
+    }
+   },
+   {
+    "id": "platinum",
+    "code": "XPT",
+    "label": {
+     "en": "Platinum",
+     "ar": "البلاتين"
+    }
+   },
+   {
+    "id": "palladium",
+    "code": "XPD",
+    "label": {
+     "en": "Palladium",
+     "ar": "البلاديوم"
+    }
+   }
+  ],
+  "unit": "$/troy oz"
+ },
  "energy": {
-  "name": { "en": "U.S. Energy Information Administration (EIA)", "ar": "إدارة معلومات الطاقة الأمريكية (EIA)" },
+  "name": {
+   "en": "U.S. Energy Information Administration (EIA)",
+   "ar": "إدارة معلومات الطاقة الأمريكية (EIA)"
+  },
   "site": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
   "series": [
-   { "id": "brent", "file": "https://www.eia.gov/dnav/pet/hist_xls/RBRTEd.xls", "label": { "en": "Brent crude oil (spot, FOB Europe)", "ar": "خام برنت (فوري، تسليم أوروبا)" }, "unit": "$/bbl" },
-   { "id": "wti", "file": "https://www.eia.gov/dnav/pet/hist_xls/RWTCd.xls", "label": { "en": "WTI crude oil (spot, Cushing)", "ar": "خام غرب تكساس WTI (فوري، كاشينغ)" }, "unit": "$/bbl" },
-   { "id": "henryhub", "file": "https://www.eia.gov/dnav/ng/hist_xls/RNGWHHDd.xls", "label": { "en": "Natural gas, Henry Hub (spot)", "ar": "الغاز الطبيعي، هنري هب (فوري)" }, "unit": "$/MMBtu" }
+   {
+    "id": "brent",
+    "file": "https://www.eia.gov/dnav/pet/hist_xls/RBRTEd.xls",
+    "label": {
+     "en": "Brent crude oil (spot, FOB Europe)",
+     "ar": "خام برنت (فوري، تسليم أوروبا)"
+    },
+    "unit": "$/bbl"
+   },
+   {
+    "id": "wti",
+    "file": "https://www.eia.gov/dnav/pet/hist_xls/RWTCd.xls",
+    "label": {
+     "en": "WTI crude oil (spot, Cushing)",
+     "ar": "خام غرب تكساس WTI (فوري، كاشينغ)"
+    },
+    "unit": "$/bbl"
+   },
+   {
+    "id": "henryhub",
+    "file": "https://www.eia.gov/dnav/ng/hist_xls/RNGWHHDd.xls",
+    "label": {
+     "en": "Natural gas, Henry Hub (spot)",
+     "ar": "الغاز الطبيعي، هنري هب (فوري)"
+    },
+    "unit": "$/MMBtu"
+   }
   ]
  },
  "monthly": {
-  "name": { "en": "World Bank Commodity Price Data (The Pink Sheet)", "ar": "بيانات أسعار السلع من البنك الدولي (Pink Sheet)" },
+  "name": {
+   "en": "World Bank Commodity Price Data (The Pink Sheet)",
+   "ar": "بيانات أسعار السلع من البنك الدولي (Pink Sheet)"
+  },
   "site": "https://www.worldbank.org/en/research/commodity-markets",
   "file": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
   "page": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/world-bank-commodities-price-data-the-pink-sheet",
   "series": [
-   { "id": "copper", "col": "Copper", "group": "metals", "label": { "en": "Copper", "ar": "النحاس" } },
-   { "id": "aluminum", "col": "Aluminum", "group": "metals", "label": { "en": "Aluminium", "ar": "الألومنيوم" } },
-   { "id": "nickel", "col": "Nickel", "group": "metals", "label": { "en": "Nickel", "ar": "النيكل" } },
-   { "id": "zinc", "col": "Zinc", "group": "metals", "label": { "en": "Zinc", "ar": "الزنك" } },
-   { "id": "lead", "col": "Lead", "group": "metals", "label": { "en": "Lead", "ar": "الرصاص" } },
-   { "id": "tin", "col": "Tin", "group": "metals", "label": { "en": "Tin", "ar": "القصدير" } },
-   { "id": "ironore", "col": "Iron ore, cfr spot", "group": "metals", "label": { "en": "Iron ore (CFR spot)", "ar": "خام الحديد (CFR فوري)" } },
-   { "id": "gold", "col": "Gold", "group": "precious", "label": { "en": "Gold", "ar": "الذهب" } },
-   { "id": "silver", "col": "Silver", "group": "precious", "label": { "en": "Silver", "ar": "الفضة" } },
-   { "id": "platinum", "col": "Platinum", "group": "precious", "label": { "en": "Platinum", "ar": "البلاتين" } },
-   { "id": "brent_m", "col": "Crude oil, Brent", "group": "energy", "label": { "en": "Brent crude oil", "ar": "خام برنت" } },
-   { "id": "dubai_m", "col": "Crude oil, Dubai", "group": "energy", "label": { "en": "Dubai crude oil", "ar": "خام دبي" } },
-   { "id": "coal_m", "col": "Coal, Australian", "group": "energy", "label": { "en": "Coal, Australian", "ar": "الفحم الأسترالي" } },
-   { "id": "gas_eu", "col": "Natural gas, Europe", "group": "energy", "label": { "en": "Natural gas, Europe", "ar": "الغاز الطبيعي، أوروبا" } },
-   { "id": "lng_jp", "col": "Liquefied natural gas, Japan", "group": "energy", "label": { "en": "LNG, Japan", "ar": "الغاز المسال، اليابان" } },
-   { "id": "wheat", "col": "Wheat, US HRW", "group": "agri", "label": { "en": "Wheat (US HRW)", "ar": "القمح (أمريكي HRW)" } },
-   { "id": "maize", "col": "Maize", "group": "agri", "label": { "en": "Maize (corn)", "ar": "الذرة" } },
-   { "id": "rice", "col": "Rice, Thai 5% ", "group": "agri", "label": { "en": "Rice (Thai 5%)", "ar": "الأرز (تايلاندي 5%)" } },
-   { "id": "soybeans", "col": "Soybeans", "group": "agri", "label": { "en": "Soybeans", "ar": "فول الصويا" } },
-   { "id": "sugar", "col": "Sugar, world", "group": "agri", "label": { "en": "Sugar (world)", "ar": "السكر (عالمي)" } },
-   { "id": "palmoil", "col": "Palm oil", "group": "agri", "label": { "en": "Palm oil", "ar": "زيت النخيل" } },
-   { "id": "sunoil", "col": "Sunflower oil", "group": "agri", "label": { "en": "Sunflower oil", "ar": "زيت عباد الشمس" } },
-   { "id": "urea", "col": "Urea ", "group": "inputs", "label": { "en": "Urea (fertiliser)", "ar": "اليوريا (سماد)" } },
-   { "id": "dap", "col": "DAP", "group": "inputs", "label": { "en": "DAP (fertiliser)", "ar": "سماد DAP" } },
-   { "id": "cotton", "col": "Cotton, A Index", "group": "inputs", "label": { "en": "Cotton (A Index)", "ar": "القطن (مؤشر A)" } },
-   { "id": "rubber", "col": "Rubber, RSS3", "group": "inputs", "label": { "en": "Natural rubber (RSS3)", "ar": "المطاط الطبيعي (RSS3)" } }
+   {
+    "id": "copper",
+    "col": "Copper",
+    "group": "metals",
+    "label": {
+     "en": "Copper",
+     "ar": "النحاس"
+    }
+   },
+   {
+    "id": "aluminum",
+    "col": "Aluminum",
+    "group": "metals",
+    "label": {
+     "en": "Aluminium",
+     "ar": "الألومنيوم"
+    }
+   },
+   {
+    "id": "nickel",
+    "col": "Nickel",
+    "group": "metals",
+    "label": {
+     "en": "Nickel",
+     "ar": "النيكل"
+    }
+   },
+   {
+    "id": "zinc",
+    "col": "Zinc",
+    "group": "metals",
+    "label": {
+     "en": "Zinc",
+     "ar": "الزنك"
+    }
+   },
+   {
+    "id": "lead",
+    "col": "Lead",
+    "group": "metals",
+    "label": {
+     "en": "Lead",
+     "ar": "الرصاص"
+    }
+   },
+   {
+    "id": "tin",
+    "col": "Tin",
+    "group": "metals",
+    "label": {
+     "en": "Tin",
+     "ar": "القصدير"
+    }
+   },
+   {
+    "id": "ironore",
+    "col": "Iron ore, cfr spot",
+    "group": "metals",
+    "label": {
+     "en": "Iron ore (CFR spot)",
+     "ar": "خام الحديد (CFR فوري)"
+    }
+   },
+   {
+    "id": "brent_m",
+    "col": "Crude oil, Brent",
+    "group": "energy",
+    "label": {
+     "en": "Brent crude oil",
+     "ar": "خام برنت"
+    }
+   },
+   {
+    "id": "dubai_m",
+    "col": "Crude oil, Dubai",
+    "group": "energy",
+    "label": {
+     "en": "Dubai crude oil",
+     "ar": "خام دبي"
+    }
+   },
+   {
+    "id": "coal_m",
+    "col": "Coal, Australian",
+    "group": "energy",
+    "label": {
+     "en": "Coal, Australian",
+     "ar": "الفحم الأسترالي"
+    }
+   },
+   {
+    "id": "gas_eu",
+    "col": "Natural gas, Europe",
+    "group": "energy",
+    "label": {
+     "en": "Natural gas, Europe",
+     "ar": "الغاز الطبيعي، أوروبا"
+    }
+   },
+   {
+    "id": "lng_jp",
+    "col": "Liquefied natural gas, Japan",
+    "group": "energy",
+    "label": {
+     "en": "LNG, Japan",
+     "ar": "الغاز المسال، اليابان"
+    }
+   },
+   {
+    "id": "wheat",
+    "col": "Wheat, US HRW",
+    "group": "agri",
+    "label": {
+     "en": "Wheat (US HRW)",
+     "ar": "القمح (أمريكي HRW)"
+    }
+   },
+   {
+    "id": "maize",
+    "col": "Maize",
+    "group": "agri",
+    "label": {
+     "en": "Maize (corn)",
+     "ar": "الذرة"
+    }
+   },
+   {
+    "id": "rice",
+    "col": "Rice, Thai 5% ",
+    "group": "agri",
+    "label": {
+     "en": "Rice (Thai 5%)",
+     "ar": "الأرز (تايلاندي 5%)"
+    }
+   },
+   {
+    "id": "soybeans",
+    "col": "Soybeans",
+    "group": "agri",
+    "label": {
+     "en": "Soybeans",
+     "ar": "فول الصويا"
+    }
+   },
+   {
+    "id": "sugar",
+    "col": "Sugar, world",
+    "group": "agri",
+    "label": {
+     "en": "Sugar (world)",
+     "ar": "السكر (عالمي)"
+    }
+   },
+   {
+    "id": "palmoil",
+    "col": "Palm oil",
+    "group": "agri",
+    "label": {
+     "en": "Palm oil",
+     "ar": "زيت النخيل"
+    }
+   },
+   {
+    "id": "sunoil",
+    "col": "Sunflower oil",
+    "group": "agri",
+    "label": {
+     "en": "Sunflower oil",
+     "ar": "زيت عباد الشمس"
+    }
+   },
+   {
+    "id": "urea",
+    "col": "Urea ",
+    "group": "inputs",
+    "label": {
+     "en": "Urea (fertiliser)",
+     "ar": "اليوريا (سماد)"
+    }
+   },
+   {
+    "id": "dap",
+    "col": "DAP",
+    "group": "inputs",
+    "label": {
+     "en": "DAP (fertiliser)",
+     "ar": "سماد DAP"
+    }
+   },
+   {
+    "id": "cotton",
+    "col": "Cotton, A Index",
+    "group": "inputs",
+    "label": {
+     "en": "Cotton (A Index)",
+     "ar": "القطن (مؤشر A)"
+    }
+   },
+   {
+    "id": "rubber",
+    "col": "Rubber, RSS3",
+    "group": "inputs",
+    "label": {
+     "en": "Natural rubber (RSS3)",
+     "ar": "المطاط الطبيعي (RSS3)"
+    }
+   }
   ]
  },
  "linkOut": [
-  { "id": "lme", "name": "London Metal Exchange (LME)", "url": "https://www.lme.com/", "note": { "en": "LME prices can only be republished under an LME licence, so we link to the LME's own site.", "ar": "أسعار بورصة لندن للمعادن لا يجوز إعادة نشرها إلا بترخيص منها، لذلك نضع رابطًا لموقعها الرسمي." } }
+  {
+   "id": "lme",
+   "name": "London Metal Exchange (LME)",
+   "url": "https://www.lme.com/",
+   "note": {
+    "en": "LME prices can only be republished under an LME licence, so we link to the LME's own site.",
+    "ar": "أسعار بورصة لندن للمعادن لا يجوز إعادة نشرها إلا بترخيص منها، لذلك نضع رابطًا لموقعها الرسمي."
+   }
+  }
  ]
 }

@@ -430,7 +430,7 @@ V.notfound = () => `<div class="empty" style="margin-top:36px"><h3>404</h3><a hr
 // ---------- prices ----------
 const spark = (vals, label) => { const p = sparkPoints(vals); return p ? `<svg class="spark" viewBox="0 0 80 22" width="80" height="22" role="img" aria-label="${esc(label)}"><polyline points="${p}" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>` : ''; };
 const chgCell = it => { const c = change(it); if (!c) return `<span class="meta">${esc(t('px_noprev'))}</span>`; const cls = c.abs > 0 ? 'up' : c.abs < 0 ? 'down' : 'flat';
-  return `<span class="chg ${cls}" dir="ltr">${c.abs > 0 ? '▲ +' : c.abs < 0 ? '▼ ' : '■ '}${num(c.abs, decimals(it.value))} (${c.pct > 0 ? '+' : ''}${num(c.pct, 2)}%)</span>`; };
+  return `<span class="chg ${cls}" dir="ltr">${c.abs > 0 ? '▲ +' : c.abs < 0 ? '▼ ' : '■ '}${num(c.abs, Math.abs(c.abs) >= 100 ? 0 : Math.abs(c.abs) >= 1 ? 2 : 3)} (${c.pct > 0 ? '+' : ''}${num(c.pct, 2)}%)</span>`; };
 const pxDate = d => /^\d{4}-\d{2}$/.test(d) ? new Date(d + '-15T00:00:00Z').toLocaleDateString(L === 'ar' ? 'ar-SA-u-nu-latn-ca-gregory' : 'en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' }) : fmtDay(d + 'T12:00:00Z');
 const pxSrc = (name, site, extra, part) => `<p class="meta px-src">${esc(t('px_source'))}: <a href="${esc(site)}" target="_blank" rel="noopener">${esc(tx(name))}</a>${extra ? ' · ' + extra : ''}${part?.fetched ? ' · ' + esc(t('px_checked')) + ': ' + esc(fmtDate(part.fetched)) : ''}</p>`;
 V.prices = () => {
@@ -449,6 +449,10 @@ V.prices = () => {
       return `<tr><td><b>${esc(it.code)}</b> <span class="meta">${esc(t('cur_' + it.code))}</span></td><td class="num" dir="ltr">${esc(t('px_one').replace('{c}', from))} <b>${num(it.value, decimals(it.value))}</b> ${esc(to)}</td><td>${chgCell(it)}</td><td>${spark(it.spark, t('px_trend15'))}</td><td>${esc(pxDate(it.date))}</td></tr>`; }).join('')}
     </tbody></table>${pxSrc(sel.name, sel.site, `${esc(tx(sel.rateType))}, ${esc(t('px_via'))}`, part)}`;
   }
+  const PM = P.precious, PMs = S.precious;
+  const precious = PM?.items?.length && PMs ? `${oldFlag('fx', PM.items.map(i => i.date).sort().pop())}<table class="stack px"><thead><tr><th>${esc(t('px_item'))}</th><th>${esc(t('px_price'))}</th><th>${esc(t('px_chg_d'))}</th><th>${esc(t('px_trend15'))}</th><th>${esc(t('px_date'))}</th></tr></thead><tbody>
+    ${PM.items.map(it => { const s = PMs.series.find(x => x.id === it.id); return `<tr><td><b>${esc(tx(s?.label) || it.id)}</b></td><td class="num" dir="ltr"><b>${num(it.value, 2)}</b> ${esc(it.unit)}</td><td>${chgCell(it)}</td><td>${spark(it.spark, t('px_trend15'))}</td><td>${esc(pxDate(it.date))}</td></tr>`; }).join('')}
+    </tbody></table>${pxSrc(PMs.name, PMs.site, `${esc(tx(PMs.rateType))}, ${esc(t('px_via'))}`, PM)}` : `<div class="empty"><h3>${esc(t('px_none'))}</h3></div>`;
   const E = P.energy, Es = S.energy;
   const energy = E?.items?.length ? `${oldFlag('energy', E.items.map(i => i.date).sort().pop())}<table class="stack px"><thead><tr><th>${esc(t('px_item'))}</th><th>${esc(t('px_price'))}</th><th>${esc(t('px_chg_d'))}</th><th>${esc(t('px_trend15'))}</th><th>${esc(t('px_date'))}</th></tr></thead><tbody>
     ${E.items.map(it => { const s = Es.series.find(x => x.id === it.id); return `<tr><td><b>${esc(tx(s?.label) || it.id)}</b></td><td class="num" dir="ltr"><b>${num(it.value, 2)}</b> ${esc(it.unit)}</td><td>${chgCell(it)}</td><td>${spark(it.spark, t('px_trend15'))}</td><td>${esc(pxDate(it.date))}</td></tr>`; }).join('')}
@@ -461,6 +465,7 @@ V.prices = () => {
   const lme = (S.linkOut || []).map(l => `<div class="card"><h3>${esc(t('px_lme_h'))}</h3><p>${esc(tx(l.note))}</p><p><a class="btn ghost sm" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(t('px_lme_btn'))}</a></p></div>`).join('');
   return `<h1 style="margin-top:36px">${esc(t('px_title'))}</h1><p class="lead">${esc(t('px_lead'))}</p><div class="flag">${esc(t('px_notlive'))}</div>
   <section><h2>${esc(t('px_fx'))}</h2><p class="meta">${esc(t('px_fx_note'))}</p>${fx}</section>
+  <section><h2>${esc(t('px_precious'))}</h2><p class="meta">${esc(t('px_precious_note'))}</p>${precious}</section>
   <section><h2>${esc(t('px_energy'))}</h2><p class="meta">${esc(t('px_energy_note'))}</p>${energy}</section>
   <section><h2>${esc(t('px_monthly'))}</h2><p class="meta">${esc(t('px_monthly_note'))}</p>${monthly}</section>
   <section>${lme}</section><p class="meta">${esc(t('px_disclaimer'))}</p>`;
