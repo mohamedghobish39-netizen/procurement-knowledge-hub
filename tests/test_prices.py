@@ -79,5 +79,18 @@ class Run(unittest.TestCase):
         self.assertIsNone(merged['monthly'])
 
 
+class Disabled(unittest.TestCase):
+    def test_monthly_disabled_is_not_fetched_or_kept(self):
+        calls = []
+        def get(url):
+            calls.append(url)
+            raise OSError('down')
+        cfg = {**CFG, 'monthly': {**CFG['monthly'], 'enabled': False}}
+        new, runs = prices.collect(cfg, get=get, now=NOW)
+        self.assertFalse(any('worldbank' in u for u in calls))
+        self.assertNotIn('monthly', [r['part'] for r in runs])
+        self.assertIsNone(prices.merge({'monthly': {'items': [1]}}, new, 'now', cfg)['monthly'])
+
+
 if __name__ == '__main__':
     unittest.main()

@@ -188,6 +188,8 @@ def collect(cfg, get=http_get, now=None):
     runs.append({'part': 'energy', 'at': at, 'result': 'ok' if items and not errs else 'error' if not items else 'partial', 'items': len(items), **({'error': '; '.join(errs)} if errs else {})})
 
     m = cfg['monthly']
+    if m.get('enabled') is False:
+        return out, runs
     try:
         try:
             link = wb_link(get(WB_INDEX).decode('utf-8', 'ignore'), m['file'])
@@ -204,12 +206,12 @@ def collect(cfg, get=http_get, now=None):
     return out, runs
 
 
-def merge(prev, new, at):
+def merge(prev, new, at, cfg=None):
     """Keep the last good data for any part that failed this time (with its own old dates)."""
     prev = prev or {}
     fx = dict(prev.get('fx') or {})
     fx.update(new['fx'])
-    return {'updated': at, 'fx': fx, 'precious': new.get('precious') or prev.get('precious'), 'energy': new['energy'] or prev.get('energy'), 'monthly': new['monthly'] or prev.get('monthly')}
+    return {'updated': at, 'fx': fx, 'precious': new.get('precious') or prev.get('precious'), 'energy': new['energy'] or prev.get('energy'), 'monthly': None if (cfg or {}).get('monthly', {}).get('enabled') is False else new['monthly'] or prev.get('monthly')}
 
 
 def main():
@@ -224,7 +226,7 @@ def main():
         prev = {}
     new, runs = collect(cfg)
     at = runs[0]['at']
-    data = merge(prev, new, at)
+    data = merge(prev, new, at, cfg)
     data['runs'] = runs
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, 'w', encoding='utf-8') as f:
