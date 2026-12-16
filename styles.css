@@ -213,3 +213,9 @@ main h1,main h2,main h3{overflow-wrap:anywhere;hyphens:auto}
 .cvwait{margin:6px 0;padding:6px 10px;border-inline-start:4px solid #d98e04;background:light-dark(#fff8e6,#2c2410)}
 .cvwait .ph,.cvline .ph{background:#fff3c4;color:#5a4300;padding:0 3px;font-weight:700}
 .cvbad,.cvwait{white-space:normal}.cvbad .cvline,.cvwait .cvline{white-space:pre-wrap}
+/* prices */
+table.px td.num{white-space:nowrap;font-variant-numeric:tabular-nums}
+table.px .chg{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600}
+table.px .chg.up{color:var(--ok)}table.px .chg.down{color:#c0392b}table.px .chg.flat{color:var(--mute)}
+.spark{color:var(--red);vertical-align:middle}
+h3.px-g{margin-top:22px}.px-src{margin-top:8px}

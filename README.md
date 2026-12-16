@@ -54,6 +54,7 @@ docs/screenshots/               screenshots from the e2e run
 | ASCM CPIM, CSCP, CLTD, CTSC topics | From your screenshots of ASCM pages; topic headings only |
 | IPSCMI CIPP, CIPM, CIPC, CISCP, CISCM, CISCC | From text you pasted; labelled "Owner-supplied, unverified"; official website not yet confirmed |
 | Training-provider outlines (CIPP 16-module course, Arabic CIPM diploma) | Kept, but labelled as provider outlines, not official syllabuses |
+| Prices page (`#prices`, open to visitors) | **Active**: `monitor/prices.py` every 3 hours (`.github/workflows/prices.yml`). Exchange rates from the Central Bank of Egypt, SAMA, the Central Bank of the UAE and the ECB via the free Frankfurter API (daily); Brent, WTI and Henry Hub spot prices from the EIA history files (daily, about a week late); 26 metals, grains, energy and fertiliser series from the World Bank Pink Sheet (monthly averages). Every figure shows its source and the date it refers to; old data is flagged, never shown as current. LME prices are link-out only (licence needed to republish). Not live trading prices |
 | CIPS Salary Guide 2026 | 6 cited facts with PDF page numbers (shown on CIPS page and Jobs page) |
 | Library articles | Original author drafts, labelled "pending SME review" |
 | Comparison scores | Author's editorial estimates (1–5), labelled as not official. Market demand, cost, duration show "No data yet" and are excluded from ranking |
@@ -74,6 +75,7 @@ docs/screenshots/               screenshots from the e2e run
 | GitHub Pages hosting | Free | Public repo on Free plan (private needs paid plan); 1 GB site, ~100 GB/month soft bandwidth |
 | Cloudflare Pages (alternative) | Free tier | 500 builds/month; no card required |
 | GitHub Actions monitor | Free | Public repos free; private 2,000 min/month on Free. Cron can be delayed |
+| Frankfurter API, EIA history files, World Bank Pink Sheet | Free, no key | Prices collector; needs Python packages `xlrd` and `openpyxl` in the workflow only |
 | PyPI RSS | Free, public | Be polite; conditional requests used |
 | Claude artifact preview | Included | Private to you; static snapshot |
 | Domain | Not purchased | Use the free provider subdomain unless you approve one |

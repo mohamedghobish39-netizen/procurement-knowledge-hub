@@ -4,3 +4,4 @@ inbox/*
 *.eml
 .env
 *.sql.gpg
+__pycache__/
