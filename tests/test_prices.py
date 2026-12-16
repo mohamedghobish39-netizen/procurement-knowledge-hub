@@ -35,6 +35,15 @@ class FX(unittest.TestCase):
         self.assertNotIn('prev', items[0])
 
 
+class Precious(unittest.TestCase):
+    def test_url_and_points(self):
+        u = prices.metal_url('CBAR', 'XAU', NOW.date())
+        self.assertIn('base=XAU', u)
+        self.assertIn('providers=CBAR', u)
+        pts = prices.metal_points([{'date': '2026-12-16', 'quote': 'USD', 'rate': 3688.0}, {'date': '2026-12-15', 'quote': 'USD', 'rate': 3703.27}, {'date': '2026-12-15', 'quote': 'EUR', 'rate': 1}])
+        self.assertEqual(pts, [('2026-12-15', 3703.27), ('2026-12-16', 3688.0)])
+
+
 class WorldBank(unittest.TestCase):
     def test_link_found_or_fallback(self):
         html = '<a href="https://thedocs.worldbank.org/en/doc/abc/related/CMO-Historical-Data-Monthly.xlsx">x</a>'

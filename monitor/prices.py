@@ -2,6 +2,7 @@
 """Prices collector: exchange rates, energy spot prices and monthly commodity prices from official free sources.
 
 Sources (all public, free, shown on the site with source name and data date):
+  - Precious metals: daily official gold, silver, platinum and palladium prices (Central Bank of Azerbaijan) via Frankfurter.
   - Exchange rates: central-bank rates (CBE, SAMA, CBUAE, ECB) through the Frankfurter API (api.frankfurter.dev, no key).
   - Energy: U.S. EIA daily spot price history files (Brent, WTI, Henry Hub), public, no key.
   - Metals, grains and other commodities: World Bank "Pink Sheet" monthly averages (xlsx).
@@ -63,6 +64,16 @@ def fx_items(g, rows):
             it['prevDate'] = pts[-2][0]
         items.append(it)
     return items
+
+
+# ---------- precious metals (central-bank daily prices via Frankfurter) ----------
+def metal_url(provider, code, today, days=20):
+    q = {'base': code, 'quotes': 'USD', 'providers': provider, 'from': (today - dt.timedelta(days=days)).isoformat(), 'to': today.isoformat()}
+    return FX_API + '?' + urllib.parse.urlencode(q)
+
+
+def metal_points(rows):
+    return sorted((r['date'], float(r['rate'])) for r in rows or [] if r.get('quote') == 'USD' and isinstance(r.get('rate'), (int, float)) and r['rate'] > 0)
 
 
 # ---------- energy (EIA history .xls) ----------
@@ -131,7 +142,7 @@ def wb_items(series, headers, units, rows, keep=13):
 def collect(cfg, get=http_get, now=None):
     now = now or dt.datetime.now(dt.timezone.utc)
     at, today = now_iso(now), now.date()
-    out, runs = {'fx': {}, 'energy': None, 'monthly': None}, []
+    out, runs = {'fx': {}, 'precious': None, 'energy': None, 'monthly': None}, []
 
     for g in cfg['fx']:
         run = {'part': 'fx:' + g['id'], 'at': at}
@@ -145,6 +156,22 @@ def collect(cfg, get=http_get, now=None):
         except Exception as e:  # noqa: BLE001 - every failure is reported, none is fatal
             run.update(result='error', error=str(e)[:200])
         runs.append(run)
+
+    pm = cfg.get('precious')
+    if pm:
+        items, errs = [], []
+        for s in pm['series']:
+            try:
+                it = series_item(s['id'], metal_points(json.loads(get(metal_url(pm['provider'], s['code'], today)))), {'unit': pm['unit']})
+                if it:
+                    items.append(it)
+                else:
+                    errs.append(f"{s['id']}: no prices returned")
+            except Exception as ex:  # noqa: BLE001
+                errs.append(f"{s['id']}: {str(ex)[:120]}")
+        if items:
+            out['precious'] = {'fetched': at, 'items': items}
+        runs.append({'part': 'precious', 'at': at, 'result': 'ok' if items and not errs else 'error' if not items else 'partial', 'items': len(items), **({'error': '; '.join(errs)} if errs else {})})
 
     e = cfg['energy']
     items, errs = [], []
@@ -182,7 +209,7 @@ def merge(prev, new, at):
     prev = prev or {}
     fx = dict(prev.get('fx') or {})
     fx.update(new['fx'])
-    return {'updated': at, 'fx': fx, 'energy': new['energy'] or prev.get('energy'), 'monthly': new['monthly'] or prev.get('monthly')}
+    return {'updated': at, 'fx': fx, 'precious': new.get('precious') or prev.get('precious'), 'energy': new['energy'] or prev.get('energy'), 'monthly': new['monthly'] or prev.get('monthly')}
 
 
 def main():
