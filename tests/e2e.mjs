@@ -190,7 +190,7 @@ ok('privacy notice states no GPS and separate consents', (await p.textContent('m
   const exp = Math.floor(Date.now() / 1000) + 3600;
   const user = { id: '11111111-1111-1111-1111-111111111111', aud: 'authenticated', role: 'authenticated', email: 'test@example.com', created_at: new Date().toISOString(), app_metadata: {}, user_metadata: {} };
   const jwt = `${b64({ alg: 'HS256', typ: 'JWT' })}.${b64({ sub: user.id, role: 'authenticated', exp, email: user.email, aud: 'authenticated' })}.sig`;
-  const sent = { profile: null, consents: [], advice: [] };
+  const sent = { profile: null, consents: [], advice: [], digest: [] };
   const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 }, acceptDownloads: true });
   const q = await ctx.newPage(); q.on('pageerror', e => errors.push(String(e)));
   await ctx.route(SBURL + '/**', async r => {
@@ -208,13 +208,30 @@ ok('privacy notice states no GPS and separate consents', (await p.textContent('m
     if (u.pathname === '/rest/v1/consents') { sent.consents.push(...JSON.parse(body)); return json([], 201); }
     if (u.pathname === '/rest/v1/advisor_results') { sent.advice.push(JSON.parse(body)); return json([], 201); }
     if (u.pathname === '/rest/v1/rpc/admin_list_users') { const a = sent.advice.at(-1); return json([{ ...sent.profile, mobile: sent.profile.mobile_country_code + ' ' + sent.profile.mobile_number, contact: true, marketing: false, created_at: new Date().toISOString(), advised_cips: a?.cips_level, advised_top: a?.picks.map(p => `${p.code} (${p.match}%)`).join(', ') }]); }
+    if (u.pathname === '/rest/v1/rpc/digest_subscribe') { sent.digest.push(JSON.parse(body)); return json('ok'); }
+    if (u.pathname === '/rest/v1/rpc/digest_unsubscribe') return json(JSON.parse(body).p_token === '11111111-2222-3333-4444-555555555555');
     if (u.pathname === '/auth/v1/logout') return r.fulfill({ status: 204, headers: hdr });
     return json({ message: 'unmocked ' + u.pathname }, 404);
   });
-  await q.goto(base + '#certifications'); await q.waitForSelector('.gate', { timeout: 10000 });
-  ok('gate: certifications asks visitors to register, nav shows locks, news stays open', (await q.textContent('main h1')).includes('Create your free account') && (await q.$$('nav.main .lock')).length >= 7 && !(await q.$('nav.main a[href="#admin"]')) && !(await q.$('nav.main a[href="#news"] .lock')) && !(await q.$('nav.main a[href="#prices"] .lock')));
+  await q.goto(base + '#certifications'); await q.waitForFunction(() => document.querySelectorAll('section.body').length > 0, null, { timeout: 10000 }); await q.waitForTimeout(300);
+  ok('open site: certifications open to visitors without an account, no locks, admin hidden', !(await q.$('.gate')) && (await q.$$('section.body')).length === 7 && (await q.$$('nav.main .lock')).length === 0 && !(await q.$('nav.main a[href="#admin"]')));
+  for (const r of ['advisor', 'cv-review', 'library', 'jobs', 'compare', 'cips']) { await q.goto(base + '#' + r); await q.waitForSelector('main h1'); await q.waitForTimeout(150); ok(`open site: #${r} opens without an account`, !(await q.$('.gate'))); }
+  await q.goto(base + '#home'); await q.waitForSelector('#digest-home form');
+  await q.fill('#digest-home input[name=email]', 'not-an-email'); await q.click('#digest-home button[type=submit]'); await q.waitForTimeout(100);
+  ok('daily report: invalid email is rejected before sending', (await q.textContent('#digest-home .dg-msg')).includes('valid email') && sent.digest.length === 0);
+  await q.fill('#digest-home input[name=email]', 'Reader@Example.com'); await q.click('#digest-home button[type=submit]'); await q.waitForTimeout(100);
+  ok('daily report: consent is required', (await q.textContent('#digest-home .dg-msg')).includes('tick the box') && sent.digest.length === 0);
+  await q.check('#digest-home input[name=consent]'); await q.click('#digest-home button[type=submit]');
+  await q.waitForFunction(() => document.querySelector('#digest-home .dg-msg')?.textContent.includes('Done'), null, { timeout: 10000 });
+  ok('daily report: subscribing sends email, language, policy version and source', sent.digest.length === 1 && sent.digest[0].p_email === 'reader@example.com' && sent.digest[0].p_lang === 'en' && sent.digest[0].p_policy && sent.digest[0].p_source === 'home');
+  await q.screenshot({ path: shots + '19-digest-signup.png', fullPage: false, clip: { x: 0, y: (await q.$eval('#digest-home', e => e.getBoundingClientRect().top + scrollY)) - 10, width: 1366, height: 260 } });
+  ok('daily report box is also on news and prices', await (async () => { await q.goto(base + '#news'); await q.waitForSelector('ol.news li'); const a = !!(await q.$('#digest-news form')); await q.goto(base + '#prices'); await q.waitForSelector('main h1'); return a && !!(await q.$('#digest-prices form')); })());
+  await q.goto(base + '#unsub-11111111-2222-3333-4444-555555555555'); await q.waitForFunction(() => document.querySelector('#unsub h3')?.textContent.includes('unsubscribed'), null, { timeout: 10000 });
+  ok('daily report: unsubscribe link confirms', true);
+  await q.goto(base + '#unsub-99999999-2222-3333-4444-555555555555'); await q.waitForFunction(() => document.querySelector('#unsub h3')?.textContent.includes('not valid'), null, { timeout: 10000 });
+  ok('daily report: a wrong unsubscribe link says so', true);
   await q.goto(base + '#news'); await q.waitForSelector('ol.news li');
-  ok('gate: news page is open without an account', (await q.$$('ol.news li')).length > 10);
+  ok('news page is open without an account', (await q.$$('ol.news li')).length > 10);
   await q.goto(base + '#account'); await q.waitForSelector('#aform', { timeout: 10000 });
   ok('account (mock) shows sign-up form when reachable', await q.isVisible('#aform input[name=password]'));
   await q.fill('#aform input[name=email]', 'test@example.com'); await q.fill('#aform input[name=password]', 'short');
@@ -227,8 +244,8 @@ ok('privacy notice states no GPS and separate consents', (await p.textContent('m
   await q.click('#pform button[type=submit]'); await q.waitForTimeout(150);
   ok('saving without privacy consent is blocked', (await q.textContent('[data-err=privacy]')).includes('Required') && !sent.profile);
   await q.check('#pform input[name=privacy]'); await q.check('#pform input[name=contact]');
-  await q.click('#pform button[type=submit]'); await q.waitForFunction(() => location.hash === '#certifications' && document.querySelectorAll('section.body').length > 0, null, { timeout: 10000 });
-  ok('gate: after completing the profile the member is taken back to the page they wanted', (await q.$$('section.body')).length === 7 && (await q.$$('nav.main .lock')).length === 0);
+  await q.click('#pform button[type=submit]'); await q.waitForFunction(() => document.querySelector('#acct')?.textContent.includes('Your profile is saved'), null, { timeout: 10000 }).catch(() => {});
+  await q.waitForTimeout(300);
   await q.goto(base + '#account'); await q.waitForFunction(() => document.querySelector('#acct')?.textContent.includes('Your profile is saved'), null, { timeout: 10000 });
   ok('profile saved with normalised mobile', sent.profile?.mobile_number === '1012345678' && sent.profile.full_name === 'Test Person');
   ok('three separate consents recorded with policy version', sent.consents.length === 3 && sent.consents.find(c => c.purpose === 'marketing').granted === false && sent.consents.every(c => c.policy_version));

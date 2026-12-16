@@ -1,5 +1,6 @@
 /**
- * Knowledge Hub → Google Sheet: hourly sync, welcome email to each new member, daily summary email to the owner.
+ * Knowledge Hub → Google Sheet: hourly sync, welcome email to each new member, daily summary email to the owner,
+ * and the daily report email ("digest") to everyone who subscribed on the site (tab "Daily report subscribers").
  * Paste into the spreadsheet's Extensions > Apps Script, save, then run setup() once.
  * Free: uses your own Google account (UrlFetchApp + MailApp, 100 emails/day limit).
  * The secret token is created here and kept in this script's private properties;
@@ -8,11 +9,16 @@
 const SIGNUPS = 'Website sign-ups';
 const SETTINGS = 'Hub sync settings';
 const WELCOME_COL = 19; // column S: when the welcome email was sent
+const DIGEST = 'Daily report subscribers';
+const DIGEST_COLS = ['email', 'lang', 'subscribed_at', 'status', 'last_sent'];
+const HUB = 'https://mohamedghobish39-netizen.github.io/procurement-knowledge-hub/';
+const DIGEST_RESERVE = 10; // emails kept back each day for welcome emails and your own summary
 const COLS = ['created_at', 'full_name', 'email', 'mobile', 'country', 'city', 'job_title', 'industry', 'years_experience',
   'current_certs', 'desired_certs', 'interests', 'career_goals', 'may_contact', 'newsletter', 'advised_cips', 'advised_top', 'advised_at'];
 
 function onOpen() {
-  SpreadsheetApp.getUi().createMenu('Knowledge Hub').addItem('Sync now', 'hourlySync').addItem('Send me a test welcome email', 'testWelcome').addToUi();
+  SpreadsheetApp.getUi().createMenu('Knowledge Hub').addItem('Sync now', 'hourlySync').addItem('Send me a test welcome email', 'testWelcome')
+    .addItem("Send me today's daily report (test)", 'testDigest').addToUi();
 }
 
 function setup() {
@@ -24,14 +30,19 @@ function setup() {
     props.setProperty('HUB_TOKEN', token);
   }
   s.getRange('B4').setValue(sha256Hex_(token));
-  ScriptApp.getProjectTriggers().filter(t => ['dailySync', 'hourlySync', 'dailySummary'].includes(t.getHandlerFunction())).forEach(t => ScriptApp.deleteTrigger(t));
+  ScriptApp.getProjectTriggers().filter(t => ['dailySync', 'hourlySync', 'dailySummary', 'dailyDigest'].includes(t.getHandlerFunction())).forEach(t => ScriptApp.deleteTrigger(t));
   ScriptApp.newTrigger('hourlySync').timeBased().everyHours(1).create();
+  ScriptApp.newTrigger('dailyDigest').timeBased().everyDays(1).atHour(7).create();
   ScriptApp.newTrigger('dailySummary').timeBased().everyDays(1).atHour(8).create();
   // Welcome email settings (rows 10-14). Existing values are kept.
   const labels = [['Welcome email on? (Yes/No)', 'No'], ['Webinar title', ''], ['Webinar date and time (with time zone)', ''], ['Webinar registration link', ''], ['LinkedIn link', 'https://www.linkedin.com/in/mohamed-ghebish-5a2695182/'], ['Stop the webinar invite after (date, e.g. 2026-12-19)', '']];
   labels.forEach((l, i) => { s.getRange(10 + i, 1).setValue(l[0]); if (s.getRange(10 + i, 2).getValue() === '') s.getRange(10 + i, 2).setValue(l[1]); });
+  // Daily report settings (rows 16-17).
+  s.getRange('A16').setValue('Daily report email on? (Yes/No)'); if (s.getRange('B16').getValue() === '') s.getRange('B16').setValue('Yes');
+  s.getRange('A17').setValue('Daily report: last run');
+  digestSheet_();
   const sh = sheet_(SIGNUPS); if (!sh.getRange(1, WELCOME_COL).getValue()) sh.getRange(1, WELCOME_COL).setValue('welcome_sent');
-  status_(s.getRange('B4').getValue() ? 'Set up: hourly sync + daily summary at 8.' : 'Set up. Waiting for activation: send the token fingerprint (B4) to Claude.');
+  status_(s.getRange('B4').getValue() ? 'Set up: hourly sync, daily report at 7, daily summary at 8.' : 'Set up. Waiting for activation: send the token fingerprint (B4) to Claude.');
 }
 
 // Old name kept so an existing daily trigger still works until setup() is run again.
@@ -83,6 +94,7 @@ function hourlySync() {
     });
     s.getRange('B5').setNumberFormat('@').setValue(rows[rows.length - 1].changed_at);
   }
+  try { syncDigestSubscribers_(); } catch (e) { Logger.log('Daily report subscribers: ' + e); }
   const since0 = new Date(since).getTime();
   const fresh = rows.filter(r => new Date(r.created_at).getTime() > since0);
   status_('OK: ' + fresh.length + ' new sign-up(s), ' + (rows.length - fresh.length) + ' updated, on last run.');
@@ -170,7 +182,7 @@ function sendSummary_(rows, problem) {
     : '<p>لا توجد تسجيلات أو تحديثات جديدة اليوم. No new sign-ups or updates today.</p>';
   const nNew = rows.filter(r => r.isNew).length;
   const html = '<div style="font-family:Arial"><h2>ProcXpert Knowledge Hub: ' + nNew + ' new sign-up(s), ' + (rows.length - nNew) + ' updated, ' + day + '</h2>' +
-    (problem ? '<p style="color:#b00">' + esc(problem) + '</p>' : '') + table +
+    (problem ? '<p style="color:#b00">' + esc(problem) + '</p>' : '') + table + digestLine_() +
     '<p>Total in the sheet: ' + total + '. <a href="' + ss.getUrl() + '">Open the sheet</a></p>' +
     '<p style="color:#666;font-size:12px">Contact only people marked "May contact = Yes", and only for what they agreed to.</p></div>';
   MailApp.sendEmail({ to: to, subject: 'ProcXpert Knowledge Hub sign-ups ' + day + ': ' + rows.filter(r => r.isNew).length + ' new', htmlBody: html });
@@ -186,3 +198,99 @@ function sheet_(name) {
   return sh;
 }
 function status_(msg) { sheet_(SETTINGS).getRange('B8').setValue(msg); Logger.log(msg); }
+
+// ---------- Daily report (digest) to site subscribers ----------
+// The report itself is built every morning by the site (data/digest/ar.html and en.html); this only mails it,
+// one email per subscriber in their language, each with their own one-click unsubscribe link.
+function digestSheet_() {
+  const ss = SpreadsheetApp.getActive();
+  let sh = ss.getSheetByName(DIGEST);
+  if (!sh) { sh = ss.insertSheet(DIGEST); sh.getRange(1, 1, 1, DIGEST_COLS.length).setValues([DIGEST_COLS]).setFontWeight('bold'); sh.setFrozenRows(1); }
+  return sh;
+}
+
+function fetchSubscribers_() {
+  const s = sheet_(SETTINGS);
+  const url = String(s.getRange('B2').getValue()).replace(/\/$/, ''), key = String(s.getRange('B3').getValue());
+  const token = PropertiesService.getScriptProperties().getProperty('HUB_TOKEN');
+  if (!token) throw new Error('Run setup() first.');
+  const res = UrlFetchApp.fetch(url + '/rest/v1/rpc/export_digest_subscribers', {
+    method: 'post', contentType: 'application/json', muteHttpExceptions: true,
+    headers: { apikey: key, Authorization: 'Bearer ' + key }, payload: JSON.stringify({ p_token: token })
+  });
+  if (res.getResponseCode() !== 200) throw new Error('Could not read subscribers (HTTP ' + res.getResponseCode() + '): ' + res.getContentText().slice(0, 150));
+  return JSON.parse(res.getContentText());
+}
+
+// Copies the subscriber list into the tab, keeping each row's last_sent date. Returns the rows with their tokens.
+function syncDigestSubscribers_() {
+  const subs = fetchSubscribers_();
+  const sh = digestSheet_();
+  const last = sh.getLastRow();
+  const prev = {};
+  if (last > 1) sh.getRange(2, 1, last - 1, DIGEST_COLS.length).getValues().forEach(r => { prev[String(r[0]).toLowerCase()] = String(r[4] || ''); });
+  const rows = subs.map(x => [x.email, x.lang, String(x.created_at).replace('T', ' ').slice(0, 16), x.unsubscribed_at ? 'Unsubscribed' : 'Active', prev[x.email] || '']);
+  if (last > 1) sh.getRange(2, 1, last - 1, DIGEST_COLS.length).clearContent();
+  if (rows.length) sh.getRange(2, 1, rows.length, DIGEST_COLS.length).setNumberFormat('@').setValues(rows);
+  return subs.map((x, i) => Object.assign({ row: i + 2, lastSent: rows[i][4] }, x));
+}
+
+function digestFiles_() {
+  const get = f => UrlFetchApp.fetch(HUB + 'data/digest/' + f + '?t=' + Date.now(), { muteHttpExceptions: true });
+  const m = get('digest.json');
+  if (m.getResponseCode() !== 200) throw new Error('Report not found on the site (HTTP ' + m.getResponseCode() + ').');
+  const meta = JSON.parse(m.getContentText());
+  if (Date.now() - new Date(meta.generated).getTime() > 30 * 36e5) throw new Error('The report on the site is older than 30 hours (' + meta.generated + '), so it was not sent.');
+  const html = {};
+  ['ar', 'en'].forEach(l => { const r = get(l + '.html'); if (r.getResponseCode() === 200) html[l] = r.getContentText('UTF-8'); });
+  if (!html.ar && !html.en) throw new Error('Report pages missing on the site.');
+  return { meta: meta, html: html };
+}
+
+function sendDigest_(to, lang, token, f) {
+  const l = f.html[lang] ? lang : (f.html.ar ? 'ar' : 'en');
+  const unsub = HUB + '#unsub-' + token;
+  MailApp.sendEmail({ to: to, subject: f.meta.subjects[l], htmlBody: f.html[l].split('{{UNSUB_URL}}').join(unsub), name: 'ProcXpert' });
+}
+
+function dailyDigest() {
+  const s = sheet_(SETTINGS), props = PropertiesService.getScriptProperties();
+  const mark = msg => { s.getRange('B17').setValue(Utilities.formatDate(new Date(), 'UTC', 'yyyy-MM-dd HH:mm') + ' UTC: ' + msg); props.setProperty('DIGEST_REPORT', msg); };
+  if (String(s.getRange('B16').getValue()).trim().toLowerCase() !== 'yes') { mark('Off (B16 is not Yes).'); return; }
+  let subs, f;
+  try { subs = syncDigestSubscribers_(); f = digestFiles_(); }
+  catch (e) { mark('Not sent: ' + e.message); props.setProperty('LAST_PROBLEM', 'Daily report: ' + e.message); return; }
+  const today = Utilities.formatDate(new Date(), 'UTC', 'yyyy-MM-dd');
+  // Oldest "last sent" first, so if the daily email limit runs out, tomorrow starts with whoever was skipped today.
+  const todo = subs.filter(x => !x.unsubscribed_at && x.lastSent.slice(0, 10) !== today).sort((a, b) => a.lastSent < b.lastSent ? -1 : a.lastSent > b.lastSent ? 1 : 0);
+  const active = subs.filter(x => !x.unsubscribed_at).length;
+  const sh = digestSheet_();
+  let sent = 0, failed = 0;
+  for (const x of todo) {
+    if (MailApp.getRemainingDailyQuota() <= DIGEST_RESERVE) break;
+    try { sendDigest_(x.email, x.lang, x.unsub_token, f); sh.getRange(x.row, 5).setNumberFormat('@').setValue(Utilities.formatDate(new Date(), 'UTC', 'yyyy-MM-dd HH:mm')); sent++; }
+    catch (e) { failed++; Logger.log('Daily report to ' + x.email + ' failed: ' + e); }
+  }
+  const left = todo.length - sent - failed;
+  mark('Sent ' + sent + ' of ' + active + ' active subscribers' + (failed ? ', ' + failed + ' failed' : '') + (left > 0 ? ', ' + left + ' not sent: Gmail daily email limit reached' : '') + '.');
+  if (left > 0) props.setProperty('LAST_PROBLEM', 'Daily report: ' + left + ' subscriber(s) did not get today\'s report because the Gmail daily email limit was reached. They will be first tomorrow.');
+}
+
+// Sends today's report to you only, in Arabic and English, without touching the subscriber list.
+function testDigest() {
+  const me = Session.getEffectiveUser().getEmail(), f = digestFiles_();
+  ['ar', 'en'].forEach(l => { if (f.html[l]) sendDigest_(me, l, '00000000-0000-0000-0000-000000000000', f); });
+  status_('Test daily report sent to ' + me);
+}
+
+function digestLine_() {
+  const props = PropertiesService.getScriptProperties();
+  const rep = props.getProperty('DIGEST_REPORT') || '';
+  let total = 0, active = 0, fresh = 0;
+  try {
+    const sh = digestSheet_(), last = sh.getLastRow();
+    if (last > 1) sh.getRange(2, 1, last - 1, DIGEST_COLS.length).getValues().forEach(r => { total++; if (r[3] === 'Active') { active++; if (Date.now() - new Date(String(r[2]).replace(' ', 'T') + ':00Z').getTime() < 864e5) fresh++; } });
+  } catch (e) { return ''; }
+  return '<h3>Daily report subscribers</h3><p>' + active + ' active (' + fresh + ' new in the last 24 hours), ' + (total - active) + ' unsubscribed. ' + (rep ? 'Today: ' + rep.replace(/[<>&]/g, '') : '') +
+    '<br>Gmail lets this script send about 100 emails a day; above roughly 90 subscribers you will need a free mailing service.</p>';
+}
