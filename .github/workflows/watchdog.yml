@@ -1,0 +1,19 @@
+# GitHub sometimes drops or delays scheduled runs for hours (seen on 2026-12-16: no news, prices or
+# source checks from about 15:30 to 22:30 UTC). Twice an hour this restarts any data job that is overdue.
+# It also restarts the daily report build if it has not run by 04:15 UTC (the email goes out at 7:00 Cairo).
+name: watchdog
+on:
+  schedule: [{ cron: '11,47 * * * *' }]
+  workflow_dispatch:
+permissions: { actions: write, contents: read }
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node --test tests/watchdog.test.mjs
+      - run: node monitor/watchdog.mjs
+        env: { GITHUB_TOKEN: '${{ secrets.GITHUB_TOKEN }}' }

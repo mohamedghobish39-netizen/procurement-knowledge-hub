@@ -49,6 +49,7 @@ function setup() {
 function dailySync() { hourlySync(); }
 
 function hourlySync() {
+  try { retryDigest_(); } catch (e) { Logger.log('Daily report retry: ' + e); }
   const s = sheet_(SETTINGS);
   const url = String(s.getRange('B2').getValue()).replace(/\/$/, '');
   const key = String(s.getRange('B3').getValue());
@@ -240,7 +241,7 @@ function digestFiles_() {
   const m = get('digest.json');
   if (m.getResponseCode() !== 200) throw new Error('Report not found on the site (HTTP ' + m.getResponseCode() + ').');
   const meta = JSON.parse(m.getContentText());
-  if (Date.now() - new Date(meta.generated).getTime() > 30 * 36e5) throw new Error('The report on the site is older than 30 hours (' + meta.generated + '), so it was not sent.');
+  if (meta.date !== Utilities.formatDate(new Date(), 'UTC', 'yyyy-MM-dd')) { const e = new Error('Today\'s report is not on the site yet (latest: ' + meta.date + '). Will try again every hour until noon.'); e.notReady = true; throw e; }
   const html = {};
   ['ar', 'en'].forEach(l => { const r = get(l + '.html'); if (r.getResponseCode() === 200) html[l] = r.getContentText('UTF-8'); });
   if (!html.ar && !html.en) throw new Error('Report pages missing on the site.');
@@ -259,7 +260,7 @@ function dailyDigest() {
   if (String(s.getRange('B16').getValue()).trim().toLowerCase() !== 'yes') { mark('Off (B16 is not Yes).'); return; }
   let subs, f;
   try { subs = syncDigestSubscribers_(); f = digestFiles_(); }
-  catch (e) { mark('Not sent: ' + e.message); props.setProperty('LAST_PROBLEM', 'Daily report: ' + e.message); return; }
+  catch (e) { mark('Not sent: ' + e.message); if (!e.notReady || localHour_() >= 12) props.setProperty('LAST_PROBLEM', 'Daily report: ' + e.message); return; }
   const today = Utilities.formatDate(new Date(), 'UTC', 'yyyy-MM-dd');
   // Oldest "last sent" first, so if the daily email limit runs out, tomorrow starts with whoever was skipped today.
   const todo = subs.filter(x => !x.unsubscribed_at && x.lastSent.slice(0, 10) !== today).sort((a, b) => a.lastSent < b.lastSent ? -1 : a.lastSent > b.lastSent ? 1 : 0);
@@ -272,9 +273,19 @@ function dailyDigest() {
     catch (e) { failed++; Logger.log('Daily report to ' + x.email + ' failed: ' + e); }
   }
   const left = todo.length - sent - failed;
+  props.setProperty('DIGEST_DONE', today);
   mark('Sent ' + sent + ' of ' + active + ' active subscribers' + (failed ? ', ' + failed + ' failed' : '') + (left > 0 ? ', ' + left + ' not sent: Gmail daily email limit reached' : '') + '.');
   if (left > 0) props.setProperty('LAST_PROBLEM', 'Daily report: ' + left + ' subscriber(s) did not get today\'s report because the Gmail daily email limit was reached. They will be first tomorrow.');
 }
+
+// Called by the hourly sync: if the 7:00 run found no fresh report (the site build was late), try again each hour until noon.
+function retryDigest_() {
+  const done = PropertiesService.getScriptProperties().getProperty('DIGEST_DONE');
+  const h = localHour_();
+  if (h > 7 && h <= 12 && done !== Utilities.formatDate(new Date(), 'UTC', 'yyyy-MM-dd')) dailyDigest();
+}
+
+function localHour_() { return Number(Utilities.formatDate(new Date(), SpreadsheetApp.getActive().getSpreadsheetTimeZone(), 'H')); }
 
 // Sends today's report to you only, in Arabic and English, without touching the subscriber list.
 function testDigest() {
