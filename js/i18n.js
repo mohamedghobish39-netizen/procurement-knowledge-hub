@@ -385,3 +385,22 @@ Object.assign(T.ar, { nav_prices: 'الأسعار', px_precious: 'الذهب و�
   px_lme_h: 'بورصة لندن للمعادن (LME)', px_lme_btn: 'افتح أسعار LME',
   px_disclaimer: 'للمعلومة فقط، وليست نصيحة استثمار أو تداول أو تعاقد. الأسعار ملك لناشريها.',
   cur_USD: 'الدولار الأمريكي', cur_EUR: 'اليورو', cur_GBP: 'الجنيه الإسترليني', cur_SAR: 'الريال السعودي', cur_AED: 'الدرهم الإماراتي', cur_EGP: 'الجنيه المصري', cur_KWD: 'الدينار الكويتي', cur_CNY: 'اليوان الصيني', cur_JPY: 'الين الياباني', cur_INR: 'الروبية الهندية', cur_TRY: 'الليرة التركية', cur_CHF: 'الفرنك السويسري' });
+// ---------- daily email report ----------
+Object.assign(T.en, {
+  dg_h: 'Get the daily procurement & supply chain report', dg_lead: 'Every morning: today’s exchange rates, gold and metals prices, oil and gas, and the top procurement and supply chain headlines. Free, no account needed, unsubscribe in one click.',
+  dg_sample: 'See today’s report', dg_email: 'Email address', dg_ph: 'you@example.com', dg_btn: 'Subscribe free',
+  dg_consent: 'I agree to receive the daily report by email. I can unsubscribe at any time.', dg_need_consent: 'Please tick the box to agree to receive the report.',
+  dg_bad: 'Please enter a valid email address.', dg_sending: 'Subscribing…', dg_fail: 'Could not subscribe right now. Please try again in a few minutes.', dg_off: 'Subscriptions are not available in this copy of the site.',
+  dg_ok: 'Done! The daily report will reach {e} from tomorrow morning. Check your spam folder if you do not see it.',
+  dg_unsub_wait: 'Unsubscribing…', dg_unsub_ok: 'You are unsubscribed from the daily report.', dg_unsub_back: 'You will not receive it any more. You can subscribe again from the home page at any time.',
+  dg_unsub_bad: 'This unsubscribe link is not valid or has expired.'
+});
+Object.assign(T.ar, {
+  dg_h: 'اشترك في تقرير المشتريات وسلاسل الإمداد اليومي', dg_lead: 'كل صباح: أسعار الصرف اليوم، والذهب والمعادن، والبترول والغاز، وأهم أخبار المشتريات وسلاسل الإمداد. مجاني، بدون حساب، ويمكنك إلغاء الاشتراك بضغطة واحدة.',
+  dg_sample: 'اطّلع على تقرير اليوم', dg_email: 'البريد الإلكتروني', dg_ph: 'you@example.com', dg_btn: 'اشترك مجانًا',
+  dg_consent: 'أوافق على استلام التقرير اليومي على بريدي، ويمكنني إلغاء الاشتراك في أي وقت.', dg_need_consent: 'يرجى تأكيد الموافقة على استلام التقرير.',
+  dg_bad: 'يرجى إدخال بريد إلكتروني صحيح.', dg_sending: 'جاري الاشتراك…', dg_fail: 'تعذر الاشتراك الآن، حاول مرة أخرى بعد دقائق.', dg_off: 'الاشتراك غير متاح في هذه النسخة من الموقع.',
+  dg_ok: 'تم! سيصلك التقرير اليومي على {e} بدءًا من صباح الغد. إن لم تجده فراجع مجلد الرسائل غير المرغوب فيها (Spam).',
+  dg_unsub_wait: 'جاري إلغاء الاشتراك…', dg_unsub_ok: 'تم إلغاء اشتراكك في التقرير اليومي.', dg_unsub_back: 'لن يصلك التقرير بعد الآن، ويمكنك الاشتراك من جديد من الصفحة الرئيسية في أي وقت.',
+  dg_unsub_bad: 'رابط إلغاء الاشتراك غير صالح أو انتهت صلاحيته.'
+});

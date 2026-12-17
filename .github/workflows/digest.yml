@@ -1,0 +1,26 @@
+# Builds the daily email report (data/digest/ar.html, en.html, digest.json) from the latest prices and headlines.
+# Runs at 03:50 UTC (05:50 Cairo, 06:50 Riyadh) so GitHub Pages has it before the Apps Script mails it out.
+name: digest
+on:
+  schedule: [{ cron: '50 3 * * *' }]
+  workflow_dispatch:
+permissions: { contents: write }
+concurrency: { group: data-commit, cancel-in-progress: false }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node --test tests/digest.test.mjs
+      - run: node monitor/digest.mjs
+      - name: Commit digest
+        run: |
+          git config user.name "digest-builder"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/digest
+          git diff --cached --quiet && exit 0
+          git commit -m "digest: $(date -u +%FT%TZ)"
+          git pull --rebase && git push

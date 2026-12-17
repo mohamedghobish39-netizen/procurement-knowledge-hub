@@ -7,7 +7,10 @@ export const POLICY_VERSION = '2026-12-14b';
 // Which sections anyone can open without an account. Everything else asks visitors to sign in.
 // To open a section later, add its name here (names = the #hash in the address bar, e.g. 'library', 'advisor').
 // requireProfile: true means signed-in users must also finish their profile (name, mobile, consent) first.
+// openAll: true (owner's decision, 2026-12-16) opens every section to everyone without an account; only Sources and Admin
+// stay admin-only. Set it to false to bring back the members-only gate for the sections not listed in publicRoutes.
 export const ACCESS = {
+  openAll: true,
   publicRoutes: ['home', 'news', 'prices', 'account', 'privacy', 'about'],
   requireProfile: true
 };

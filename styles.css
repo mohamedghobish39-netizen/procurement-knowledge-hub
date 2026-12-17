@@ -219,3 +219,14 @@ table.px .chg{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:6
 table.px .chg.up{color:var(--ok)}table.px .chg.down{color:#c0392b}table.px .chg.flat{color:var(--mute)}
 .spark{color:var(--red);vertical-align:middle}
 h3.px-g{margin-top:22px}.px-src{margin-top:8px}
+/* daily email report sign-up */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.digest{margin:28px 0;border:1px solid var(--line);border-inline-start:5px solid var(--red);background:var(--soft);border-radius:10px;padding:18px 20px}
+.digest-in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:18px 28px;align-items:center}
+.digest h2{margin:0 0 6px}.digest p{margin:4px 0}
+.digest-form .row{display:flex;gap:8px;flex-wrap:nowrap}
+.digest-form input[type=email]{flex:1;min-width:0;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit}
+.digest-form .check{display:flex;gap:8px;align-items:flex-start;font-size:13px;color:var(--mute);margin-top:8px}
+.digest-form .check input{width:18px;min-height:18px;margin-top:2px}
+.digest-ok{grid-column:1/-1;color:var(--ok);font-weight:600}
+@media (max-width:760px){.digest-in{grid-template-columns:1fr}.digest-form .row{flex-wrap:wrap}.digest-form .row .btn{width:100%}}

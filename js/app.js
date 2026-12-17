@@ -75,6 +75,7 @@ V.home = () => {
     </div>
     <div class="brandcard"><picture><source srcset="assets/logo-dark.png" media="(prefers-color-scheme: dark)"><img src="assets/logo.png" alt="ProcXpert" width="420" height="154"></picture>
       <ul class="ticks">${['hero_b1', 'hero_b2', 'hero_b3', 'hero_b4', 'hero_b5'].map(k => `<li>${esc(t(k))}</li>`).join('')}</ul></div></div>
+  ${digestBox('home')}
   <section><div class="row" style="justify-content:space-between"><h2>${esc(t('news_title'))}</h2><a href="#news">${esc(t('view_all'))}</a></div>${D.news.length ? `<ol class="news">${D.news.slice(0, 6).map(n => `<li><a href="${esc(n.link)}" target="_blank" rel="noopener nofollow" ${n.lang === 'ar' ? 'dir="rtl" lang="ar"' : 'dir="ltr" lang="en"'}>${esc(n.title)}</a><span class="meta">${esc(n.publisher)} · ${esc(fmtDate(n.published || n.firstSeen))}</span></li>`).join('')}</ol>` : `<p class="meta">${esc(t('news_never'))}</p>`}</section>
   <section><div class="row" style="justify-content:space-between"><h2>${esc(t('cases_title'))}</h2><a href="#library" data-libtab-link="cases">${esc(t('view_all'))}</a></div>${caseGrid((D.cases.cases || []).slice(0, 3))}</section>
   <section><h2>${esc(t('home_paths'))}</h2><div class="grid">${[['advisor', 'adv_title', 'home_p_adv'], ['cv-review', 'cv_title', 'home_p_cv'], ['certifications', 'certs_title', 'home_p_certs'], ['curricula', 'cur_title', 'home_p_cur'], ['library', 'lib_title', 'home_p_lib'], ['compare', 'cmp_title', 'home_p_cmp'], ['jobs', 'jobs_title', 'home_p_jobs']].map(([h, a, b]) => `<a class="card pathcard" href="#${h}"><h3>${esc(t(a))}</h3><p class="meta">${esc(t(b))}</p></a>`).join('')}</div></section>
@@ -468,7 +469,7 @@ V.prices = () => {
   <section><h2>${esc(t('px_precious'))}</h2><p class="meta">${esc(t('px_precious_note'))}</p>${precious}</section>
   <section><h2>${esc(t('px_energy'))}</h2><p class="meta">${esc(t('px_energy_note'))}</p>${energy}</section>
   ${S.monthly?.enabled === false ? '' : `<section><h2>${esc(t('px_monthly'))}</h2><p class="meta">${esc(t('px_monthly_note'))}</p>${monthly}</section>`}
-  <section>${lme}</section><p class="meta">${esc(t('px_disclaimer'))}</p>`;
+  <section>${lme}</section>${digestBox('prices')}<p class="meta">${esc(t('px_disclaimer'))}</p>`;
 };
 
 // ---------- news ----------
@@ -496,6 +497,7 @@ V.news = () => {
   ${items.length ? `<ol class="news">${items.map(n => `<li><a href="${esc(n.link)}" target="_blank" rel="noopener nofollow" ${n.lang === 'ar' ? 'dir="rtl" lang="ar"' : 'dir="ltr" lang="en"'}>${esc(n.title)}</a><span class="meta">${esc(n.publisher)} · ${esc(fmtDate(n.published || n.firstSeen))}${n.publisher !== sname(n.source) ? ' · ' + esc(t('news_via')) + ' ' + esc(sname(n.source)) : ''}${n.sectors.length ? ' · ' + n.sectors.map(x => esc(t('sec_' + x))).join(', ') : ''}</span></li>`).join('')}</ol>`
     : `<div class="empty"><h3>${esc(t('news_empty'))}</h3><p>${esc(t('news_empty2'))}</p></div>`}
   <p class="meta">${esc(t('news_src_count').replace('{n}', okN))} ${esc(t('news_policy'))}</p>
+  ${digestBox('news')}
   ${isAdmin() ? `<h2>${esc(t('news_sources'))} <span class="meta">(${esc(t('admin_only'))})</span></h2><table class="stack"><thead><tr><th>${esc(t('source'))}</th><th>${esc(t('last_checked'))}</th><th>${esc(t('status'))}</th><th>Items</th></tr></thead><tbody>${srcs.map(s => { const r = lastRun[s.id]; return `<tr><td><a href="${esc(s.site)}" target="_blank" rel="noopener">${esc(s.name)}</a></td><td>${esc(r ? fmtDate(r.at) : t('never'))}</td><td>${s.enabled === false ? pill('archived', t('news_paused') + (s.statusNote ? ': ' + s.statusNote : '')) : r ? (r.result === 'ok' ? pill('active', 'OK') : pill('error', r.error || 'error')) : pill('never-checked', t('news_unverified'))}</td><td>${esc(r ? r.items : '—')}</td></tr>`; }).join('')}</tbody></table>` : ''}`;
 };
 
@@ -648,8 +650,43 @@ async function saveAdvice(a) {
 }
 
 
-// ---------- CV review (members-only tab) ----------
+// ---------- CV review ----------
 V['cv-review'] = () => cvView(L);
+
+// ---------- daily email report (no account needed) ----------
+const DIGEST_SAMPLE = l => `data/digest/${l}.html`;
+function digestBox(where) {
+  const done = store.get('digest', null);
+  return `<section class="digest" id="digest-${where}"><div class="digest-in"><div><h2>${esc(t('dg_h'))}</h2><p>${esc(t('dg_lead'))}</p>
+    <p class="meta"><a href="${DIGEST_SAMPLE(L)}" target="_blank" rel="noopener">${esc(t('dg_sample'))}</a></p></div>
+    ${done ? `<p class="digest-ok" role="status">${esc(t('dg_ok').replace('{e}', done))}</p>` : ''}
+    <form class="digest-form" data-digest="${esc(where)}" novalidate><label class="sr" for="dg-${esc(where)}">${esc(t('dg_email'))}</label>
+      <div class="row"><input id="dg-${esc(where)}" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="254" placeholder="${esc(t('dg_ph'))}" dir="ltr">
+      <button class="btn" type="submit">${esc(t('dg_btn'))}</button></div>
+      <label class="check"><input type="checkbox" name="consent" required> <span>${esc(t('dg_consent'))} <a href="#privacy">${esc(t('privacy'))}</a></span></label>
+      <p class="meta dg-msg" aria-live="polite"></p></form></div></section>`;
+}
+async function digestSubmit(f) {
+  const msg = f.querySelector('.dg-msg'), email = f.elements.email.value.trim().toLowerCase();
+  if (!EMAIL_RE.test(email) || email.length > 254) { msg.textContent = t('dg_bad'); f.elements.email.focus(); return; }
+  if (!f.elements.consent.checked) { msg.textContent = t('dg_need_consent'); return; }
+  const c = await sb();
+  if (!c) { msg.textContent = t('dg_off'); return; }
+  const btn = f.querySelector('button'); btn.disabled = true; msg.textContent = t('dg_sending');
+  const r = await c.rpc('digest_subscribe', { p_email: email, p_lang: L, p_policy: POLICY_VERSION, p_source: f.dataset.digest });
+  btn.disabled = false;
+  if (r.error) { msg.textContent = /invalid email/.test(r.error.message) ? t('dg_bad') : t('dg_fail'); return; }
+  store.set('digest', email); f.reset(); msg.textContent = t('dg_ok').replace('{e}', email);
+}
+V.unsub = token => `<div class="empty" style="margin-top:36px" id="unsub" data-token="${esc(token)}"><h3>${esc(t('dg_unsub_wait'))}</h3></div>`;
+async function drawUnsub(token) {
+  const box = $('#unsub'); if (!box) return;
+  const ok = /^[0-9a-f-]{36}$/i.test(token), c = ok ? await sb() : null;
+  const r = c ? await c.rpc('digest_unsubscribe', { p_token: token }) : { error: true };
+  box.innerHTML = r.error || r.data !== true ? `<h3>${esc(t('dg_unsub_bad'))}</h3><p><a href="#home">${esc(t('nav_home'))}</a></p>`
+    : `<h3>${esc(t('dg_unsub_ok'))}</h3><p>${esc(t('dg_unsub_back'))}</p><p><a class="btn ghost" href="#home">${esc(t('nav_home'))}</a></p>`;
+  if (!r.error && r.data === true) store.set('digest', null);
+}
 
 // ---------- access gate ----------
 // Which sections are open without an account is set in js/config.js (ACCESS.publicRoutes).
@@ -667,7 +704,7 @@ async function refreshAuth() {
   return AUTH;
 }
 const sectionOf = h => h.startsWith('cert-') ? 'certifications' : h.startsWith('article-') || h.startsWith('case-') ? 'library' : h.startsWith('prog-') ? 'curricula' : h === 'glossary' ? 'tools' : h;
-const isOpen = h => ACCESS.publicRoutes.includes(sectionOf(h)) || !V[sectionOf(h)] && !/^(cert|article|prog|case)-/.test(h);
+const isOpen = h => !!ACCESS.openAll || ACCESS.publicRoutes.includes(sectionOf(h)) || !V[sectionOf(h)] && !/^(cert|article|prog|case)-/.test(h);
 // 'config' (no backend in this copy) and 'unreachable' (e.g. the Claude preview) leave the site open and say so.
 const gateActive = () => AUTH.mode === 'live' || (AUTH.mode === 'pending' && !!SUPABASE.url);
 const allowed = h => isOpen(h) || !gateActive() || (AUTH.signedIn && (!ACCESS.requireProfile || AUTH.hasProfile));
@@ -711,6 +748,7 @@ function route() {
   else if (h.startsWith('article-')) { html = V.article(h.slice(8)); key = 'library'; }
   else if (h.startsWith('case-')) { html = V.case(h.slice(5)); key = 'library'; }
   else if (h.startsWith('prog-')) { html = V.prog(h.slice(5)); key = 'curricula'; }
+  else if (h.startsWith('unsub-')) { html = V.unsub(h.slice(6)); key = 'home'; }
   else if (h === 'search') html = V.search();
   else html = (V[h] || V.notfound)();
   if (h === 'glossary') key = 'tools';
@@ -722,6 +760,7 @@ function route() {
   if (h === 'compare') drawCompare();
   if (h === 'account') drawAccount();
   if (h === 'cv-review') drawCV(L);
+  if (h.startsWith('unsub-')) drawUnsub(h.slice(6));
   if (h === 'admin' && ATAB === 'users' && isAdmin()) drawUsers();
   if (h === 'privacy') key = 'account';
   $('#nav').classList.remove('open'); $('#burger').setAttribute('aria-expanded', 'false');
@@ -771,7 +810,8 @@ function bind() {
     else if (b.id === 'copyrfq') { const txt = RFQ.map((x, i) => `[${store.get('rfq', [])[i] ? 'x' : ' '}] ${x}`).join('\n'); navigator.clipboard?.writeText(txt).then(() => b.textContent = t('copied')).catch(() => {}); }
   });
   document.addEventListener('submit', e => {
-    if (e.target.id === 'pform') { e.preventDefault(); saveProfile(e.target); }
+    if (e.target.dataset.digest) { e.preventDefault(); digestSubmit(e.target); }
+    else if (e.target.id === 'pform') { e.preventDefault(); saveProfile(e.target); }
     else if (e.target.id === 'schform') { e.preventDefault(); const q = e.target.elements.q.value.trim(); if (q) window.open(scholarUrl(q), '_blank', 'noopener'); }
     else if (e.target.id === 'advform') { e.preventDefault(); const f = e.target; const a = { years: f.elements.years.value, title: f.elements.title.value.trim(), description: f.elements.description.value.trim(), region: f.elements.region.value, student: f.elements.student.checked, areas: [...f.querySelectorAll('[name=areas]:checked')].map(x => x.value), done: true }; store.set('adv', a); $('#advout').innerHTML = advResults(a); saveAdvice(a); $('#advout').scrollIntoView({ behavior: 'smooth', block: 'start' }); }
     else if (e.target.id === 'aform') { e.preventDefault(); authSubmit(e.target); }
