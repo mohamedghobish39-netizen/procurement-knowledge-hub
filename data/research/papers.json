@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T03:50:29.212Z",
+ "updated": "2026-12-17T03:47:33.713Z",
  "source": "OpenAlex (openalex.org)",
  "topics": [
   {
@@ -1496,7 +1496,7 @@
      ],
      "moreAuthors": 0,
      "oa": true,
-     "oaUrl": "https://doi.org/10.33422/jarss.v9i4.1986",
+     "oaUrl": "https://dpublication.com/journal/JARSS/article/download/1986/990/12604",
      "cited": 0
     },
     {
@@ -1611,7 +1611,7 @@
      ],
      "moreAuthors": 0,
      "oa": true,
-     "oaUrl": "https://doi.org/10.1016/j.jpubeco.2026.105805",
+     "oaUrl": "https://www.sciencedirect.com/science/article/pii/S0047272726002410/pdf",
      "cited": 7
     },
     {
@@ -1760,6 +1760,23 @@
      "oa": true,
      "oaUrl": "https://doi.org/10.1108/ijpsm-10-2025-0467",
      "cited": 3
+    },
+    {
+     "id": "https://openalex.org/W7202385551",
+     "doi": "https://doi.org/10.1108/jopp-10-2025-0135",
+     "title": "Understanding collaboration between stakeholders in sustainable public procurement",
+     "date": "2026-08-14",
+     "journal": "Journal of Public Procurement",
+     "core": true,
+     "authors": [
+      "Felippe Vilaça Loureiro Santos",
+      "Per Hilletofth",
+      "Robin von Haartman"
+     ],
+     "moreAuthors": 0,
+     "oa": true,
+     "oaUrl": "https://www.emerald.com/jopp/article-pdf/doi/10.1108/JOPP-10-2025-0135/11791450/jopp-10-2025-0135en.pdf",
+     "cited": 0
     },
     {
      "id": "https://openalex.org/W7202150450",
@@ -1958,22 +1975,6 @@
      "moreAuthors": 2,
      "oa": false,
      "oaUrl": null,
-     "cited": 2
-    },
-    {
-     "id": "https://openalex.org/W7162238647",
-     "doi": "https://doi.org/10.3389/fbloc.2026.1812168",
-     "title": "Blockchain technology in sustainable public procurement: a legal assessment",
-     "date": "2026-05-25",
-     "journal": "Frontiers in Blockchain",
-     "core": true,
-     "authors": [
-      "Mais Qandeel",
-      "Robert Mjörnander"
-     ],
-     "moreAuthors": 0,
-     "oa": true,
-     "oaUrl": "https://www.frontiersin.org/journals/blockchain/articles/10.3389/fbloc.2026.1812168/pdf",
      "cited": 2
     }
    ]
@@ -2220,7 +2221,7 @@
      ],
      "moreAuthors": 0,
      "oa": true,
-     "oaUrl": "https://doi.org/10.1016/j.trip.2026.102194",
+     "oaUrl": "https://www.sciencedirect.com/science/article/pii/S2590198226003593/pdf",
      "cited": 0
     },
     {
@@ -2253,6 +2254,23 @@
      "moreAuthors": 0,
      "oa": true,
      "oaUrl": "https://ijsra.net/sites/default/files/fulltext_pdf/IJSRA-2026-1406.pdf",
+     "cited": 0
+    },
+    {
+     "id": "https://openalex.org/W7165665455",
+     "doi": "https://doi.org/10.1177/03611981261451178",
+     "title": "Sustainable Mobility Readiness Index: Evaluating Global Metropolitan Areas’ Passenger Mobility and Logistics Performance",
+     "date": "2026-06-22",
+     "journal": "Transportation Research Record Journal of the Transportation Research Board",
+     "core": true,
+     "authors": [
+      "Eleni Kalantzi",
+      "Christos Gkartzonikas",
+      "Theodora Betsidou"
+     ],
+     "moreAuthors": 1,
+     "oa": false,
+     "oaUrl": null,
      "cited": 0
     },
     {
@@ -2440,21 +2458,6 @@
      "moreAuthors": 0,
      "oa": true,
      "oaUrl": "https://www.ijirmps.org/papers/2026/2/233022.pdf",
-     "cited": 0
-    },
-    {
-     "id": "https://openalex.org/W7221312123",
-     "doi": "https://doi.org/10.62051/pgenbf75",
-     "title": "Comparative Analysis of Standardized Warehouses and Traditional Manual Warehouses",
-     "date": "2026-03-19",
-     "journal": "Transactions on Economics Business and Management Research",
-     "core": true,
-     "authors": [
-      "Qiyu Ding"
-     ],
-     "moreAuthors": 0,
-     "oa": true,
-     "oaUrl": "https://tebmr.net/index.php/ojs/article/download/12/11",
      "cited": 0
     }
    ]
@@ -3462,59 +3465,59 @@
  "runs": [
   {
    "topic": "procurement",
-   "at": "2026-12-16T03:50:29.212Z",
+   "at": "2026-12-17T03:47:33.713Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 444090
+   "matched": 445616
   },
   {
    "topic": "supply-chain",
-   "at": "2026-12-16T03:50:29.212Z",
+   "at": "2026-12-17T03:47:33.713Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 173096
+   "matched": 173769
   },
   {
    "topic": "ai-procurement",
-   "at": "2026-12-16T03:50:29.212Z",
+   "at": "2026-12-17T03:47:33.713Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 98445
+   "matched": 98920
   },
   {
    "topic": "public-procurement",
-   "at": "2026-12-16T03:50:29.212Z",
+   "at": "2026-12-17T03:47:33.713Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 15932
+   "matched": 16015
   },
   {
    "topic": "logistics",
-   "at": "2026-12-16T03:50:29.212Z",
+   "at": "2026-12-17T03:47:33.713Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 173078
+   "matched": 173604
   },
   {
    "topic": "risk-resilience",
-   "at": "2026-12-16T03:50:29.212Z",
+   "at": "2026-12-17T03:47:33.713Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 28626
+   "matched": 28734
   },
   {
    "topic": "sustainability",
-   "at": "2026-12-16T03:50:29.212Z",
+   "at": "2026-12-17T03:47:33.713Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 20383
+   "matched": 20472
   }
  ]
 }
