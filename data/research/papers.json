@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T03:47:33.713Z",
+ "updated": "2026-12-18T09:30:13.194Z",
  "source": "OpenAlex (openalex.org)",
  "topics": [
   {
@@ -561,7 +561,7 @@
      "doi": "https://doi.org/10.1108/scm-06-2026-0818",
      "title": "Challenging assumptions in supply chain management accounting and reporting: a metamodern sustainability transformation",
      "date": "2026-11-03",
-     "journal": "Supply Chain Management An International Journal",
+     "journal": "Supply Chain Management: An International Journal",
      "core": true,
      "authors": [
       "Stefan Schaltegger",
@@ -634,7 +634,7 @@
      "moreAuthors": 6,
      "oa": true,
      "oaUrl": "https://doi.org/10.3390/a19100896",
-     "cited": 1
+     "cited": 2
     },
     {
      "id": "https://openalex.org/W7221560648",
@@ -859,7 +859,7 @@
      "moreAuthors": 0,
      "oa": true,
      "oaUrl": "https://www.sciencedirect.com/science/article/pii/S2772390926000417/pdf",
-     "cited": 3
+     "cited": 5
     },
     {
      "id": "https://openalex.org/W7160115742",
@@ -969,7 +969,7 @@
      "core": true,
      "authors": [
       "Milad Baghalzadeh Shishehgarkhaneh",
-      "Robert Moehler",
+      "Robert Christian Moehler",
       "Yihai Fang"
      ],
      "moreAuthors": 3,
@@ -1200,7 +1200,7 @@
      "journal": "Decision Making Advances",
      "core": true,
      "authors": [
-      "Esra Boz",
+      "Esra Yaşar Boz",
       "Ahmet Çalık",
       "Abdulaziz Alshalfan"
      ],
@@ -1449,7 +1449,7 @@
      "moreAuthors": 0,
      "oa": true,
      "oaUrl": "https://www.mdpi.com/2071-1050/18/10/4896/pdf?version=1778680567",
-     "cited": 1
+     "cited": 2
     },
     {
      "id": "https://openalex.org/W7155210807",
@@ -1742,24 +1742,7 @@
      "moreAuthors": 1,
      "oa": true,
      "oaUrl": "https://www.sciencedirect.com/science/article/pii/S0167268126003148/pdf",
-     "cited": 1
-    },
-    {
-     "id": "https://openalex.org/W7202272619",
-     "doi": "https://doi.org/10.1108/ijpsm-10-2025-0467",
-     "title": "Artificial intelligence in public procurement: a multilevel dynamic capabilities perspective",
-     "date": "2026-08-14",
-     "journal": "International Journal of Public Sector Management",
-     "core": true,
-     "authors": [
-      "Mika Hanninen",
-      "Mika Immonen",
-      "Jukka Hallikas"
-     ],
-     "moreAuthors": 0,
-     "oa": true,
-     "oaUrl": "https://doi.org/10.1108/ijpsm-10-2025-0467",
-     "cited": 3
+     "cited": 2
     },
     {
      "id": "https://openalex.org/W7202385551",
@@ -1815,7 +1798,7 @@
      "doi": "https://doi.org/10.1257/mic.20240308",
      "title": "Collusion by Exclusion in Public Procurement",
      "date": "2026-07-29",
-     "journal": "American Economic Journal Microeconomics",
+     "journal": "American Economic Journal: Microeconomics",
      "core": true,
      "authors": [
       "Regina Seibel",
@@ -1907,7 +1890,7 @@
      ],
      "moreAuthors": 1,
      "oa": true,
-     "oaUrl": "https://doi.org/10.1002/jsc.70104",
+     "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jsc.70104",
      "cited": 2
     },
     {
@@ -1976,12 +1959,45 @@
      "oa": false,
      "oaUrl": null,
      "cited": 2
+    },
+    {
+     "id": "https://openalex.org/W7162238647",
+     "doi": "https://doi.org/10.3389/fbloc.2026.1812168",
+     "title": "Blockchain technology in sustainable public procurement: a legal assessment",
+     "date": "2026-05-25",
+     "journal": "Frontiers in Blockchain",
+     "core": true,
+     "authors": [
+      "Mais Qandeel",
+      "Robert Mjörnander"
+     ],
+     "moreAuthors": 0,
+     "oa": true,
+     "oaUrl": "https://www.frontiersin.org/journals/blockchain/articles/10.3389/fbloc.2026.1812168/pdf",
+     "cited": 2
     }
    ]
   },
   {
    "id": "logistics",
    "items": [
+    {
+     "id": "https://openalex.org/W7252542788",
+     "doi": "https://doi.org/10.12688/f1000research.194225.1",
+     "title": "Tax management and financial decision-making in MSEs of freight transport Chiclayo 2026, Peru",
+     "date": "2026-12-16",
+     "journal": "F1000Research",
+     "core": true,
+     "authors": [
+      "MANUEL DANIEL HUANAMBAL PACHERRES",
+      "KAREN MELISSA VASQUEZ CAMACHO",
+      "Victor Hugo Puican Rodríguez"
+     ],
+     "moreAuthors": 0,
+     "oa": true,
+     "oaUrl": "https://f1000research.com/articles/15-2071/pdf",
+     "cited": 0
+    },
     {
      "id": "https://openalex.org/W7171817857",
      "doi": "https://doi.org/10.1287/msom.2023.0613",
@@ -2163,7 +2179,7 @@
      "doi": "https://doi.org/10.1016/j.tre.2026.105257",
      "title": "A robust optimization approach for the urban last-mile network of high-speed rail logistics integrating drone delivery",
      "date": "2026-09-19",
-     "journal": "Transportation Research Part E Logistics and Transportation Review",
+     "journal": "Transportation Research Part E: Logistics and Transportation Review",
      "core": true,
      "authors": [
       "Shengdong Li",
@@ -2173,23 +2189,6 @@
      "moreAuthors": 3,
      "oa": false,
      "oaUrl": null,
-     "cited": 0
-    },
-    {
-     "id": "https://openalex.org/W7213225115",
-     "doi": "https://doi.org/10.4238/hbmf6f68",
-     "title": "REGULATING CARBON EMISSIONS IN THE TRANSPORT SECTOR: POLICY INSTRUMENTS, COMPLIANCE MECHANISMS, AND DECARBONISATION PATHWAYS",
-     "date": "2026-09-06",
-     "journal": "Genetics and Molecular Research",
-     "core": true,
-     "authors": [
-      "Shankha Pati",
-      "Abhishek Benjwal",
-      "K Supriya"
-     ],
-     "moreAuthors": 3,
-     "oa": true,
-     "oaUrl": "https://geneticsmr.com/index.php/gmr/article/download/4838/3086",
      "cited": 0
     },
     {
@@ -2254,23 +2253,6 @@
      "moreAuthors": 0,
      "oa": true,
      "oaUrl": "https://ijsra.net/sites/default/files/fulltext_pdf/IJSRA-2026-1406.pdf",
-     "cited": 0
-    },
-    {
-     "id": "https://openalex.org/W7165665455",
-     "doi": "https://doi.org/10.1177/03611981261451178",
-     "title": "Sustainable Mobility Readiness Index: Evaluating Global Metropolitan Areas’ Passenger Mobility and Logistics Performance",
-     "date": "2026-06-22",
-     "journal": "Transportation Research Record Journal of the Transportation Research Board",
-     "core": true,
-     "authors": [
-      "Eleni Kalantzi",
-      "Christos Gkartzonikas",
-      "Theodora Betsidou"
-     ],
-     "moreAuthors": 1,
-     "oa": false,
-     "oaUrl": null,
      "cited": 0
     },
     {
@@ -2459,12 +2441,44 @@
      "oa": true,
      "oaUrl": "https://www.ijirmps.org/papers/2026/2/233022.pdf",
      "cited": 0
+    },
+    {
+     "id": "https://openalex.org/W7221312123",
+     "doi": "https://doi.org/10.62051/pgenbf75",
+     "title": "Comparative Analysis of Standardized Warehouses and Traditional Manual Warehouses",
+     "date": "2026-03-19",
+     "journal": "Transactions on Economics Business and Management Research",
+     "core": true,
+     "authors": [
+      "Qiyu Ding"
+     ],
+     "moreAuthors": 0,
+     "oa": true,
+     "oaUrl": "https://tebmr.net/index.php/ojs/article/download/12/11",
+     "cited": 0
     }
    ]
   },
   {
    "id": "risk-resilience",
    "items": [
+    {
+     "id": "https://openalex.org/W4416159158",
+     "doi": "https://doi.org/10.1038/s41467-026-81280-3",
+     "title": "Reverse stress testing for supply chain risk and resilience",
+     "date": "2026-12-18",
+     "journal": "Nature Communications",
+     "core": true,
+     "authors": [
+      "Madison Smith",
+      "Michael J. Gaiewski",
+      "Sam Dulin"
+     ],
+     "moreAuthors": 4,
+     "oa": true,
+     "oaUrl": "https://doi.org/10.1038/s41467-026-81280-3",
+     "cited": 5
+    },
     {
      "id": "https://openalex.org/W7251777656",
      "doi": "https://doi.org/10.1007/s10614-026-11535-0",
@@ -2530,6 +2544,22 @@
      "moreAuthors": 0,
      "oa": true,
      "oaUrl": "https://www.sciencedirect.com/science/article/pii/S030142072600276X/pdf",
+     "cited": 0
+    },
+    {
+     "id": "https://openalex.org/W7252677689",
+     "doi": "https://doi.org/10.1177/2516600x261505184",
+     "title": "Supply Chain Disruption on Supply Chain Performance: The Moderating Effect of Supply Chain Resilience",
+     "date": "2026-12-01",
+     "journal": "Journal of Operations and Strategic Planning",
+     "core": true,
+     "authors": [
+      "Alfred Yamoah",
+      "George Kankam"
+     ],
+     "moreAuthors": 0,
+     "oa": false,
+     "oaUrl": null,
      "cited": 0
     },
     {
@@ -2718,7 +2748,7 @@
      "doi": "https://doi.org/10.1177/17411343261501800",
      "title": "Geopolitical conflicts and the global pharmaceutical economy: A conceptual analysis of supply chain disruptions and market resilience",
      "date": "2026-10-23",
-     "journal": "Journal of Generic Medicines The Business Journal for the Generic Medicines Sector",
+     "journal": "Journal of Generic Medicines: The Business Journal for the Generic Medicines Sector",
      "core": true,
      "authors": [
       "Manikandan Alagumuthu",
@@ -2883,7 +2913,7 @@
      "doi": "https://doi.org/10.1080/16258312.2026.2728566",
      "title": "Managing supply chain disruptions during response and recovery stages of natural disasters",
      "date": "2026-09-09",
-     "journal": "Supply Chain Forum an International Journal",
+     "journal": "Supply Chain Forum: an International Journal",
      "core": true,
      "authors": [
       "Mürüvvet Deniz Sezer",
@@ -2925,40 +2955,6 @@
      "oa": true,
      "oaUrl": "https://bcpublication.org/index.php/SJEMR/article/download/9584/9517",
      "cited": 0
-    },
-    {
-     "id": "https://openalex.org/W7222903342",
-     "doi": "https://doi.org/10.31387/oscm0670549",
-     "title": "How Relational Capital and Disruption Orientation Shape Supply Chain Resilience and Market Performance: A Multi-Group Analysis of SMEs and MNEs",
-     "date": "2026-08-20",
-     "journal": "Operations and Supply Chain Management An International Journal",
-     "core": true,
-     "authors": [
-      "Charles Arthur Robb",
-      "Aaron Rae Stephens",
-      "Minhyo Kang"
-     ],
-     "moreAuthors": 0,
-     "oa": true,
-     "oaUrl": "https://journal.oscm-forum.org/publication/pdf/oscm-2026-how-relational-capital-and-disruption-orientation-shape-supply-chain-resilience-and-market",
-     "cited": 0
-    },
-    {
-     "id": "https://openalex.org/W7203833379",
-     "doi": "https://doi.org/10.3390/systems14081027",
-     "title": "Digital Transformation, Organizational Learning, and Supply Chain Resilience: An fsQCA Analysis",
-     "date": "2026-08-20",
-     "journal": "Systems",
-     "core": true,
-     "authors": [
-      "Chen Yang",
-      "Qian Yang",
-      "Yi Lu"
-     ],
-     "moreAuthors": 0,
-     "oa": true,
-     "oaUrl": "https://doi.org/10.3390/systems14081027",
-     "cited": 2
     }
    ]
   },
@@ -3067,7 +3063,7 @@
      "doi": "https://doi.org/10.1108/scm-09-2025-0857",
      "title": "Aligning institutions and organizations for sustainable supply chains: the role of digital transformation and low-carbon practices",
      "date": "2026-11-09",
-     "journal": "Supply Chain Management An International Journal",
+     "journal": "Supply Chain Management: An International Journal",
      "core": true,
      "authors": [
       "Muhammad Asim Shahzad",
@@ -3101,7 +3097,7 @@
      "doi": "https://doi.org/10.1080/16258312.2026.2752016",
      "title": "Sustainable supply chain network design with pooling",
      "date": "2026-11-03",
-     "journal": "Supply Chain Forum an International Journal",
+     "journal": "Supply Chain Forum: an International Journal",
      "core": true,
      "authors": [
       "Ghita Bouchtaoui",
@@ -3123,7 +3119,7 @@
      "authors": [
       "Sophie Ball",
       "Colin A. Booth",
-      "Patrick Manu"
+      "Patrick A. Manu"
      ],
      "moreAuthors": 4,
      "oa": true,
@@ -3176,23 +3172,6 @@
      "oa": false,
      "oaUrl": null,
      "cited": 0
-    },
-    {
-     "id": "https://openalex.org/W7221756716",
-     "doi": "https://doi.org/10.1108/ijlm-05-2026-0546",
-     "title": "When informal institutions govern better: institutional complexity and sustainable procurement bricolage in sub-Saharan Africa",
-     "date": "2026-10-15",
-     "journal": "The International Journal of Logistics Management",
-     "core": true,
-     "authors": [
-      "Janet Nakua",
-      "Kwame Owusu Kwateng",
-      "John Mensah"
-     ],
-     "moreAuthors": 1,
-     "oa": false,
-     "oaUrl": null,
-     "cited": 1
     },
     {
      "id": "https://openalex.org/W7221670643",
@@ -3252,7 +3231,7 @@
      "journal": "Process Integration and Optimization for Sustainability",
      "core": true,
      "authors": [
-      "S.R. Singh",
+      "Shiv Raj Singh",
       "Aastha Chauhan",
       "Arzo Rani"
      ],
@@ -3294,23 +3273,6 @@
      "cited": 0
     },
     {
-     "id": "https://openalex.org/W7214034908",
-     "doi": "https://doi.org/10.1007/s10668-026-08128-0",
-     "title": "Coordination of a green supply chain under unequal-sized shipments, sample inspection and setup cost reduction",
-     "date": "2026-09-23",
-     "journal": "Environment Development and Sustainability",
-     "core": true,
-     "authors": [
-      "Anamika Dash",
-      "Bibhas Chandra Giri",
-      "Ashis Kumar Sarkar"
-     ],
-     "moreAuthors": 0,
-     "oa": false,
-     "oaUrl": null,
-     "cited": 0
-    },
-    {
      "id": "https://openalex.org/W7213544922",
      "doi": "https://doi.org/10.1108/jabs-05-2025-0318",
      "title": "Sustainable supply chain collaboration in emerging markets: core bibliometric analysis",
@@ -3320,7 +3282,7 @@
      "authors": [
       "Yulia Nikolaevna Aray",
       "Polina Potapova",
-      "Ioannis Christodoulou"
+      "Ioannis P. Christodoulou"
      ],
      "moreAuthors": 1,
      "oa": false,
@@ -3443,6 +3405,23 @@
      "cited": 0
     },
     {
+     "id": "https://openalex.org/W7168575015",
+     "doi": "https://doi.org/10.1038/s41598-026-61172-8",
+     "title": "Optimization of sustainable supply chains under uncertainty: integrating Internet of Things and blockchain",
+     "date": "2026-07-16",
+     "journal": "Scientific Reports",
+     "core": true,
+     "authors": [
+      "Sepideh Chehreh",
+      "Mahdi Rezaei",
+      "Ali Salmasnia"
+     ],
+     "moreAuthors": 0,
+     "oa": true,
+     "oaUrl": "https://www.nature.com/articles/s41598-026-61172-8.pdf",
+     "cited": 1
+    },
+    {
      "id": "https://openalex.org/W7168408611",
      "doi": "https://doi.org/10.31181/jscda41202682",
      "title": "An Integrated AHP–Pugh Matrix Framework for Evaluating Green Supply Chain Development in the Food Industry",
@@ -3458,6 +3437,23 @@
      "oa": true,
      "oaUrl": "https://jscda-journal.org/index.php/jscda/article/download/82/62",
      "cited": 0
+    },
+    {
+     "id": "https://openalex.org/W7167708393",
+     "doi": "https://doi.org/10.1002/csr.70824",
+     "title": "Beyond Resource Munificence: Rethinking Sustainable Procurement Strategy Through Frugal Innovation and Contingency Perspectives",
+     "date": "2026-07-08",
+     "journal": "Corporate Social Responsibility and Environmental Management",
+     "core": true,
+     "authors": [
+      "Janet Nakua",
+      "Kwame Owusu Kwateng",
+      "John Mensah"
+     ],
+     "moreAuthors": 1,
+     "oa": false,
+     "oaUrl": null,
+     "cited": 0
     }
    ]
   }
@@ -3465,59 +3461,59 @@
  "runs": [
   {
    "topic": "procurement",
-   "at": "2026-12-17T03:47:33.713Z",
+   "at": "2026-12-18T09:30:13.194Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 445616
+   "matched": 448978
   },
   {
    "topic": "supply-chain",
-   "at": "2026-12-17T03:47:33.713Z",
+   "at": "2026-12-18T09:30:13.194Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 173769
+   "matched": 175018
   },
   {
    "topic": "ai-procurement",
-   "at": "2026-12-17T03:47:33.713Z",
+   "at": "2026-12-18T09:30:13.194Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 98920
+   "matched": 99819
   },
   {
    "topic": "public-procurement",
-   "at": "2026-12-17T03:47:33.713Z",
+   "at": "2026-12-18T09:30:13.194Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 16015
+   "matched": 16130
   },
   {
    "topic": "logistics",
-   "at": "2026-12-17T03:47:33.713Z",
+   "at": "2026-12-18T09:30:13.194Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 173604
+   "matched": 174846
   },
   {
    "topic": "risk-resilience",
-   "at": "2026-12-17T03:47:33.713Z",
+   "at": "2026-12-18T09:30:13.194Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 28734
+   "matched": 28918
   },
   {
    "topic": "sustainability",
-   "at": "2026-12-17T03:47:33.713Z",
+   "at": "2026-12-18T09:30:13.194Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 20472
+   "matched": 20581
   }
  ]
 }
