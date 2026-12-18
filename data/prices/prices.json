@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:45:55Z",
+ "updated": "2026-12-18T22:12:35Z",
  "fx": {
   "egp": {
    "fetched": "2026-12-18T17:45:55Z",
@@ -324,7 +324,7 @@
    ]
   },
   "aed": {
-   "fetched": "2026-12-18T17:45:55Z",
+   "fetched": "2026-12-18T22:12:35Z",
    "items": [
     {
      "code": "USD",
@@ -473,7 +473,7 @@
    ]
   },
   "usd": {
-   "fetched": "2026-12-18T17:45:55Z",
+   "fetched": "2026-12-18T22:12:35Z",
    "items": [
     {
      "code": "EUR",
@@ -647,58 +647,8 @@
   }
  },
  "precious": {
-  "fetched": "2026-12-18T17:45:55Z",
+  "fetched": "2026-12-18T22:12:35Z",
   "items": [
-   {
-    "id": "gold",
-    "date": "2026-12-18",
-    "value": 3671.98,
-    "spark": [
-     3675.68,
-     3641.28,
-     3600.54,
-     3653.2,
-     3673.36,
-     3765.8,
-     3781.3,
-     3781.13,
-     3797.34,
-     3654.06,
-     3703.45,
-     3703.27,
-     3688.0,
-     3676.86,
-     3671.98
-    ],
-    "unit": "$/troy oz",
-    "prev": 3676.86,
-    "prevDate": "2026-12-17"
-   },
-   {
-    "id": "silver",
-    "date": "2026-12-18",
-    "value": 42.7,
-    "spark": [
-     44.413,
-     43.612,
-     43.046,
-     45.451,
-     44.232,
-     45.794,
-     45.978,
-     45.472,
-     45.878,
-     42.745,
-     43.305,
-     42.554,
-     42.658,
-     42.897,
-     42.7
-    ],
-    "unit": "$/troy oz",
-    "prev": 42.897,
-    "prevDate": "2026-12-17"
-   },
    {
     "id": "platinum",
     "date": "2026-12-18",
@@ -723,36 +673,11 @@
     "unit": "$/troy oz",
     "prev": 1314.9,
     "prevDate": "2026-12-17"
-   },
-   {
-    "id": "palladium",
-    "date": "2026-12-18",
-    "value": 913.71,
-    "spark": [
-     905.56,
-     895.2,
-     905.64,
-     968.8,
-     942.06,
-     980.4,
-     956.78,
-     946.94,
-     943.19,
-     888.99,
-     904.12,
-     902.84,
-     895.41,
-     903.12,
-     913.71
-    ],
-    "unit": "$/troy oz",
-    "prev": 903.12,
-    "prevDate": "2026-12-17"
    }
   ]
  },
  "energy": {
-  "fetched": "2026-12-18T17:45:55Z",
+  "fetched": "2026-12-18T22:12:35Z",
   "items": [
    {
     "id": "brent",
@@ -835,37 +760,38 @@
  "runs": [
   {
    "part": "fx:egp",
-   "at": "2026-12-18T17:45:55Z",
-   "result": "ok",
-   "items": 7
+   "at": "2026-12-18T22:12:35Z",
+   "result": "error",
+   "error": "HTTP Error 522: <none>"
   },
   {
    "part": "fx:sar",
-   "at": "2026-12-18T17:45:55Z",
-   "result": "ok",
-   "items": 6
+   "at": "2026-12-18T22:12:35Z",
+   "result": "error",
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "part": "fx:aed",
-   "at": "2026-12-18T17:45:55Z",
+   "at": "2026-12-18T22:12:35Z",
    "result": "ok",
    "items": 6
   },
   {
    "part": "fx:usd",
-   "at": "2026-12-18T17:45:55Z",
+   "at": "2026-12-18T22:12:35Z",
    "result": "ok",
    "items": 7
   },
   {
    "part": "precious",
-   "at": "2026-12-18T17:45:55Z",
-   "result": "ok",
-   "items": 4
+   "at": "2026-12-18T22:12:35Z",
+   "result": "partial",
+   "items": 1,
+   "error": "gold: The read operation timed out; silver: The read operation timed out; palladium: The read operation timed out"
   },
   {
    "part": "energy",
-   "at": "2026-12-18T17:45:55Z",
+   "at": "2026-12-18T22:12:35Z",
    "result": "ok",
    "items": 3
   }
