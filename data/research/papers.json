@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:30:13.194Z",
+ "updated": "2026-12-19T09:07:21.591Z",
  "source": "OpenAlex (openalex.org)",
  "topics": [
   {
@@ -3461,59 +3461,59 @@
  "runs": [
   {
    "topic": "procurement",
-   "at": "2026-12-18T09:30:13.194Z",
+   "at": "2026-12-19T09:07:21.591Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 448978
+   "matched": 447635
   },
   {
    "topic": "supply-chain",
-   "at": "2026-12-18T09:30:13.194Z",
+   "at": "2026-12-19T09:07:21.591Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 175018
+   "matched": 174519
   },
   {
    "topic": "ai-procurement",
-   "at": "2026-12-18T09:30:13.194Z",
+   "at": "2026-12-19T09:07:21.591Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 99819
+   "matched": 99532
   },
   {
    "topic": "public-procurement",
-   "at": "2026-12-18T09:30:13.194Z",
+   "at": "2026-12-19T09:07:21.591Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 16130
+   "matched": 16095
   },
   {
    "topic": "logistics",
-   "at": "2026-12-18T09:30:13.194Z",
+   "at": "2026-12-19T09:07:21.591Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 174846
+   "matched": 174337
   },
   {
    "topic": "risk-resilience",
-   "at": "2026-12-18T09:30:13.194Z",
+   "at": "2026-12-19T09:07:21.591Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 28918
+   "matched": 28848
   },
   {
    "topic": "sustainability",
-   "at": "2026-12-18T09:30:13.194Z",
+   "at": "2026-12-19T09:07:21.591Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 20581
+   "matched": 20524
   }
  ]
 }
