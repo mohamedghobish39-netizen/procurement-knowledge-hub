@@ -379,6 +379,67 @@
    ]
   },
   {
+   "id": "beirut-port-2020",
+   "year": 2020,
+   "topics": [
+    "logistics",
+    "mena",
+    "risk"
+   ],
+   "title": {
+    "en": "Beirut port explosion: six years of unsafe storage (2020)",
+    "ar": "انفجار مرفأ بيروت: ست سنوات من التخزين غير الآمن (2020)"
+   },
+   "summary": {
+    "en": "Seized ammonium nitrate left in a port warehouse for six years exploded, destroying the port and the country's main grain silo.",
+    "ar": "نترات أمونيوم محتجزة تُركت في مستودع بالميناء ست سنوات انفجرت، فدمرت الميناء وصوامع الحبوب الرئيسية في البلد."
+   },
+   "facts": {
+    "en": [
+     "On 4 August 2020, 2,750 tonnes of ammonium nitrate exploded at the Port of Beirut, killing 218 people and injuring more than 7,000.",
+     "The cargo had been confiscated in 2014 from the ship MV Rhosus and stored in Warehouse 12 for six years; customs asked repeatedly from 2014 to 2017 for it to be re-exported or sold, without result.",
+     "Damage was likely above US$15 billion. The port's 120,000-tonne grain silo was hit: about 15,000 tonnes of grain were lost, leaving Lebanon with less than a month's grain reserve."
+    ],
+    "ar": [
+     "في 4 أغسطس 2020 انفجرت 2,750 طنًا من نترات الأمونيوم في مرفأ بيروت، فقُتل 218 شخصًا وأصيب أكثر من 7,000.",
+     "كانت الشحنة قد صودرت في 2014 من السفينة MV Rhosus وخُزنت في العنبر 12 ست سنوات، وطلبت الجمارك مرارًا من 2014 إلى 2017 إعادة تصديرها أو بيعها دون نتيجة.",
+     "تجاوزت الأضرار على الأرجح 15 مليار دولار. وأصيبت صوامع الحبوب بالميناء بسعة 120,000 طن: ضاع نحو 15,000 طن من الحبوب، وبقي لدى لبنان احتياطي حبوب يكفي أقل من شهر."
+    ]
+   },
+   "lessons": {
+    "en": [
+     "Dangerous goods in storage need a clear owner, a deadline and an escalation path; unclaimed cargo is a risk, not just an admin task.",
+     "Concentrating strategic stock (grain) at one site next to hazards multiplies the impact.",
+     "Warehouse safety audits and segregation rules apply to seized and abandoned cargo too."
+    ],
+    "ar": [
+     "البضائع الخطرة في المخازن تحتاج مسؤولًا واضحًا وموعدًا نهائيًا ومسار تصعيد؛ الشحنات غير المستلمة خطر وليست مجرد إجراء إداري.",
+     "تركيز المخزون الاستراتيجي (الحبوب) في موقع واحد بجوار مواد خطرة يضاعف الأثر.",
+     "تدقيق السلامة في المستودعات وقواعد الفصل تنطبق أيضًا على البضائع المصادرة والمهجورة."
+    ]
+   },
+   "sources": [
+    {
+     "label": "Wikipedia: 2020 Beirut explosion",
+     "url": "https://en.wikipedia.org/wiki/2020_Beirut_explosion"
+    }
+   ],
+   "tags": [
+    "port",
+    "ميناء",
+    "warehouse",
+    "مستودع",
+    "dangerous goods",
+    "مواد خطرة",
+    "Lebanon",
+    "لبنان",
+    "grain",
+    "حبوب",
+    "strategic stock",
+    "مخزون استراتيجي"
+   ]
+  },
+  {
    "id": "abqaiq-2019",
    "year": 2019,
    "topics": [
@@ -540,6 +601,65 @@
    ]
   },
   {
+   "id": "carillion-2018",
+   "year": 2018,
+   "topics": [
+    "procurement",
+    "risk"
+   ],
+   "title": {
+    "en": "Carillion: the collapse of a major UK government contractor (2018)",
+    "ar": "كاريليون: انهيار مقاول حكومي بريطاني كبير (2018)"
+   },
+   "summary": {
+    "en": "A construction and services giant that ran many public contracts went into liquidation, leaving thousands of suppliers unpaid.",
+    "ar": "شركة إنشاءات وخدمات عملاقة كانت تدير عقودًا حكومية كثيرة دخلت التصفية، وتركت آلاف الموردين بلا مستحقات."
+   },
+   "facts": {
+    "en": [
+     "Carillion went into compulsory liquidation on 15 January 2018 with liabilities of almost £7 billion and about 18,257 UK employees.",
+     "In July 2017 it announced an £845 million impairment, mainly on three loss-making UK PFI projects and Middle East projects; over £2 billion of contracts were still awarded to it after three profit warnings.",
+     "About 30,000 subcontractors and suppliers were affected; suppliers had been kept waiting up to 120 days for payment. The National Audit Office forecast a cost of £148 million to taxpayers."
+    ],
+    "ar": [
+     "دخلت كاريليون التصفية الإجبارية في 15 يناير 2018 بالتزامات تقارب 7 مليارات جنيه إسترليني، وكان لديها نحو 18,257 موظفًا في بريطانيا.",
+     "في يوليو 2017 أعلنت انخفاضًا في القيمة بقيمة 845 مليون جنيه، معظمه من ثلاثة مشروعات PFI خاسرة في بريطانيا ومشروعات في الشرق الأوسط، ومع ذلك حصلت على عقود تتجاوز ملياري جنيه بعد ثلاثة تحذيرات من الأرباح.",
+     "تأثر نحو 30,000 مقاول باطن ومورد، وكان الموردون ينتظرون مستحقاتهم حتى 120 يومًا. وقدّر مكتب التدقيق الوطني تكلفتها على دافعي الضرائب بـ148 مليون جنيه."
+    ]
+   },
+   "lessons": {
+    "en": [
+     "Monitor the financial health of strategic suppliers continuously, not only at award: profit warnings are a red flag.",
+     "Avoid over-reliance on one contractor for critical public services; keep exit and step-in plans ready.",
+     "Long payment terms push risk down to small subcontractors; fair payment protects the whole supply chain."
+    ],
+    "ar": [
+     "راقب الوضع المالي للموردين الاستراتيجيين باستمرار، لا عند الترسية فقط: تحذيرات الأرباح علامة خطر.",
+     "تجنب الاعتماد الزائد على مقاول واحد في خدمات عامة حرجة، وجهّز خطط خروج وتدخل مسبقًا.",
+     "شروط الدفع الطويلة تنقل المخاطر إلى مقاولي الباطن الصغار، والدفع العادل يحمي سلسلة الإمداد كلها."
+    ]
+   },
+   "sources": [
+    {
+     "label": "Wikipedia: Carillion",
+     "url": "https://en.wikipedia.org/wiki/Carillion"
+    }
+   ],
+   "tags": [
+    "public procurement",
+    "مشتريات حكومية",
+    "supplier failure",
+    "تعثر المورد",
+    "PFI",
+    "outsourcing",
+    "تعهيد",
+    "payment terms",
+    "شروط الدفع",
+    "UK",
+    "بريطانيا"
+   ]
+  },
+  {
    "id": "maersk-notpetya-2017",
    "year": 2017,
    "topics": [
@@ -640,6 +760,65 @@
     "سحب",
     "quality",
     "جودة"
+   ]
+  },
+  {
+   "id": "qatar-blockade-2017",
+   "year": 2017,
+   "topics": [
+    "supply-chain",
+    "mena",
+    "risk"
+   ],
+   "title": {
+    "en": "Qatar rebuilds its food supply chain after the 2017 blockade",
+    "ar": "قطر تعيد بناء سلسلة إمداد الغذاء بعد حصار 2017"
+   },
+   "summary": {
+    "en": "When its only land border closed overnight, Qatar had to find new routes and suppliers for most of its food.",
+    "ar": "عندما أُغلق منفذها البري الوحيد فجأة، اضطرت قطر لإيجاد مسارات وموردين جدد لمعظم غذائها."
+   },
+   "facts": {
+    "en": [
+     "On 5 June 2017 Saudi Arabia, the UAE, Bahrain and Egypt cut ties with Qatar, and Saudi Arabia closed its land border.",
+     "At the start, nearly 80 percent of Qatar's food came from its Gulf Arab neighbours and only 1 percent was produced locally; imports from outside the Gulf usually arrived by land through Saudi Arabia.",
+     "Maersk and MSC rerouted Qatar-bound cargo through Salalah and Sohar in Oman; Iran and Turkey sent food; the government backed Baladna to build a dairy farm with imported cattle. The crisis ended with the al-Ula agreement on 5 January 2021."
+    ],
+    "ar": [
+     "في 5 يونيو 2017 قطعت السعودية والإمارات والبحرين ومصر علاقاتها مع قطر، وأغلقت السعودية حدودها البرية.",
+     "في البداية كان نحو 80% من غذاء قطر يأتي من جيرانها الخليجيين، و1% فقط يُنتج محليًا، والواردات من خارج الخليج كانت تصل عادةً برًا عبر السعودية.",
+     "حوّلت Maersk وMSC الشحنات المتجهة لقطر عبر ميناءي صلالة وصحار في عُمان، وأرسلت إيران وتركيا الغذاء، ودعمت الحكومة شركة بلدنا لإنشاء مزرعة ألبان بأبقار مستوردة. وانتهت الأزمة باتفاق العُلا في 5 يناير 2021."
+    ]
+   },
+   "lessons": {
+    "en": [
+     "A single land route for essential imports is a strategic risk: map chokepoints in your supply network.",
+     "Pre-qualify alternative suppliers and ports in different regions before a crisis.",
+     "Local production of critical categories can be part of a resilience strategy, not only cost."
+    ],
+    "ar": [
+     "الاعتماد على منفذ بري واحد للواردات الأساسية خطر استراتيجي: حدّد نقاط الاختناق في شبكة الإمداد.",
+     "أهّل موردين وموانئ بديلة في مناطق مختلفة قبل الأزمة.",
+     "الإنتاج المحلي للفئات الحرجة يمكن أن يكون جزءًا من استراتيجية المرونة، لا مسألة تكلفة فقط."
+    ]
+   },
+   "sources": [
+    {
+     "label": "Wikipedia: Qatar diplomatic crisis",
+     "url": "https://en.wikipedia.org/wiki/Qatar_diplomatic_crisis"
+    }
+   ],
+   "tags": [
+    "food security",
+    "الأمن الغذائي",
+    "Qatar",
+    "قطر",
+    "GCC",
+    "الخليج",
+    "alternative routes",
+    "مسارات بديلة",
+    "dual sourcing",
+    "تعدد الموردين"
    ]
   },
   {
@@ -857,6 +1036,64 @@
     "تدقيق",
     "garments",
     "ملابس"
+   ]
+  },
+  {
+   "id": "healthcare-gov-2013",
+   "year": 2013,
+   "topics": [
+    "procurement",
+    "tech"
+   ],
+   "title": {
+    "en": "HealthCare.gov: an IT procurement that failed at launch (2013)",
+    "ar": "HealthCare.gov: مشروع مشتريات تقنية فشل عند الإطلاق (2013)"
+   },
+   "summary": {
+    "en": "The US health insurance website crashed on day one after a contract that tripled in value and dozens of contractors with weak oversight.",
+    "ar": "موقع التأمين الصحي الأمريكي تعطل من أول يوم بعد عقد تضاعفت قيمته ثلاث مرات وعشرات المقاولين بإشراف ضعيف."
+   },
+   "facts": {
+    "en": [
+     "The site launched on 1 October 2013; about 250,000 users arrived at once against 50,000 to 60,000 expected, and by some estimates only 1% of interested people could enrol in the first week.",
+     "The main back-end contract with CGI Federal grew from $93.7 million to $292 million before launch; at least 47 private contractors were involved.",
+     "The HHS Inspector General put the website's cost at $1.7 billion (August 2014). Accenture replaced CGI as lead contractor in January 2014, and the GAO found a lack of effective planning and oversight."
+    ],
+    "ar": [
+     "أُطلق الموقع في 1 أكتوبر 2013، فدخل نحو 250,000 مستخدم في وقت واحد مقابل 50,000 إلى 60,000 متوقعين، وتشير تقديرات إلى أن 1% فقط من الراغبين تمكنوا من التسجيل في الأسبوع الأول.",
+     "ارتفع العقد الرئيسي مع CGI Federal من 93.7 مليون دولار إلى 292 مليونًا قبل الإطلاق، وشارك فيه 47 مقاولًا خاصًا على الأقل.",
+     "قدّر المفتش العام لوزارة الصحة تكلفة الموقع بـ1.7 مليار دولار (أغسطس 2014). وحلّت Accenture محل CGI كمقاول رئيسي في يناير 2014، ووجد مكتب المحاسبة الحكومي GAO غيابًا للتخطيط والإشراف الفعّال."
+    ]
+   },
+   "lessons": {
+    "en": [
+     "Name one accountable integrator when many contractors build one system.",
+     "Fixed launch dates without capacity and end-to-end testing turn scope growth into failure.",
+     "Contract value growth is a warning sign: tie change orders to clear scope and acceptance criteria."
+    ],
+    "ar": [
+     "حدّد جهة تكامل واحدة مسؤولة عندما يبني مقاولون كثيرون نظامًا واحدًا.",
+     "مواعيد الإطلاق الثابتة بدون اختبار سعة واختبار شامل تحوّل تضخم النطاق إلى فشل.",
+     "ارتفاع قيمة العقد علامة تحذير: اربط أوامر التغيير بنطاق ومعايير قبول واضحة."
+    ]
+   },
+   "sources": [
+    {
+     "label": "Wikipedia: HealthCare.gov",
+     "url": "https://en.wikipedia.org/wiki/Healthcare.gov"
+    }
+   ],
+   "tags": [
+    "public procurement",
+    "مشتريات حكومية",
+    "IT",
+    "تقنية",
+    "contract management",
+    "إدارة العقود",
+    "change orders",
+    "أوامر التغيير",
+    "USA",
+    "أمريكا"
    ]
   },
   {
