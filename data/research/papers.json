@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T09:17:09.121Z",
+ "updated": "2026-12-21T10:28:00.451Z",
  "source": "OpenAlex (openalex.org)",
  "topics": [
   {
@@ -1182,7 +1182,7 @@
      "doi": "https://doi.org/10.32628/cseit261255",
      "title": "Artificial Intelligence-Based Supply Chain Optimization Models Challenges and Future Directions",
      "date": "2026-09-11",
-     "journal": "International Journal of Scientific Research in Computer Science Engineering and Information Technology",
+     "journal": "International Journal of Scientific Research in Computer Science, Engineering and Information Technology",
      "core": true,
      "authors": [
       "Deepak Mehta"
@@ -1914,7 +1914,7 @@
      "doi": "https://doi.org/10.1080/20421338.2026.2659628",
      "title": "E-government procurement adoption in Somalia’s public procurement: A two-staged hybrid SEM-ANN for enhancing good governance and sustainable development",
      "date": "2026-06-07",
-     "journal": "African Journal of Science Technology Innovation and Development",
+     "journal": "African Journal of Science, Technology, Innovation and Development",
      "core": true,
      "authors": [
       "Mohamed Mohamud Mohamed",
@@ -3313,7 +3313,7 @@
      "doi": "https://doi.org/10.1007/s10668-026-08128-0",
      "title": "Coordination of a green supply chain under unequal-sized shipments, sample inspection and setup cost reduction",
      "date": "2026-09-23",
-     "journal": "Environment Development and Sustainability",
+     "journal": "Environment, Development and Sustainability",
      "core": true,
      "authors": [
       "Anamika Dash",
@@ -3463,59 +3463,59 @@
  "runs": [
   {
    "topic": "procurement",
-   "at": "2026-12-20T09:17:09.121Z",
+   "at": "2026-12-21T10:28:00.451Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 448836
+   "matched": 448809
   },
   {
    "topic": "supply-chain",
-   "at": "2026-12-20T09:17:09.121Z",
+   "at": "2026-12-21T10:28:00.451Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 174992
+   "matched": 174891
   },
   {
    "topic": "ai-procurement",
-   "at": "2026-12-20T09:17:09.121Z",
+   "at": "2026-12-21T10:28:00.451Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 99880
+   "matched": 99850
   },
   {
    "topic": "public-procurement",
-   "at": "2026-12-20T09:17:09.121Z",
+   "at": "2026-12-21T10:28:00.451Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 16136
+   "matched": 16236
   },
   {
    "topic": "logistics",
-   "at": "2026-12-20T09:17:09.121Z",
+   "at": "2026-12-21T10:28:00.451Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 174782
+   "matched": 174738
   },
   {
    "topic": "risk-resilience",
-   "at": "2026-12-20T09:17:09.121Z",
+   "at": "2026-12-21T10:28:00.451Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 28949
+   "matched": 28919
   },
   {
    "topic": "sustainability",
-   "at": "2026-12-20T09:17:09.121Z",
+   "at": "2026-12-21T10:28:00.451Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 20554
+   "matched": 20529
   }
  ]
 }
