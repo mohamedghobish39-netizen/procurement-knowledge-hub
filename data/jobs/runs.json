@@ -1,6 +1,27 @@
 [
  {
   "source": "jooble",
+  "at": "2026-12-21T10:42:23.166Z",
+  "result": "ok",
+  "fetched": 405,
+  "relevant": 265,
+  "hostsOk": {
+   "jooble.org": "2026-12-21T10:42:23.166Z",
+   "sa.jooble.org": "2026-12-21T10:42:23.166Z",
+   "ae.jooble.org": "2026-12-21T10:42:23.166Z",
+   "eg.jooble.org": "2026-12-21T10:42:23.166Z"
+  }
+ },
+ {
+  "source": "email-alerts",
+  "at": "2026-12-21T10:42:23.166Z",
+  "result": "not-configured",
+  "fetched": 0,
+  "relevant": 0,
+  "error": "No alert emails in inbox/ yet (mailbox not connected)"
+ },
+ {
+  "source": "jooble",
   "at": "2026-12-21T00:25:16.523Z",
   "result": "ok",
   "fetched": 0,
