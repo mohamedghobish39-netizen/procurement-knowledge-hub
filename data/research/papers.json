@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:28:00.451Z",
+ "updated": "2026-12-22T10:05:38.368Z",
  "source": "OpenAlex (openalex.org)",
  "topics": [
   {
@@ -233,7 +233,7 @@
      "moreAuthors": 0,
      "oa": true,
      "oaUrl": "https://www.sciencedirect.com/science/article/pii/S2666827026001933/pdf",
-     "cited": 0
+     "cited": 1
     },
     {
      "id": "https://openalex.org/W7212171268",
@@ -520,6 +520,23 @@
      "moreAuthors": 2,
      "oa": false,
      "oaUrl": null,
+     "cited": 0
+    },
+    {
+     "id": "https://openalex.org/W7240565707",
+     "doi": "https://doi.org/10.12928/telkomnika.v24i6.27715",
+     "title": "Data-driven machine learning-based demand forecasting for supply chain management",
+     "date": "2026-12-01",
+     "journal": "TELKOMNIKA (Telecommunication Computing Electronics and Control)",
+     "core": true,
+     "authors": [
+      "Norah Nasser M ALQutaim",
+      "Abdulrhman Alshareef",
+      "Syed Hamid Hasan"
+     ],
+     "moreAuthors": 1,
+     "oa": true,
+     "oaUrl": "https://telkomnika.uad.ac.id/index.php/TELKOMNIKA/article/download/27715/12423",
      "cited": 0
     },
     {
@@ -976,22 +993,6 @@
      "oa": true,
      "oaUrl": "https://www.istaer.online/index.php/Home/article/download/No.2614/PDF_ISTAER2614",
      "cited": 7
-    },
-    {
-     "id": "https://openalex.org/W7160827695",
-     "doi": "https://doi.org/10.33545/26633329.2026.v8.i4a.386",
-     "title": "A techno-managerial analysis of IoT-enabled supply chain management in the electronics sector",
-     "date": "2026-04-01",
-     "journal": "International Journal of Research in Marketing Management and Sales",
-     "core": true,
-     "authors": [
-      "Monika Sharma",
-      "Rajeev Sharma"
-     ],
-     "moreAuthors": 0,
-     "oa": true,
-     "oaUrl": "https://www.marketingjournal.net/archives/2026/vol8issue4/PartA/8-4-7-336.pdf",
-     "cited": 0
     }
    ]
   },
@@ -3137,7 +3138,7 @@
      "core": true,
      "authors": [
       "Sophie Ball",
-      "Colin A. Booth",
+      "Colin Anthony Booth",
       "Patrick A. Manu"
      ],
      "moreAuthors": 4,
@@ -3463,59 +3464,59 @@
  "runs": [
   {
    "topic": "procurement",
-   "at": "2026-12-21T10:28:00.451Z",
+   "at": "2026-12-22T10:05:38.368Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 448809
+   "matched": 449837
   },
   {
    "topic": "supply-chain",
-   "at": "2026-12-21T10:28:00.451Z",
+   "at": "2026-12-22T10:05:38.368Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 174891
+   "matched": 175287
   },
   {
    "topic": "ai-procurement",
-   "at": "2026-12-21T10:28:00.451Z",
+   "at": "2026-12-22T10:05:38.368Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 99850
+   "matched": 100084
   },
   {
    "topic": "public-procurement",
-   "at": "2026-12-21T10:28:00.451Z",
+   "at": "2026-12-22T10:05:38.368Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 16236
+   "matched": 16289
   },
   {
    "topic": "logistics",
-   "at": "2026-12-21T10:28:00.451Z",
+   "at": "2026-12-22T10:05:38.368Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 174738
+   "matched": 175215
   },
   {
    "topic": "risk-resilience",
-   "at": "2026-12-21T10:28:00.451Z",
+   "at": "2026-12-22T10:05:38.368Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 28919
+   "matched": 28961
   },
   {
    "topic": "sustainability",
-   "at": "2026-12-21T10:28:00.451Z",
+   "at": "2026-12-22T10:05:38.368Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 20529
+   "matched": 20542
   }
  ]
 }
