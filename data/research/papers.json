@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T10:05:38.368Z",
+ "updated": "2026-12-23T09:53:28.388Z",
  "source": "OpenAlex (openalex.org)",
  "topics": [
   {
@@ -455,7 +455,7 @@
      "doi": "https://doi.org/10.1177/03611981261455027",
      "title": "Modeling and Calibration of the Supplier Selection Problem in Freight Agent–Based Simulations",
      "date": "2026-06-29",
-     "journal": "Transportation Research Record Journal of the Transportation Research Board",
+     "journal": "Transportation Research Record: Journal of the Transportation Research Board",
      "core": true,
      "authors": [
       "Abdelrahman Ismael",
@@ -657,7 +657,7 @@
      "doi": "https://doi.org/10.54254/2754-1169/2026.37723",
      "title": "An Analysis of Tesla's Supply Chain Management Model",
      "date": "2026-10-13",
-     "journal": "Advances in Economics Management and Political Sciences",
+     "journal": "Advances in Economics, Management and Political Sciences",
      "core": true,
      "authors": [
       "Xuanhe Chen"
@@ -844,7 +844,7 @@
      "moreAuthors": 0,
      "oa": false,
      "oaUrl": null,
-     "cited": 12
+     "cited": 14
     },
     {
      "id": "https://openalex.org/W7160519221",
@@ -1263,7 +1263,7 @@
      "doi": "https://doi.org/10.54254/2754-1169/2026.ld36293",
      "title": "Artificial Intelligence in Supply Chain Demand Forecasting: A Structured Review of Method Evolution, Context Dependence and Research Gaps",
      "date": "2026-08-24",
-     "journal": "Advances in Economics Management and Political Sciences",
+     "journal": "Advances in Economics, Management and Political Sciences",
      "core": true,
      "authors": [
       "Benchao Zhai"
@@ -1305,7 +1305,7 @@
      "moreAuthors": 1,
      "oa": false,
      "oaUrl": null,
-     "cited": 10
+     "cited": 11
     },
     {
      "id": "https://openalex.org/W7196972634",
@@ -1347,7 +1347,7 @@
      "journal": "Global Trends in Science and Technology",
      "core": true,
      "authors": [
-      "A. T. Harry"
+      "Alexandra Harry"
      ],
      "moreAuthors": 0,
      "oa": true,
@@ -1808,7 +1808,7 @@
      "moreAuthors": 0,
      "oa": false,
      "oaUrl": null,
-     "cited": 5
+     "cited": 6
     },
     {
      "id": "https://openalex.org/W7170692761",
@@ -1825,7 +1825,7 @@
      "moreAuthors": 0,
      "oa": true,
      "oaUrl": "https://doi.org/10.1111/joie.70039",
-     "cited": 0
+     "cited": 1
     },
     {
      "id": "https://openalex.org/W7168482016",
@@ -2278,7 +2278,7 @@
      "doi": "https://doi.org/10.54254/2754-1169/2026.lh34572",
      "title": "Analysis of the Operational Use and Development Trend of Cross-Border Logistics Transportation",
      "date": "2026-06-15",
-     "journal": "Advances in Economics Management and Political Sciences",
+     "journal": "Advances in Economics, Management and Political Sciences",
      "core": true,
      "authors": [
       "Xiaoyi Huang"
@@ -2466,6 +2466,22 @@
    "id": "risk-resilience",
    "items": [
     {
+     "id": "https://openalex.org/W7253967733",
+     "doi": "https://doi.org/10.3390/su0004695016",
+     "title": "Data Assets and Corporate Supply Chain Resilience: Chain-Based Mediation of Information Transparency and Dynamic Capabilities",
+     "date": "2026-12-22",
+     "journal": "Sustainability",
+     "core": true,
+     "authors": [
+      "Nan Ren",
+      "Jianyu Chen"
+     ],
+     "moreAuthors": 0,
+     "oa": true,
+     "oaUrl": "https://doi.org/10.3390/su0004695016",
+     "cited": 0
+    },
+    {
      "id": "https://openalex.org/W4416159158",
      "doi": "https://doi.org/10.1038/s41467-026-81280-3",
      "title": "Reverse stress testing for supply chain risk and resilience",
@@ -2504,7 +2520,7 @@
      "doi": "https://doi.org/10.54254/2754-1169/2026.39868",
      "title": "Arctic Route on Reducing Supply Chain Disruption Risks",
      "date": "2026-12-08",
-     "journal": "Advances in Economics Management and Political Sciences",
+     "journal": "Advances in Economics, Management and Political Sciences",
      "core": true,
      "authors": [
       "Yuqing Hong",
@@ -2785,7 +2801,7 @@
      "doi": "https://doi.org/10.54254/2754-1169/2026.37712",
      "title": "Research on Supply Chain Disruption Risk Prediction Model Based on Machine Learning",
      "date": "2026-10-13",
-     "journal": "Advances in Economics Management and Political Sciences",
+     "journal": "Advances in Economics, Management and Political Sciences",
      "core": true,
      "authors": [
       "Ye Chen"
@@ -2941,22 +2957,6 @@
      "moreAuthors": 0,
      "oa": true,
      "oaUrl": "https://www.ijisrt.com/assets/upload/files/IJISRT26AUG782.pdf",
-     "cited": 0
-    },
-    {
-     "id": "https://openalex.org/W7204492935",
-     "doi": "https://doi.org/10.54691/dd9rg339",
-     "title": "A Review and Outlook on Research into How Digital Transformation Enhances Supply Chain Resilience",
-     "date": "2026-08-25",
-     "journal": "Scientific Journal of Economics and Management Research",
-     "core": true,
-     "authors": [
-      "Yuting You",
-      "Chuchu Sun"
-     ],
-     "moreAuthors": 0,
-     "oa": true,
-     "oaUrl": "https://bcpublication.org/index.php/SJEMR/article/download/9584/9517",
      "cited": 0
     }
    ]
@@ -3464,59 +3464,59 @@
  "runs": [
   {
    "topic": "procurement",
-   "at": "2026-12-22T10:05:38.368Z",
+   "at": "2026-12-23T09:53:28.388Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 449837
+   "matched": 449952
   },
   {
    "topic": "supply-chain",
-   "at": "2026-12-22T10:05:38.368Z",
+   "at": "2026-12-23T09:53:28.388Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 175287
+   "matched": 175364
   },
   {
    "topic": "ai-procurement",
-   "at": "2026-12-22T10:05:38.368Z",
+   "at": "2026-12-23T09:53:28.388Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 100084
+   "matched": 100172
   },
   {
    "topic": "public-procurement",
-   "at": "2026-12-22T10:05:38.368Z",
+   "at": "2026-12-23T09:53:28.388Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 16289
+   "matched": 16297
   },
   {
    "topic": "logistics",
-   "at": "2026-12-22T10:05:38.368Z",
+   "at": "2026-12-23T09:53:28.388Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 175215
+   "matched": 175248
   },
   {
    "topic": "risk-resilience",
-   "at": "2026-12-22T10:05:38.368Z",
+   "at": "2026-12-23T09:53:28.388Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 28961
+   "matched": 28988
   },
   {
    "topic": "sustainability",
-   "at": "2026-12-22T10:05:38.368Z",
+   "at": "2026-12-23T09:53:28.388Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 20542
+   "matched": 20541
   }
  ]
 }
