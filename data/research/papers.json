@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:53:28.388Z",
+ "updated": "2026-12-24T10:14:30.864Z",
  "source": "OpenAlex (openalex.org)",
  "topics": [
   {
@@ -506,6 +506,23 @@
    "id": "supply-chain",
    "items": [
     {
+     "id": "https://openalex.org/W7254159672",
+     "doi": "https://doi.org/10.13165/ie-26-20-2-08",
+     "title": "Mapping Research on the Metaverse in Supply Chain Management: A Bibliometric Analysis",
+     "date": "2026-12-23",
+     "journal": "Intellectual Economics",
+     "core": true,
+     "authors": [
+      "Ramona Iulia Dieaconescu",
+      "Dorel Mihai Paraschiv",
+      "François Fulconis"
+     ],
+     "moreAuthors": 1,
+     "oa": true,
+     "oaUrl": "https://doi.org/10.13165/ie-26-20-2-08",
+     "cited": 0
+    },
+    {
      "id": "https://openalex.org/W7242619587",
      "doi": "https://doi.org/10.1108/jeim-04-2026-0696",
      "title": "Key strategies for supply chain management to incorporate sustainability and digitalization in SMEs",
@@ -520,23 +537,6 @@
      "moreAuthors": 2,
      "oa": false,
      "oaUrl": null,
-     "cited": 0
-    },
-    {
-     "id": "https://openalex.org/W7240565707",
-     "doi": "https://doi.org/10.12928/telkomnika.v24i6.27715",
-     "title": "Data-driven machine learning-based demand forecasting for supply chain management",
-     "date": "2026-12-01",
-     "journal": "TELKOMNIKA (Telecommunication Computing Electronics and Control)",
-     "core": true,
-     "authors": [
-      "Norah Nasser M ALQutaim",
-      "Abdulrhman Alshareef",
-      "Syed Hamid Hasan"
-     ],
-     "moreAuthors": 1,
-     "oa": true,
-     "oaUrl": "https://telkomnika.uad.ac.id/index.php/TELKOMNIKA/article/download/27715/12423",
      "cited": 0
     },
     {
@@ -1305,7 +1305,7 @@
      "moreAuthors": 1,
      "oa": false,
      "oaUrl": null,
-     "cited": 11
+     "cited": 12
     },
     {
      "id": "https://openalex.org/W7196972634",
@@ -1547,6 +1547,22 @@
      "oa": true,
      "oaUrl": "https://doi.org/10.2139/ssrn.5968455",
      "cited": 4
+    },
+    {
+     "id": "https://openalex.org/W7239424803",
+     "doi": "https://doi.org/10.3390/ijfs14120329",
+     "title": "Buying the Future: Can Government Procurement Design Certify AI Entrants?",
+     "date": "2026-11-24",
+     "journal": "International Journal of Financial Studies",
+     "core": true,
+     "authors": [
+      "Yang Jie",
+      "Limeng Ying"
+     ],
+     "moreAuthors": 0,
+     "oa": true,
+     "oaUrl": "https://www.mdpi.com/2227-7072/14/12/329/pdf",
+     "cited": 0
     },
     {
      "id": "https://openalex.org/W7233976725",
@@ -1960,22 +1976,6 @@
      "oa": false,
      "oaUrl": null,
      "cited": 4
-    },
-    {
-     "id": "https://openalex.org/W7162238647",
-     "doi": "https://doi.org/10.3389/fbloc.2026.1812168",
-     "title": "Blockchain technology in sustainable public procurement: a legal assessment",
-     "date": "2026-05-25",
-     "journal": "Frontiers in Blockchain",
-     "core": true,
-     "authors": [
-      "Mais Qandeel",
-      "Robert Mjörnander"
-     ],
-     "moreAuthors": 0,
-     "oa": true,
-     "oaUrl": "https://www.frontiersin.org/journals/blockchain/articles/10.3389/fbloc.2026.1812168/pdf",
-     "cited": 2
     }
    ]
   },
@@ -2478,7 +2478,7 @@
      ],
      "moreAuthors": 0,
      "oa": true,
-     "oaUrl": "https://doi.org/10.3390/su0004695016",
+     "oaUrl": "https://www.mdpi.com/2071-1050/19/1/4/pdf",
      "cited": 0
     },
     {
@@ -2880,6 +2880,21 @@
      "cited": 0
     },
     {
+     "id": "https://openalex.org/W7214649583",
+     "doi": "https://doi.org/10.1007/s44163-026-02331-8",
+     "title": "Artificial intelligence decision support system for small business supply chain resilience under uncertainty",
+     "date": "2026-09-28",
+     "journal": "Discover Artificial Intelligence",
+     "core": true,
+     "authors": [
+      "Md Raisul Islam Khan"
+     ],
+     "moreAuthors": 0,
+     "oa": true,
+     "oaUrl": "https://link.springer.com/content/pdf/10.1007/s44163-026-02331-8.pdf",
+     "cited": 3
+    },
+    {
      "id": "https://openalex.org/W7214116080",
      "doi": "https://doi.org/10.1016/j.iref.2026.105889",
      "title": "Does digital and non-digital technology integration improve corporate supply chain resilience?",
@@ -2942,21 +2957,6 @@
      "moreAuthors": 1,
      "oa": false,
      "oaUrl": null,
-     "cited": 0
-    },
-    {
-     "id": "https://openalex.org/W7205014249",
-     "doi": "https://doi.org/10.38124/ijisrt/26aug782",
-     "title": "The Lean Paradox: Navigating the Efficiency–Resilience Trade-Off in Modern Supply Chains Amid Disruptions",
-     "date": "2026-09-02",
-     "journal": "International Journal of Innovative Science and Research Technology (IJISRT)",
-     "core": true,
-     "authors": [
-      "Vinayak Rajendra Jadhav"
-     ],
-     "moreAuthors": 0,
-     "oa": true,
-     "oaUrl": "https://www.ijisrt.com/assets/upload/files/IJISRT26AUG782.pdf",
      "cited": 0
     }
    ]
@@ -3344,6 +3344,23 @@
      "cited": 1
     },
     {
+     "id": "https://openalex.org/W7213234179",
+     "doi": "https://doi.org/10.1007/s41660-026-00874-y",
+     "title": "Green Supply Chain Optimization of a Two-Warehouse Production Inventory Model Using Particle Swarm Optimization",
+     "date": "2026-09-16",
+     "journal": "Process Integration and Optimization for Sustainability",
+     "core": true,
+     "authors": [
+      "Pinky Saxena",
+      "Kuldeep Sharma",
+      "Archana Sharma"
+     ],
+     "moreAuthors": 2,
+     "oa": false,
+     "oaUrl": null,
+     "cited": 0
+    },
+    {
      "id": "https://openalex.org/W7208792636",
      "doi": "https://doi.org/10.1177/10591478261488674",
      "title": "SPOT: A network framework for resilient and sustainable supply chains",
@@ -3440,23 +3457,6 @@
      "oa": true,
      "oaUrl": "https://www.mdpi.com/2071-1050/18/15/7918/pdf?version=1785901325",
      "cited": 0
-    },
-    {
-     "id": "https://openalex.org/W7172378145",
-     "doi": "https://doi.org/10.1057/s41599-026-08553-6",
-     "title": "Subsidizing manufacturers versus consumers: the role of fairness concerns in a competitive green supply chain",
-     "date": "2026-08-04",
-     "journal": "Humanities and Social Sciences Communications",
-     "core": true,
-     "authors": [
-      "Haohao Song",
-      "Ying Wang",
-      "Hashim Zameer"
-     ],
-     "moreAuthors": 2,
-     "oa": true,
-     "oaUrl": "https://www.nature.com/articles/s41599-026-08553-6_reference.pdf",
-     "cited": 0
     }
    ]
   }
@@ -3464,59 +3464,59 @@
  "runs": [
   {
    "topic": "procurement",
-   "at": "2026-12-23T09:53:28.388Z",
+   "at": "2026-12-24T10:14:30.864Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 449952
+   "matched": 450272
   },
   {
    "topic": "supply-chain",
-   "at": "2026-12-23T09:53:28.388Z",
+   "at": "2026-12-24T10:14:30.864Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 175364
+   "matched": 175529
   },
   {
    "topic": "ai-procurement",
-   "at": "2026-12-23T09:53:28.388Z",
+   "at": "2026-12-24T10:14:30.864Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 100172
+   "matched": 100324
   },
   {
    "topic": "public-procurement",
-   "at": "2026-12-23T09:53:28.388Z",
+   "at": "2026-12-24T10:14:30.864Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 16297
+   "matched": 16316
   },
   {
    "topic": "logistics",
-   "at": "2026-12-23T09:53:28.388Z",
+   "at": "2026-12-24T10:14:30.864Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 175248
+   "matched": 175394
   },
   {
    "topic": "risk-resilience",
-   "at": "2026-12-23T09:53:28.388Z",
+   "at": "2026-12-24T10:14:30.864Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 28988
+   "matched": 29016
   },
   {
    "topic": "sustainability",
-   "at": "2026-12-23T09:53:28.388Z",
+   "at": "2026-12-24T10:14:30.864Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 20541
+   "matched": 20543
   }
  ]
 }
