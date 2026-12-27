@@ -217,6 +217,69 @@
    ]
   },
   {
+   "id": "black-sea-grain-2022",
+   "year": 2022,
+   "topics": [
+    "logistics",
+    "risk",
+    "mena"
+   ],
+   "title": {
+    "en": "Black Sea Grain Initiative: reopening a war-blocked food corridor (2022–2023)",
+    "ar": "مبادرة حبوب البحر الأسود: إعادة فتح ممر غذاء أغلقته الحرب (2022–2023)"
+   },
+   "summary": {
+    "en": "A UN- and Turkey-brokered deal let Ukrainian grain sail again after the invasion trapped millions of tonnes in port.",
+    "ar": "اتفاق برعاية الأمم المتحدة وتركيا سمح بإبحار الحبوب الأوكرانية مجددًا بعد أن حبست الحرب ملايين الأطنان في الموانئ."
+   },
+   "facts": {
+    "en": [
+     "Ukraine supplied more than 45 million tonnes of grain a year to the world market (FAO); about 20 million tonnes were held up in Odesa after the invasion.",
+     "The deal was signed in Istanbul on 22 July 2022; by mid-July 2023 shipments had carried nearly 33 million tonnes of grain and other food, 57% of it to developing countries. Egypt received 30 shipments in 2022.",
+     "Wheat prices dropped to pre-war levels after the signing. Russia declined to renew the deal, and it expired on 17 July 2023; Egypt's president was among leaders who urged its renewal."
+    ],
+    "ar": [
+     "كانت أوكرانيا تورد أكثر من 45 مليون طن من الحبوب سنويًا للسوق العالمي (الفاو)، وتعطل نحو 20 مليون طن في أوديسا بعد الغزو.",
+     "وُقّع الاتفاق في إسطنبول في 22 يوليو 2022، وبحلول منتصف يوليو 2023 نُقل نحو 33 مليون طن من الحبوب والأغذية، 57% منها لدول نامية. واستقبلت مصر 30 شحنة في 2022.",
+     "انخفضت أسعار القمح إلى مستويات ما قبل الحرب بعد التوقيع. ورفضت روسيا تجديد الاتفاق فانتهى في 17 يوليو 2023، وكان الرئيس المصري من القادة الذين طالبوا بتجديده."
+    ]
+   },
+   "lessons": {
+    "en": [
+     "Import-dependent countries should diversify origins for staple commodities and hold strategic reserves.",
+     "Sea corridors are geopolitical: monitor sanctions, insurance and port access as part of sourcing risk.",
+     "Price contracts and hedging policies should assume sudden supply shocks for basic commodities."
+    ],
+    "ar": [
+     "الدول المعتمدة على الاستيراد تحتاج تنويع مصادر السلع الأساسية والاحتفاظ باحتياطي استراتيجي.",
+     "الممرات البحرية مسألة جيوسياسية: راقب العقوبات والتأمين والوصول للموانئ كجزء من مخاطر التوريد.",
+     "عقود التسعير وسياسات التحوط يجب أن تفترض صدمات إمداد مفاجئة للسلع الأساسية."
+    ]
+   },
+   "sources": [
+    {
+     "label": "Wikipedia: Black Sea Grain Initiative",
+     "url": "https://en.wikipedia.org/wiki/Black_Sea_Grain_Initiative"
+    }
+   ],
+   "tags": [
+    "wheat",
+    "قمح",
+    "grain",
+    "حبوب",
+    "food security",
+    "الأمن الغذائي",
+    "Egypt",
+    "مصر",
+    "Ukraine",
+    "أوكرانيا",
+    "shipping",
+    "شحن",
+    "geopolitics",
+    "جيوسياسة"
+   ]
+  },
+  {
    "id": "ever-given-2021",
    "year": 2021,
    "topics": [
@@ -322,6 +385,125 @@
     "نقص",
     "semiconductors",
     "رقائق"
+   ]
+  },
+  {
+   "id": "uk-fuel-crisis-2021",
+   "year": 2021,
+   "topics": [
+    "logistics",
+    "risk"
+   ],
+   "title": {
+    "en": "UK fuel crisis: a driver shortage empties petrol stations (2021)",
+    "ar": "أزمة الوقود في بريطانيا: نقص السائقين يُفرغ محطات البنزين (2021)"
+   },
+   "summary": {
+    "en": "There was enough fuel, but not enough tanker drivers to move it; news of the shortage triggered panic buying.",
+    "ar": "الوقود كان متوفرًا، لكن لم يكن هناك سائقو صهاريج كافون لنقله، وخبر النقص أشعل موجة شراء بدافع الذعر."
+   },
+   "facts": {
+    "en": [
+     "Panic buying began on 24 September 2021 after media reports of a leaked government briefing on the shortage of heavy goods vehicle (HGV) drivers.",
+     "Britain had an estimated shortfall of 70,000 HGV drivers; about 12,500 EU drivers had left before the pandemic, and 25,000 fewer drivers passed HGV tests between 2019 and 2020.",
+     "BP estimated that 30% of its 1,200 UK sites lacked a main fuel grade; the government released a reserve fleet of 80 tankers, put army drivers on standby and allowed 300 foreign tanker drivers to work in the UK until March 2022."
+    ],
+    "ar": [
+     "بدأ الشراء بدافع الذعر في 24 سبتمبر 2021 بعد تقارير إعلامية عن إحاطة حكومية مسربة حول نقص سائقي الشاحنات الثقيلة.",
+     "قُدّر عجز سائقي الشاحنات الثقيلة في بريطانيا بـ70,000 سائق؛ غادر نحو 12,500 سائق أوروبي قبل الجائحة، وانخفض عدد الناجحين في اختبار القيادة بـ25,000 بين 2019 و2020.",
+     "قدّرت BP أن 30% من محطاتها البالغة 1,200 في بريطانيا افتقدت أحد أنواع الوقود الرئيسية، وأطلقت الحكومة أسطولًا احتياطيًا من 80 صهريجًا، ووضعت سائقي الجيش على أهبة الاستعداد، وسمحت لـ300 سائق صهريج أجنبي بالعمل حتى مارس 2022."
+    ]
+   },
+   "lessons": {
+    "en": [
+     "Transport capacity (people, not only stock) can be the real bottleneck; track carrier and driver capacity as a risk.",
+     "Clear, calm communication matters: demand spikes from panic can do more damage than the original shortage.",
+     "Long-term skills shortages need workforce plans with logistics partners, not short-term fixes."
+    ],
+    "ar": [
+     "طاقة النقل (الأفراد وليس المخزون فقط) قد تكون الاختناق الحقيقي؛ تابع قدرة الناقلين والسائقين كخطر.",
+     "التواصل الواضح والهادئ مهم: قفزة الطلب بسبب الذعر قد تضر أكثر من النقص الأصلي.",
+     "نقص المهارات طويل الأمد يحتاج خطط قوى عاملة مع شركاء اللوجستيات، لا حلولًا مؤقتة."
+    ]
+   },
+   "sources": [
+    {
+     "label": "Wikipedia: 2021 United Kingdom fuel supply crisis",
+     "url": "https://en.wikipedia.org/wiki/2021_United_Kingdom_fuel_supply_crisis"
+    }
+   ],
+   "tags": [
+    "fuel",
+    "وقود",
+    "drivers",
+    "سائقين",
+    "transport",
+    "نقل",
+    "panic buying",
+    "شراء بالذعر",
+    "bullwhip",
+    "UK",
+    "بريطانيا"
+   ]
+  },
+  {
+   "id": "texas-freeze-2021",
+   "year": 2021,
+   "topics": [
+    "supply-chain",
+    "risk"
+   ],
+   "title": {
+    "en": "Texas winter storm: energy failure ripples through food and supply (2021)",
+    "ar": "عاصفة تكساس الشتوية: انهيار الطاقة يضرب الغذاء والإمداد (2021)"
+   },
+   "summary": {
+    "en": "A cold snap froze gas supply and the power grid, cutting water, emptying grocery shelves and wiping out crops.",
+    "ar": "موجة برد جمّدت إمدادات الغاز وشبكة الكهرباء، فانقطعت المياه وفرغت رفوف البقالة وتلفت المحاصيل."
+   },
+   "facts": {
+    "en": [
+     "Cold weather disrupted 22 gas processing plants two days before the February 2021 blackouts began, and overall gas supply fell by 85%.",
+     "Water service was disrupted for more than 12 million people; most grocery stores could not keep up and ran out of staples such as bread, milk and eggs.",
+     "Texas agriculture lost more than $608 million, including 100% of the orange crop; damages were estimated at at least $26.5 billion, and 246 deaths were reported."
+    ],
+    "ar": [
+     "عطّل البرد 22 محطة لمعالجة الغاز قبل يومين من بدء انقطاعات الكهرباء في فبراير 2021، وانخفض إجمالي إمداد الغاز بنسبة 85%.",
+     "انقطعت المياه عن أكثر من 12 مليون شخص، ولم تستطع معظم محلات البقالة مواكبة الطلب فنفدت السلع الأساسية مثل الخبز والحليب والبيض.",
+     "خسرت الزراعة في تكساس أكثر من 608 ملايين دولار، منها 100% من محصول البرتقال، وقُدّرت الأضرار بـ26.5 مليار دولار على الأقل، وأُبلغ عن 246 وفاة."
+    ]
+   },
+   "lessons": {
+    "en": [
+     "Energy and utilities are a hidden tier of every supply chain: include them in risk maps and supplier continuity plans.",
+     "Weather-proofing (winterisation) of critical suppliers is a contract and audit question, not only an engineering one.",
+     "Keep safety stock of essentials near demand points for short regional shocks."
+    ],
+    "ar": [
+     "الطاقة والمرافق طبقة خفية في كل سلسلة إمداد: أدرجها في خرائط المخاطر وخطط استمرارية الموردين.",
+     "تجهيز الموردين الحرجين لظروف الطقس مسألة تعاقد وتدقيق، لا مسألة هندسية فقط.",
+     "احتفظ بمخزون أمان من السلع الأساسية قرب نقاط الطلب لمواجهة الصدمات الإقليمية القصيرة."
+    ]
+   },
+   "sources": [
+    {
+     "label": "Wikipedia: 2021 Texas power crisis",
+     "url": "https://en.wikipedia.org/wiki/2021_Texas_power_crisis"
+    }
+   ],
+   "tags": [
+    "energy",
+    "طاقة",
+    "weather",
+    "طقس",
+    "utilities",
+    "مرافق",
+    "food",
+    "غذاء",
+    "business continuity",
+    "استمرارية الأعمال",
+    "USA",
+    "أمريكا"
    ]
   },
   {
@@ -657,6 +839,65 @@
     "شروط الدفع",
     "UK",
     "بريطانيا"
+   ]
+  },
+  {
+   "id": "haramain-railway-2018",
+   "year": 2018,
+   "topics": [
+    "procurement",
+    "mena"
+   ],
+   "title": {
+    "en": "Haramain high-speed railway: a mega-project delivered six years late (2018)",
+    "ar": "قطار الحرمين السريع: مشروع عملاق اكتمل بعد تأخير ست سنوات (2018)"
+   },
+   "summary": {
+    "en": "Saudi Arabia's Makkah–Madinah line was procured in several packages worth about US$9.4 billion and opened in 2018 instead of 2012.",
+    "ar": "خط مكة–المدينة في السعودية طُرح في عدة حزم بقيمة نحو 9.4 مليار دولار، وافتُتح في 2018 بدلًا من 2012."
+   },
+   "facts": {
+    "en": [
+     "Phase I civil works (6.79 billion riyals, US$1.81 billion) went to Al Rajhi Alliance in March 2009; station design (US$38 million) went to Foster+Partners and Buro Happold; in October 2011 the Spanish-Saudi Al-Shoula consortium, including Talgo, won phase II.",
+     "Talgo's supply contract covered 35 trains for 1.257 billion euros; total contract value was about US$9.4 billion for a 449 km main line at 300 km/h.",
+     "Completion was originally slated for 2012; the line opened to the public on 11 October 2018. On 29 September 2019 a fire destroyed the Jeddah station, and a 1.5 km bypass line was built around it."
+    ],
+    "ar": [
+     "ذهبت الأعمال المدنية للمرحلة الأولى (6.79 مليار ريال، 1.81 مليار دولار) إلى تحالف الراجحي في مارس 2009، وتصميم المحطات (38 مليون دولار) إلى Foster+Partners وBuro Happold، وفي أكتوبر 2011 فاز تحالف الشعلة السعودي الإسباني، ومعه Talgo، بالمرحلة الثانية.",
+     "شمل عقد Talgo توريد 35 قطارًا بـ1.257 مليار يورو، وبلغت القيمة الإجمالية للعقود نحو 9.4 مليار دولار لخط رئيسي طوله 449 كم وسرعة 300 كم/س.",
+     "كان الإنجاز مقررًا أصلًا في 2012، وافتُتح الخط للجمهور في 11 أكتوبر 2018. وفي 29 سبتمبر 2019 دمّر حريق محطة جدة، فأُنشئ خط التفافي طوله 1.5 كم حولها."
+    ]
+   },
+   "lessons": {
+    "en": [
+     "Splitting a mega-project into packages spreads risk but creates interfaces: assign clear integration responsibility.",
+     "Realistic schedules and interface management between civil, systems and rolling-stock contracts matter more than award speed.",
+     "Material specifications (such as roof panels) need fire-safety checks as part of technical evaluation."
+    ],
+    "ar": [
+     "تقسيم المشروع العملاق إلى حزم يوزع المخاطر لكنه يخلق نقاط تداخل: حدّد مسؤولية التكامل بوضوح.",
+     "الجداول الزمنية الواقعية وإدارة التداخل بين عقود الأعمال المدنية والأنظمة والقطارات أهم من سرعة الترسية.",
+     "مواصفات المواد (مثل ألواح الأسقف) تحتاج فحص سلامة من الحريق ضمن التقييم الفني."
+    ]
+   },
+   "sources": [
+    {
+     "label": "Wikipedia: Haramain high-speed railway",
+     "url": "https://en.wikipedia.org/wiki/Haramain_high-speed_railway"
+    }
+   ],
+   "tags": [
+    "public procurement",
+    "مشتريات حكومية",
+    "mega project",
+    "مشروع عملاق",
+    "EPC",
+    "Saudi",
+    "السعودية",
+    "rail",
+    "قطار",
+    "contract packages",
+    "حزم العقود"
    ]
   },
   {
