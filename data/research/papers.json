@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T09:51:21.806Z",
+ "updated": "2026-12-27T10:11:30.443Z",
  "source": "OpenAlex (openalex.org)",
  "topics": [
   {
@@ -845,6 +845,22 @@
      "cited": 1
     },
     {
+     "id": "https://openalex.org/W7165735700",
+     "doi": "https://doi.org/10.22266/ijies2026.0531.18",
+     "title": "Ethereum-based Decentralized Supply Chain Management System for Industrial Manufacturing",
+     "date": "2026-05-31",
+     "journal": "International journal of intelligent engineering and systems",
+     "core": true,
+     "authors": [
+      "Mays Munqith Salman",
+      "Mohammed Falih AL-Gailani"
+     ],
+     "moreAuthors": 0,
+     "oa": true,
+     "oaUrl": "https://inass.org/wp-content/uploads/2026/01/2026053118-2.pdf",
+     "cited": 0
+    },
+    {
      "id": "https://openalex.org/W7161700378",
      "doi": "https://doi.org/10.1080/00207543.2026.2669878",
      "title": "Drivers and constraints of agentic AI in supply chain management: an exploratory study",
@@ -940,7 +956,7 @@
      "moreAuthors": 1,
      "oa": true,
      "oaUrl": "https://www.sciencedirect.com/science/article/pii/S2667096826000248/pdf",
-     "cited": 8
+     "cited": 9
     },
     {
      "id": "https://openalex.org/W7154595981",
@@ -975,23 +991,6 @@
      "oa": false,
      "oaUrl": null,
      "cited": 4
-    },
-    {
-     "id": "https://openalex.org/W7148669121",
-     "doi": "https://doi.org/10.1016/j.iswa.2026.200661",
-     "title": "Application of recommender systems in supply chain management: A state-of-the-art review",
-     "date": "2026-04-03",
-     "journal": "Intelligent Systems with Applications",
-     "core": true,
-     "authors": [
-      "Milad Baghalzadeh Shishehgarkhaneh",
-      "Robert Christian Moehler",
-      "Yihai Fang"
-     ],
-     "moreAuthors": 3,
-     "oa": true,
-     "oaUrl": "https://www.sciencedirect.com/science/article/pii/S2667305326000360/pdf",
-     "cited": 7
     }
    ]
   },
@@ -1010,7 +1009,7 @@
      ],
      "moreAuthors": 0,
      "oa": true,
-     "oaUrl": "https://doi.org/10.70445/gtst.2.6.2026.139-159",
+     "oaUrl": "https://globaltrendsst.com/index.php/GTST/article/download/93/90",
      "cited": 0
     },
     {
@@ -1238,7 +1237,7 @@
      "moreAuthors": 0,
      "oa": true,
      "oaUrl": "https://doi.org/10.2507/ijsimm25-3-co14",
-     "cited": 0
+     "cited": 1
     },
     {
      "id": "https://openalex.org/W7204437628",
@@ -1336,7 +1335,7 @@
      "moreAuthors": 0,
      "oa": false,
      "oaUrl": null,
-     "cited": 1
+     "cited": 2
     },
     {
      "id": "https://openalex.org/W7166333146",
@@ -2710,7 +2709,7 @@
      "moreAuthors": 3,
      "oa": true,
      "oaUrl": "https://www.mdpi.com/2079-8954/14/11/1448/pdf",
-     "cited": 0
+     "cited": 1
     },
     {
      "id": "https://openalex.org/W7237350592",
@@ -2845,6 +2844,23 @@
      "cited": 0
     },
     {
+     "id": "https://openalex.org/W7219585470",
+     "doi": "https://doi.org/10.1007/s11625-026-01911-y",
+     "title": "Stakeholder perceptions of seafood supply chain resilience and sustainability: an Australian case study",
+     "date": "2026-10-05",
+     "journal": "Sustainability Science",
+     "core": true,
+     "authors": [
+      "Roshni C. Subramaniam",
+      "Peggy Schrobback",
+      "Mélodie Ruwet"
+     ],
+     "moreAuthors": 3,
+     "oa": true,
+     "oaUrl": "https://link.springer.com/content/pdf/10.1007/s11625-026-01911-y.pdf",
+     "cited": 0
+    },
+    {
      "id": "https://openalex.org/W7223152747",
      "doi": "https://doi.org/10.1016/j.ajsl.2026.10.003",
      "title": "Examining the interplay between organizational dynamic capabilities, visibility and Industry4.0 technologies: A supply chain resilience perspective for pharmaceutical manufacturing firms",
@@ -2940,22 +2956,6 @@
      "oa": true,
      "oaUrl": "https://www.ijisrt.com/assets/upload/files/IJISRT26AUG782.pdf",
      "cited": 0
-    },
-    {
-     "id": "https://openalex.org/W7204492935",
-     "doi": "https://doi.org/10.54691/dd9rg339",
-     "title": "A Review and Outlook on Research into How Digital Transformation Enhances Supply Chain Resilience",
-     "date": "2026-08-25",
-     "journal": "Scientific Journal of Economics and Management Research",
-     "core": true,
-     "authors": [
-      "Yuting You",
-      "Chuchu Sun"
-     ],
-     "moreAuthors": 0,
-     "oa": true,
-     "oaUrl": "https://bcpublication.org/index.php/SJEMR/article/download/9584/9517",
-     "cited": 0
     }
    ]
   },
@@ -2994,6 +2994,22 @@
      "moreAuthors": 0,
      "oa": true,
      "oaUrl": "https://www.ijisrt.com/assets/upload/files/IJISRT26NOV1473.pdf",
+     "cited": 0
+    },
+    {
+     "id": "https://openalex.org/W7254804212",
+     "doi": "https://doi.org/10.1016/j.cjpre.2026.11.001",
+     "title": "Green supply chain development and China–ASEAN cooperation: Progress and prospects",
+     "date": "2026-12-01",
+     "journal": "Chinese Journal of Population Resources and Environment",
+     "core": true,
+     "authors": [
+      "Liang Dong",
+      "Yingzhe Lv"
+     ],
+     "moreAuthors": 0,
+     "oa": true,
+     "oaUrl": "https://doi.org/10.1016/j.cjpre.2026.11.001",
      "cited": 0
     },
     {
@@ -3438,21 +3454,6 @@
      "oa": true,
      "oaUrl": "https://doi.org/10.3390/su18168414",
      "cited": 0
-    },
-    {
-     "id": "https://openalex.org/W7172385326",
-     "doi": "https://doi.org/10.5539/ijbm.v21n5p1",
-     "title": "Green Supply Chain Management Practices and Competitive Advantage: Evidence from Emerging-Market Firms",
-     "date": "2026-08-04",
-     "journal": "International Journal of Business and Management",
-     "core": true,
-     "authors": [
-      "Junbi Dong"
-     ],
-     "moreAuthors": 0,
-     "oa": true,
-     "oaUrl": "https://ccsenet.org/journal/index.php/ijbm/article/download/0/0/53594/58485",
-     "cited": 0
     }
    ]
   }
@@ -3460,59 +3461,59 @@
  "runs": [
   {
    "topic": "procurement",
-   "at": "2026-12-26T09:51:21.806Z",
+   "at": "2026-12-27T10:11:30.443Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 452534
+   "matched": 452324
   },
   {
    "topic": "supply-chain",
-   "at": "2026-12-26T09:51:21.806Z",
+   "at": "2026-12-27T10:11:30.443Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 176348
+   "matched": 176296
   },
   {
    "topic": "ai-procurement",
-   "at": "2026-12-26T09:51:21.806Z",
+   "at": "2026-12-27T10:11:30.443Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 101058
+   "matched": 101112
   },
   {
    "topic": "public-procurement",
-   "at": "2026-12-26T09:51:21.806Z",
+   "at": "2026-12-27T10:11:30.443Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 16459
+   "matched": 16471
   },
   {
    "topic": "logistics",
-   "at": "2026-12-26T09:51:21.806Z",
+   "at": "2026-12-27T10:11:30.443Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 176342
+   "matched": 176225
   },
   {
    "topic": "risk-resilience",
-   "at": "2026-12-26T09:51:21.806Z",
+   "at": "2026-12-27T10:11:30.443Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 29207
+   "matched": 29228
   },
   {
    "topic": "sustainability",
-   "at": "2026-12-26T09:51:21.806Z",
+   "at": "2026-12-27T10:11:30.443Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 20645
+   "matched": 20640
   }
  ]
 }
