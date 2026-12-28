@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T10:11:30.443Z",
+ "updated": "2026-12-28T11:19:14.364Z",
  "source": "OpenAlex (openalex.org)",
  "topics": [
   {
@@ -1413,7 +1413,7 @@
      "moreAuthors": 0,
      "oa": true,
      "oaUrl": "https://globaltrendsst.com/index.php/GTST/article/download/67/68",
-     "cited": 3
+     "cited": 4
     },
     {
      "id": "https://openalex.org/W7251746750",
@@ -1760,6 +1760,23 @@
      "cited": 2
     },
     {
+     "id": "https://openalex.org/W7202385551",
+     "doi": "https://doi.org/10.1108/jopp-10-2025-0135",
+     "title": "Understanding collaboration between stakeholders in sustainable public procurement",
+     "date": "2026-08-14",
+     "journal": "Journal of Public Procurement",
+     "core": true,
+     "authors": [
+      "Felippe Vilaça Loureiro Santos",
+      "Per Hilletofth",
+      "Robin von Haartman"
+     ],
+     "moreAuthors": 0,
+     "oa": true,
+     "oaUrl": "https://www.emerald.com/jopp/article-pdf/doi/10.1108/JOPP-10-2025-0135/11791450/jopp-10-2025-0135en.pdf",
+     "cited": 0
+    },
+    {
      "id": "https://openalex.org/W7202150450",
      "doi": "https://doi.org/10.1093/jeg/lbag059",
      "title": "Road to integration? Unraveling the impact of high-speed rail expansion on cross-city government procurement in China",
@@ -1957,22 +1974,6 @@
      "oa": false,
      "oaUrl": null,
      "cited": 4
-    },
-    {
-     "id": "https://openalex.org/W7162238647",
-     "doi": "https://doi.org/10.3389/fbloc.2026.1812168",
-     "title": "Blockchain technology in sustainable public procurement: a legal assessment",
-     "date": "2026-05-25",
-     "journal": "Frontiers in Blockchain",
-     "core": true,
-     "authors": [
-      "Mais Qandeel",
-      "Robert Mjörnander"
-     ],
-     "moreAuthors": 0,
-     "oa": true,
-     "oaUrl": "https://www.frontiersin.org/journals/blockchain/articles/10.3389/fbloc.2026.1812168/pdf",
-     "cited": 2
     }
    ]
   },
@@ -3009,7 +3010,7 @@
      ],
      "moreAuthors": 0,
      "oa": true,
-     "oaUrl": "https://doi.org/10.1016/j.cjpre.2026.11.001",
+     "oaUrl": "https://www.sciencedirect.com/science/article/pii/S232542622600063X/pdf",
      "cited": 0
     },
     {
@@ -3461,59 +3462,59 @@
  "runs": [
   {
    "topic": "procurement",
-   "at": "2026-12-27T10:11:30.443Z",
+   "at": "2026-12-28T11:19:14.364Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 452324
+   "matched": 452407
   },
   {
    "topic": "supply-chain",
-   "at": "2026-12-27T10:11:30.443Z",
+   "at": "2026-12-28T11:19:14.364Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 176296
+   "matched": 176340
   },
   {
    "topic": "ai-procurement",
-   "at": "2026-12-27T10:11:30.443Z",
+   "at": "2026-12-28T11:19:14.364Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 101112
+   "matched": 101179
   },
   {
    "topic": "public-procurement",
-   "at": "2026-12-27T10:11:30.443Z",
+   "at": "2026-12-28T11:19:14.364Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 16471
+   "matched": 16474
   },
   {
    "topic": "logistics",
-   "at": "2026-12-27T10:11:30.443Z",
+   "at": "2026-12-28T11:19:14.364Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 176225
+   "matched": 176305
   },
   {
    "topic": "risk-resilience",
-   "at": "2026-12-27T10:11:30.443Z",
+   "at": "2026-12-28T11:19:14.364Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 29228
+   "matched": 29222
   },
   {
    "topic": "sustainability",
-   "at": "2026-12-27T10:11:30.443Z",
+   "at": "2026-12-28T11:19:14.364Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 20640
+   "matched": 20621
   }
  ]
 }
