@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T11:19:14.364Z",
+ "updated": "2026-12-29T10:52:34.783Z",
  "source": "OpenAlex (openalex.org)",
  "topics": [
   {
@@ -40,7 +40,7 @@
      "id": "https://openalex.org/W7242457959",
      "doi": "https://doi.org/10.1016/j.ejor.2026.11.042",
      "title": "Retailer pricing and supplier selection strategies in a dual-sourcing supply chain",
-     "date": "2026-12-01",
+     "date": "2026-12-03",
      "journal": "European Journal of Operational Research",
      "core": true,
      "authors": [
@@ -199,7 +199,7 @@
      "moreAuthors": 2,
      "oa": false,
      "oaUrl": null,
-     "cited": 0
+     "cited": 1
     },
     {
      "id": "https://openalex.org/W7214896526",
@@ -523,6 +523,23 @@
      "cited": 0
     },
     {
+     "id": "https://openalex.org/W7254875616",
+     "doi": "https://doi.org/10.55248/gengpi.07.1226.42020",
+     "title": "A Study on Supply Chain Management in the Food Industry",
+     "date": "2026-12-18",
+     "journal": "International Journal of Research Publication and Reviews",
+     "core": true,
+     "authors": [
+      "Deepmala L Karosiya",
+      "Poonam Thite",
+      "Ravindra Ganesh Dalvi"
+     ],
+     "moreAuthors": 0,
+     "oa": true,
+     "oaUrl": "https://doi.org/10.55248/gengpi.07.1226.42020",
+     "cited": 0
+    },
+    {
      "id": "https://openalex.org/W7242619587",
      "doi": "https://doi.org/10.1108/jeim-04-2026-0696",
      "title": "Key strategies for supply chain management to incorporate sustainability and digitalization in SMEs",
@@ -665,21 +682,6 @@
      "moreAuthors": 0,
      "oa": true,
      "oaUrl": "https://aemps.ewapub.com/article/view/37723.pdf",
-     "cited": 0
-    },
-    {
-     "id": "https://openalex.org/W7166700911",
-     "doi": "https://doi.org/10.34257/gjmbrg258541",
-     "title": "Supply Chain Management in Megaprojects: Roles, Challenges, and Strategic Levers in the Middle East",
-     "date": "2026-10-13",
-     "journal": "Global Journal of Management and Business Research",
-     "core": true,
-     "authors": [
-      "Shuwaired"
-     ],
-     "moreAuthors": 0,
-     "oa": true,
-     "oaUrl": "https://globaljournals.org:/GJMBR_Volume26/supply-chain-management-in-megaprojects-roles-challenges-and-e4a8b2b5f9.pdf?v=1781763967709",
      "cited": 0
     },
     {
@@ -1284,7 +1286,7 @@
      "moreAuthors": 0,
      "oa": true,
      "oaUrl": "https://aemps.ewapub.com/article/view/36293.pdf",
-     "cited": 0
+     "cited": 1
     },
     {
      "id": "https://openalex.org/W7203634316",
@@ -1942,6 +1944,23 @@
      "cited": 0
     },
     {
+     "id": "https://openalex.org/W7163205676",
+     "doi": "https://doi.org/10.1016/j.giq.2026.102157",
+     "title": "Trustworthy AI in public administration: The PRO-Trust pipeline for ethical fraud detection in public procurement",
+     "date": "2026-06-02",
+     "journal": "Government Information Quarterly",
+     "core": true,
+     "authors": [
+      "Igor Garcia Ballhausen Sampaio",
+      "Eduardo de O. Andrade",
+      "Sergio Fontes"
+     ],
+     "moreAuthors": 2,
+     "oa": true,
+     "oaUrl": "https://www.sciencedirect.com/science/article/pii/S0740624X26000547/pdf",
+     "cited": 13
+    },
+    {
      "id": "https://openalex.org/W7162995118",
      "doi": "https://doi.org/10.1002/pad.70092",
      "title": "Public Procurement as a Platform: An Ecosystem Capability Framework",
@@ -1957,23 +1976,6 @@
      "oa": false,
      "oaUrl": null,
      "cited": 2
-    },
-    {
-     "id": "https://openalex.org/W7162683678",
-     "doi": "https://doi.org/10.1016/j.irfa.2026.105227",
-     "title": "Government procurement and private firm vitality",
-     "date": "2026-05-29",
-     "journal": "International Review of Financial Analysis",
-     "core": true,
-     "authors": [
-      "Juan Yu",
-      "Limeng Ying",
-      "Jie Yang"
-     ],
-     "moreAuthors": 2,
-     "oa": false,
-     "oaUrl": null,
-     "cited": 4
     }
    ]
   },
@@ -2845,23 +2847,6 @@
      "cited": 0
     },
     {
-     "id": "https://openalex.org/W7219585470",
-     "doi": "https://doi.org/10.1007/s11625-026-01911-y",
-     "title": "Stakeholder perceptions of seafood supply chain resilience and sustainability: an Australian case study",
-     "date": "2026-10-05",
-     "journal": "Sustainability Science",
-     "core": true,
-     "authors": [
-      "Roshni C. Subramaniam",
-      "Peggy Schrobback",
-      "Mélodie Ruwet"
-     ],
-     "moreAuthors": 3,
-     "oa": true,
-     "oaUrl": "https://link.springer.com/content/pdf/10.1007/s11625-026-01911-y.pdf",
-     "cited": 0
-    },
-    {
      "id": "https://openalex.org/W7223152747",
      "doi": "https://doi.org/10.1016/j.ajsl.2026.10.003",
      "title": "Examining the interplay between organizational dynamic capabilities, visibility and Industry4.0 technologies: A supply chain resilience perspective for pharmaceutical manufacturing firms",
@@ -2956,6 +2941,22 @@
      "moreAuthors": 0,
      "oa": true,
      "oaUrl": "https://www.ijisrt.com/assets/upload/files/IJISRT26AUG782.pdf",
+     "cited": 0
+    },
+    {
+     "id": "https://openalex.org/W7204492935",
+     "doi": "https://doi.org/10.54691/dd9rg339",
+     "title": "A Review and Outlook on Research into How Digital Transformation Enhances Supply Chain Resilience",
+     "date": "2026-08-25",
+     "journal": "Scientific Journal of Economics and Management Research",
+     "core": true,
+     "authors": [
+      "Yuting You",
+      "Chuchu Sun"
+     ],
+     "moreAuthors": 0,
+     "oa": true,
+     "oaUrl": "https://bcpublication.org/index.php/SJEMR/article/download/9584/9517",
      "cited": 0
     }
    ]
@@ -3462,59 +3463,59 @@
  "runs": [
   {
    "topic": "procurement",
-   "at": "2026-12-28T11:19:14.364Z",
+   "at": "2026-12-29T10:52:34.783Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 452407
+   "matched": 452735
   },
   {
    "topic": "supply-chain",
-   "at": "2026-12-28T11:19:14.364Z",
+   "at": "2026-12-29T10:52:34.783Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 176340
+   "matched": 176479
   },
   {
    "topic": "ai-procurement",
-   "at": "2026-12-28T11:19:14.364Z",
+   "at": "2026-12-29T10:52:34.783Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 101179
+   "matched": 101284
   },
   {
    "topic": "public-procurement",
-   "at": "2026-12-28T11:19:14.364Z",
+   "at": "2026-12-29T10:52:34.783Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 16474
+   "matched": 16484
   },
   {
    "topic": "logistics",
-   "at": "2026-12-28T11:19:14.364Z",
+   "at": "2026-12-29T10:52:34.783Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 176305
+   "matched": 176443
   },
   {
    "topic": "risk-resilience",
-   "at": "2026-12-28T11:19:14.364Z",
+   "at": "2026-12-29T10:52:34.783Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 29222
+   "matched": 29245
   },
   {
    "topic": "sustainability",
-   "at": "2026-12-28T11:19:14.364Z",
+   "at": "2026-12-29T10:52:34.783Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 20621
+   "matched": 20615
   }
  ]
 }
