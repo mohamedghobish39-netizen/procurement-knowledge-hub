@@ -1,10 +1,26 @@
 {
- "updated": "2026-12-29T10:52:34.783Z",
+ "updated": "2026-12-30T10:39:17.803Z",
  "source": "OpenAlex (openalex.org)",
  "topics": [
   {
    "id": "procurement",
    "items": [
+    {
+     "id": "https://openalex.org/W7241850771",
+     "doi": "https://doi.org/10.32710/tekstilvekonfeksiyon.1836079",
+     "title": "Optimization of Supplier Selection in the Ready-to-Wear Industry: A Comparative Analysis Using Vikor and Promethee Methods",
+     "date": "2026-12-29",
+     "journal": "TEKSTİL VE KONFEKSİYON",
+     "core": true,
+     "authors": [
+      "Deniz Karataş Cevizci",
+      "Ozan Kayacan"
+     ],
+     "moreAuthors": 0,
+     "oa": false,
+     "oaUrl": null,
+     "cited": 0
+    },
     {
      "id": "https://openalex.org/W7252612601",
      "doi": "https://doi.org/10.1016/j.ijpe.2026.110306",
@@ -115,23 +131,6 @@
      "moreAuthors": 0,
      "oa": true,
      "oaUrl": "https://www.journalijar.com/uploads/2026/10/6ae30ef263b31_IJAR-59606.pdf",
-     "cited": 0
-    },
-    {
-     "id": "https://openalex.org/W7240032888",
-     "doi": "https://doi.org/10.18280/jesa.591020",
-     "title": "Multi-Criteria Decision Making for Engine Component Supplier Selection Using Analytical Hierarchy Process in the Automotive Component Industry",
-     "date": "2026-10-31",
-     "journal": "Journal Européen des Systèmes Automatisés",
-     "core": true,
-     "authors": [
-      "Tri Ngudi Wiyatno",
-      "Indra Setiawan",
-      "Dwi Indra Prasetya"
-     ],
-     "moreAuthors": 2,
-     "oa": true,
-     "oaUrl": "https://doi.org/10.18280/jesa.591020",
      "cited": 0
     },
     {
@@ -498,7 +497,7 @@
      "moreAuthors": 0,
      "oa": true,
      "oaUrl": "https://www.mdpi.com/2079-8954/14/6/709/pdf?version=1781937001",
-     "cited": 0
+     "cited": 1
     }
    ]
   },
@@ -682,6 +681,21 @@
      "moreAuthors": 0,
      "oa": true,
      "oaUrl": "https://aemps.ewapub.com/article/view/37723.pdf",
+     "cited": 0
+    },
+    {
+     "id": "https://openalex.org/W7166700911",
+     "doi": "https://doi.org/10.34257/gjmbrg258541",
+     "title": "Supply Chain Management in Megaprojects: Roles, Challenges, and Strategic Levers in the Middle East",
+     "date": "2026-10-13",
+     "journal": "Global Journal of Management and Business Research",
+     "core": true,
+     "authors": [
+      "Shuwaired"
+     ],
+     "moreAuthors": 0,
+     "oa": true,
+     "oaUrl": "https://globaljournals.org:/GJMBR_Volume26/supply-chain-management-in-megaprojects-roles-challenges-and-e4a8b2b5f9.pdf?v=1781763967709",
      "cited": 0
     },
     {
@@ -976,23 +990,6 @@
      "oa": true,
      "oaUrl": "https://www.tandfonline.com/doi/pdf/10.1080/15623599.2026.2656756?needAccess=true",
      "cited": 0
-    },
-    {
-     "id": "https://openalex.org/W7151392437",
-     "doi": "https://doi.org/10.1007/s11135-026-02733-x",
-     "title": "On optimal estimation in supply chain management using stratified sampling",
-     "date": "2026-04-07",
-     "journal": "Quality & Quantity",
-     "core": true,
-     "authors": [
-      "Mukesh Kumar Verma",
-      "Satyam R. Sharma",
-      "Rahul Varshney"
-     ],
-     "moreAuthors": 1,
-     "oa": false,
-     "oaUrl": null,
-     "cited": 4
     }
    ]
   },
@@ -1465,7 +1462,7 @@
      "moreAuthors": 0,
      "oa": true,
      "oaUrl": "https://www.mdpi.com/2071-1050/18/10/4896/pdf?version=1778680567",
-     "cited": 2
+     "cited": 3
     },
     {
      "id": "https://openalex.org/W7155210807",
@@ -1546,23 +1543,7 @@
      "moreAuthors": 0,
      "oa": true,
      "oaUrl": "https://doi.org/10.2139/ssrn.5968455",
-     "cited": 4
-    },
-    {
-     "id": "https://openalex.org/W7239424803",
-     "doi": "https://doi.org/10.3390/ijfs14120329",
-     "title": "Buying the Future: Can Government Procurement Design Certify AI Entrants?",
-     "date": "2026-11-24",
-     "journal": "International Journal of Financial Studies",
-     "core": true,
-     "authors": [
-      "Yang Jie",
-      "Limeng Ying"
-     ],
-     "moreAuthors": 0,
-     "oa": true,
-     "oaUrl": "https://www.mdpi.com/2227-7072/14/12/329/pdf",
-     "cited": 0
+     "cited": 5
     },
     {
      "id": "https://openalex.org/W7233976725",
@@ -1891,7 +1872,7 @@
      "moreAuthors": 0,
      "oa": true,
      "oaUrl": "https://link.springer.com/content/pdf/10.1007/s10657-026-09879-x.pdf",
-     "cited": 2
+     "cited": 3
     },
     {
      "id": "https://openalex.org/W7165846819",
@@ -1976,6 +1957,23 @@
      "oa": false,
      "oaUrl": null,
      "cited": 2
+    },
+    {
+     "id": "https://openalex.org/W7162683678",
+     "doi": "https://doi.org/10.1016/j.irfa.2026.105227",
+     "title": "Government procurement and private firm vitality",
+     "date": "2026-05-29",
+     "journal": "International Review of Financial Analysis",
+     "core": true,
+     "authors": [
+      "Juan Yu",
+      "Limeng Ying",
+      "Jie Yang"
+     ],
+     "moreAuthors": 2,
+     "oa": false,
+     "oaUrl": null,
+     "cited": 4
     }
    ]
   },
@@ -2318,7 +2316,7 @@
      "moreAuthors": 0,
      "oa": true,
      "oaUrl": "https://www.tandfonline.com/doi/pdf/10.1080/08963568.2026.2679330?needAccess=true",
-     "cited": 0
+     "cited": 1
     },
     {
      "id": "https://openalex.org/W7162957009",
@@ -3463,59 +3461,59 @@
  "runs": [
   {
    "topic": "procurement",
-   "at": "2026-12-29T10:52:34.783Z",
+   "at": "2026-12-30T10:39:17.803Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 452735
+   "matched": 453021
   },
   {
    "topic": "supply-chain",
-   "at": "2026-12-29T10:52:34.783Z",
+   "at": "2026-12-30T10:39:17.803Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 176479
+   "matched": 176655
   },
   {
    "topic": "ai-procurement",
-   "at": "2026-12-29T10:52:34.783Z",
+   "at": "2026-12-30T10:39:17.803Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 101284
+   "matched": 101449
   },
   {
    "topic": "public-procurement",
-   "at": "2026-12-29T10:52:34.783Z",
+   "at": "2026-12-30T10:39:17.803Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 16484
+   "matched": 16514
   },
   {
    "topic": "logistics",
-   "at": "2026-12-29T10:52:34.783Z",
+   "at": "2026-12-30T10:39:17.803Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 176443
+   "matched": 176582
   },
   {
    "topic": "risk-resilience",
-   "at": "2026-12-29T10:52:34.783Z",
+   "at": "2026-12-30T10:39:17.803Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 29245
+   "matched": 29332
   },
   {
    "topic": "sustainability",
-   "at": "2026-12-29T10:52:34.783Z",
+   "at": "2026-12-30T10:39:17.803Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 20615
+   "matched": 20631
   }
  ]
 }
