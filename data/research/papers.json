@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T10:39:17.803Z",
+ "updated": "2026-12-31T10:46:43.026Z",
  "source": "OpenAlex (openalex.org)",
  "topics": [
   {
@@ -131,6 +131,23 @@
      "moreAuthors": 0,
      "oa": true,
      "oaUrl": "https://www.journalijar.com/uploads/2026/10/6ae30ef263b31_IJAR-59606.pdf",
+     "cited": 0
+    },
+    {
+     "id": "https://openalex.org/W7240032888",
+     "doi": "https://doi.org/10.18280/jesa.591020",
+     "title": "Multi-Criteria Decision Making for Engine Component Supplier Selection Using Analytical Hierarchy Process in the Automotive Component Industry",
+     "date": "2026-10-31",
+     "journal": "Journal Européen des Systèmes Automatisés",
+     "core": true,
+     "authors": [
+      "Tri Ngudi Wiyatno",
+      "Indra Setiawan",
+      "Dwi Indra Prasetya"
+     ],
+     "moreAuthors": 2,
+     "oa": true,
+     "oaUrl": "https://doi.org/10.18280/jesa.591020",
      "cited": 0
     },
     {
@@ -481,23 +498,6 @@
      "oa": false,
      "oaUrl": null,
      "cited": 0
-    },
-    {
-     "id": "https://openalex.org/W7165932495",
-     "doi": "https://doi.org/10.3390/systems14060709",
-     "title": "An Explainable AI-Driven Framework for Sustainable Supplier Selection in Healthcare Systems: A Methodological Framework and Proof of Concept",
-     "date": "2026-06-20",
-     "journal": "Systems",
-     "core": true,
-     "authors": [
-      "Lara J M Naser",
-      "Alper Göksu",
-      "Berrin Denizhan"
-     ],
-     "moreAuthors": 0,
-     "oa": true,
-     "oaUrl": "https://www.mdpi.com/2079-8954/14/6/709/pdf?version=1781937001",
-     "cited": 1
     }
    ]
   },
@@ -605,9 +605,9 @@
      "cited": 2
     },
     {
-     "id": "https://openalex.org/W7224410215",
-     "doi": "https://doi.org/10.69645/jlof4105",
-     "title": "Transformative impact of AI on pharmaceutical supply chain management 2",
+     "id": "https://openalex.org/W7224656546",
+     "doi": "https://doi.org/10.69645/csqs3711",
+     "title": "Transformative impact of AI on pharmaceutical supply chain management 1",
      "date": "2026-10-29",
      "journal": "The Business & Management Collection",
      "core": true,
@@ -620,9 +620,9 @@
      "cited": 0
     },
     {
-     "id": "https://openalex.org/W7224656546",
-     "doi": "https://doi.org/10.69645/csqs3711",
-     "title": "Transformative impact of AI on pharmaceutical supply chain management 1",
+     "id": "https://openalex.org/W7224410215",
+     "doi": "https://doi.org/10.69645/jlof4105",
+     "title": "Transformative impact of AI on pharmaceutical supply chain management 2",
      "date": "2026-10-29",
      "journal": "The Business & Management Collection",
      "core": true,
@@ -891,7 +891,7 @@
      "moreAuthors": 0,
      "oa": false,
      "oaUrl": null,
-     "cited": 15
+     "cited": 16
     },
     {
      "id": "https://openalex.org/W7160519221",
@@ -907,7 +907,7 @@
      "moreAuthors": 0,
      "oa": true,
      "oaUrl": "https://www.sciencedirect.com/science/article/pii/S2772390926000417/pdf",
-     "cited": 5
+     "cited": 6
     },
     {
      "id": "https://openalex.org/W7160115742",
@@ -1543,7 +1543,23 @@
      "moreAuthors": 0,
      "oa": true,
      "oaUrl": "https://doi.org/10.2139/ssrn.5968455",
-     "cited": 5
+     "cited": 6
+    },
+    {
+     "id": "https://openalex.org/W7239424803",
+     "doi": "https://doi.org/10.3390/ijfs14120329",
+     "title": "Buying the Future: Can Government Procurement Design Certify AI Entrants?",
+     "date": "2026-11-24",
+     "journal": "International Journal of Financial Studies",
+     "core": true,
+     "authors": [
+      "Yang Jie",
+      "Limeng Ying"
+     ],
+     "moreAuthors": 0,
+     "oa": true,
+     "oaUrl": "https://www.mdpi.com/2227-7072/14/12/329/pdf",
+     "cited": 0
     },
     {
      "id": "https://openalex.org/W7233976725",
@@ -1610,7 +1626,7 @@
      "moreAuthors": 0,
      "oa": true,
      "oaUrl": "https://www.sciencedirect.com/science/article/pii/S0047272726002410/pdf",
-     "cited": 7
+     "cited": 8
     },
     {
      "id": "https://openalex.org/W7223565948",
@@ -1643,7 +1659,7 @@
      "moreAuthors": 0,
      "oa": true,
      "oaUrl": "https://www.sciencedirect.com/science/article/pii/S0167268126003665/pdf",
-     "cited": 0
+     "cited": 1
     },
     {
      "id": "https://openalex.org/W7214652348",
@@ -1743,21 +1759,21 @@
      "cited": 2
     },
     {
-     "id": "https://openalex.org/W7202385551",
-     "doi": "https://doi.org/10.1108/jopp-10-2025-0135",
-     "title": "Understanding collaboration between stakeholders in sustainable public procurement",
+     "id": "https://openalex.org/W7202272619",
+     "doi": "https://doi.org/10.1108/ijpsm-10-2025-0467",
+     "title": "Artificial intelligence in public procurement: a multilevel dynamic capabilities perspective",
      "date": "2026-08-14",
-     "journal": "Journal of Public Procurement",
+     "journal": "International Journal of Public Sector Management",
      "core": true,
      "authors": [
-      "Felippe Vilaça Loureiro Santos",
-      "Per Hilletofth",
-      "Robin von Haartman"
+      "Mika Hanninen",
+      "Mika Immonen",
+      "Jukka Hallikas"
      ],
      "moreAuthors": 0,
      "oa": true,
-     "oaUrl": "https://www.emerald.com/jopp/article-pdf/doi/10.1108/JOPP-10-2025-0135/11791450/jopp-10-2025-0135en.pdf",
-     "cited": 0
+     "oaUrl": "https://doi.org/10.1108/ijpsm-10-2025-0467",
+     "cited": 3
     },
     {
      "id": "https://openalex.org/W7202150450",
@@ -1957,23 +1973,6 @@
      "oa": false,
      "oaUrl": null,
      "cited": 2
-    },
-    {
-     "id": "https://openalex.org/W7162683678",
-     "doi": "https://doi.org/10.1016/j.irfa.2026.105227",
-     "title": "Government procurement and private firm vitality",
-     "date": "2026-05-29",
-     "journal": "International Review of Financial Analysis",
-     "core": true,
-     "authors": [
-      "Juan Yu",
-      "Limeng Ying",
-      "Jie Yang"
-     ],
-     "moreAuthors": 2,
-     "oa": false,
-     "oaUrl": null,
-     "cited": 4
     }
    ]
   },
@@ -3461,59 +3460,59 @@
  "runs": [
   {
    "topic": "procurement",
-   "at": "2026-12-30T10:39:17.803Z",
+   "at": "2026-12-31T10:46:43.026Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 453021
+   "matched": 451975
   },
   {
    "topic": "supply-chain",
-   "at": "2026-12-30T10:39:17.803Z",
+   "at": "2026-12-31T10:46:43.026Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 176655
+   "matched": 175911
   },
   {
    "topic": "ai-procurement",
-   "at": "2026-12-30T10:39:17.803Z",
+   "at": "2026-12-31T10:46:43.026Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 101449
+   "matched": 101189
   },
   {
    "topic": "public-procurement",
-   "at": "2026-12-30T10:39:17.803Z",
+   "at": "2026-12-31T10:46:43.026Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 16514
+   "matched": 16469
   },
   {
    "topic": "logistics",
-   "at": "2026-12-30T10:39:17.803Z",
+   "at": "2026-12-31T10:46:43.026Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 176582
+   "matched": 175779
   },
   {
    "topic": "risk-resilience",
-   "at": "2026-12-30T10:39:17.803Z",
+   "at": "2026-12-31T10:46:43.026Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 29332
+   "matched": 29220
   },
   {
    "topic": "sustainability",
-   "at": "2026-12-30T10:39:17.803Z",
+   "at": "2026-12-31T10:46:43.026Z",
    "result": "ok",
    "http": 200,
    "items": 30,
-   "matched": 20631
+   "matched": 20502
   }
  ]
 }
