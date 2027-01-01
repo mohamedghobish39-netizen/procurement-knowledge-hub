@@ -1,6 +1,21 @@
 [
  {
   "source": "jooble",
+  "at": "2027-01-01T23:44:36.113Z",
+  "result": "ok",
+  "fetched": 0,
+  "relevant": 0
+ },
+ {
+  "source": "email-alerts",
+  "at": "2027-01-01T23:44:36.113Z",
+  "result": "not-configured",
+  "fetched": 0,
+  "relevant": 0,
+  "error": "No alert emails in inbox/ yet (mailbox not connected)"
+ },
+ {
+  "source": "jooble",
   "at": "2027-01-01T17:29:45.528Z",
   "result": "ok",
   "fetched": 392,
