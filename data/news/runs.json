@@ -1,146 +1,6 @@
 [
  {
   "source": "scdive",
-  "at": "2026-12-26T20:28:14.636Z",
-  "result": "ok",
-  "http": 200,
-  "items": 10
- },
- {
-  "source": "dcvelocity",
-  "at": "2026-12-26T20:28:14.636Z",
-  "result": "ok",
-  "http": 200,
-  "items": 30
- },
- {
-  "source": "freightwaves",
-  "at": "2026-12-26T20:28:14.636Z",
-  "result": "ok",
-  "http": 200,
-  "items": 56
- },
- {
-  "source": "gnews-en",
-  "at": "2026-12-26T20:28:14.636Z",
-  "result": "ok",
-  "http": 200,
-  "items": 100
- },
- {
-  "source": "gnews-gcc",
-  "at": "2026-12-26T20:28:14.636Z",
-  "result": "ok",
-  "http": 200,
-  "items": 61
- },
- {
-  "source": "gnews-ar",
-  "at": "2026-12-26T20:28:14.636Z",
-  "result": "ok",
-  "http": 200,
-  "items": 62
- },
- {
-  "source": "scbrain",
-  "at": "2026-12-26T20:28:14.636Z",
-  "result": "ok",
-  "http": 200,
-  "items": 100
- },
- {
-  "source": "sdcexec",
-  "at": "2026-12-26T20:28:14.636Z",
-  "result": "ok",
-  "http": 200,
-  "items": 10
- },
- {
-  "source": "loadstar",
-  "at": "2026-12-26T20:28:14.636Z",
-  "result": "ok",
-  "http": 200,
-  "items": 10
- },
- {
-  "source": "allthingssc",
-  "at": "2026-12-26T20:28:14.636Z",
-  "result": "ok",
-  "http": 200,
-  "items": 10
- },
- {
-  "source": "scworld",
-  "at": "2026-12-26T20:28:14.636Z",
-  "result": "ok",
-  "http": 200,
-  "items": 10
- },
- {
-  "source": "scdive-proc",
-  "at": "2026-12-26T20:28:14.636Z",
-  "result": "ok",
-  "http": 200,
-  "items": 20
- },
- {
-  "source": "gnews-proc",
-  "at": "2026-12-26T20:28:14.636Z",
-  "result": "ok",
-  "http": 200,
-  "items": 100
- },
- {
-  "source": "gnews-ai",
-  "at": "2026-12-26T20:28:14.636Z",
-  "result": "ok",
-  "http": 200,
-  "items": 100
- },
- {
-  "source": "gnews-log",
-  "at": "2026-12-26T20:28:14.636Z",
-  "result": "ok",
-  "http": 200,
-  "items": 100
- },
- {
-  "source": "gnews-risk",
-  "at": "2026-12-26T20:28:14.636Z",
-  "result": "ok",
-  "http": 200,
-  "items": 100
- },
- {
-  "source": "gnews-sus",
-  "at": "2026-12-26T20:28:14.636Z",
-  "result": "ok",
-  "http": 200,
-  "items": 25
- },
- {
-  "source": "gnews-pubs",
-  "at": "2026-12-26T20:28:14.636Z",
-  "result": "ok",
-  "http": 200,
-  "items": 100
- },
- {
-  "source": "gnews-ar-log",
-  "at": "2026-12-26T20:28:14.636Z",
-  "result": "ok",
-  "http": 200,
-  "items": 100
- },
- {
-  "source": "gnews-ar-tend",
-  "at": "2026-12-26T20:28:14.636Z",
-  "result": "ok",
-  "http": 200,
-  "items": 90
- },
- {
-  "source": "scdive",
   "at": "2026-12-27T00:00:16.873Z",
   "result": "ok",
   "http": 200,
@@ -2809,5 +2669,145 @@
   "result": "ok",
   "http": 200,
   "items": 92
+ },
+ {
+  "source": "scdive",
+  "at": "2027-01-02T00:08:14.628Z",
+  "result": "ok",
+  "http": 200,
+  "items": 10
+ },
+ {
+  "source": "dcvelocity",
+  "at": "2027-01-02T00:08:14.628Z",
+  "result": "ok",
+  "http": 200,
+  "items": 30
+ },
+ {
+  "source": "freightwaves",
+  "at": "2027-01-02T00:08:14.628Z",
+  "result": "ok",
+  "http": 200,
+  "items": 56
+ },
+ {
+  "source": "gnews-en",
+  "at": "2027-01-02T00:08:14.628Z",
+  "result": "ok",
+  "http": 200,
+  "items": 100
+ },
+ {
+  "source": "gnews-gcc",
+  "at": "2027-01-02T00:08:14.628Z",
+  "result": "ok",
+  "http": 200,
+  "items": 65
+ },
+ {
+  "source": "gnews-ar",
+  "at": "2027-01-02T00:08:14.628Z",
+  "result": "ok",
+  "http": 200,
+  "items": 52
+ },
+ {
+  "source": "scbrain",
+  "at": "2027-01-02T00:08:14.628Z",
+  "result": "ok",
+  "http": 200,
+  "items": 100
+ },
+ {
+  "source": "sdcexec",
+  "at": "2027-01-02T00:08:14.628Z",
+  "result": "ok",
+  "http": 200,
+  "items": 10
+ },
+ {
+  "source": "loadstar",
+  "at": "2027-01-02T00:08:14.628Z",
+  "result": "ok",
+  "http": 200,
+  "items": 10
+ },
+ {
+  "source": "allthingssc",
+  "at": "2027-01-02T00:08:14.628Z",
+  "result": "ok",
+  "http": 200,
+  "items": 10
+ },
+ {
+  "source": "scworld",
+  "at": "2027-01-02T00:08:14.628Z",
+  "result": "ok",
+  "http": 200,
+  "items": 10
+ },
+ {
+  "source": "scdive-proc",
+  "at": "2027-01-02T00:08:14.628Z",
+  "result": "ok",
+  "http": 200,
+  "items": 20
+ },
+ {
+  "source": "gnews-proc",
+  "at": "2027-01-02T00:08:14.628Z",
+  "result": "ok",
+  "http": 200,
+  "items": 100
+ },
+ {
+  "source": "gnews-ai",
+  "at": "2027-01-02T00:08:14.628Z",
+  "result": "ok",
+  "http": 200,
+  "items": 100
+ },
+ {
+  "source": "gnews-log",
+  "at": "2027-01-02T00:08:14.628Z",
+  "result": "ok",
+  "http": 200,
+  "items": 100
+ },
+ {
+  "source": "gnews-risk",
+  "at": "2027-01-02T00:08:14.628Z",
+  "result": "ok",
+  "http": 200,
+  "items": 100
+ },
+ {
+  "source": "gnews-sus",
+  "at": "2027-01-02T00:08:14.628Z",
+  "result": "ok",
+  "http": 200,
+  "items": 35
+ },
+ {
+  "source": "gnews-pubs",
+  "at": "2027-01-02T00:08:14.628Z",
+  "result": "ok",
+  "http": 200,
+  "items": 100
+ },
+ {
+  "source": "gnews-ar-log",
+  "at": "2027-01-02T00:08:14.628Z",
+  "result": "ok",
+  "http": 200,
+  "items": 100
+ },
+ {
+  "source": "gnews-ar-tend",
+  "at": "2027-01-02T00:08:14.628Z",
+  "result": "ok",
+  "http": 200,
+  "items": 83
  }
 ]
